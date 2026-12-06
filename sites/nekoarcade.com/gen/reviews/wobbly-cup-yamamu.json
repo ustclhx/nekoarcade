@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Floppy one-on-one physics football where balls bounce off fallen players—we edged our opener 6–5, then dropped three straight.",
+    "ja": "転んだ選手やキーパーにボールが跳ね返るふにゃふにゃ1対1サッカー、初戦6-5で勝ったあと3連敗しました。",
+    "zh": "球撞到倒地球员和门将会乱弹的软趴趴一对一足球，我们首场 6–5 险胜，接着三连败。"
+  },
+  "detail": {
+    "title": {
+      "en": "WOBBLY CUP: Physics Football Game Made with Claude",
+      "ja": "WOBBLY CUP｜ドタバタ物理サッカー - Neko Arcade",
+      "zh": "WOBBLY CUP：手忙脚乱的物理足球游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "WOBBLY CUP is a free browser physics football game made with Claude: one-on-one matches with floppy players. Our play notes after four matches.",
+      "ja": "WOBBLY CUPはClaudeで作られた無料のブラウザ物理サッカー。ふにゃふにゃの選手で1対1の試合をします。4試合遊んだプレイメモです。",
+      "zh": "WOBBLY CUP 是用 Claude 做的免费网页物理足球：软趴趴的球员一对一对决。附我们踢完四场后的记录。"
+    },
+    "h1": {
+      "en": "WOBBLY CUP",
+      "ja": "WOBBLY CUP ─ ドタバタ物理サッカー",
+      "zh": "WOBBLY CUP（手忙脚乱物理足球）"
+    },
+    "lead": {
+      "en": "A chaotic one-on-one physics football game where we played four full matches and half a fifth against the computer.",
+      "ja": "ドタバタ感がたまらない1対1の物理サッカー、CPU相手に4試合まるっと遊んで5試合目の途中まで蹴ってきました。",
+      "zh": "一场乱成一团的一对一物理足球，我们和电脑踢完了四场，第五场踢到一半。"
+    },
+    "body": {
+      "en": "## How it plays\n\nIt's one floppy player against another, and jumping mid-run is the main way to steer a kick where you actually want it. Balls bounce wildly off goalkeepers and toppled players, so a couple of mistimed jumps in a row basically leave your net wide open.\n\n## Our matches\n\nWe kicked off with a nail-biting 6–5 win, then immediately got humbled 3–6, 2–7, and 3–6 before squeezing in half of a fifth match. Missing a save after a couple of whiffed jumps feels messy in a fun way.\n\n## On phones & credits\n\nOn a 390-pixel touch screen you drag your player and tap JUMP, though the portrait pitch feels a little tight side to side. Built by やまむー using Claude and Claude Code (Japanese interface).\n",
+      "ja": "## どんなゲーム？\n\nふにゃふにゃした選手同士の1対1で、走りながらジャンプするのが狙った方向へ蹴るコツです。キーパーや倒れた選手に当たってボールが妙な方向へ跳ね返るので、ジャンプを続けて空振りするともうセーブが間に合いません。\n\n## 4試合やってみて\n\nCPU戦の1試合目は6-5で競り勝ったのに、そのあと3-6、2-7、3-6と3連敗して5試合目の途中で終了。空振り連発で失点しても、そのドタバタぶりごと笑える試合展開になります。\n\n## スマホと作者\n\n390ピクセル幅でも選手をドラッグして「JUMP」ボタンで遊べますが、縦長ピッチなので横幅は少しタイトです。作者はやまむーで、ClaudeとClaude Codeを使っています。\n",
+      "zh": "## 玩什么\n\n一名软趴趴的球员和对手一对一，边跑边跳才容易把球踢去想要的方向。球撞到门将和倒地的球员会乱弹，只要连着几次跳空，基本就救不回来了。\n\n## 踢了四场多\n\n我们打本地人机赛，第一场 6–5 险胜，结果后面三场连着 3–6、2–7、3–6 输掉，第五场试玩到一半。连着跳空漏球看着挺狼狈，但这种手忙脚乱正是好玩的地方。\n\n## 手机和作者\n\n390 像素宽的触屏上能拖着球员跑、按 JUMP 起跳，就是竖着的球场左右空间有点挤。作者 やまむー，用了 Claude 和 Claude Code（日文界面）。\n"
+    }
+  }
+}

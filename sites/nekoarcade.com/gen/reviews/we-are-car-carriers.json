@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Drop ramps, release locks, reverse a sports car onto the rack, and tighten six straps: every fussy mechanical step kept us hooked.",
+    "ja": "スロープを下ろしてスポーツカーをバックで載せ、6か所のベルトまで締める細かい手順につい夢中になりました。",
+    "zh": "放尾坡、解锁、把跑车倒上车架再收紧六格绑带：每一步机械操作都细到让人莫名上头。"
+  },
+  "detail": {
+    "title": {
+      "en": "We Are Car Carriers: Car Loading Sim Made with Claude Code",
+      "ja": "We Are Car Carriers｜キャリアカー積み込みシミュレーター - Neko Arcade",
+      "zh": "We Are Car Carriers：汽车运输车装车模拟 - Neko Arcade"
+    },
+    "description": {
+      "en": "We Are Car Carriers is a free browser simulator made with Claude Code: load and secure cars on a carrier truck step by step. Our notes and score.",
+      "ja": "We Are Car CarriersはClaude Codeで作られた無料のブラウザシミュレーター。キャリアカーに車を一台ずつ積んで固定します。プレイメモと評価です。",
+      "zh": "We Are Car Carriers 是用 Claude Code 做的免费网页模拟游戏：把汽车一辆辆装上运输车并固定好。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "We Are Car Carriers",
+      "ja": "We Are Car Carriers",
+      "zh": "We Are Car Carriers"
+    },
+    "lead": {
+      "en": "Loading a single sports car onto a carrier truck turns into a whole tactile ritual—by the time we cranked the sixth strap down and set up car two, we were completely into it.",
+      "ja": "スポーツカー1台をキャリアカーに載せるだけで立派な作業体験になっていて、6か所のベルトを締め終えて2台目の支度に入るころにはすっかり夢中でした。",
+      "zh": "光把一辆跑车装上运输车就像一套讲究的机械仪式——等我们收紧六格绑带、开始摆弄第二辆车的桥板时，已经彻底玩进去了。"
+    },
+    "body": {
+      "en": "## Our run\n\nNothing here is hand-waved. Following the tutorial, we lowered the rear ramp, lifted the sliding-axle wheels, released the locks on both sides, widened the track, and built the path to the upper deck. Then we backed the first sports car onto the rack, nudged it up to the wheel stop, held to lock it down, and tightened all six straps before popping open the bridge plates and wheel slots for car two.\n\nEvery mechanical step feels crisp and deliberate, which is what makes it click. One small quirk: the tutorial hints occasionally flip between Japanese and English.\n\n## On phones\n\nOn a 390-pixel screen we tucked the tutorial away, flipped the second car's direction, and held the arrow button to drive it up the ramp. The controls work well, though when the camera zooms in you lose sight of the full frame.\n\n## Made by\n\nBuilt by ワドメ堂@個人開発 using Claude Code.",
+      "ja": "## 遊んでみて\n\nどの工程も省かず全部自分でやる作りです。チュートリアル通りに後部スロープを下ろし、スライド軸の車輪を上げて両側のロックを外し、幅を広げて上段の通路を組み立てます。そこに1台目のスポーツカーをバックで載せて輪止めに当て、長押しで固定して6か所のベルトを締め、2台目用のブリッジ板と輪溝を開いたところで一区切りにしました。\n\n機械をいじる手順が細かくて、ひとつずつ決まっていく手応えが気持ちいいです。たまにヒントが日本語と英語で混ざるあたりだけ少しお茶目でした。\n\n## スマホでは\n\n390ピクセル幅でもチュートリアルをたたみ、2台目の向きを切り替えて矢印長押しでスロープを上がれました。操作は素直ですが、カメラが寄ると荷台全体は視界に入り切りません。\n\n## 作者\n\nワドメ堂@個人開発 さんの作品で、Claude Code を使用とのこと。",
+      "zh": "## 我们玩下来\n\n这里没有一步是敷衍跳过的。照着教程，我们先放下尾坡，抬起滑轴车轮、解开双侧锁、拉宽轮距，搭好上层通道，再把第一辆跑车倒着送上车架，贴住挡轮、长按固定、收紧六格绑带，最后打开第二辆车的桥板和轮槽才停手。\n\n机械步骤做得很细，一步步摆弄下来特别有满足感。唯一的小毛病是，提示文字有时候会日英混用。\n\n## 手机上\n\n390 像素宽的屏幕上可以收起教程、切换二号车方向，再长按箭头把车开上坡。操作本身挺顺，只是镜头放大时看不全整个车架。\n\n## 作者\n\nワドメ堂@個人開発 制作，使用了 Claude Code。"
+    }
+  }
+}

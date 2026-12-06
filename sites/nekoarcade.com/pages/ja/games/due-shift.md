@@ -1,0 +1,243 @@
+---
+{
+  "title": "Due Shift｜Claude Codeで作った家計シミュレーション - Neko Arcade",
+  "description": "Due ShiftはClaude Codeで作られた無料のブラウザゲーム。30日間の支払い、貯金、カードの買い物を組み立てて、締め日で借金がどう変わるかを体験できます。",
+  "kind": "game",
+  "status": "ready",
+  "template": "game.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Due Shift",
+    "lead": "クレカの支払いタイミングを30日間でやりくりするシミュレーションで、ルールのシビアさまで確かめながら最後まで遊びました。",
+    "cover_alt": "Due Shift: 30 Days Between Swipe and Payのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "itch.ioにあるcoo001さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "due-shift",
+      "no": "17",
+      "title": "Due Shift: 30 Days Between Swipe and Pay",
+      "author": "coo001",
+      "author_url": "https://coo001.itch.io/",
+      "url": "https://coo001.itch.io/due-shift",
+      "platform": "itch.io",
+      "model": "Claude Code",
+      "model_src": "https://coo001.itch.io/due-shift",
+      "mobile_text": "タッチで快適に遊べる",
+      "played": "2026-12-04",
+      "is_played": true,
+      "score": "4.2",
+      "scores": {
+        "fun": 4,
+        "polish": 5,
+        "mobile": 4,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-due-shift.460d7a813f.png",
+      "community": "",
+      "community_src": ""
+    },
+    "related": [
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/ja/games/heir-guitar",
+        "external": false
+      },
+      {
+        "no": "33",
+        "title": "ちいさな勇者のダンジョン",
+        "model": "Claude Code / Codex / Suno",
+        "score": "4.0",
+        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
+        "href": "/ja/games/little-heros-dungeon-asobiai",
+        "external": false
+      },
+      {
+        "no": "51",
+        "title": "Prompt Panic",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
+        "href": "/ja/games/prompt-panic",
+        "external": false
+      },
+      {
+        "no": "71",
+        "title": "We Are Car Carriers",
+        "model": "Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
+        "href": "/ja/games/we-are-car-carriers",
+        "external": false
+      },
+      {
+        "no": "76",
+        "title": "WOBBLY CUP ─ ドタバタ物理サッカー",
+        "model": "Claude / Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-wobbly-cup-yamamu.15778973e7.png",
+        "href": "/ja/games/wobbly-cup-yamamu",
+        "external": false
+      }
+    ]
+  },
+  "game_id": "g_6a5e70396c502p",
+  "noindex": false
+}
+---
+## 遊んでみて
+
+月ごとの支払日や貯金、買い物のタイミングを決めて、現金とカード残高の動きを見ていくゲームです。1ラウンド目は給料日より前の18日に支払いを入れてさっそく失敗。24日にずらして定期券も1日遅らせたら星3つになり、1周目は合計星9つでクリアできました。
+
+## ルールの厳しさとちょっと面倒なところ
+
+2周目に3ラウンド目を同じ買い物で最低額だけ払ってみたら、架空ポイントの残債が152.40になって上限150をギリギリ突破。このシビアさが面白いです。日ごとの記録でどの支払いが原因かすぐ追えるのは助かりますが、別案を見比べるたびに結果を開き直すのは少し手間でした。
+
+## スマホだと
+
+390ピクセル幅のタッチ画面でも、練習用のレシートをタップしてそのままステップ2へ進めました。
+
+## 作った人
+
+coo001さんがClaude Codeで作ったゲームで、全体の仕上がりはかなり丁寧。金額はすべてゲーム内の架空ポイントです。

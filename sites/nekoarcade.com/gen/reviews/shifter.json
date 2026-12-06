@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Author says you sculpt sand with toy diggers across 19 scenarios, and commenters love the author's own funny vocal sound effects.",
+    "ja": "作者いわくおもちゃの重機で砂場を作り変える全19ステージで、コメント欄では作者自身の口で当てた効果音が大ウケ。",
+    "zh": "作者说开着玩具挖掘机改造 19 个沙盘情景，评论里都在夸作者亲口配的搞笑口技音效。"
+  },
+  "detail": {
+    "title": {
+      "en": "Shifter: Toy Digger Sandbox Puzzle Made with Claude Code",
+      "ja": "Shifter｜おもちゃの重機で砂場を作り変えるパズル - Neko Arcade",
+      "zh": "Shifter：用玩具挖掘机改造沙盘的解谜游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Shifter is a free browser puzzle made with Claude Code: dig and push sand with toy diggers across 19 scenarios. What the author says and what players think.",
+      "ja": "ShifterはClaude Codeで作られた無料のブラウザパズル。おもちゃの重機で砂を掘って押し、19のステージに挑みます。作者の説明とプレイヤーの声です。",
+      "zh": "Shifter 是用 Claude Code 做的免费网页解谜游戏：用玩具挖掘机挖沙推沙，挑战 19 个情景。整理了作者介绍和玩家看法。"
+    },
+    "h1": {
+      "en": "Shifter",
+      "ja": "Shifter",
+      "zh": "Shifter"
+    },
+    "lead": {
+      "en": "We haven't hopped in the sandbox yet, so here's what the author and early commenters say about this toy-digger puzzle game.",
+      "ja": "まだうちでは砂場に入れていないので、おもちゃ重機パズルについて作者の説明と初期コメントをまとめました。",
+      "zh": "我们还没亲自下沙盘铲土，先把作者的介绍和早期玩家的评论整理出来。"
+    },
+    "body": {
+      "en": "## What the author says\n\nYou drive a toy bulldozer and excavator to reshape a sandbox, then watch little toys try to cross. There are 19 scenarios across three chapters—digging a pit to stop a T-rex, building a seawall against the tide, clearing a runway for a plane. Shifting gears manually changes how fast and hard you push sand, and when a run fails you can see where the terrain went wrong and tweak it. Clearing stages unlocks more toys and eventually an untimed sandbox. Best quirk: the author recorded all the toy sound effects with their own mouth, listing Claude Code and ElevenLabs as tools.\n\n## What players say\n\nIt holds a 5.0 out of 5 on itch.io from just 2 ratings, plus 6 comments across the game page and jam entry—still early numbers, so take the score lightly. Two commenters singled out the hilarious sound effects and voice work, two said every stage felt distinct enough that they couldn't put it down, and one praised the unusual sand-pushing mechanic and solid controls.\n\n## Want to try it?\n\nWe haven't scored Shifter yet, so give the controls a spin right here or on itch.io, and check the [comments](https://themanuelshift.itch.io/shifter) for what players are saying.\n",
+      "ja": "## 作者の説明\n\nおもちゃのブルドーザーとショベルカーで砂場の地形を作り変えて、小さなおもちゃを通すパズルだそうです。3章・全19ステージで、ティラノサウルスを止める穴を掘ったり、潮よけの壁を積んだり、飛行機の滑走路を空けたりとネタがいろいろ。手動ギアで砂を押す強さと速さが変わり、失敗しても地形のどこがダメだったかを見てやり直せるほか、進めるとおもちゃや時間無制限の砂場モードも解放されるとのこと。しかもおもちゃの効果音は作者の肉声で、ツールにはClaude CodeとElevenLabsを挙げています。\n\n## プレイヤーの声\n\nitch.ioでは評価2件で5.0（5点満点）、ゲームジャム側と合わせてコメントは6件。まだ件数が少ないので点数は参考程度ですが、笑える効果音と口技を推す声が2件、ステージごとの変化が楽しくて止まらないという声が2件、珍しい砂押しと手堅い操作感をほめる声が1件あります。\n\n## 遊ぶなら\n\nShifterはまだこちらで採点していません。このページでも作者のページでも遊べるので、気になる人は[コメント欄](https://themanuelshift.itch.io/shifter)もあわせてどうぞ。\n",
+      "zh": "## 作者怎么说\n\n按作者的介绍，你开着玩具推土机和挖掘机改造沙盘，再让小玩具试着通过。三章一共 19 个情景，比如挖坑拦住霸王龙、筑墙挡潮水、给飞机清出跑道。手动换档会影响推沙的力度和速度，失败了能直接看出哪块地形没修好再改；过关会解锁新玩具，后面还会开放不计时的沙盒模式。最有意思的是，玩具音效全靠作者真人口技配音，工具栏写着 Claude Code 和 ElevenLabs。\n\n## 玩家怎么说\n\nitch.io 上目前 2 人打分、均分 5.0（满分 5），加上比赛投稿页一共 6 条评论——样本还少，分数先当个早期参考。其中 2 条评论重点夸了搞笑音效和口技，2 条说每关花样不同、玩着停不下来，还有 1 条觉得推沙机制挺少见，操控也很扎实。\n\n## 想试试？\n\nShifter 我们还没打分，直接在这页或者去作者那边就能玩，更多玩家反馈可以看[评论区](https://themanuelshift.itch.io/shifter)。\n"
+    }
+  }
+}

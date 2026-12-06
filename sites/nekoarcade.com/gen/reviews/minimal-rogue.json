@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A symbol-map roguelike the author puts at 3–5 hours; both commenters stayed hooked, one reaching floor 100 before losing a save on 101.",
+    "ja": "文字と記号のローグライクで目安は3〜5時間とのこと、100階まで夢中になった声と101階でのデータ消失報告あり。",
+    "zh": "字符地图肉鸽，作者说通关约3到5小时，两条评论都说上头，有人打到100层却在101层丢档。"
+  },
+  "detail": {
+    "title": {
+      "en": "Minimal Rogue: Text Roguelike Made with Claude Code",
+      "ja": "Minimal Rogue｜文字で遊ぶローグライク - Neko Arcade",
+      "zh": "Minimal Rogue：用字符画的肉鸽地牢 - Neko Arcade"
+    },
+    "description": {
+      "en": "Minimal Rogue is a free browser roguelike made with Claude Code, drawn in text and symbols. What the author says and what players think, with links.",
+      "ja": "Minimal RogueはClaude Codeで作られた、文字と記号で描かれる無料のブラウザローグライク。作者の説明とプレイヤーの声をまとめました。",
+      "zh": "Minimal Rogue 是用 Claude Code 做的免费网页肉鸽游戏，地图由字符和符号组成。整理了作者介绍和玩家看法。"
+    },
+    "h1": {
+      "en": "Minimal Rogue",
+      "ja": "Minimal Rogue",
+      "zh": "Minimal Rogue"
+    },
+    "lead": {
+      "en": "We haven't stepped into this symbol-map dungeon yet, so here's what author Hirotaka Adachi (乙一) and the itch.io comments say.",
+      "ja": "私たちはまだ潜っていないので、作者のHirotaka Adachi（乙一）さんの説明とitch.ioのコメントをまとめました。",
+      "zh": "我们还没下过这座字符地牢，下面整理的是作者 Hirotaka Adachi（乙一）的介绍和 itch.io 评论区的反馈。"
+    },
+    "body": {
+      "en": "## What the author describes\n\nMinimal Rogue is a turn-based dungeon crawl built out of letters and symbols, playable in English or Japanese. Controls stay bare-bones: arrow keys to move, Space to defend, Enter to confirm, and X for the menu or cancel. It auto-saves whenever you go down a floor and restarts you at the entrance of the deepest floor you've reached; the author figures a basic clear takes about 3 to 5 hours, and lists Claude Code and Suno AI as tools.\n\n## What players ran into\n\nOver on itch.io, it holds a 5 out of 5 across 3 ratings with 2 comments. Both players say the game pulled them in enough to keep going, and one made it all the way to floor 100—before hitting a black screen changing rooms on floor 101 and finding their save gone after reopening the browser.\n\n## Before you jump in\n\nWe haven't scored Minimal Rogue yet. You can play it right here or over on the author's page, and check the [comments](https://hirotaka-adachi.itch.io/minimal-rogue#comments) if you want the full bug report.\n",
+      "ja": "## 作者の説明\n\n文字と記号だけでマップを描くターン制のダンジョン探索で、英語と日本語の両方に対応しているそうです。操作は矢印キーで移動、スペースで防御、Enterで決定、Xでメニュー開閉かキャンセルとシンプル。階段を下りるたびに自動セーブされ、再開時は到達した階の入口から始まります。基本クリアまで3〜5時間ほどとのことで、Claude CodeとSuno AIを使って作ったそうです。\n\n## プレイヤーの声\n\nitch.ioでは3件の採点で5点満点、コメントは2件付いています。2人とも引き込まれて続けたくなる面白さだったと書いていて、うち1人は100階まで到達。ただ同じ人が101階で部屋を移動したときに真っ暗になり、ブラウザを開き直したらセーブが消えていたと報告しています。\n\n## 遊ぶ前に\n\nMinimal Rogueはまだ私たちが採点していません。このページでも作者のページでも遊べるので、不具合の詳細が気になる人は[コメント欄](https://hirotaka-adachi.itch.io/minimal-rogue#comments)も覗いてみてください。\n",
+      "zh": "## 作者怎么介绍\n\nMinimal Rogue 是用字符和符号画地图的回合制地牢冒险，支持英语和日语。按键很精简：方向键移动、空格防御、回车确认、X 打开菜单或取消。每次下楼都会自动存档，续玩时从到达过的楼层起点出发；作者估计基本通关要 3～5 小时，工具写的是 Claude Code 和 Suno AI。\n\n## 玩家遇到了什么\n\nitch.io 上目前 3 个评分全是满分 5 分，有 2 条评论。两条都说玩进去就想一直打下去，其中一位一路推到了第 100 层——结果在第 101 层换房间时黑屏，重开浏览器后存档丢了。\n\n## 开玩之前\n\nMinimal Rogue 我们还没打分。直接在这页玩或者去作者页面都可以，想看完整反馈可以翻[评论区](https://hirotaka-adachi.itch.io/minimal-rogue#comments)。\n"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-06",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Draw spells by mouse in a 3D mage duel: we emptied Tito's HP bar once, though circle shields refused to register.",
+    "ja": "一筆書きで魔法を放つ3D陣取り対戦、TitoをHPゼロまで削ったのに丸描きの盾だけ全然反応しませんでした。",
+    "zh": "鼠标一笔画符施法的 3D 法师夺地对决：我们把 Tito 打到空血一次，可惜画圆护盾老是不认。"
+  },
+  "detail": {
+    "title": {
+      "en": "Glyphstrike: 3D Spell-Drawing Duel Made with Claude",
+      "ja": "Glyphstrike｜一筆書き3D魔法陣取り対戦 - Neko Arcade",
+      "zh": "Glyphstrike：一笔画符 3D 法师对决 - Neko Arcade"
+    },
+    "description": {
+      "en": "Glyphstrike is a free 3D browser mage duel made with Claude where you draw glyphs to cast spells and claim territory. Includes our play notes and ratings.",
+      "ja": "GlyphstrikeはClaudeで作られた無料の3D魔法対戦ブラウザゲーム。一筆書きで呪文を放ち陣地を奪い合います。試遊メモと評価つき。",
+      "zh": "Glyphstrike 是用 Claude 做的免费 3D 网页法师对决游戏：用鼠标一笔画符施法、抢占地盘。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Glyphstrike",
+      "ja": "Glyphstrike ─ 一筆書き3D魔法対戦",
+      "zh": "Glyphstrike（一笔画符法师对决）"
+    },
+    "lead": {
+      "en": "WASD dodging meets single-stroke spell casting in a slick 3D arena—we went a full three minutes against flame apprentice Tito and took him to empty HP once before losing on time.",
+      "ja": "WASDで避けながら一筆書きで魔法を撃ち合う3D陣取り対戦、1面の炎の見習いTitoと3分間戦い抜き一度はHPを空にしたものの時間切れで敗れました。",
+      "zh": "一边 WASD 走位、一边鼠标一笔画符放技能的 3D 夺地对决，我们在第 1 关和火焰学徒 Tito 打满三分钟，曾把他打到空血，最后还是时间到惜败。"
+    },
+    "body": {
+      "en": "## Our duel\n\nThe goal is to knock your rival back and claim all six arena zones—or hold more when the three-minute timer ends. We cleared the first three tutorial lessons (moving, landing two triangle fireballs, dodging three hits), skipped Lesson 4 after our shield circles wouldn't register, poked around glyph practice and the 5-chapter, 15-stage campaign, then jumped into Stage 1 against Tito. We fired off fireballs, lightning, dashes, and life drain, filled the arcane bar for an awakening prompt, and dropped Tito to empty HP once, before losing at the buzzer for 30 XP (Lv 1, 30/100).\n\n## What works & what trips up\n\nThe 3D arena and menus feel surprisingly put together, with floor mana-regen rings, mid-fight spell awakenings, six-spell deck building, English/Portuguese switching, and working local saves. The main headache is shape recognition: triangles, Vs, and 3s went off fine, while drawing a circle for a shield failed us over and over in Lesson 4. The bottom-right fullscreen button also nudges into the \"Esc changes deck\" hint a little.\n\n## On phones & credits\n\nOn a 390-pixel phone screen, you can tap into quick duel and finger-draw triangle fireballs without accidentally scrolling the page, but the fixed 960-pixel embed isn't adapted for narrow screens and there's no virtual joystick or tap-to-move (it still tells you to use WASD), so it's only partially playable. Built by GuilhermIIP using Claude.",
+      "ja": "## 遊んでみて\n\n相手を倒して戦線を押し上げ、全6エリアを制圧するか3分終了時点で多く陣地を取れば勝ちです。チュートリアルは移動、三角のファイアボール2回命中、回避3回まで順調に進みましたが、4つ目の丸描きシールドが反応せずスキップ。練習モードと全5章15面のキャンペーンを覗いてから、1面で炎の見習いTitoと3分間まるっと戦いました。ファイアボールや稲妻、ダッシュ、ライフドレインを出しつつゲージ満タンの覚醒表示まで到達し、一度はTitoのHPを空にしたものの時間切れで敗北、30 XP（Lv 1、30/100）でした。\n\n## 手触りと惜しいところ\n\n3Dのアリーナもメニュー周りもまとまりがよく、床の回復陣や試合中の呪文覚醒、6枚デッキ編成、英語・ポルトガル語切替、ローカルセーブまで一通り揃っています。ただ図形判定にクセがあり、三角やV、3はすんなり出るのに、丸のシールドだけはチュートリアルで何度描いても通らず苦戦しました。右下のフルスクリーンボタンが「Esc changes deck」の文字に少し被るのも惜しいところです。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもメニュー操作や指で三角を描いてファイアボールを撃つ動き自体は反応し、ページが誤スクロールすることもありません。ただ960幅固定のままで仮想スティックもタップ移動もなく、WASD前提のままなので部分的にしか遊べません。作者は GuilhermIIP、Claude を使って制作。",
+      "zh": "## 实玩一局\n\n核心是击倒对手推进战线，占满 6 块地盘，或者三分钟结束时手里地盘更多就赢。新手教程前三课（移动、画三角形火球命中两次、躲避三次攻击）都很顺，到第四课画圆放护盾怎么画都不认，只好跳过；逛了逛画符练习和 5 章 15 关战役后，我们在第 1 关和火焰学徒 Tito 打满三分钟，把火球、闪电、冲刺、生命吸取都放了出来，还攒满奥术条触发了觉醒提示，一度把 Tito 打到空血，最后时间到落败拿到 30 XP（Lv 1，30/100）。\n\n## 好玩的地方和卡手之处\n\n3D 竞技场和界面完成度都挺高，地面回蓝法阵、局内法术觉醒、6 卡牌组构筑、英葡双语切换和本地存档全都到位。最卡手的是识别精度：画三角形、V 和 3 很顺，但画圆护盾苛刻得多，第四课试了好几次都没触发；另外右下角全屏按钮和“Esc changes deck”提示字样有一点重叠。\n\n## 手机和作者\n\n390 像素宽的手机上能点进快速决斗，手指画三角形放火球也能正常触发还不误滚页面，只是嵌入框固定 960 宽、没有虚拟摇杆也不能点地移动（仍提示用 WASD），只能算部分可玩。作者 GuilhermIIP，使用 Claude 制作。"
+    }
+  }
+}

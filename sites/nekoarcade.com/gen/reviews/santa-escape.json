@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-06",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Pixel horror where Santa gets locked in: we were caught pausing in the hallway, then hit a creepy Easter egg skipping clues.",
+    "ja": "最後の配達で閉じ込められるサンタのホラー、廊下で背を向けて捕まったあと2周目は番号直打ちの隠し演出まで見ました。",
+    "zh": "送完最后一份礼物被反锁的像素恐怖逃脱：我们在走廊背对小孩被抓，二周目直接输密码还撞出彩蛋。"
+  },
+  "detail": {
+    "title": {
+      "en": "SANTA ESCAPE: Pixel Horror Escape Made with Claude Code",
+      "ja": "SANTA ESCAPE — サンタは かえれない｜ドット絵ホラー脱出 - Neko Arcade",
+      "zh": "SANTA ESCAPE — サンタは かえれない：像素恐怖逃脱游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "SANTA ESCAPE is a free browser horror escape game made with Claude Code where Santa searches a dark house for clues. Play notes and ratings.",
+      "ja": "SANTA ESCAPE — サンタは かえれないはClaude Codeで作られた無料のドット絵ホラー脱出。停電した家からサンタが脱出を図ります。試遊メモと評価つき。",
+      "zh": "SANTA ESCAPE — サンタは かえれない 是用 Claude Code 做的免费像素恐怖逃脱网页游戏：扮演被反锁的圣诞老人找线索逃生。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "SANTA ESCAPE",
+      "ja": "SANTA ESCAPE — サンタは かえれない",
+      "zh": "SANTA ESCAPE — サンタは かえれない（像素恐怖逃脱）"
+    },
+    "lead": {
+      "en": "A short, tense pixel horror escape where Santa gets trapped right after his final present—we got caught once after working out the door code, then went back just to test skipping the clues.",
+      "ja": "最後のプレゼントを置いた直後に閉じ込められる短編ドット絵ホラー、謎を解き終えた直後に廊下で捕まり2周目には番号直打ちの意地悪テストまで試しました。",
+      "zh": "一部氛围很紧绷的像素恐怖逃脱，我们好不容易推完密码却在走廊被抓，二周目不信邪直接输密码还撞出了隐藏反应。"
+    },
+    "body": {
+      "en": "## Two runs in the dark\n\nRight after Santa drops down the chimney and leaves the last gift, the lights cut out at 23:50 and the exit locks behind him. On our first run we checked the living room tree and stockings, pulled the kid's room key out of kitchen cookies, and pieced together the three-digit door code from a desk note and birthday card—only to linger too long in the hallway with our back turned to the red-eyed kid and land on the bad ending \"ずっと いっしょだよ.\" On our second run we bolted straight to the front door and punched in the code without collecting clues; instead of opening, it flashed \"なんで わかったの？\" and caught us anyway.\n\n## Spooks & small snags\n\nFor a quick browser game, the horror touches really land: the fireplace bricks itself shut after the blackout, the stocking count quietly shifts, dialogue glitches out, and that early-code Easter egg got a genuine chill out of us. A few hotspots are slightly picky about where you stand and face, and the whole game is in Japanese only.\n\n## On phones & credits\n\nOn a 390-pixel phone screen it fits with zero overflow and pops up a virtual D-pad plus X/Z buttons right below the canvas. Tapping Z to advance dialogue and holding the pad to walk both worked smoothly, even though the title and tutorial prompts still mention keyboard keys. Made by kk-ro using Claude Code.",
+      "ja": "## 暗闇の2周プレイ\n\n煙突から入って最後のプレゼントを置いた瞬間、23:50に停電して閉じ込められてしまいます。1周目は懐中電灯を頼りにリビングのツリーや靴下を調べ、キッチンのクッキーから子ども部屋の鍵を見つけて、机の手紙と誕生日カードから玄関の3桁暗証番号を割り出しました。ところが部屋を出た廊下で赤い目の子どもに背を向けたまま少し立ち止まってしまい、BAD END「ずっと いっしょだよ」に直行。2周目は手がかりを飛ばして開幕いきなり玄関で番号を打ってみたら、ドアは開かず「なんで わかったの？」と表示されてまた捕まりました。\n\n## 怖さの演出と惜しい点\n\n停電後に暖炉がレンガで塞がっていたり、靴下の数がさりげなく増えていたり、文字化けや背後から迫る演出、そして番号直打ちへの隠し反応までホラーのツボをしっかり押さえています。気になるのは一部の調べポイントで立ち位置や向きの判定が少しシビアな点と、日本語のみ対応な点くらいです。\n\n## スマホと作者\n\n390ピクセル幅でも画面からはみ出さず、キャンバスの下に自動で十字キーとX/Zボタンが出てきます。Zで会話送り、十字キー長押しで移動も問題なく快適でした（タイトルや説明文だけはキーボード表記のままです）。作者は kk-ro、Claude Code を使って制作。",
+      "zh": "## 摸黑玩了两局\n\n圣诞老人顺着烟囱进屋放下最后一份礼物，23:50 准时停电，屋门也被反锁。第一局我们打着手电搜了客厅的圣诞树和袜子，在厨房饼干里翻出儿童房钥匙，又靠书桌提示信和生日贺卡推出了玄关三位数密码——结果走出儿童房时在走廊背对红眼小孩停久了点，直接吃了个 BAD END「ずっと いっしょだよ」。第二局我们干脆开局直奔玄关输密码，门没开，反而弹出一句「なんで わかったの？」，照样被抓。\n\n## 氛围很足，就一点小毛病\n\n恐怖细节拿捏得很准：停电后壁炉被砖封死、袜子悄悄多了只、对话乱码、转身时小孩逼近，加上跳过线索直接输密码的彩蛋，都很有意思。小不足是少数调查点对站位和朝向卡得有点严，而且全篇只有日文。\n\n## 手机和作者\n\n390 像素宽的手机上完全不溢出，画布下方会自动冒出虚拟方向键和 X/Z 键，点 Z 推对话、长按方向键走位都很顺，只是标题和教学文案还写着键盘按键。作者 kk-ro，使用 Claude Code 制作。"
+    }
+  }
+}

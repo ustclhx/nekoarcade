@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Pass the guitar down, train skill, hair and confidence—we rode our fifth generation to an arena and roughly 460 million Rock.",
+    "ja": "腕前・髪・自信を鍛えて子孫にギターを継ぐ放置ロック、うちは5代目でアリーナ到達＆約4.6億Rockまで伸びました。",
+    "zh": "练琴技、留头发、攒自信并代代传吉他，我们把第五代带进体育馆，飙到约 4.6 亿 Rock。"
+  },
+  "detail": {
+    "title": {
+      "en": "HEIR GUITAR: Generational Rock Idle Game Made with AI",
+      "ja": "HEIR GUITAR｜世代をつなぐロック放置ゲーム - Neko Arcade",
+      "zh": "HEIR GUITAR：一代代传吉他的摇滚放置游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "HEIR GUITAR is a free browser idle game made with Claude and Gemini: train each generation of rockers and pass the guitar on. Our play notes and score.",
+      "ja": "HEIR GUITARはClaudeとGeminiで作られた無料のブラウザ放置ゲーム。世代ごとにロッカーを育ててギターを受け継ぎます。プレイメモと評価です。",
+      "zh": "HEIR GUITAR 是用 Claude 和 Gemini 做的免费网页放置游戏：培养一代代摇滚乐手，把吉他传下去。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "HEIR GUITAR",
+      "ja": "HEIR GUITAR",
+      "zh": "HEIR GUITAR"
+    },
+    "lead": {
+      "en": "A generational rock idle game where growing out your hair matters as much as shredding—we played from the third heir to the fifth.",
+      "ja": "ギターの腕と同じくらい「髪」を育てるのが大事な世代交代ロック放置ゲー、3代目から5代目まで回してみました。",
+      "zh": "一款留头发和练琴一样要紧的摇滚家族放置游戏，我们从第三代一路玩到了第五代。"
+    },
+    "body": {
+      "en": "## How it plays\n\nEach generation splits its time between guitar skill, hair, and confidence, moving up to bigger venues once you hit the targets. Practice gains, outfits, and the inheritance bonuses you pick between heirs actually steer how the next run unfolds, so you're not just clicking the same button forever.\n\n## Our run\n\nPicking up from a record-setting third generation, we grabbed a few inheritance perks and pushed the fifth heir all the way into an arena, peaking around 460 million Rock in the tour diary. It's a fun loop to tune, though every new record throws up a full-screen popup you have to click through before things move again.\n\n## On phones & credits\n\nOn a 390-pixel screen we scrolled down to the practice area and tapped straight from confidence training into growing hair without trouble. Zucchini Basket Games built it with Claude and Gemini.\n",
+      "ja": "## どんなゲーム？\n\n世代ごとにギターの腕前・髪・自信のトレーニングを振り分けて、目標を超えたらもっと大きい会場へ進みます。練習効率や衣装、世代交代のときに選ぶ継承ボーナスで次の代の進み方がちゃんと変わるので、ただ眺めるだけになりにくいのが良いところ。\n\n## 遊んでみた感じ\n\n記録を出した3代目から引き継いで継承ボーナスをいくつか選び、5代目でアリーナまで到達。ツアー日記のピークは約4.6億Rockでした。数字が跳ねていくのは気持ちいいんですが、記録更新のたびに全画面のポップアップが出て、自分で閉じないと進まないのは少しだけ引っかかります。\n\n## スマホと作者\n\n390ピクセル幅でも練習欄までスクロールして、タップで自信から髪へすんなり切り替えられました。作者はZucchini Basket Gamesで、ClaudeとGeminiを使っています。\n",
+      "zh": "## 玩什么\n\n每一代都要在琴技、头发和自信之间分配训练，达标就换更大的演出场地。练习收益、服装和换代时挑的继承加成都会左右后面的路线，不会一直机械重复。\n\n## 我们玩下来\n\n我们从创了纪录的第三代接手，选了几种继承加成，把第五代一路带进体育馆，巡演日记里的峰值到了约 4.6 亿 Rock。数字涨起来挺爽，唯一有点打断节奏的是每次破纪录都会弹出全屏框，得手动确认才能继续。\n\n## 手机和作者\n\n390 像素宽的屏幕上滚到练习区点按，能顺顺当当地把训练从自信切到留头发。作者是 Zucchini Basket Games，用 Claude 和 Gemini 做的。\n"
+    }
+  }
+}

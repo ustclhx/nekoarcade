@@ -1,0 +1,40 @@
+{
+  "name": "Neko Arcade",
+  "locale": "en",
+  "type": "导航站",
+  "brief": "AI 做的网页游戏导航站，英文 /、日文 /ja、中文 /zh 同时上线。主词：英文首页 ai browser games（副词 ai games website / ai games online / ai web games）；模型页 claude games（Claude Fable 5.2 写全称归在这页）；new ai games；best ai browser games / best vibe coded games。日文首页 AIゲーム（副词 AIが作ったゲーム、AIゲーム サイト、AIゲーム ブラウザ）。搜的人要什么：直接找到能玩的、AI 做的好游戏，知道是哪个模型做的、好不好玩。每款都由 AI 代理在浏览器里实际玩过再收，编辑短评由 AI 根据试玩记录写并核对（页面不说是真人编辑）。嵌入规矩：只有原作者本人上传、并明确开放嵌入的才站内玩，其余外链去原页面。每个详情页有申请下架入口，当天下掉。设计：冷灰底 + 墨黑 2px 线框 + 钴蓝，几乎直角，G3 门户式；标志是几何线条猫；和 Pawse「ネコアーケード」（粉紫、圆角、动漫猫）明显不同。",
+  "settings": {
+    "languages": [
+      {
+        "code": "en",
+        "label": "English"
+      },
+      {
+        "code": "ja",
+        "label": "日本語",
+        "path": "/ja"
+      },
+      {
+        "code": "zh-CN",
+        "label": "简体中文",
+        "path": "/zh"
+      }
+    ],
+    "comments": "open",
+    "owner_name": "Neko Arcade",
+    "icon": {
+      "svg": "/_a/icon.62f72f000e.svg",
+      "png512": "/_a/icon-512.b44bd4455c.png",
+      "png192": "/_a/icon-192.cac95829f4.png",
+      "png96": "/_a/icon-96.0a7431d074.png",
+      "apple": "/_a/icon-180.e9d6486cef.png",
+      "ico": "/_a/icon-48.051dac25f2.png",
+      "favicon_ico": "/_a/favicon.79ea151e6f.ico"
+    },
+    "share_image": {
+      "url": "/_a/share.db81636cd0.png",
+      "width": 1200,
+      "height": 630
+    }
+  }
+}

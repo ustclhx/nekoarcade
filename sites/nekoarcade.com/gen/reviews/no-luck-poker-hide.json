@@ -1,0 +1,11 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Author says you and the computer draft five-card poker hands from an open 5×5 grid across three difficulties, with everything visible.",
+    "ja": "作者いわく、見えている5×5の場からCPUと交互に取って5枚役を作るポーカーで、難易度3段階・相手の手札も丸見え。",
+    "zh": "作者说这局和电脑轮流从公开 5×5 牌阵挑牌凑五张扑克，三档难度，双方手牌都看得到。"
+  }
+}

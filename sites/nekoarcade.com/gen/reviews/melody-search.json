@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Hunt nine familiar tunes hidden in a strip of numbers: we cleared them in two passes, watching out for sly one-note decoys.",
+    "ja": "数字の列から有名な9曲を探すパズルで、2周で全曲見つけましたが、1音違いのひっかけがなかなか意地悪でした。",
+    "zh": "在一长条数字里找九首熟悉旋律：我们两遍找齐，还得留神只差一个音的假开头。"
+  },
+  "detail": {
+    "title": {
+      "en": "Melody Search: Find Hidden Tunes in a Game Made with AI",
+      "ja": "Melody Search｜数字の列からメロディーを探す謎解き - Neko Arcade",
+      "zh": "Melody Search：在数字里找旋律的解谜游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Melody Search is a free browser puzzle made with ChatGPT and Claude: find familiar melodies hidden in a strip of numbers. Our notes after all nine songs.",
+      "ja": "Melody SearchはChatGPTとClaudeで作られた無料のブラウザパズル。数字の列に隠れた有名なメロディーを探します。全9曲を見つけたプレイメモです。",
+      "zh": "Melody Search 是用 ChatGPT 和 Claude 做的免费网页解谜游戏：在一串数字里找出熟悉的旋律。附我们找齐九首后的记录。"
+    },
+    "h1": {
+      "en": "Melody Search",
+      "ja": "Melody Search",
+      "zh": "Melody Search"
+    },
+    "lead": {
+      "en": "It feels like a word search made out of musical notes—we tracked down all nine tunes in two passes and kept grinning at the sneaky decoys.",
+      "ja": "音符で遊ぶ言葉探しみたいなパズルで、2周かけて全9曲を見つけましたが、ちょっとしたひっかけが効いていて楽しかったです。",
+      "zh": "玩起来像把找词游戏换成了音符，我们两遍找齐了全部九首，还挺喜欢它藏在真开头前面的那些假线索。"
+    },
+    "body": {
+      "en": "## Our run\n\nYou scan along a strip of digits for snippets of familiar melodies, hold Shift to punch them in, and hear the whole tune play back once you nail it. It took us two passes to collect all nine songs.\n\nWhat keeps you paying attention are the near-misses: both *Ode to Joy* and *Twinkle Twinkle* have a fake snippet just one note off sitting right before the real opening, so you have to check which digit your cursor is actually parked on. The one drag is pacing—after each match you have to wait for the full tune to finish before moving on, which feels a bit slow if you're replaying.\n\n## On phones\n\nOn a 390-pixel screen we held Shift with one finger and tapped digits with the other, and made it through to the first song's result. Doable, just a little awkward with two fingers.\n\n## Made by\n\nBuilt by Antal using ChatGPT / Claude.",
+      "ja": "## 遊んでみて\n\n長い数字の帯をたどって聞き覚えのあるフレーズを探し、Shiftを押しながら入力すると曲がフルで流れます。今回は2周して全9曲を見つけ切りました。\n\n油断できないのがひっかけで、「歓喜の歌」と「きらきら星」は本物の出だしのすぐ手前に1音だけ違う並びが置いてあり、カーソルがどの数字に合っているかちゃんと確かめる必要があります。ひとつ気になるのはテンポで、正解のたびに曲を最後まで聴き終えないと次へ進まないため、周回すると少しゆったりに感じます。\n\n## スマホでは\n\n390ピクセル幅で片方の指でShiftを押さえながらもう片方で数字をタップしたところ、1曲目のリザルトまでちゃんとたどり着けました。遊べなくはないですが、2本指操作はさすがに少し窮屈です。\n\n## 作者\n\nAntal さんの作品で、ChatGPT / Claude を使用とのこと。",
+      "zh": "## 我们玩下来\n\n玩法是沿着一条数字带找熟悉的旋律片段，按住 Shift 输入，猜对就能听完整首曲子。我们两遍把九首都找齐了。\n\n让人不敢掉以轻心的是里面的陷阱：《欢乐颂》和《小星星》在真正的开头前都有只差一个音的片段，找到起点还得核对光标到底对在哪个数字上。唯一有点拖节奏的地方是，每次猜对都得听完整首曲子才会转场，重玩的时候会显得偏慢。\n\n## 手机上\n\n390 像素宽的屏幕上，我们一只手按住 Shift、另一只手点数字，成功听到了第一首的结算。能玩，就是双指配合稍微有点别扭。\n\n## 作者\n\nAntal 制作，使用了 ChatGPT / Claude。"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # 两个仓库检出成同级目录：生成脚本按 ../gefeisites-sites 读共用的页面格式和引擎接口
+      - uses: actions/checkout@v4
+        with:
+          path: nekoarcade
+      - uses: actions/checkout@v4
+        with:
+          repository: ustclhx/gefeisites-sites
+          path: gefeisites-sites
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: nekoarcade/package-lock.json
+      - run: npm ci
+        working-directory: nekoarcade
+      - run: npm run typecheck
+        working-directory: nekoarcade
+      - run: npm test
+        working-directory: nekoarcade
+      # 页面是生成出来的：提交的 pages/ 要和按收录表、短评重新生成的一致
+      - run: npm run build && git diff --exit-code -- sites/nekoarcade.com/pages sites/nekoarcade.com/games
+        working-directory: nekoarcade

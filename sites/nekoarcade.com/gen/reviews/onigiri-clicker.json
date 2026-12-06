@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-06",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A cozy Japanese rice-ball clicker with market prices and recipes: we hit 106,000 onigiri and unlocked a salmon recipe in our first generation.",
+    "ja": "相場を見て売り店を広げる和風おにぎりクリッカー、初代で10.6万個握って「鮭おにぎり Lv1」まで開発しました。",
+    "zh": "看行情卖饭团的和风点击游戏：我们初代捏出 10.6 万个，还研发出「鮭おにぎり Lv1」。"
+  },
+  "detail": {
+    "title": {
+      "en": "Onigiri Clicker: Rice Ball Idle Game Made with Claude",
+      "ja": "おにぎりクリッカー｜和風おにぎり店放置ゲーム - Neko Arcade",
+      "zh": "おにぎりクリッカー：和风饭团店点击游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Onigiri Clicker is a free browser idle clicker made with Claude where you shape rice balls, watch market prices, and grow your shop. Play notes & ratings.",
+      "ja": "おにぎりクリッカーはClaudeで作られた無料のブラウザ放置ゲーム。おにぎりを握って相場を見て売り、店を育てます。試遊メモと評価つき。",
+      "zh": "おにぎりクリッカー 是用 Claude 做的免费网页放置点击游戏：捏饭团、看行情出售并扩建小店。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Onigiri Clicker",
+      "ja": "おにぎりクリッカー ─ 和風おにぎり店クリッカー",
+      "zh": "おにぎりクリッカー（饭团点击器）"
+    },
+    "lead": {
+      "en": "A warm Japanese clicker about shaping rice balls, timing market sales, and building out your shop—we racked up 106,000 onigiri and developed our first salmon recipe in our first generation.",
+      "ja": "おにぎりを握って相場を見ながら売り店を育てていく和風クリッカー、初代で10.6万個まで伸ばして最初のレシピ「鮭おにぎり Lv1」を開発しました。",
+      "zh": "一款暖暖的和风饭团店放置点击游戏，我们初代就捏出 10.6 万个饭团，还攒出钱研发了首个图鉴配方「鮭おにぎり Lv1」。"
+    },
+    "body": {
+      "en": "## Running the shop\n\nYou click to shape onigiri, buy gear and upgrades, sell into a fluctuating market to fund shop investments, and unlock recipes—plus there are two prestige layers (\"秘伝\" and \"のれん\") down the line. In our run we reached 106,000 total onigiri at 381 per second, sold 6,055, and held ¥460,000, clearing 10 of 35 goals (up to \"金の梅干しを拾う\") and 8 of 103 achievements. By then we had five rice cookers, four chefs, four rice paddies, three rice mills, five shop investments including a vending machine, and our first encyclopedia recipe, \"鮭おにぎり Lv1.\"\n\n## What felt great & rough edges\n\nThe cozy Japanese look is packed with thoughtful touches: combo bonuses, a 4% critical squeeze, shop chatter that changes as you grow, interest, granular notification toggles, and solid auto-saves. A couple of small layout quirks did pop up—longer yen numbers wrap the top bar and push the bottom of the rice ball out of the 720-pixel frame, and drop banners overlap the combo text. Also, the eight-hour starter gift (\"差し入れ,\" over 10,000 onigiri and hundreds of thousands of yen) is claimable right away, which lets you skip straight past the early manual clicking.\n\n## On phones & credits\n\nOn a 390×844 screen, tapping to shape onigiri, switching tabs, and buying equipment all respond fine, though the fixed 960×720 itch.io embed stays multi-column so you have to pan sideways or zoom for the right-hand shop. Made by Suzuori17（鈴織） using Claude (Japanese interface).",
+      "ja": "## お店を回してみて\n\nクリックでおにぎりを握り、値動きする相場で売ったお金を設備や店舗投資に回し、具材を集めて図鑑を埋めていく流れです。「秘伝」と「のれん」の2段構えの転生もあります。今回は初代で累計10.6万個・秒間381個まで伸ばし、6,055個売って所持金は¥46.0万。目標は10/35（「金の梅干しを拾う」まで進行）、実績は8/103を解除しました。炊飯器5台・職人4人・田んぼ4枚・精米所3か所に加え、自販機を含む店舗投資5つを開け、最初の図鑑レシピ「鮭おにぎり Lv1」まで開発できました。\n\n## 作り込みと気になった点\n\n温かみのある和風デザインに、コンボ加算や4%の会心の一握、進行で変わるお店のひと言、利息、細かい通知オンオフ、リロード後も安心のオートセーブまで手が込んでいます。ただ所持金の桁が増えると上部バーが折り返しておにぎりの下側が720px画面からはみ出したり、ドロップ通知がコンボ表示に被ったりする場面がありました。あと開始直後から受け取れる8時間分の「差し入れ」（1万個超と数十万円）をもらうと、序盤の手押しパートを一気に飛び越えてしまいます。\n\n## スマホと作者\n\n390×844のスマホでもタップで握る・タブ切替・設備購入は問題なく動きますが、itch.ioの埋め込み枠が960×720固定で1列にならないため、右側のショップを見るには横スクロールか縮小が必要です。作者は Suzuori17（鈴織）、Claude を使って制作（日本語）。",
+      "zh": "## 开店实玩\n\n点击捏饭团、买设备升级、看波动行情卖饭团赚资金投向小店，还能收集具材研发图鉴，后期有「秘伝」和「のれん」双层转生。我们初代一共捏出 10.6 万个饭团、秒产 381 个、卖出 6,055 个、手头留着 ¥46.0 万，完成了 10/35 个目标（推到目标 11「金の梅干しを拾う」）和 8/103 项成就；买齐 5 台电饭锅、4 位师傅、4 块稻田、3 座精米所，开了含自动贩卖机在内的 5 项店铺投资，还做出第一个图鉴配方「鮭おにぎり Lv1」。\n\n## 细节很扎实，也有点小瑕疵\n\n和风画面看着舒服，连击加成、4% 会心一握、随进度变化的小店对白、利息、细颗粒度通知开关和刷新不丢的自动存档都做得很全。小毛病是钱的位数变长后，顶部状态栏会折行，把饭团底部挤出 720 高的画面；掉落提示条也会盖住连击文字；另外开局就能领的 8 小时「差し入れ」（1 万多饭团加几十万日元）会直接跳过前期手点的节奏。\n\n## 手机和作者\n\n390×844 触屏上点按捏饭团、切标签和买设备都灵，只是 itch.io 嵌入框固定 960×720 不会排成单栏，看右侧商店得横滑或缩放。作者 Suzuori17（鈴織），使用 Claude 制作（日文界面）。"
+    }
+  }
+}

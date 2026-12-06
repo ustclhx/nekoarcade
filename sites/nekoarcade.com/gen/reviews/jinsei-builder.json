@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "We went from in the red to 190M in-game yen and a house by 55; midlife gets rich, even if yearly events repeat.",
+    "ja": "一時マイナスから55歳で家とゲーム内1.9億円まで巻き返し、中年期の選択が熱い反面、毎年行事は少し単調でした。",
+    "zh": "我们一度负资产，55岁买房攒到1.9亿虚拟日元，中年选择越玩越有味，就是每年固定活动会重复。"
+  },
+  "detail": {
+    "title": {
+      "en": "Jinsei Builder: Life Simulator Game Made with Claude Code",
+      "ja": "人生ビルダー｜Claude Codeで作った人生シミュレーション - Neko Arcade",
+      "zh": "人生ビルダー：用 Claude Code 做的人生模拟游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Jinsei Builder is a free browser life simulator made with Claude Code: grow up, choose a career, invest and buy a home. Our play notes and score.",
+      "ja": "人生ビルダーはClaude Codeで作られた無料のブラウザ人生シミュレーション。成長し、仕事を選び、投資してマイホームを買います。プレイメモと評価です。",
+      "zh": "人生ビルダー 是用 Claude Code 做的免费网页人生模拟：长大、选职业、投资、买房。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Jinsei Builder (Life Builder)",
+      "ja": "人生ビルダー",
+      "zh": "人生ビルダー（人生建造者）"
+    },
+    "lead": {
+      "en": "We followed one character from age 8 to 55 in this year-by-year Japanese life sim, from negative net worth all the way to buying a house.",
+      "ja": "1年ずつ歳を重ねる人生シミュレーションで、同じデータを8歳から55歳まで、マイナス資産を経てマイホーム購入まで遊びました。",
+      "zh": "我们在这款按年推进的日文人生模拟里，把同一个角色从 8 岁一路玩到 55 岁，从负资产熬到了买房。"
+    },
+    "body": {
+      "en": "## Our run from 8 to 55\n\nStarting at 8, we joined the computer club, tried a company work placement, and went to university—and still dipped into negative net worth along the way. Switching from sales and management into a lead engineer role turned things around: we bought a house with in-game money and hit about 190 million in-game yen at 55.\n\n## What kept us clicking\n\nEarly picks actually carry over into which careers fit you later, so childhood feels connected to adulthood. Once investments, job loss, and home upkeep kick in, midlife decisions get a lot meatier than the opening years—the only drag is that fixed annual events start repeating after a while.\n\n## Phone check\n\nOn a 390-pixel touch screen we tapped a meal and ticked into age 56 without trouble, but the study and investment buttons on the right column were clipped off, so desktop is the safer bet.\n\n## Who made it\n\nBuilt by lapu35 with Claude Code; the whole game is in Japanese.\n",
+      "ja": "## 8歳から55歳まで遊んだ記録\n\n同じセーブデータで8歳からスタートして、パソコン部に入り、職場体験や大学を経たあと、一度は資産がマイナスまで落ち込みました。そこから営業・経営を経て技術責任者に転身して盛り返し、ゲーム内資産でマイホームを購入。55歳の時点で総資産は約1.9億（ゲーム内通貨）まで伸びました。\n\n## ハマったところと惜しいところ\n\n子どもの頃の選択がそのまま将来の職業適性に響くのが面白いところ。大人になって投資や失業、家の維持が絡んでくると、序盤よりぐっと考えることが増えて楽しくなります。ただ、毎年決まって起きるイベントは長く続けているとだんだん繰り返し感が出てきます。\n\n## スマホで触ってみたら\n\n390ピクセル幅のスマホ画面でも、食事をタップして56歳へ進めること自体はできました。ただ右側の列にある勉強や投資のボタンが見切れてしまうので、PCのほうが遊びやすいです。\n\n## 作者メモ\n\nlapu35さんがClaude Codeで作っています。\n",
+      "zh": "## 从 8 岁玩到 55 岁\n\n我们沿着同一份存档从 8 岁玩起，进过电脑社、做过公司职场体验、上了大学，中间还一度掉进负资产。后来从销售经营转行当技术负责人，慢慢翻了身，用游戏里的钱买了房，55 岁时总资产到了约 1.9 亿虚拟日元。\n\n## 玩下来的感觉\n\n童年的选项会直接影响后来的职业适性，所以前面不是白选的。到了中年，投资、失业、养房全凑到一起，选择比开局丰富得多；唯一有点腻的是每年固定的年度活动，玩久了会重复。\n\n## 手机上试了一下\n\n在 390 像素宽的触屏上点吃饭可以顺利进到 56 岁，但右栏的学习和投资按钮被裁掉了一块，还是用电脑玩更省心。\n\n## 作者\n\n由 lapu35 用 Claude Code 制作，游戏是日文的。\n"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-06",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A notebook-style word search where leftover letters reveal a hidden phrase; we cleared the 14-word daily and three-starred two main stages.",
+    "ja": "余った文字から隠しフレーズが出る手帳風の単語探し、14語のデイリーと本編2面を星3でクリアしました。",
+    "zh": "纸质手账风找词游戏，剩下来的字母能拼出隐藏短语；我们通了 14 词每日谜题，主线前两关也全三星。"
+  },
+  "detail": {
+    "title": {
+      "en": "Fernfind: Notebook Word Search Made with Claude",
+      "ja": "Fernfind｜手帳風の単語探しパズル - Neko Arcade",
+      "zh": "Fernfind：手账风找词解谜游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Fernfind is a free browser word search made with Claude where leftover letters form a hidden phrase in a calm notebook layout. Play notes and ratings inside.",
+      "ja": "FernfindはClaudeで作られた無料の単語探しブラウザゲーム。手帳風の盤面で言葉を見つけ、余った文字の隠し文を解きます。試遊メモと評価つき。",
+      "zh": "Fernfind 是用 Claude 做的免费网页找词游戏：在手账风字母格里找单词，用剩余字母拼出隐藏短语。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Fernfind",
+      "ja": "Fernfind ─ 手帳風の単語探しパズル",
+      "zh": "Fernfind（手账风找词游戏）"
+    },
+    "lead": {
+      "en": "A relaxed paper-journal word search with no timer and a neat leftover-letter reveal—we knocked out the 14-word Cozy kitchen daily and three-starred the first two stages.",
+      "ja": "時間制限なしで落ち着いて遊べる手帳風の単語探しで、14語のデイリー「Cozy kitchen」と本編の最初2面を星3でクリアしてきました。",
+      "zh": "没有倒计时的手账风找词小游戏，我们通了 14 个词的每日字谜 Cozy kitchen，又顺手把主线前两关打到三星。"
+    },
+    "body": {
+      "en": "## What we cleared\n\nYou drag across letters—or just tap the start and end letters—to circle words in a notebook grid, and the leftover letters combine into a hidden phrase you tap to uncover. We started with the 10×10 daily puzzle Cozy kitchen, found all 14 words to kick off a 1-day streak, and revealed its phrase. Then we three-starred Stage 1 (Forest floor) and Stage 2 (Garden) for six stars total, unlocking Stage 3 (Birds), and everything stayed saved after a page refresh.\n\n## Likes & little quirks\n\nThe pastel highlights and clean journal look are easy on the eyes, and the free first-letter hint gives clear feedback without nagging you. We actually enjoyed the daily puzzle even more than the opening stages because its backwards and multi-directional words make you scan harder. One quirk to watch out for: if you leave a main stage mid-puzzle to play the daily, coming back resets the words you already found (and on itch.io, the corner fullscreen icon slightly clips the Hint button).\n\n## On phones & credits\n\nTapping first and last letters works fine on a 390×844 phone screen—we picked off three words in Stage 3, taking the remaining count from eight down to five—but the fixed 960×640 embed overflows sideways, so you have to scroll horizontally or zoom to see the word list. Made by SVProd using Claude (English and French).",
+      "ja": "## 遊んでみて\n\n紙の手帳みたいなマス目から、ドラッグか先頭・末尾タップで単語を見つけていきます。全部見つけたあと余った文字が隠しフレーズになる仕掛けがちょっと嬉しいところ。10×10のデイリー「Cozy kitchen」で14語をすべて見つけて連続記録を1日にし、本編も1面「Forest floor」と2面「Garden」をどちらも星3でクリアして計6星、3面「Birds」まで解放しました。リロードしても進行と星はちゃんと残ります。\n\n## よかった点と気になった点\n\nパステル調のマーキングが見やすく、無料の先頭文字ヒントも反応がわかりやすいです。序盤2面より、逆読みや多方向も混ざるデイリーの方が探しごたえがありました。注意点として、本編の途中でデイリーへ切り替えて戻ると、その面で見つけた単語がリセットされます（itch.io右下の全画面アイコンもHintボタンに少し重なります）。\n\n## スマホと作者\n\n390×844のスマホでも先頭・末尾タップで普通に探せて、3面で残り8語から3語見つけて5語まで減らせました。ただ埋め込み枠が960×640固定で横にはみ出すため、盤面と右の単語リストを見るには横スクロールか縮小が必要です。作者は SVProd、Claude を使って制作（英語・フランス語対応）。",
+      "zh": "## 实玩进度\n\n在纸质手账风的方格里拖划或者点首尾字母找出单词，找齐后剩下的字母会拼成一句隐藏短语供点击揭晓。我们先打通了 10×10 的每日字谜 Cozy kitchen，找齐 14 个词把连续记录刷到 1 天并揭开了短语；接着主线第 1 关 Forest floor 和第 2 关 Garden 全拿了三星，凑够 6 颗星解锁了第 3 关 Birds，刷新页面后进度和星数都在。\n\n## 舒服的地方和小毛病\n\n界面清爽耐看，粉彩圈词和免费首字母提示的反馈都很清楚，支持拖划也支持点首尾字母。比起前两关，每日字谜里的倒序和多方向排布找起来更有意思。要注意的是，主线没打完就切去玩每日字谜再切回来，这一关已找的词会被重置（另外 itch.io 页面右下角的全屏图标会稍微压住 Hint 按钮）。\n\n## 手机和作者\n\n390×844 手机触屏上点首尾字母挺顺，我们在第 3 关直接点出 3 个词，把剩余词数从 8 降到 5；不过嵌入框固定 960×640，需要横向滑动或缩放才能同时看全盘面和右侧词表。作者 SVProd，使用 Claude 制作（支持英语和法语）。"
+    }
+  }
+}

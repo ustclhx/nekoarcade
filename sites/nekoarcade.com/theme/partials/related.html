@@ -1,0 +1,4 @@
+<aside class="related" aria-label="{{ content.ui.related_h }}">
+  <h2>{{ content.ui.related_h }}</h2>
+  {{#each content.related as r}}<a class="rel" href="{{ r.href }}"{{#if r.external}} target="_blank" rel="noopener"{{/if}}>{{#if r.cover}}<img src="{{ r.cover }}" alt="" width="120" height="95">{{else}}<span class="ph ph-s"><span class="ph-no">No.{{ r.no }}</span></span>{{/if}}<span><b>{{ r.title }}</b><small>{{ r.model }} · {{ r.score }}</small></span></a>{{/each}}
+</aside>

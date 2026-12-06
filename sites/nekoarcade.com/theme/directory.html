@@ -1,0 +1,54 @@
+{{#if content.sign}}<section class="sign">
+  <div class="bulbs" aria-hidden="true"></div>
+  <div class="wrap sign-row">
+    <div class="sign-text">
+      <p class="neon" aria-hidden="true">NEKO<br><em>ARCADE</em></p>
+      <h1 class="sign-h1">{{ content.h1 }}</h1>
+      <div class="sign-count pxl">{{ content.sign.count }}</div>
+      <a class="coin" href="{{ content.sign.random_first }}" data-random="{{ content.sign.random }}"><i aria-hidden="true"></i>{{ content.ui.random_game }}</a>
+    </div>
+    <div class="sign-art" aria-hidden="true">
+      <span class="cat cat-sign" data-state="idle">{{> partials/cat}}</span>
+      <svg class="cab" viewBox="52 60 146 186" focusable="false"><path d="M60 246V96l18-34h94l18 34v150z" fill="#18203f" stroke="#8ea8ff" stroke-width="3"/><rect x="78" y="70" width="94" height="22" fill="#000"/><text x="125" y="86" text-anchor="middle" class="cab-t" fill="#f2c200">HI-SCORE</text><rect x="76" y="104" width="98" height="70" rx="8" fill="#000" stroke="#8ea8ff" stroke-width="2"/><text x="125" y="136" text-anchor="middle" class="cab-t" fill="#eceef2">INSERT</text><text x="125" y="152" text-anchor="middle" class="cab-t" fill="#eceef2">COIN</text><path d="M66 184h118l8 22H58z" fill="#222c55" stroke="#8ea8ff" stroke-width="2"/><circle cx="96" cy="194" r="6" fill="#eceef2"/><circle cx="140" cy="195" r="5" fill="#8ea8ff"/><circle cx="158" cy="195" r="5" fill="#f2c200"/><rect x="112" y="222" width="26" height="14" rx="2" fill="#000" stroke="#f2c200"/></svg>
+    </div>
+  </div>
+  <div class="bulbs" aria-hidden="true"></div>
+</section>
+{{#if content.ticker}}<div class="ticker"><p class="wrap-x">{{#each content.ticker as t}}<span><span class="pxl">★ {{ t.label }}:</span> {{ t.title }}</span>{{/each}}</p></div>{{/if}}
+{{#if content.board}}<section class="wrap" aria-labelledby="hs-h">
+  <div class="hs">
+    <div class="hs-top"><h2 class="hs-h pxl" id="hs-h">{{ content.ui.high_scores }}</h2><a class="hs-all pxl" href="{{ content.board_all }}">{{ content.ui.see_all }} ▸</a></div>
+    <ol class="hs-list">
+      {{#each content.board as b}}<li><a class="hs-row" href="{{ b.href }}"{{#if b.external}} target="_blank" rel="noopener"{{/if}}><span class="hs-rank px">{{ b.rank }}</span><span class="hs-title">{{ b.title }}</span><span class="hs-model{{#if b.model_px}} px{{/if}}">{{ b.model }}</span><b class="hs-score">{{ b.score }}</b></a></li>{{/each}}
+    </ol>
+  </div>
+</section>{{/if}}{{else}}<section class="wrap intro">
+  <h1>{{ content.h1 }}</h1>
+  <p class="lead">{{ content.lead }}</p>
+</section>{{/if}}
+<section class="wrap" aria-labelledby="grid-h">
+  <h2 class="sr" id="grid-h">{{ content.grid_label }}</h2>
+  {{#if content.cards}}<div class="grid">
+    {{#each content.cards as c}}{{> partials/card}}{{/each}}
+  </div>{{else}}<div class="empty"><span class="cat" data-state="sleep">{{> partials/cat}}</span><p>{{ content.ui.empty_list }}</p></div>{{/if}}
+</section>
+{{#if content.models}}<section class="wrap models">
+  <h2>{{ content.models_h2 }}</h2>
+  <div class="model-row">
+    {{#each content.models as m}}<a class="model" href="{{ m.href }}"><span class="model-name">{{ m.name }}</span><span class="model-n">{{ m.count }}</span></a>{{/each}}
+  </div>
+</section>{{/if}}
+{{#if content.rules}}<section class="wrap rules">
+  <h2><span class="idx">01</span>{{ content.rules_h2 }}</h2>
+  <ol class="rule-list">
+    {{#each content.rules as r}}<li><p class="rule-t">{{ r.t }}</p><p>{{ r.d }}</p></li>{{/each}}
+  </ol>
+  <p><a class="more" href="{{ content.ui.prefix }}/how-we-rate">{{ content.ui.how_link }} →</a></p>
+</section>{{/if}}
+<section class="wrap prose-wrap">
+  <div class="prose">{{{ page.html }}}</div>
+</section>
+{{#if content.faq}}<section class="wrap faq">
+  <h2><span class="idx">02</span>{{ content.ui.faq_h2 }}</h2>
+  {{#each content.faq as f}}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{{/each}}
+</section>{{/if}}

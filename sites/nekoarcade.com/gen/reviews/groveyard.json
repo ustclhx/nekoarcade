@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Players love the hand-drawn pixel art in this sapling-escort adventure, though a few say they stalled early on unclear goals.",
+    "ja": "苗木と進む手描きドット絵の冒険で、かわいい雰囲気をほめる声が多い一方、序盤で迷ったという感想もあります。",
+    "zh": "玩家很喜欢这款带幼苗冒险的手绘像素画风，不过也有几个人说开头目标不够清楚，容易卡住。"
+  },
+  "detail": {
+    "title": {
+      "en": "Groveyard: Pixel Art Adventure Made with Claude and AI",
+      "ja": "Groveyard｜苗木を連れて森を進むドット絵アドベンチャー - Neko Arcade",
+      "zh": "Groveyard：带幼苗穿越森林的像素冒险 - Neko Arcade"
+    },
+    "description": {
+      "en": "Groveyard is a free browser adventure made with Claude Code, ChatGPT and Gemini. What the author says about it and what players think, with links.",
+      "ja": "GroveyardはClaude Code、ChatGPT、Geminiで作られた無料のブラウザアドベンチャー。作者の説明とプレイヤーの感想をリンク付きでまとめました。",
+      "zh": "Groveyard 是用 Claude Code、ChatGPT 和 Gemini 做的免费网页冒险游戏。整理了作者的介绍和玩家的看法，附链接。"
+    },
+    "h1": {
+      "en": "Groveyard",
+      "ja": "Groveyard",
+      "zh": "Groveyard"
+    },
+    "lead": {
+      "en": "We haven't tried Groveyard ourselves yet, so here's the pitch from the author and what players are saying in the comments.",
+      "ja": "Groveyardはまだ遊べていないので、作者の紹介とコメント欄の声をまとめました。",
+      "zh": "《Groveyard》我们还没亲自玩过，下面整理了作者自己的介绍和评论区玩家的反馈。"
+    },
+    "body": {
+      "en": "## What the author says\n\nThe author, drawlop, describes it as a 10-to-15-minute top-down adventure where you carry a sapling through a late-winter forest to find somewhere it can take root. Along the way you hop over freezing pools, get through a maze and read canyon runes, while the sapling goes through four forms and the palette shifts from lilac into spring. They say the pixel animations were hand-drawn frame by frame, built with Claude / Claude Code, ChatGPT and Gemini.\n\n## What players say\n\nAcross 11 comments on the game page and jam entry, four players call out the cute art and relaxed mood, with separate fans for the leaf platforms and the text puzzles. Three ran into unclear starting goals or puzzle feedback and got stuck near the start or inside the maze. Two wanted the starting camera pulled further back or clearer new abilities as the sapling grows, and one spotted maze water tiles that didn't reset them.\n\n## Still unscored\n\nWe haven't scored this one yet, so if you're curious you can jump in and check the full [comments](https://drawlop.itch.io/groveyard) for more player notes.",
+      "ja": "## 作者の紹介\n\ndrawlopさんの説明によると、冬の終わりの森を苗木と抜けて、根を下ろせる場所を探す10〜15分ほどの見下ろし型アドベンチャーです。冷たい水たまりを跳び越え、迷路を進み、峡谷のルーンを読み解くうちに苗木は4回姿を変え、景色も薄紫から春の色へ変わっていくとのこと。ドット絵のアニメは1コマずつ手描きで、制作にはClaude / Claude Code、ChatGPT、Geminiを使ったそうです。\n\n## コメント欄の声\n\nゲームページとジャム投稿ページの11件を見ると、4人がかわいい絵とのんびりした雰囲気をほめていて、葉っぱの足場派も文字パズル派もいます。一方で3人が最初の目的や仕掛けの反応が分かりにくく、序盤や迷路で止まったと書いていました。カメラが近すぎる・成長後の新能力をもっと感じたいという声が2件、迷路の水マスでやり直しにならなかった報告も1件あります。\n\n## 未プレイ\n\nまだこちらでは遊んでスコアをつけていないので、気になったらそのまま遊んでみてください。ほかの感想は[コメント欄](https://drawlop.itch.io/groveyard)にあります。",
+      "zh": "## 作者怎么说\n\n作者 drawlop 介绍说，这是一款大约 10 到 15 分钟的俯视角冒险，你要带着一颗幼苗穿过冬末森林，找个能扎根的地方。一路上要跳过寒冷的水潭、走过迷宫、解读峡谷符文，幼苗会变化四次形态，画面也从淡紫色慢慢转成春天的颜色。作者提到像素动画是逐帧手绘的，开发用到了 Claude / Claude Code、ChatGPT 和 Gemini。\n\n## 评论区怎么说\n\n游戏页和比赛页加起来有 11 条评论。有 4 条夸画风可爱、氛围放松，叶子跳台和文字谜题各有拥护者；3 条觉得起步目标和部分机关反馈不够清楚，在开头或迷宫里卡住了。另外有 2 条希望初始镜头拉远一点、或者长大后的新能力更明显，还有 1 位玩家发现迷宫里有些水格没触发重来。\n\n## 还没打分\n\n这款我们还没试玩打分，感兴趣的话可以直接开玩，更多玩家讨论可以看[评论区](https://drawlop.itch.io/groveyard)。"
+    }
+  }
+}

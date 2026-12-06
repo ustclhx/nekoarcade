@@ -1,0 +1,18 @@
+{
+  "name": "nekoarcade",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node sites/nekoarcade.com/gen/build.ts",
+    "covers": "node sites/nekoarcade.com/gen/covers.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

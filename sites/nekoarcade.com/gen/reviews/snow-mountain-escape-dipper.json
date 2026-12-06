@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Pixel-art snowy mountain escape where we melted well ice for a key, got caught by the yamauba once, and stopped one flame short.",
+    "ja": "井戸の氷を溶かして鍵を取り、山姥に一度捕まりつつ月の紋の灯ろうまで辿り着いた、ちょっと怖いドット絵雪山脱出。",
+    "zh": "像素雪山逃脱，我们化开井冰拿到钥匙、被山姥抓到一次，最后停在月纹灯笼前还差火种。"
+  },
+  "detail": {
+    "title": {
+      "en": "Escape from the Snowy Mountain: Pixel Escape Game",
+      "ja": "雪山からの脱出｜Claudeで作ったドット絵脱出ゲーム - Neko Arcade",
+      "zh": "雪山からの脱出：用 Claude 做的像素逃脱游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Escape from the Snowy Mountain is a free browser escape game made with Claude: solve lantern puzzles and avoid the yamauba. Our play notes and score.",
+      "ja": "雪山からの脱出はClaudeで作られた無料のブラウザ脱出ゲーム。灯ろうの謎を解き、山姥から逃げます。プレイメモと評価をまとめました。",
+      "zh": "雪山からの脱出 是用 Claude 做的免费网页像素逃脱游戏：读日记、解灯笼谜题、躲开山姥。附我们的试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Escape from the Snowy Mountain",
+      "ja": "雪山からの脱出",
+      "zh": "雪山逃脱（雪山からの脱出）"
+    },
+    "lead": {
+      "en": "A chilly little Japanese escape game on a snowy mountain—we almost made it out, right up until we needed a flame.",
+      "ja": "ちょっぴり不気味な雪山のドット絵脱出ゲーム、火種さえ見つかればという終盤手前まで進みました。",
+      "zh": "一款有点瘆人的日文雪山像素逃脱游戏，我们差一点就通关了，最后卡在还缺火种。"
+    },
+    "body": {
+      "en": "## What you do\n\nYou explore a snowy cabin and the grounds outside, piecing together clues from notes and maps while keeping clear of a chasing mountain witch (yamauba).\n\n## Our run\n\nWe read the cabin diary and map, cracked the order of four lanterns, and used hot water from the stove to melt ice in the well for the door key. The yamauba did catch us once and sent us back to the stove, and by the time we wrapped up we'd found the moon-crest lantern but still needed a flame. Movement and the camera feel a bit awkward to line up at first, and Space sometimes scrolls the author's page—stick to the on-screen investigate button instead.\n\n## On phones & credits\n\nFull-screen on a 390-pixel phone worked surprisingly well: touch investigate, dragging the camera, and the virtual stick all responded. Made by dipper with Claude (Japanese only).\n",
+      "ja": "## どんなゲーム？\n\n雪山の小屋と周辺を歩き回り、メモや地図から謎を解きつつ、追ってくる山姥をかわして脱出を目指します。\n\n## 遊んでみて\n\n小屋の日記と地図から4つの灯ろうの順番を割り出し、かまどのお湯で井戸の氷を溶かして扉の鍵をゲット。途中で一度山姥に捕まってかまど前からやり直しましたが、月の紋の灯ろうまでは発見できました（火種が足りずそこでタイムアップ）。移動とカメラは最初ちょっと合わせづらく、作者のページだとスペースキーで画面がスクロールすることがあるので、画面内の「調べる」ボタンを押すほうが確実です。\n\n## スマホと作者\n\n390ピクセル幅で全画面にすれば、タッチで調べるのもカメラ操作もバーチャルスティックもちゃんと動きました。作者はdipperで、Claude製です。\n",
+      "zh": "## 玩什么\n\n你要在雪山木屋和周围四处搜线索、读日记和地图解谜，同时躲开追着跑的山姥。\n\n## 我们玩下来\n\n我们靠木屋日记和地图排出了四盏灯笼的顺序，端炉子上的热水化开井里的冰，拿到门钥匙。半路被山姥抓到过一次，只能从炉边重来；停手时已经找到了月纹灯笼，就是还缺火种。刚上手移动和镜头不太好对齐，而且在作者原页按空格偶尔会把网页滚下去，直接点画面里的调查键稳当得多。\n\n## 手机和作者\n\n390 像素宽的手机开全屏后表现挺顺：触控调查、拖镜头和虚拟摇杆走路都没问题。作者 dipper，用 Claude 做的（仅日文）。\n"
+    }
+  }
+}

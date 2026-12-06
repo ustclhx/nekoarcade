@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "We hit 378,630 points and Commander rank on this mobile-ready neon pinball table, after restarting past two balls stuck in the launch lane.",
+    "ja": "スマホ向きのネオンピンボールで、一度レーン詰まりがあったものの再開後は378,630点のCommanderまで到達。",
+    "zh": "手机挺顺手的霓虹弹珠台：我们打到 378,630 分升 Commander，只是此前两球卡过发球道。"
+  },
+  "detail": {
+    "title": {
+      "en": "NEON PINBALL: Browser Pinball Game Made with Claude Code",
+      "ja": "NEON PINBALL｜Claude Codeで作ったブラウザピンボール - Neko Arcade",
+      "zh": "NEON PINBALL：用 Claude Code 做的网页弹珠台 - Neko Arcade"
+    },
+    "description": {
+      "en": "NEON PINBALL is a free browser pinball game made with Claude Code: complete missions, build combos and rank up. Our play notes and score.",
+      "ja": "NEON PINBALLはClaude Codeで作られた無料のブラウザピンボール。ミッションをこなし、コンボをつないでランクアップします。プレイメモと評価です。",
+      "zh": "NEON PINBALL 是用 Claude Code 做的免费网页弹珠台：完成任务、打连击、升级军衔。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "NEON PINBALL",
+      "ja": "NEON PINBALL",
+      "zh": "NEON PINBALL"
+    },
+    "lead": {
+      "en": "Once we restarted past a launch-lane hiccup, this neon pinball table kept us chasing missions all the way to Commander rank—and it feels surprisingly good on a phone.",
+      "ja": "一度発射レーンで詰まる場面はあったものの、やり直してからはミッションを追ってCommanderランクまで夢中になり、スマホ操作も快適でした。",
+      "zh": "重开绕过一次发球道卡球的小毛病后，这块霓虹弹珠台让我们一路做任务冲到了 Commander，而且手机上手感意外地好。"
+    },
+    "body": {
+      "en": "## Our run\n\nIt's classic pinball rhythm: charge the launch, work two flippers to bounce off bumpers, light up targets, and keep combos rolling. On our clean run we knocked out five missions, earned an extra ball, climbed to Commander rank, and stopped our desktop session at 378,630 points with two balls still to spare.\n\nFull disclosure: in an earlier test run, two balls sat frozen in the launch lane and the launch key stopped responding. Restarting cleared it up, and the whole replay ran cleanly after that.\n\n## On phones\n\nThis one is great on mobile—on a 390-pixel screen, all four touch buttons sit neatly underneath the table, and holding the left button raised the left flipper right on cue.\n\n## Made by\n\nBuilt by hide using Claude Code.",
+      "ja": "## 遊んでみて\n\n力をためて玉を飛ばし、2本のフリッパーでバンパーを叩いてターゲットを光らせ、コンボをつなぐ王道のピンボールです。うまく回った回ではミッションを5つこなしてエクストラボールを取り、Commanderランクに昇格、パソコンで切り上げた時点で378,630点・残り2球でした。\n\nただ、その前のテストでは発射レーンに玉が2つ止まったまま発射キーが効かなくなる不具合に遭遇しました。やり直したあとは最後まで素直に動いたので、引っかかったらリスタートするのが早そうです。\n\n## スマホでは\n\nスマホでの遊びやすさはかなり良好で、390ピクセル幅でも台の下に4つのタッチボタンがきれいに収まり、左を長押しすれば左フリッパーがしっかり上がりました。\n\n## 作者\n\nhide さんの作品で、Claude Code を使用とのこと。",
+      "zh": "## 我们玩下来\n\n玩法是经典的弹珠台节奏：蓄力发球，靠两片挡板打缓冲柱、点亮目标、攒连击。正常重开的一局里，我们完成了五项任务，拿了额外球，升到 Commander，电脑端收手时分数停在 378,630 分、还剩两球。\n\n提前说个小插曲：之前测过一轮时，有两个球停在发球道不动，发球键也没反应。重开之后就一直正常，没再复现。\n\n## 手机上\n\n手机上特别顺手——390 像素宽的屏幕上，四个触控键整整齐齐排在台面下方，实测长按左键，左挡板立刻就抬起来了。\n\n## 作者\n\nhide 制作，使用了 Claude Code。"
+    }
+  }
+}

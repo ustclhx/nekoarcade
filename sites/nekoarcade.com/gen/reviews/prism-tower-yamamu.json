@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Our 14 colour-matched towers beat the wave 5 boss before wave 9 healers swarmed us; fun planning, though we never found tower upgrades.",
+    "ja": "14基の塔で5波ボスを倒して9波の回復役にやられましたが、弱点合わせの配置は楽しく、塔の強化だけ見つけられず。",
+    "zh": "我们靠14座配色塔打过了第5波首领，第9波被治疗怪冲垮，布阵挺上头，就是一直没找到怎么升级塔。"
+  },
+  "detail": {
+    "title": {
+      "en": "PRISM TOWER: Colour Tower Defense Made with Claude",
+      "ja": "PRISM TOWER｜色で守るタワーディフェンス - Neko Arcade",
+      "zh": "PRISM TOWER：靠颜色克制的塔防游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "PRISM TOWER is a free browser tower defense game made with Claude: place four colours of towers and exploit weak colours. Our play notes and score.",
+      "ja": "PRISM TOWERはClaudeで作られた無料のブラウザ用タワーディフェンス。4色の塔で敵の弱点を突きます。プレイメモと評価をまとめました。",
+      "zh": "PRISM TOWER 是用 Claude 做的免费网页塔防：用四种颜色的塔针对敌人弱点。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "PRISM TOWER",
+      "ja": "PRISM TOWER ─ 光の防衛戦",
+      "zh": "PRISM TOWER（光之防卫战）"
+    },
+    "lead": {
+      "en": "A four-colour tower defense where matching enemy weaknesses pays off—we made it to wave 9 before healers overwhelmed our line.",
+      "ja": "敵の弱点カラーに4色の塔を合わせるタワーディフェンスで、私たちは9ウェーブ目の回復役に突破されるまで粘りました。",
+      "zh": "一款靠四种颜色克制敌人的塔防，我们一路守到第 9 波，最后被治疗怪冲穿了防线。"
+    },
+    "body": {
+      "en": "## How our run went\n\nEnemies snake down a switchback path, and each one is weak to one of four tower colours. Stacking all-tower range, bonus damage, and stronger slow between waves, our 14 towers took down the wave 5 boss, before wave 9 threw healers and swarms at us and ended the run at 10,962 points.\n\n## What worked and what tripped us up\n\nSeeing enemy weaknesses alongside the wave preview makes laying out your defense genuinely satisfying. The one snag we hit: clicking a tile that already had a tower only told us a tower was already there, so we never figured out how to upgrade individual towers during our run.\n\n## Phone check\n\nWe started fresh on another map on a 390-pixel touch screen and dropped a meteor with touch just fine, though the grid tiles feel a bit tiny on a phone.\n\n## Who made it\n\nMade by やまむー with Claude and Claude Code; the game is in Japanese.\n",
+      "ja": "## 9ウェーブ目までの流れ\n\n折り返しの道を進んでくる敵に、4色の塔を弱点に合わせて置いて迎え撃ちます。ウェーブ間で全塔の射程アップ、追加ダメージ、減速強化を重ね、14基の塔で5ウェーブ目のボスを撃破。ただ9ウェーブ目の回復役と大群に押し切られ、10,962点で終わりました。\n\n## よかった点と引っかかった点\n\n弱点の色と次のウェーブ予告が先に見えるので、どこに何を置くか考えるのが楽しいです。ひとつ困ったのは、すでに塔があるマスを押しても「すでに塔があります」と出るだけで、遊んでいるあいだ塔の強化画面を開けなかったこと。\n\n## スマホで触ってみたら\n\n別マップでやり直し、390ピクセル幅の画面でメテオもちゃんと発動できました。ただスマホだとマスが少し小さめです。\n\n## 作者メモ\n\nやまむーさんがClaudeとClaude Codeで作っています。\n",
+      "zh": "## 我们这局怎么打的\n\n敌人沿着折返路线前进，每种怪都有对应四种颜色塔的弱点。我们在每波之间挑了全塔射程、额外伤害和增强减速，靠 14 座塔打过了第 5 波首领；到第 9 波时治疗怪配着怪群冲过来，防线被击穿，最后拿到 10,962 分。\n\n## 顺手的地方和卡壳的地方\n\n颜色弱点加上波次预览，让人提前琢磨怎么布阵挺过瘾的。唯一卡住的地方是，点已经有塔的格子只会提示「已有塔」，整场试玩里我们一直没找到怎么打开塔的升级。\n\n## 手机上试了一下\n\n换了张地图重开，在 390 像素宽的触屏上能顺利丢出陨石，就是手机屏幕上的地图格子偏小。\n\n## 作者\n\n作者 やまむー，用 Claude 和 Claude Code 制作，游戏是日文的。\n"
+    }
+  }
+}

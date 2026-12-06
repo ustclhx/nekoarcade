@@ -1,0 +1,26 @@
+<div class="floor" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="cat" data-state="sleep">{{> partials/cat}}</span>
+      <div><p class="foot-name">Neko Arcade</p>
+      <p class="foot-note">{{ content.ui.foot_note }}</p></div>
+    </div>
+    <nav aria-label="{{ content.ui.foot_site }}">
+      <p class="foot-h">{{ content.ui.foot_site }}</p>
+      <a href="{{ content.ui.prefix }}/how-we-rate">{{ content.ui.how_link }}</a>
+      <a href="{{ content.ui.prefix }}/contact">{{ content.ui.contact_link }}</a>
+    </nav>
+    <nav aria-label="{{ content.ui.foot_legal }}">
+      <p class="foot-h">{{ content.ui.foot_legal }}</p>
+      <a href="{{ content.ui.prefix }}/privacy">{{ content.ui.privacy_link }}</a>
+      <a href="{{ content.ui.prefix }}/terms">{{ content.ui.terms_link }}</a>
+      <a href="{{ content.ui.prefix }}/copyright">{{ content.ui.copyright_link }}</a>
+    </nav>
+    {{#if site.languages}}<nav aria-label="{{ content.ui.lang_label }}">
+      <p class="foot-h">{{ content.ui.lang_label }}</p>
+      {{#each site.languages as l}}<a href="{{ l.url }}" hreflang="{{ l.code }}" lang="{{ l.code }}">{{ l.label }}</a>{{/each}}
+    </nav>{{/if}}
+  </div>
+  <p class="wrap foot-copy">© {{ year }} Neko Arcade</p>
+</footer>

@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "We got cornered on floor one before restarting and making it down to B3F in this phone-friendly bump-to-attack grid roguelike.",
+    "ja": "1階で囲まれてやられたあと、やり直して地下3階まで潜れた、スマホでもすごく遊びやすいマス目ローグライク。",
+    "zh": "这款手机上特别顺手的走格撞击肉鸽，我们先在一层被围殴倒下，重开才一路摸到地下三层。"
+  },
+  "detail": {
+    "title": {
+      "en": "Little Hero's Dungeon: Roguelike Made with Claude Code",
+      "ja": "ちいさな勇者のダンジョン｜ターン制ローグライク - Neko Arcade",
+      "zh": "ちいさな勇者のダンジョン：回合制肉鸽地牢 - Neko Arcade"
+    },
+    "description": {
+      "en": "Little Hero's Dungeon is a free browser roguelike made with Claude Code: explore grid dungeons, collect items and go deeper. Our play notes and score.",
+      "ja": "ちいさな勇者のダンジョンはClaude Codeで作られた無料のブラウザローグライク。マス目のダンジョンを探索し、アイテムを集めて深く潜ります。プレイメモと評価です。",
+      "zh": "ちいさな勇者のダンジョン 是用 Claude Code 做的免费网页肉鸽游戏：探索格子地牢、收集道具、越走越深。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Little Hero's Dungeon",
+      "ja": "ちいさな勇者のダンジョン",
+      "zh": "小勇者的地牢（ちいさな勇者のダンジョン）"
+    },
+    "lead": {
+      "en": "It's a snappy grid roguelike where we got swarmed on floor one, restarted, and made it down to B3F.",
+      "ja": "テンポのいいマス目ローグライクで、1階で囲まれて倒れたあと、やり直して地下3階までたどり着けました。",
+      "zh": "节奏很轻快的格子肉鸽，我们在一层被围住翻过一次车，重开后总算摸到了地下三层。"
+    },
+    "body": {
+      "en": "## How our run went\n\nYou step through a dungeon one tile at a time, bump monsters to hit them, and hunt for the stairs down. Our old save ended fast—we got surrounded on the first floor and went down. On a fresh run we grabbed herbs and a yellow scroll, hit level 2 for an attack boost, and used a map scroll to reveal floor two, ducking around a pool to reach the stairs and finishing our desktop session on B3F with 3,057 points.\n\n## Good bits and rough spots\n\nSeeing what items do and having the minimap really pull their weight when you're deciding where to go next. Watch out right at the start, though—if two monsters box you in early, your health drops fast.\n\n## On phones\n\nThis one scored top marks on mobile for us: in full screen on a 390-pixel phone, tapping to step across tiles and open the item box felt effortless.\n\n## About the maker\n\nPublished by Asobiai 公式 (Japanese interface), built with Claude Code, Codex and Suno.",
+      "ja": "## 潜ってみて\n\nダンジョンを1マスずつ歩いてモンスターに体当たりし、下の階への階段を探すつくりです。前のセーブでは1階で囲まれてあっさり倒れてしまいました。やり直して薬草と黄色の巻物を拾い、レベル2で攻撃アップを選択。地図の巻物で2階の構造を見て池を迂回しながら階段を見つけ、PCでのプレイはB3F・3,057点のところで終えました。\n\n## 助かるところと危ないところ\n\nアイテムの使い道とミニマップが分かりやすくて、次の動きを決めやすいです。ただ序盤にモンスター2匹に挟まれると、あっという間にHPを削られるので油断禁物。\n\n## スマホだと\n\nスマホでの遊びやすさはかなり高めでした。390ピクセル幅の全画面でも、タッチでのマス移動と道具箱の開閉がすんなり決まります。\n\n## 作った人\n\nAsobiai 公式の公開で、Claude Code、Codex、Sunoを使って作られています。",
+      "zh": "## 我们这一局\n\n在地牢里一格一格走，撞怪物就是攻击，目标就是找下楼的楼梯。旧存档没撑多久——在第一层就被围住倒下了。重开后我们捡到药草和黄色卷轴，升到 2 级选了攻击加成，又靠地图卷轴看清了二层布局，绕开水池找到楼梯，最后在电脑上停在 B3F，拿到 3057 分。\n\n## 顺手和要小心的地方\n\n道具用途写得清楚，加上小地图，走哪条路时帮了不少忙。不过开局要留神，一旦被两只怪夹击，血掉得很快。\n\n## 手机上\n\n这款在我们手机测试里拿了满分：390 像素宽的全屏触屏上，走格和开道具箱都很顺手。\n\n## 作者\n\n由 Asobiai 公式发布，用了 Claude Code、Codex 和 Suno，界面是日文的。"
+    }
+  }
+}

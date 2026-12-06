@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Lemonade-stand sim where wrong weather forecasts keep you honest—we peaked at 84 cups on day 13 and ended with 252.10.",
+    "ja": "外れる天気予報に振り回されるレモネード屋台経営、13日目に84杯売れて14日終了時に252.10ドル貯まりました。",
+    "zh": "会碰上假预报的柠檬水摊经营，我们第 13 天卖了 84 杯，跑完 14 天攒到 252.10 虚拟美元。"
+  },
+  "detail": {
+    "title": {
+      "en": "Zestville: Lemonade Stand Game Made with Claude",
+      "ja": "Zestville｜Claudeで作ったレモネード屋台経営 - Neko Arcade",
+      "zh": "Zestville：用 Claude 做的柠檬水摊经营游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Zestville is a free browser lemonade stand game made with Claude: buy stock for the weather, set prices and grow the stand over 14 days. Our notes and score.",
+      "ja": "ZestvilleはClaudeで作られた無料のブラウザゲーム。天気に合わせて仕入れ、値段を決めて、14日間でレモネード屋台を育てます。プレイメモと評価です。",
+      "zh": "Zestville 是用 Claude 做的免费网页游戏：按天气进货、定价，在 14 天里把柠檬水摊做大。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Zestville",
+      "ja": "Zestville",
+      "zh": "Zestville"
+    },
+    "lead": {
+      "en": "A neat lemonade-stand sim we played through all 14 days, helpful daily reports and all.",
+      "ja": "日報が親切なレモネード屋台シム、14日間まるっと経営してきました。",
+      "zh": "一款每日报告写得很明白的柠檬水摊经营游戏，我们把 14 天全跑完了。"
+    },
+    "body": {
+      "en": "## How it plays\n\nEach morning you read the weather forecast, buy stock, set your prices, and watch the stand run before pouring profits into upgrades like hiring a helper or adding smoothies.\n\n## Our 14 days\n\nWe finished all 14 days with 252.10 in play money, peaking at 84 cups sold on day 13. The forecast didn't always match the actual weather, which kept things lively, and the end-of-day reports bluntly told us when queues, pricing, or empty stock cost us sales. Only real drag: restocking starts feeling a bit repetitive over the last few days.\n\n## On phones & credits\n\nOn a 390-pixel touch screen we bumped lemonade from 1.20 to 1.25, opened up, and watched the clock roll into the afternoon while cash ticked up. Made by macappkit with Claude.\n",
+      "ja": "## どんなゲーム？\n\n天気予報を見て仕入れと値付けを決め、営業を見守ってから、利益でスタッフを雇ったりスムージーを足したりして店を広げていきます。\n\n## 14日間やってみて\n\n全14日を完走して、13日目には84杯売れ、最終残高は252.10（ゲーム内ドル）。予報が外れる日もあって気が抜けない一方、営業後の日報で「行列」「値段」「品切れ」のどこが響いたかハッキリ教えてくれるのが助かります。ただ、終盤の数日は毎朝の仕入れが少し作業っぽくなりました。\n\n## スマホと作者\n\n390ピクセル幅のタッチ操作でレモネードを1.20から1.25へ値上げして開店したところ、午後まで時計が進み残高もきちんと増加。作者はmacappkitで、Claude製です。\n",
+      "zh": "## 玩什么\n\n每天先看天气预报进货、定价，看着摊位营业，赚到钱再升级——我们试过招助手，也加卖了冰沙。\n\n## 跑完 14 天\n\n14 天全程跑完，第 13 天卖了 84 杯，最后攒下 252.10 虚拟美元。中途遇上过预报和实际天气对不上的情况，挺让人提神；每天收摊的营业报告会直接点出排队、定价还是缺货拖了后腿，这点很实用。唯一的小毛病是后几天进货步骤有点重复。\n\n## 手机和作者\n\n390 像素宽的触屏上把柠檬水从 1.20 调到 1.25，开店后时钟顺着走到下午、余额也正常涨。作者 macappkit，用 Claude 做的。\n"
+    }
+  }
+}

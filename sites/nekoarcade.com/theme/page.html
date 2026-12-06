@@ -1,0 +1,15 @@
+<article class="wrap doc">
+  <h1>{{ content.h1 }}</h1>
+  <div class="prose">{{{ page.html }}}</div>
+  {{#if content.ticket}}<form class="ticket" data-gf-ticket>
+    <label>{{ content.ticket.subject_label }}
+      <select name="subject">{{#each content.ticket.subjects as s}}<option>{{ s }}</option>{{/each}}</select>
+    </label>
+    <label>{{ content.ticket.text_label }}<textarea name="text" rows="6" required></textarea></label>
+    <label>{{ content.ticket.email_label }}<input type="email" name="email" autocomplete="email"></label>
+    <button class="btn" type="submit">{{ content.ticket.send }}</button>
+    <p class="ticket-msg" data-gf-ticket-msg></p>
+  </form>
+  <h2>{{ content.ticket.mine_h2 }}</h2>
+  <div class="tickets" data-gf-tickets></div>{{/if}}
+</article>

@@ -1,0 +1,30 @@
+<div class="wrap crumbs"><a href="{{ content.ui.home }}">{{ content.ui.tab_all }}</a> / <span>{{ content.g.title }}</span></div>
+<div class="wrap detail">
+  <div class="d-main">
+    <div class="d-head">
+      <div class="d-no px">No.{{ content.g.no }}</div>
+      <h1>{{ content.h1 }}</h1>
+      <p class="lead">{{ content.lead }}</p>
+    </div>
+    <div class="d-play">
+      <a class="outshot" href="{{ content.g.url }}" target="_blank" rel="noopener">
+        {{#if content.g.cover}}<img src="{{ content.g.cover }}" alt="{{ content.cover_alt }}" width="630" height="500">{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
+        <span class="btn play">{{ content.play_label }} ↗</span>
+      </a>
+      <div class="credit">
+        <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>
+        <p class="credit-links"><a href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a></p>
+      </div>
+      <p class="embed-note">{{ content.embed_note }}</p>
+    </div>
+    <div class="d-social">{{> partials/social}}</div>
+    <div class="d-prose prose">{{{ page.html }}}</div>
+    <div class="d-comments">{{> partials/comments}}</div>
+  </div>
+  <div class="d-side">
+    <div class="d-scores">{{> partials/scores}}</div>
+    <div class="d-facts">{{> partials/facts}}</div>
+    <div class="d-rate">{{> partials/rate}}</div>
+    <div class="d-related">{{> partials/related}}</div>
+  </div>
+</div>

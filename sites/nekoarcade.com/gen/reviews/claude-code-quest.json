@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Fight monsters in a mock terminal: we won chapter five with /init, though chapter two told us to type ls then rejected it.",
+    "ja": "疑似ターミナルで戦うRPGで、第5章を /init で突破できた反面、第2章で勧められた ls が通らず苦笑い。",
+    "zh": "在模拟终端敲命令打怪：第五章靠 /init 过了关，可第二章它自己让输 ls 却又不认。"
+  },
+  "detail": {
+    "title": {
+      "en": "Claude Code Quest: Terminal RPG About Claude Code",
+      "ja": "Claude Code Quest｜コマンドで戦うターミナルRPG - Neko Arcade",
+      "zh": "Claude Code Quest：敲命令打怪的终端 RPG - Neko Arcade"
+    },
+    "description": {
+      "en": "Claude Code Quest is a free browser RPG made with Claude Code where you fight by typing terminal commands. Our notes after finishing every chapter.",
+      "ja": "Claude Code QuestはClaude Codeで作られた無料のブラウザRPG。ターミナルにコマンドを打って戦います。全章クリアしたプレイメモです。",
+      "zh": "Claude Code Quest 是用 Claude Code 做的免费网页 RPG：在终端里敲命令战斗。附我们通关全部章节后的记录。"
+    },
+    "h1": {
+      "en": "Claude Code Quest",
+      "ja": "Claude Code Quest",
+      "zh": "Claude Code Quest"
+    },
+    "lead": {
+      "en": "We played all the way to the finale by typing commands at monsters, and the gag mostly lands even when the fake terminal trips over itself.",
+      "ja": "コマンドを打ってモンスターと戦い最終章まで遊び切りましたが、疑似ターミナルがたまに噛み合わなくてもネタとしては結構笑えます。",
+      "zh": "我们一路敲命令打怪打到最终章，哪怕模拟终端偶尔自己绊自己一脚，这个点子还是挺好玩的。"
+    },
+    "body": {
+      "en": "## Our run\n\nYou type commands into a mock terminal to hit monsters. We went from chapter two all the way to the finale, then looped back to replay the opening tutorial. Chapter three had us digging through a mock commit diff to spot a payment API version change, and chapter five wrapped up with the in-game `/init`.\n\nError messages actually react to what you type and nudge you along, which is nice. The catch is that the fake terminal only understands a limited set of commands—in chapter two the reply itself suggested `ls`, then refused to recognize `ls`, and the model can't read the mock project files either. Fun premise, slightly bumpy execution.\n\n## On phones\n\nOn a 390-pixel screen we could tap into the terminal and type without trouble, though the two-column layout still feels cramped.\n\n## Made by\n\nCreated by 吉川 聡史 / COMIXAI using Claude / Claude Code.",
+      "ja": "## 遊んでみて\n\n疑似ターミナルにコマンドを打ち込んでモンスターを叩く作りで、第2章から最終章までクリアしたあと、最初のチュートリアルも遊び直しました。第3章はモックのコミット差分から決済APIのバージョン変更を突き止め、第5章はゲーム内の `/init` でそのままクリアです。\n\n入力内容に合わせてエラーのヒントが変わるのは気が利いています。ただ、ターミナルが通してくれるコマンドはかなり限られていて、第2章ではゲーム側が `ls` を勧めてきたくせに実際打つと認識してくれませんでしたし、モックのプロジェクトファイルもモデルからは読めない様子でした。ネタは面白いぶん、噛み合わなさが少し惜しいところです。\n\n## スマホでは\n\n390ピクセル幅でもターミナルをタップしてちゃんと文字入力できましたが、2カラム表示のままなので画面はやっぱり狭めです。\n\n## 作者\n\n吉川 聡史 / COMIXAI さんの作品で、Claude / Claude Code を使用とのこと。",
+      "zh": "## 我们玩下来\n\n玩法是在模拟终端里敲命令打怪。我们从第二章一路推到最终章全通关，又回头补玩了开场教学。第三章得翻模拟的提交差异，查出支付接口版本变了；第五章则是靠游戏里的 `/init` 过关。\n\n输错时提示会顺着你敲的内容给线索，这点挺贴心。不过模拟终端只认一部分命令——第二章回复里明明建议我们用 `ls`，输进去却不识别，模型也没法读到模拟的项目文件。点子有意思，手感稍微有点磕绊。\n\n## 手机上\n\n390 像素宽的屏幕上能点进终端正常打字，只是双栏布局还是偏窄。\n\n## 作者\n\n吉川 聡史 / COMIXAI 制作，使用了 Claude / Claude Code。"
+    }
+  }
+}

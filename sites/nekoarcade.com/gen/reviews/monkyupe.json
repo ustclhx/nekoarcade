@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Farm beans and herbs to raise monsters—we levelled Wanda to 12 by day seven and still got walled by Harpyura.",
+    "ja": "畑の豆や薬草でモンスターを育てるRPG、7日目にワンダLv12まで上げたのに2面ボスのハーピュラに返り討ちでした。",
+    "zh": "种豆子和药草养怪的 RPG，第 7 天把ワンダ练到 12 级，还是在第二张图输给了ハーピュラ。"
+  },
+  "detail": {
+    "title": {
+      "en": "Monkyupe: Monster Raising RPG Made with Claude Code",
+      "ja": "モンキュペ｜Claude Codeで作ったモンスター育成RPG - Neko Arcade",
+      "zh": "モンキュペ：用 Claude Code 做的怪物养成 RPG - Neko Arcade"
+    },
+    "description": {
+      "en": "Monkyupe is a free browser monster-raising RPG made with Claude Code: farm, train your team and clear dungeons. Our play notes and score.",
+      "ja": "モンキュペはClaude Codeで作られた無料のブラウザ育成RPG。畑で作物を育て、モンスターを鍛えてダンジョンに挑みます。プレイメモと評価です。",
+      "zh": "モンキュペ 是用 Claude Code 做的免费网页怪物养成 RPG：种田、练队伍、通关地牢。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Monkyupe",
+      "ja": "モンキュペ",
+      "zh": "モンキュペ"
+    },
+    "lead": {
+      "en": "A Japanese monster-raising RPG hooked up to a little farm, where grinding feels good until the second boss hits like a truck.",
+      "ja": "畑仕事とモンスター育成がくっついたミニRPGで、レベル上げの手応えはばっちり、ただし2つ目のボスが急に強いです。",
+      "zh": "一款把种田和怪物养成绑在一起的日文小 RPG，刷级很有成就感，但第二张图的首领突然猛了一大截。"
+    },
+    "body": {
+      "en": "## What you do\n\nYou pick a starter monster, grow beans and herbs on your farm to feed the squad, and clear maps to recruit more teammates. Crops grow each time you clear a stage, so farming and fighting feed straight into each other.\n\n## Our seven-day run\n\nFrom a fresh save we picked the agile Wanda, cleared the forest, and added Tokageru and Futaba to the party. By day 7 Wanda hit level 12 and Tokageru reached level 8—grinding genuinely pays off—yet we still lost to Harpyura on the fourth fight of the second map. That boss is a sharp spike.\n\n## On phones & credits\n\nOn a 390-pixel screen you can tap back from the results screen to the farm, though the author page's 480-pixel frame clips along the right edge. Made by itamoko with Claude Code (Japanese only).\n",
+      "ja": "## どんなゲーム？\n\n最初の相棒を選んで、畑で育てた豆や薬草でパーティーを養いながらマップを攻略していきます。ステージをクリアするたびに作物も育つので、戦闘と畑の行き来が気持ちよく回る作りです。\n\n## 7日目の壁\n\n空セーブから素早さ型のワンダを選んで森を抜け、トカゲルとフタバを仲間に編入。7日目まで稼いでワンダLv12・トカゲルLv8まで育ったのに、2つ目のマップ4戦目のハーピュラにはまだ勝てませんでした。育成のリターンはしっかりある分、2面ボスの跳ね上がり方がなかなか容赦ないです。\n\n## スマホと作者\n\n390ピクセル幅でも結果画面から畑へタッチで戻れましたが、作者ページの480ピクセル枠は右端が切れてしまいます。作者はitamokoで、Claude Code製。\n",
+      "zh": "## 玩什么\n\n选一只初始怪物，靠农田里种出的豆子和药草养队伍，打通关卡还能收编新同伴。农作物会跟着通关一起长，种田和打怪串得很顺。\n\n## 玩到第 7 天\n\n我们在空存档选了敏捷型的ワンダ，打通森林后把トカゲル和フタバ编进队伍。刷到第 7 天，ワンダ升到 12 级、トカゲル升到 8 级，练级确实有回报，结果第二张地图打到第 4 战还是输给了ハーピュラ——这首领的强度跳得真够猛。\n\n## 手机和作者\n\n390 像素宽能用触屏从结算页回到农田，不过作者原页 480 像素宽的游戏框右边会被裁掉。作者 itamoko，用 Claude Code 做的（仅日文）。\n"
+    }
+  }
+}

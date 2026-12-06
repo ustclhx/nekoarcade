@@ -1,0 +1,182 @@
+// 生成 nekoarcade.com 的页面：node sites/nekoarcade.com/gen/build.ts
+// 输入：catalog/catalog-*.jsonl（收录表）、gen/reviews/<id>.json（卡片概括和详情页文字，只有写了的才上卡片）、
+//       gen/ui.json（三语界面文字）、gen/src/**/*.md（手写页面，不含 content.ui）。
+// 输出：pages/**/*.md（每页带上这种语言的 content.ui；目录页带卡片；详情页带游戏信息），games/games.json（站内玩的游戏）。
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
+import { dirname, join, relative } from 'node:path';
+import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
+
+const here = dirname(new URL(import.meta.url).pathname);
+const site = join(here, '..');
+const root = join(site, '..', '..');
+
+type Lang = 'en' | 'ja' | 'zh';
+const LANGS: Lang[] = ['en', 'ja', 'zh'];
+const PREFIX: Record<Lang, string> = { en: '', ja: '/ja', zh: '/zh' };
+
+interface Play {
+  id: string; title: string; author: string; author_url: string; url: string; platform: string; lang: string;
+  model: string; model_evidence: string; embed: string; embed_evidence: string; cover_url: string; mobile: string | null;
+  played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
+  played?: boolean; intro_url?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
+  community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
+}
+interface Review {
+  added: string; // 收录日期 YYYY-MM-DD
+  model?: string; // 展示用的模型写法（不写用试玩记录里的）
+  group?: string[]; // 归到哪些模型页：claude
+  blurb: Record<Lang, string>;
+  detail?: { cover?: string; h1: Record<Lang, string>; title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string> };
+  cover?: string; // 卡片图（素材地址），不写用作者封面
+}
+
+const plays = new Map<string, Play>();
+for (const f of ['catalog-en.jsonl', 'catalog-ja.jsonl']) {
+  const p = join(root, 'catalog', f);
+  if (!existsSync(p)) continue;
+  for (const line of readFileSync(p, 'utf8').split('\n')) if (line.trim()) { const g = JSON.parse(line) as Play; plays.set(g.id, g); }
+}
+// 每款一份：gen/reviews/<id>.json（卡片概括、收录日期、详情页文字）
+const reviews = Object.fromEntries(readdirSync(join(here, 'reviews')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(here, 'reviews', f), 'utf8'))])) as Record<string, Review>;
+const ui = JSON.parse(readFileSync(join(here, 'ui.json'), 'utf8')) as Record<Lang, Record<string, string>>;
+const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string }>;
+// 卡片和详情页用的封面：本站存好的那份优先（gen/covers.ts），没有就空着走占位，不盗链
+const coverOf = (id: string) => covers[id]?.src ?? '';
+
+const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.mobile + s.ai_use) / 5).toFixed(1);
+const platformName = (p: Play) => (p.platform === '其他' || p.platform === '作者自建站' ? new URL(p.url).hostname.replace(/^www\./, '') : p.platform);
+const modelText = (m: string, l: Lang) => (m === '未注明' ? ui[l].model_unknown : m.replace(/、/g, ' / '));
+
+// score：只有试玩过（played: true）的才有编辑分，没试玩的是空字符串
+interface Entry { id: string; p: Play; r: Review; score: string; no: string; played: boolean; pop: number }
+const entries: Entry[] = [];
+for (const [id, r] of Object.entries(reviews)) {
+  const p = plays.get(id);
+  if (!p) throw new Error(`reviews.json 里的 ${id} 在试玩记录里找不到`);
+  if (p.status !== 'ok') throw new Error(`${id} 收录状态是 ${p.status}，不能上卡片`);
+  const played = p.played === true && !!p.scores;
+  if (!played && p.scores) throw new Error(`${id} 没标已试玩却有编辑分`);
+  entries.push({ id, p, r, score: played ? overall(p.scores!) : '', no: '', played, pop: p.community?.rating_count ?? 0 });
+}
+// 机台号：按收录日期、再按 id，固定下来
+entries.sort((a, b) => a.r.added.localeCompare(b.r.added) || a.id.localeCompare(b.id)).forEach((e, i) => (e.no = String(i + 1).padStart(2, '0')));
+
+const href = (e: Entry, l: Lang) => (e.r.detail ? `${PREFIX[l]}/games/${e.id}` : e.p.url);
+const card = (e: Entry, l: Lang) => ({
+  no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : ui[l].basis_collected,
+  cover: coverOf(e.id), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
+});
+// 试玩过的按编辑分排在前；没试玩的排在后面，按社区评分人数
+const byScore = (a: Entry, b: Entry) => Number(b.played) - Number(a.played) || (+b.score || 0) - (+a.score || 0) || b.pop - a.pop || a.no.localeCompare(b.no);
+const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || b.no.localeCompare(a.no);
+
+// 站内玩：只有收录表 embed=yes 的（作者原话 / 嵌入代码 / 平台条文，或主人逐款同意，test/catalog-embed.test.ts 管着依据），
+// 框架地址用收录表里实测能加载的那个地址，不手写
+const frameOf = (e: Entry) => (e.p.embed === 'yes' ? (/https:\/\/itch\.io\/embed-upload\/\d+/.exec(e.p.frame_loads_evidence ?? '') ?? [''])[0] : '');
+const gamesFile = join(site, 'games', 'games.json');
+const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'utf8')) as { id?: string; title: string }[]) : [];
+const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
+
+// 输出
+const pagesDir = join(site, 'pages');
+rmSync(pagesDir, { recursive: true, force: true });
+// 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 catalog/index-batches.json 里列过的（英日成对），其余在线但不收录。
+// 每页都明确写 noindex（true / false）：引擎 page_upsert 省略的字段保留旧值，不写就改不回来。
+const released = new Set((JSON.parse(readFileSync(join(root, 'catalog', 'index-batches.json'), 'utf8')) as { batches: { ids: string[] }[] }).batches.flatMap((b) => b.ids));
+const noindexOf = (path: string) => path === '/zh' || path.startsWith('/zh/') || (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!));
+const write = (path: string, meta: Record<string, unknown>, body: string) => {
+  meta = { ...meta, noindex: noindexOf(path) };
+  const f = join(pagesDir, pageFile(path));
+  mkdirSync(dirname(f), { recursive: true });
+  writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
+};
+const uiFor = (l: Lang) => ({ ...ui[l], prefix: PREFIX[l], home: PREFIX[l] || '/' });
+
+// 手写页面：gen/src/<lang>/<path>.md（目录页的标题、描述、H1、导语、正文、FAQ 也写在这里，卡片由这里补）
+const srcDir = join(here, 'src');
+const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
+const LIST: Record<string, (l: Lang) => Entry[]> = {
+  '': () => [...entries].sort(byScore),
+  '/claude-games': () => entries.filter((e) => e.r.group?.includes('claude')).sort(byScore),
+  '/new': () => [...entries].sort(byNew),
+  '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
+};
+const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];
+const TAB: Record<string, string> = { '': 'all', '/claude-games': 'claude', '/new': 'new', '/best': 'best' };
+for (const l of LANGS) {
+  for (const f of walk(join(srcDir, l))) {
+    const rel = pagePath(relative(join(srcDir, l), f));
+    const local = rel === '/' ? '' : rel;
+    const path = `${PREFIX[l]}${local}` || '/';
+    const { meta, body } = parsePage(readFileSync(f, 'utf8'));
+    const content = { ...((meta.content as Record<string, unknown>) ?? {}), ui: uiFor(l) } as Record<string, unknown>;
+    if (local in LIST) {
+      const list = LIST[local](l);
+      content.tab = TAB[local];
+      content.cards = list.map((e) => card(e, l));
+      if (local === '') {
+        // 首页招牌、消息条、记分牌：数量、随机玩、最新收录、只排玩过并打分的前五名（手机上只显示前三）
+        const inside = entries.filter((e) => e.r.detail).map((e) => href(e, l));
+        content.sign = { count: ui[l].count_games.replace('{n}', String(entries.length)), random: inside.join(' '), random_first: inside[0] ?? `${PREFIX[l]}/best` };
+        const top = entries.filter((e) => e.played).sort(byScore);
+        content.ticker = [
+          ...[...entries].sort(byNew).slice(0, 2).map((e) => ({ label: ui[l].tick_new, title: e.p.title })),
+          ...top.slice(0, 1).map((e) => ({ label: ui[l].tick_top, title: e.p.title })),
+        ];
+        content.board = top.slice(0, 5).map((e, i) => {
+          const model = modelText(e.r.model ?? e.p.model, l);
+          return { rank: RANKS[i], title: e.p.title, model, model_px: /^[\x20-\x7e]+$/.test(model), score: e.score, href: href(e, l), external: !e.r.detail };
+        });
+        content.board_all = `${PREFIX[l]}/best`;
+        const claude = entries.filter((e) => e.r.group?.includes('claude')).length;
+        const models = [{ name: 'Claude', count: claude, href: `${PREFIX[l]}/claude-games` }].filter((m) => m.count > 0);
+        if (models.length >= 2) content.models = models;
+      }
+    }
+    // 普通页和法务页的 H1 读 content.h1（不能用带站名后缀的 title）
+    if (!(local in LIST) && !content.h1) throw new Error(`${path} 缺 content.h1：页面大标题不能用带「- Neko Arcade」后缀的 title`);
+    if (String(content.h1 ?? '').includes('Neko Arcade')) throw new Error(`${path} 的 H1 带了站名`);
+    write(path, { ...meta, content }, body);
+  }
+  // 详情页
+  for (const e of entries) {
+    const d = e.r.detail;
+    if (!d) continue;
+    // 正文里的网址只能是收录表里这一款记下的（原页面、作者页、评论来源、简介出处、模型依据），防止手写错链接
+    const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
+    for (const u of d.body[l].match(/https?:\/\/[^\s)]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
+    const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
+    const frame = frameOf(e);
+    const content = {
+      ui: uiFor(l), tab: '', h1: d.h1[l], lead: d.lead[l],
+      cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
+      play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
+      embed_note: (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
+      takedown: `${PREFIX[l]}/contact`,
+      g: {
+        id: e.id, no: e.no, title: e.p.title, author: e.p.author, author_url: e.p.author_url, url: e.p.url, platform: platformName(e.p),
+        model: modelText(e.r.model ?? e.p.model, l), model_src: (/https?:\/\/\S+/.exec(e.p.model_evidence) ?? [''])[0].replace(/[)）。]+$/, ''),
+        mobile_text: e.played ? ui[l][`mobile_${e.p.mobile ?? 'no'}`] : '', played: e.played ? (e.p.played_at ?? '').slice(0, 10) : ui[l].not_played_yet,
+        is_played: e.played, score: e.score, scores: e.p.scores,
+        // 详情页记分牌：四项各一条五格分段条
+        parts: e.p.scores ? ([['s_fun', e.p.scores.fun], ['s_polish', e.p.scores.polish], ['s_mobile', e.p.scores.mobile], ['s_ai', e.p.scores.ai_use]] as const).map(([k, v]) => ({ label: ui[l][k], value: v, segs: [1, 2, 3, 4, 5].map((j) => (j <= v ? 'f' : '')) })) : [], cover: coverOf(e.id),
+        community: e.p.community?.rating ? ui[l].community_rating.replace('{r}', String(e.p.community.rating)).replace('{n}', String(e.p.community.rating_count)).replace('{p}', platformName(e.p)) : '',
+        community_src: e.p.community?.sources?.[0] ?? '',
+      },
+      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: coverOf(x.id), href: href(x, l), external: !x.r.detail })),
+    };
+    if ('iframe' in d) throw new Error(`${e.id} 的详情页手写了 iframe：站内玩只按收录表（embed=yes）生成`);
+    const meta: Record<string, unknown> = { title: d.title[l], description: d.description[l], kind: frame ? 'game' : 'page', status: 'ready', template: frame ? 'game.html' : 'detail.html', content };
+    if (frame) meta.game_id = gameIds[e.id] ?? '';
+    write(`${PREFIX[l]}/games/${e.id}`, meta, d.body[l]);
+  }
+}
+
+const games = entries.filter((e) => e.r.detail && frameOf(e)).map((e) => ({ ...(gameIds[e.id] ? { id: gameIds[e.id] } : {}), title: e.p.title, iframe_url: frameOf(e), cover_url: coverOf(e.id), source: `${e.p.author} (${platformName(e.p)})` }));
+if (games.length) { mkdirSync(dirname(gamesFile), { recursive: true }); writeFileSync(gamesFile, `${JSON.stringify(games, null, 2)}\n`); }
+else rmSync(gamesFile, { force: true });
+console.log(`站内玩 ${games.length} 款；`);
+const noId = games.filter((g) => !g.id).length;
+if (noId) console.log(`有 ${noId} 款站内玩的游戏引擎还没给 id：先在 gefeisites-sites 推一次（引擎建游戏、把 id 写回 games.json），再 npm run build、再推一次，游戏页才会绑上游戏`);
+console.log(`卡片 ${entries.length} 张，详情页 ${entries.filter((e) => e.r.detail).length} 个 × 3 种语言`);
+for (const id of released) if (!entries.some((e) => e.id === id && e.r.detail)) throw new Error(`index-batches.json 里的 ${id} 没有详情页`);

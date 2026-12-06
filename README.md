@@ -1,0 +1,21 @@
+# Neko Arcade（nekoarcade.com）
+
+AI 做的网页游戏导航站，英文 /、日文 /ja、中文 /zh。网站跑在建站引擎上，这个仓库放它的源稿和收录表。
+
+- `catalog/`：收录表（英日各一份）和试玩截图；字段说明见 `catalog/README.md`
+- `sites/nekoarcade.com/`：主题、页面源稿（`gen/src`）、每款游戏的卡片和详情页文字（`gen/reviews`）、生成脚本（`gen/build.ts`）
+- `test/`：试玩时间、能否嵌入的依据、站名写法三项检查
+
+## 和 gefeisites-sites 的关系
+
+推送、拉取、渲染检查和设计规范只在 gefeisites-sites 一处，这里不复制。把两个仓库检出在同一目录下（`../gefeisites-sites`），
+那边的 `sites.external.json` 登记了本仓库，所以在 gefeisites-sites 里 `node scripts/push.ts nekoarcade.com` 就推这里的站。
+生成脚本也从 `../gefeisites-sites` 读页面文件格式和引擎接口。
+
+## 改内容的步骤
+
+1. 改 `catalog/` 或 `sites/nekoarcade.com/gen/`，`npm run build` 生成页面；新游戏有封面的先 `npm run covers`
+2. `npm run typecheck && npm test`
+3. 在 gefeisites-sites 里 `node scripts/push.ts nekoarcade.com`，再在引擎里预览、体检；发布要主人同意
+
+合并前自动跑：类型检查、测试、重新生成页面并核对和提交的一致。自动检查用只读部署密钥（只授权读 gefeisites-sites）检出共用脚本，密钥存在本仓库的 Actions secrets 里。

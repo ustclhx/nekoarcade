@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "The author's browser racer runs from glaciers to low-gravity Mars; commenters are surprised by the visuals, though a few flag stiff drifting.",
+    "ja": "氷河から低重力の火星まで走るブラウザレースとのことで、見た目に驚く声がある一方、ドリフトが硬いという声も。",
+    "zh": "作者做的网页赛车从冰川飙到低重力火星，玩家惊讶浏览器里的画面效果，但也有人吐槽漂移转向偏硬。"
+  },
+  "detail": {
+    "title": {
+      "en": "GROWBLOCKS GP: Browser Racing Game Made with Claude Code",
+      "ja": "GROWBLOCKS GP｜Claude Codeで作ったブラウザレースゲーム - Neko Arcade",
+      "zh": "GROWBLOCKS GP：用 Claude Code 做的网页赛车游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "GROWBLOCKS GP is a free browser arcade racer made with Claude Code, with tracks from glaciers to Mars. What the author says and what players think.",
+      "ja": "GROWBLOCKS GPはClaude Codeで作られた無料のブラウザ用アーケードレース。氷河から火星までのコースを走ります。作者とプレイヤーの声です。",
+      "zh": "GROWBLOCKS GP 是用 Claude Code 做的免费网页街机赛车，赛道从冰川到火星。整理了作者和玩家的说法。"
+    },
+    "h1": {
+      "en": "GROWBLOCKS GP",
+      "ja": "GROWBLOCKS GP",
+      "zh": "GROWBLOCKS GP"
+    },
+    "lead": {
+      "en": "We haven't hopped in the driver's seat yet, so here's what the author and about 50 comments say about this browser racer.",
+      "ja": "私たちはまだ走っていないので、作者の紹介と50件ほどのコメントから中身をまとめました。",
+      "zh": "我们还没亲自上车跑过，这一页整理的是作者介绍和大约 50 条玩家评论里的说法。"
+    },
+    "body": {
+      "en": "## What the author pitches\n\nGrowBlocks Labs says they built this with Claude Code: six cars sitting somewhere between go-karts and Formula racers, with swappable liveries and an optional in-car view. Tracks jump from glaciers and city tunnels to a volcanic island and low-gravity Mars, and you can race computer drivers, chase time trials, or go online—no login needed on the author's site.\n\n## What commenters are saying\n\nAcross the game page and a Reddit thread, around 50 comments have piled up. Four players say the visuals look way better than they expected from a browser game, while two thought the early engine sound felt thin and follow-up replies say an update helped. Three mentioned stiff drifting or sliding off track—the author replied they've tuned handling several times—and four brought up either computer opponents feeling too tough or wanting more varied tracks.\n\n## Where to play\n\nWe haven't scored GROWBLOCKS GP yet, and it runs on the author's page rather than here; you can read the back-and-forth in the [comments](https://growblocks.itch.io/growblocks-gp#comments).\n",
+      "ja": "## 作者の紹介\n\nGrowBlocks LabsがClaude Codeで作ったというアーケードレースで、カートとフォーミュラカーの中間みたいな6台に塗装変更や車内視点も付いています。コースは氷河や都市のトンネル、火山島、低重力の火星まであり、CPU戦・タイムアタック・オンライン対戦に対応。作者のサイトならログイン不要で無料で遊べるそうです。\n\n## コメント欄の声\n\nゲームページとRedditを合わせて約50件のコメントが付いています。ブラウザでここまで描けるとは驚いたという声が4件、初期のエンジン音が薄いという指摘も2件あり、アップデート後に良くなったとの返信も付いていました。ドリフトや曲がり方が硬くてコースアウトしやすいという声は3件あり、作者は何度か調整したと回答。CPUが強すぎる、コースにもっと変化がほしいといった声も合わせて4件ありました。\n\n## 遊ぶ前に\n\nGROWBLOCKS GPはまだ私たちが採点していないので、気になる人は作者のページからどうぞ。詳しいやり取りは[コメント欄](https://growblocks.itch.io/growblocks-gp#comments)で見られます。\n",
+      "zh": "## 作者怎么介绍\n\nGrowBlocks Labs 写明这是用 Claude Code 做的街机赛车，车子介于卡丁车和方程式之间，有六辆可换涂装的车，还能切车内视角。赛道从冰川、都市隧道一路跑到火山岛和低重力火星，支持打电脑车手、跑计时或联网对战，在作者站上免登录就能免费玩。\n\n## 评论区在聊什么\n\n游戏页和 Reddit 帖子里加起来大约有 50 条评论。4 条评论提到浏览器里的画面比想象中好得多；有 2 条嫌早期引擎声单薄，作者更新后也收到了变好了的后续反馈。另外有 3 条觉得漂移转向生硬、容易冲出赛道，作者回复已经调过好几次；还有 4 条提到电脑对手太强，或者希望赛道更有变化。\n\n## 去哪玩\n\nGROWBLOCKS GP 我们还没打分，需要去作者页面玩；想看完整讨论可以翻翻[评论区](https://growblocks.itch.io/growblocks-gp#comments)。\n"
+    }
+  }
+}

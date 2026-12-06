@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Commenters say linking touching dot balls in a glass globe to match each die roll is easy to learn and has real depth.",
+    "ja": "ガラス玉の中で玉をつなぎサイコロの目を作るパズルで、すぐ分かるのに高得点狙いは奥が深いと好評だそうです。",
+    "zh": "评论里说，在玻璃球里把挨着的点数球连成骰子目标这玩法很好上手，冲高分又挺有深度。"
+  },
+  "detail": {
+    "title": {
+      "en": "Pipknot: Dice Number Puzzle Game Made with Claude",
+      "ja": "Pipknot｜サイコロの目を作るつなげパズル - Neko Arcade",
+      "zh": "Pipknot：凑骰子点数的连线解谜游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Pipknot is a free browser puzzle made with Claude: link dotted balls to match the dice target and build combos. What the author and players say.",
+      "ja": "PipknotはClaudeで作られた無料のブラウザパズル。点の描かれた玉をつないでサイコロの目を作り、連鎖を狙います。作者とプレイヤーの声をまとめました。",
+      "zh": "Pipknot 是用 Claude 做的免费网页解谜游戏：连起点数球凑出骰子目标，打出连击。整理了作者和玩家的说法。"
+    },
+    "h1": {
+      "en": "Pipknot",
+      "ja": "Pipknot",
+      "zh": "Pipknot"
+    },
+    "lead": {
+      "en": "We haven't played Pipknot yet, so this is the rundown from its solo author and a lively pile of game jam comments.",
+      "ja": "Pipknotはまだ遊べていないので、作者の説明と、にぎわっていたゲームジャムのコメントをまとめました。",
+      "zh": "《Pipknot》我们还没玩过，这里先整理了独立作者的介绍和比赛页里挺热闹的一堆玩家评论。"
+    },
+    "body": {
+      "en": "## What the author says\n\nSolo maker lative built this in a week with Claude for a \"lucky number\" game jam. As they describe it, numbered dot balls keep rolling into a glass globe, and you drag across touching ones so they add up to the target on a die. Longer chains score more, quick links stack combos, and moving up from easy to medium and hard brings stones and bombs in sooner while cutting back on hints.\n\n## What players say\n\nThere are 65 comments across the game and jam pages. Among the ones we read, seven players say the rules click right away while chasing high scores has real depth, and six shout out the soft pixel art plus the little faces and animations on the dice. On the nitpick side, one person thought the jump from medium to hard was too steep, and another hit a pause after switching back to the browser tab.\n\n## Still unscored\n\nWe haven't put a score on Pipknot yet—feel free to play it here or on itch.io, and peek at the [comments](https://lativegames.itch.io/pipknot#comments) if you want more reactions.",
+      "ja": "## 作者の説明\n\nlativeさんが「ラッキーナンバー」テーマのジャムに向けて、Claudeを使いながら1人・1週間で作ったそうです。ガラス玉に次々転がり込む点の玉を、触れ合っているもの同士なぞってサイコロの目標数にそろえるルール。長くつなぐほど高得点で、テンポよく続ければコンボも伸び、難易度を上げると石や爆弾が早く出てヒントが減るとのこと。\n\n## コメント欄の声\n\nゲームページとジャム側を合わせて65件のコメントがついていました。読んだ中では、ルールはすぐ分かるのに高得点狙いが奥深いという声が7件、やわらかいドット絵やサイコロの表情・動きを推す声が6件。細かいところでは、ふつうからむずかしいへの跳ね上がりが急だという意見と、タブを切り替えて戻ると一時停止した報告が1件ずつありました。\n\n## 未プレイ\n\nまだスコアはつけていませんが、このページでもitch.ioでもそのまま遊べます。ほかの感想は[コメント欄](https://lativegames.itch.io/pipknot#comments)をのぞいてみてください。",
+      "zh": "## 作者怎么说\n\n作者 lative 一个人用一周、靠 Claude 做了这款游戏，参加的是「幸运数字」主题比赛。按他的介绍，带点数的小球会不断滚进玻璃球里，你要拖过彼此挨着的小球，把点数凑成骰子给出的目标。连得越长分越高，快速连续连接能叠连击；从容易切到中等、困难，石头和炸弹会更早出来，提示也会变少。\n\n## 评论区怎么说\n\n游戏页和比赛页一共攒了 65 条评论。我们读到的里面，有 7 条说规则一听就懂、继续连高分又有深度，6 条夸柔和的像素画以及骰点的小表情和动画。挑刺的也有两条：一位觉得中等到困难跨度太大，另一位切回网页标签时遇到了暂停。\n\n## 还没打分\n\n这款我们还没试玩打分，可以直接在这里或去 itch.io 玩，想看更多讨论可以翻翻[评论区](https://lativegames.itch.io/pipknot#comments)。"
+    }
+  }
+}

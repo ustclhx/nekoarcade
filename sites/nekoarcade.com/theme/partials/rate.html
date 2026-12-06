@@ -1,0 +1,9 @@
+<div class="rate" data-rate="{{ content.g.id }}">
+  <span class="cat rate-cat" data-state="idle" data-rate-cat>{{> partials/cat}}</span>
+  <p class="rate-h">{{ content.ui.rate_h }}</p>
+  <div class="stars" role="group" aria-label="{{ content.ui.rate_h }}">
+    <button type="button" data-star="1" aria-label="1 / 5">☆</button><button type="button" data-star="2" aria-label="2 / 5">☆</button><button type="button" data-star="3" aria-label="3 / 5">☆</button><button type="button" data-star="4" aria-label="4 / 5">☆</button><button type="button" data-star="5" aria-label="5 / 5">☆</button>
+  </div>
+  <p class="rate-msg" data-rate-msg data-none="{{ content.ui.rate_none }}" data-avg="{{ content.ui.rate_avg }}" data-thanks="{{ content.ui.rate_thanks }}" data-fail="{{ content.ui.rate_fail }}" aria-live="polite"></p>
+</div>
+<script src="/_p/sdk.js"></script>

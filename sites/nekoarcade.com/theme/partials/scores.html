@@ -1,0 +1,7 @@
+{{#if content.g.is_played}}<div class="scores sb">
+  <div class="sb-h pxl">{{ content.ui.editor_score }}</div>
+  <p class="score-big"><b>{{ content.g.score }}</b><span>/ 5</span></p>
+  <ul class="score-parts">
+    {{#each content.g.parts as p}}<li><span class="sp-k">{{ p.label }}</span><span class="segs" aria-hidden="true">{{#each p.segs as s}}<i class="{{ s }}"></i>{{/each}}</span><b>{{ p.value }}</b></li>{{/each}}
+  </ul>
+</div>{{else}}<div class="scores scores-none"><p class="score-none-h">{{ content.ui.no_score_h }}</p><p>{{ content.ui.no_score_note }}</p><p><a href="{{ content.ui.prefix }}/how-we-rate">{{ content.ui.how_link }}</a></p></div>{{/if}}

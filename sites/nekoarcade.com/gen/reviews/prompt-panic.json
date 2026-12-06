@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Match picture tiles and poem words while dodging bad requests and last-minute changes: we three-starred four shifts straight into shift five.",
+    "ja": "絵タイルや詩の言葉で注文をさばき、変な依頼は断るシフト制ゲームで、4連続星3を取って5シフト目まで突っ走りました。",
+    "zh": "帮顾客拼图块、挑诗句，还得挡掉不该接的单、应付临时改需求：我们一口气拿了前四班三星冲进第五班。"
+  },
+  "detail": {
+    "title": {
+      "en": "Prompt Panic: Play the AI in a Game Made with Claude",
+      "ja": "Prompt Panic｜AIになって注文をさばくゲーム - Neko Arcade",
+      "zh": "Prompt Panic：扮演 AI 接单的小游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Prompt Panic is a free browser game made with Claude where you play the AI: build pictures and poems from requests and refuse the bad ones.",
+      "ja": "Prompt PanicはClaudeで作られた無料のブラウザゲーム。AIになって絵や詩の注文に応え、まずい依頼は断ります。プレイメモと評価をまとめました。",
+      "zh": "Prompt Panic 是用 Claude 做的免费网页游戏：你扮演 AI，按要求拼出图和诗，还要拒绝不该接的请求。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Prompt Panic",
+      "ja": "Prompt Panic",
+      "zh": "Prompt Panic"
+    },
+    "lead": {
+      "en": "Filling picture and poem requests while customers change their minds mid-order gets gloriously hectic—we three-starred the first four shifts on our way into shift five.",
+      "ja": "注文に合わせて絵タイルや詩の言葉を選びつつ、途中の仕様変更までさばく忙しさがクセになり、4シフト連続で星3を取って5シフト目まで遊びました。",
+      "zh": "一边按顾客要求拼图块、挑诗句，一边应付他们临时改需求，忙起来特别上头——我们连拿前四班三星，一路冲进了第五班。"
+    },
+    "body": {
+      "en": "## Our run\n\nEach shift throws customer requests at you: pick matching picture tiles or poem words, submit the piece, and refuse the requests you're supposed to turn down. We played straight into the fifth shift and pulled three stars on each of the first four—shift three alone had us clearing 22 orders and correctly rejecting two requests.\n\nOnce poem wording and last-minute requirement changes enter the mix, later shifts feel way more frantic than plain tile-matching. The only tiny snag is when you're clicking fast, you occasionally have to wait a beat for the previous order's finish animation to clear.\n\n## On phones\n\nTouch feels right at home on a 390-pixel screen: we tapped a penguin and a night scene, hit submit, and banked 200 points without any fuss.\n\n## Made by\n\nBuilt by Deep Byte using Claude.",
+      "ja": "## 遊んでみて\n\nお客さんの注文どおりに絵タイルや詩の言葉を選んで提出し、受けてはいけない依頼はちゃんと断る流れです。そのまま5シフト目まで進み、最初の4シフトはすべて星3つ。3シフト目だけで22件さばいて、2件を正しくお断りできました。\n\n後半は詩の言葉選びに加えて急な注文変更も挟まるので、ただタイルを合わせるだけよりずっと手元が忙しくなります。テンポよく連打していると、たまに前の注文のアニメーションが終わるのを一瞬待つ場面がありました。\n\n## スマホでは\n\n390ピクセル幅でもタッチ操作は快適で、ペンギンと夜景を選んで提出したらすんなり200点が入りました。\n\n## 作者\n\nDeep Byte さんの作品で、Claude を使用とのこと。",
+      "zh": "## 我们玩下来\n\n每班都有接不完的顾客需求：挑对图块或者诗歌用词再提交，碰到该拒的单还得果断拒绝。我们一口气闯到第五班，前四班全拿了三星——光是第三班就做了 22 单，还正确拒绝了两条请求。\n\n后面加上诗歌选词和临时改需求，忙乱程度比单纯拼图高了一截。唯一的小卡顿是手速快、连续点选的时候，偶尔得等上一单的结算动画播完。\n\n## 手机上\n\n390 像素宽的触屏用起来很顺手：随手选了企鹅和夜景提交，顺顺当当拿了 200 分。\n\n## 作者\n\nDeep Byte 制作，使用了 Claude。"
+    }
+  }
+}

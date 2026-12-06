@@ -1,0 +1,39 @@
+<div class="wrap crumbs"><a href="{{ content.ui.home }}">{{ content.ui.tab_all }}</a> / <span>{{ content.g.title }}</span></div>
+<div class="wrap detail">
+  <div class="d-main">
+    <div class="d-head">
+      <div class="d-no px">No.{{ content.g.no }}</div>
+      <h1>{{ content.h1 }}</h1>
+      <p class="lead">{{ content.lead }}</p>
+    </div>
+    <div class="d-play">
+      <div class="stage" data-gf-frame data-gf-src="{{ game.iframe_url }}" data-gf-title="{{ game.title }}">
+        <div class="cover" data-gf-cover>
+          {{#if game.cover_url}}<img src="{{ game.cover_url }}" alt="{{ content.cover_alt }}" width="630" height="500">{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
+          <button class="coin play" type="button" data-gf-play><i aria-hidden="true"></i>{{ content.ui.play }}</button>
+        </div>
+        <div class="loader" data-gf-loading role="status"><span class="cat" data-state="load">{{> partials/cat}}</span>{{ content.ui.loading }}</div>
+        <div class="fail" data-fail hidden><span class="cat" data-state="error">{{> partials/cat}}</span><p role="alert">{{ content.ui.load_fail }}</p><button type="button" class="btn-line" data-retry>{{ content.ui.retry }}</button></div>
+        <button type="button" class="btn exit-fs" data-gf-exit-fullscreen hidden>{{ content.ui.exit_fs }}</button>
+      </div>
+      <div class="stage-bar">
+        <button type="button" class="btn-line" data-gf-fullscreen>⤢ {{ content.ui.fullscreen }}</button>
+        <a class="btn-line" href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.ui.original }} ↗</a>
+      </div>
+      <div class="credit">
+        <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>
+        <p class="credit-links"><a href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a></p>
+      </div>
+      <p class="embed-note">{{ content.embed_note }}</p>
+    </div>
+    <div class="d-social">{{> partials/social}}</div>
+    <div class="d-prose prose">{{{ page.html }}}</div>
+    <div class="d-comments">{{> partials/comments}}</div>
+  </div>
+  <div class="d-side">
+    <div class="d-scores">{{> partials/scores}}</div>
+    <div class="d-facts">{{> partials/facts}}</div>
+    <div class="d-rate">{{> partials/rate}}</div>
+    <div class="d-related">{{> partials/related}}</div>
+  </div>
+</div>

@@ -1,0 +1,13 @@
+[
+  { "name": "首页 英文", "path": "/" },
+  { "name": "首页 日文", "path": "/ja" },
+  { "name": "首页 中文", "path": "/zh" },
+  { "name": "列表 推荐", "path": "/best" },
+  { "name": "详情 玩过 站内玩", "path": "/games/due-shift" },
+  { "name": "详情 玩过 去原页面", "path": "/games/cinderwatch" },
+  { "name": "详情 没玩过", "path": "/games/pipknot" },
+  { "name": "详情 打完分", "path": "/games/due-shift", "actions": [{ "click": "[data-star=\"4\"]" }] },
+  { "name": "详情 没玩过 去原页面", "path": "/games/growblocks-gp" },
+  { "name": "详情 日文", "path": "/ja/games/due-shift" },
+  { "name": "联系页", "path": "/contact" }
+]

@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Six tickets where Grandma's words keep clashing with her screen: we solved all six with one slip, and mouse drift gets tricky.",
+    "ja": "おばあちゃんの説明と画面がわざと噛み合わない6件の修理パズルで、1ミス全クリしたあと補助オフのマウスずれに苦戦。",
+    "zh": "六张帮奶奶修电脑的工单，她的话总和屏幕对不上：我们只失误一次全解，鼠标漂移挺考验人。"
+  },
+  "detail": {
+    "title": {
+      "en": "Grandma's Tech Support: Puzzle Game Made with Claude Code",
+      "ja": "Grandma's Tech Support｜おばあちゃんのパソコン相談 - Neko Arcade",
+      "zh": "Grandma's Tech Support：帮奶奶修电脑的解谜游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Grandma's Tech Support is a free browser puzzle game made with Claude Code: solve six tech support tickets from Grandma. Our play notes and score.",
+      "ja": "Grandma's Tech SupportはClaude Codeで作られた無料のブラウザパズル。おばあちゃんから届く6件のパソコン相談を解決します。プレイメモと評価です。",
+      "zh": "Grandma's Tech Support 是用 Claude Code 做的免费网页解谜游戏：解决奶奶发来的六张电脑求助单。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Grandma's Tech Support",
+      "ja": "Grandma's Tech Support",
+      "zh": "Grandma's Tech Support"
+    },
+    "lead": {
+      "en": "Fixing Grandma's computer across six tickets is a great gag because what she tells you and what's actually on screen keep pulling in opposite directions.",
+      "ja": "おばあちゃんのパソコンを6件ぶん直すパズルですが、本人の説明と画面の手がかりがわざとズレているのがいちばんのツボです。",
+      "zh": "帮奶奶处理六张修电脑工单特别好玩，就因为她嘴里说的和屏幕上摆着的经常故意错位。"
+    },
+    "body": {
+      "en": "## Our run\n\nOn our first run we solved all six tickets with one mistake and zero hints. Nothing is ever a single click: after restarting the router you still have to track down the right network cable, and the printer won't take fresh ink until you clear the paper jam first. The whole charm is how Grandma's description and the clues on screen are deliberately out of sync, so you learn to trust your eyes over what she says.\n\nOn a second pass we turned assist mode off and tried waking the tower with the keyboard. Once mouse drift kicks in without the assist, it's surprisingly easy to misclick the wrong color.\n\n## On phones\n\nOn a 390-pixel portrait screen, touch works for taking tickets and waking the tower, but the viewport squeezes down to a skinny strip and the small text and buttons are fiddly to tap. Better on desktop.\n\n## Made by\n\nBuilt by Kawalight Studio with Claude (Claude Code).",
+      "ja": "## 遊んでみて\n\n1周目は6件のチケットをすべて解決して、ミス1回・ヒントなしでゴールしました。ルーターを再起動したあと正しいケーブルを探したり、プリンターは紙詰まりを取ってからインクを替えたりと、ひと手間かかる作りです。おばあちゃんの言い分と画面側のヒントがわざと噛み合わないので、話を真に受けず画面を見るクセがつくのが面白いです。\n\n2周目は補助モードをオフにして、キーボードから本体を起こしてみました。補助がない状態でマウスが勝手にドリフトすると、つい別の色を押してしまいます。\n\n## スマホでは\n\n390ピクセル幅の縦画面でもタッチで受付や本体の起動はできましたが、表示が細い帯みたいに縮んで文字もボタンも小さめ。パソコンのほうが遊びやすいです。\n\n## 作者\n\nKawalight Studio の作品で、Claude (Claude Code) を使用とのこと。",
+      "zh": "## 我们玩下来\n\n第一轮我们解完了全部六张工单，结算只失误一次、零提示。每件事都不是点一下就完：路由器重启完还得找对网线，打印机得先把卡纸清出来才能换墨。最有意思的地方就是奶奶的描述和屏幕线索经常故意错位，玩着玩着你就知道别光听她说，得自己盯画面。\n\n第二轮我们关掉辅助模式，试了用键盘唤醒机箱。没了辅助之后，鼠标一漂移就很容易点错颜色。\n\n## 手机上\n\n390 像素竖屏上能触屏接单、也能唤醒机箱，但画面会缩成窄窄一条，小字和按钮偏小，点起来费劲，还是电脑更顺手。\n\n## 作者\n\nKawalight Studio 制作，使用了 Claude (Claude Code)。"
+    }
+  }
+}

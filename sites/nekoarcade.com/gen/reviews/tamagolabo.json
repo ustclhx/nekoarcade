@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "We popped a forest egg into the incubator and sent an evolved creature out with a fire crab in this phone-friendly idle lab.",
+    "ja": "森のタマゴをふ化器に入れ、進化させたケモノコと火属性のカニを探索へ送り出してきた、スマホで遊びやすい放置研究所。",
+    "zh": "这款手机上很顺手的放置研究所，我们塞进一颗森林蛋，还派进化后的生物和火属性螃蟹组队去探险了。"
+  },
+  "detail": {
+    "title": {
+      "en": "Tamagolabo: Creature Hatching Game Made with Claude Code",
+      "ja": "タマゴラボ｜Claude Codeで作ったふしぎ生物の育成ゲーム - Neko Arcade",
+      "zh": "タマゴラボ：用 Claude Code 做的孵蛋养成游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Tamagolabo is a free browser game made with Claude Code: hatch strange creatures, upgrade your lab and send teams exploring. Our play notes and score.",
+      "ja": "タマゴラボはClaude Codeで作られた無料のブラウザ育成ゲーム。ふしぎな生き物をかえし、研究所を強化して探索へ。プレイメモと評価をまとめました。",
+      "zh": "タマゴラボ 是用 Claude Code 做的免费网页养成游戏：孵出奇妙生物、升级研究所、派队探险。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Tamagolabo",
+      "ja": "タマゴラボ ～ふしぎ生物研究所～",
+      "zh": "タマゴラボ（孵蛋养成）"
+    },
+    "lead": {
+      "en": "We picked up from an existing save in this relaxed creature-lab idle game and left a fresh egg and expedition still ticking.",
+      "ja": "ゆるいペースのふしぎ生物研究所を途中のセーブから遊んでみたら、タマゴも探索もタイマーが回ったまま終わりました。",
+      "zh": "这款节奏很慢的生物研究所放置游戏，我们接着旧存档玩了一轮，收手时蛋和探险都还在倒计时。"
+    },
+    "body": {
+      "en": "## What we got up to\n\nWe dropped a forest egg into the incubator, built a feed workshop and upgraded the research desk. Then we evolved a creature (ケモノコ) and sent it out to the grasslands alongside a fire-type crab, while the crab staying back trained up to level 2.\n\n## Pacing and battle logs\n\nChecking the battle log from our previous expedition gave us enough detail to tweak the team around elements. Both the new egg and the grassland trip were still counting down when we wrapped up, so it's very much a low-key check-in game rather than something you rush through in one sitting.\n\n## On phones\n\nMobile is where it really shines for us: on a 390-pixel touch screen, hopping between adventures and facilities to check every timer felt natural.\n\n## About the maker\n\nBuilt by Akinori Adachi / Norio Studio using Claude Code, hosted on their own site. The game is in Japanese.",
+      "ja": "## 遊んでみて\n\n前回のセーブの続きから、森のタマゴをふ化器に入れて、エサ工房を建てて研究デスクを強化。ケモノコを進化させて火属性のカニと一緒に草原の探索へ送り出し、留守番していたカニはレベル2まで育ちました。\n\n## テンポと戦闘記録\n\n前の遠征の戦闘記録を読むと、属性を見てパーティーを組み直せるのがありがたいところ。プレイを切り上げた時点でもふ化と探索はまだ進行中だったので、一気に遊ぶというより、ときどき様子を見に行くのんびり系です。\n\n## スマホだと\n\nスマホでの触り心地はかなり良かったです。390ピクセル幅のタッチ画面でも、冒険と施設のタブを行き来してそれぞれの残り時間を確認するのが快適でした。\n\n## 作った人\n\nAkinori Adachi / Norio StudioがClaude Codeで作ったゲームで、作者のサイトで公開されています。",
+      "zh": "## 我们干了些什么\n\n我们接着之前的存档，把一颗森林蛋放进孵化器，建了饲料工坊，还升级了研究桌。接着把 ケモノコ 进化掉，让它和一只火属性螃蟹组队去探索草原，留守的那只螃蟹顺手练到了 2 级。\n\n## 节奏和战斗记录\n\n翻看上一次远征的战斗记录时，能按属性来调整队伍搭配。我们结束试玩的时候，新孵的蛋和草原远征都还在倒计时，节奏很慢，属于隔一会儿回来看一眼的类型，不太适合一口气猛肝。\n\n## 手机上\n\n这款在我们手机体验里拿了满分：390 像素宽的触屏上，在冒险和设施之间来回切换、看各自的倒计时都非常顺手。\n\n## 作者\n\n由 Akinori Adachi / Norio Studio 用 Claude Code 做成，挂在作者自己的网站上，界面是日文的。"
+    }
+  }
+}

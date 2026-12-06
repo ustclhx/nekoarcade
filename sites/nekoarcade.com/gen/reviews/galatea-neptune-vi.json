@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-06",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Drift a six-wheel rover across Neptune's icy moon: we restarted two relay towers, upgraded our gear, and drove through night into dawn.",
+    "ja": "海王星の氷衛星を6輪バギーやジェットパックで駆ける低重力探索、中継塔を2基直して夜明けまで走りました。",
+    "zh": "在海王星冰卫星低重力开六轮车、飞喷气背包：我们重启两座中继塔、升了装备，一路开到天亮。"
+  },
+  "detail": {
+    "title": {
+      "en": "Galatea — Neptune VI: Moon Explorer Made with Claude Code",
+      "ja": "Galatea — Neptune VI｜海王星の衛星探索ゲーム - Neko Arcade",
+      "zh": "Galatea — Neptune VI：海王星卫星探索游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Galatea — Neptune VI is a free browser exploration game made with Claude Code: drive a rover across Neptune's icy moon and upgrade gear. Play notes & ratings.",
+      "ja": "Galatea — Neptune VIはClaude Codeで作られた無料の宇宙探索ブラウザゲーム。海王星の衛星をバギーやジェットパックで巡ります。試遊メモと評価つき。",
+      "zh": "Galatea — Neptune VI 是用 Claude Code 做的免费网页太空探索游戏：在海王星冰卫星开月球车、重启中继塔并升级装备。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Galatea — Neptune VI",
+      "ja": "Galatea — Neptune VI ─ 海王星の氷衛星探索",
+      "zh": "Galatea — Neptune VI（海王星冰卫星探索）"
+    },
+    "lead": {
+      "en": "Cruising an icy moon in low gravity with giant Neptune hanging overhead feels great—we restarted two relay towers, bought our first gear upgrade, and drove from daylight through night into dawn.",
+      "ja": "巨大な海王星を見上げながら低重力の氷衛星を駆け回る開放感が抜群で、中継塔2基の復旧から装備Lv.1強化、夜のライト走行と夜明けまで一通り遊んできました。",
+      "zh": "头顶巨大的海王星、在低重力冰原上开六轮车特别带感，我们重启了两座中继塔、把装备升到 1 级，还开着车灯一路跑到了第二天黎明。"
+    },
+    "body": {
+      "en": "## Out on the ice\n\nYou explore Neptune's icy moon on foot, by jetpack, or in a six-wheel rover, chasing light pillars to restart relay towers and collecting crystals to sell back at base. In our session we brought two relay towers online (+¢400 total), sold one crystal (+¢25), and spent ¢300 at the outpost terminal for Lv.1 gear (speed, O₂, and jetpack; Lv.2 asks for ¢600, leaving us ¢125). We also drove through a full day-to-night-to-dawn cycle with headlights on, and our save stayed put after a refresh.\n\n## Smooth visuals & control quirks\n\nPowered by Rust and WebGPU (needs a WebGPU-capable browser), it ran smoothly around 120 fps on desktop, and the low-gravity jumps, rover drifts, giant Neptune sky, and night headlights really sell the mood. The big snag on desktop is strict pointer lock: if your browser won't lock the cursor, the start screen blocks you with no drag-to-look fallback (we had to flip on touch input mode at desktop size just to enter). Also, the \"E 降りる\" exit hint sits right over the center of the rover while driving, and parking too close to a tower makes getting in and interacting fight over the E key.\n\n## On phones & credits\n\nOn a 390×844 portrait phone it ran cleanly at 91 fps and reflowed without overlap: left-side stick to move, right-side swipe to look, and hold for the jetpack all worked, with only the small right-side buttons still labeled E/F/R/L. Made by @yangon (GitHub30) using Claude Code (Japanese and English).",
+      "ja": "## 氷の衛星を走ってみて\n\n徒歩・ジェットパック・6輪バギーを使い分けて海王星の氷衛星を巡り、光の柱を頼りに中継塔を再起動したりクリスタルを拾ったりして拠点で装備を強化します。今回は中継塔を2基復旧（計+¢400）し、クリスタルを1個売却（+¢25）、前哨基地の端末で¢300使って装備をLv.1（速度・O₂・ジェットパック）へ強化しました（Lv.2は¢600で、残金¢125）。昼から夜にライトを点けて走り、翌朝の夜明けまで過ごしたあとリロードしてもセーブはしっかり残っていました。\n\n## 気持ちよさと引っかかった点\n\nRust＋WebGPU（WebGPU対応ブラウザが必要）でデスクトップは約120 fpsと滑らか。低重力ジャンプやバギーのドリフト、空にそびえる巨大な海王星、夜のヘッドライト演出がとにかく映えます。惜しいのはデスクトップ版がポインターロック必須な点で、ロックできない環境だとドラッグ視点への逃げ道がなく開始画面で止まります（今回はデスクトップ画面のままタッチ入力モードに切り替えて入りました）。運転中に「E 降りる」が車体中央に居座るのと、中継塔のすぐ横に停めると乗車と操作がどちらもEキーで競合しやすいのも気になります。\n\n## スマホと作者\n\n390×844の縦持ちスマホでも91 fpsでサクサク動き、画面配置も重なりやはみ出しなく自動調整されます。左半分で移動、右半分スワイプで視点操作、ジェットパック長押しも反応良好で、右側の小ボタンがE/F/R/L表記のままな点だけ惜しいところ。作者は @yangon (GitHub30)、Claude Code を使って制作（日本語・英語対応）。",
+      "zh": "## 冰原实玩\n\n在海王星的低重力冰卫星上，你可以步行、开喷气背包或者驾驶六轮月球车，顺着光柱找并重启中继塔，顺路捡晶体回前哨基地卖钱升级装备。我们重启了 2 座中继塔（累计 +¢400）、卖掉 1 颗晶体（+¢25），在基地终端花 ¢300 把装备升到 Lv.1（速度、O₂ 和喷气背包，Lv.2 需要 ¢600，手头剩 ¢125），还完整跑完了白天、入夜开车灯到次日黎明的昼夜循环，刷新后存档稳稳保留。\n\n## 画面顺手，但键鼠有点小槛\n\n用 Rust 和 WebGPU 做的画面在桌面端跑到约 120 fps（需要支持 WebGPU 的浏览器），低重力跳跃、月球车加速漂移、抬头就能看到的巨型海王星和夜间车灯氛围都很抓人。毛病在于桌面端强依赖鼠标锁定，锁不了就会卡在开始页，没有拖拽转视角的备选方案（我们这次是在桌面尺寸下切到触控输入才进去的）；开车时「E 降りる」提示一直悬在车顶中央有点挡视野，车停离中继塔太近时上车和互动又都是 E 键，容易抢提示。\n\n## 手机和作者\n\n390×844 竖屏手机上能跑到 91 fps，界面自动重排不重叠不溢出，左半屏摇杆走位、右半屏滑动转视角、长按喷气背包全都能用，只有右侧小按钮还标着 E/F/R/L 键盘字母。作者 @yangon (GitHub30)，使用 Claude Code 制作（支持日语和英语）。"
+    }
+  }
+}

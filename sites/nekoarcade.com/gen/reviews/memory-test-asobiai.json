@@ -1,0 +1,11 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Author describes a 3×3 colour-and-sound memory grid that speeds up each round with no input timer and highlights misses in white.",
+    "ja": "作者によると、色と音つきの3×3が毎周1マス増えて速くなる記憶テストで、入力は無制限・ミス時は白枠で正解表示。",
+    "zh": "作者说这是带颜色和声音的九宫格记忆测试，每轮多一格且变快，输入不限时，点错会白框标正解。"
+  }
+}

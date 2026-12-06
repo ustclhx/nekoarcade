@@ -1,0 +1,53 @@
+# Neko Arcade 收录表
+
+每款游戏一行；网站页面由 `sites/nekoarcade.com/gen/build.ts` 按这份表和 `gen/reviews/` 生成。
+
+- `catalog-en.jsonl`：英文作者的游戏，一行一条
+- `catalog-ja.jsonl`：日文作者的游戏，一行一条
+- 截图存在 `catalog/plays/<en|ja>/<id>/`，上线时挑用的再传成站点素材
+
+## 每条的字段
+| 字段 | 说明 |
+|---|---|
+| id | 小写英文短名，唯一，如 `pixel-garden-jane` |
+| title | 游戏原名（照原页面写，不翻译） |
+| author / author_url | 作者署名和作者页面 |
+| url | 原游戏页面（玩的地方） |
+| platform | itch.io / 作者自建站 / GitHub Pages / 其他 |
+| lang | en / ja（作者和游戏的主要语言） |
+| model / model_evidence | 作者自己说用什么 AI 做的（Claude、Claude Fable 5.2、Claude Code、ChatGPT、Gemini、未注明），依据写原文和出处网址；作者没写就填「未注明」，不猜 |
+| embed / embed_evidence | yes = 原作者本人上传且作者或平台明确开放嵌入（如 itch.io 作者开了允许嵌入、作者给了嵌入代码），写嵌入地址和依据网址；no = 只能外链；拿不准填 no |
+| cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
+| mobile | yes / no / partial（390 宽触屏实测） |
+| played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
+| played_end | 结束玩的时间（同上；手机检查在它之后做） |
+| play_minutes | played_end − played_at 的分钟数（一位小数，不估）；同一个 worker 的两条记录时间段不许重叠 |
+| play_notes | 试玩记录：玩法一句话、做到了哪一步、亮点、毛病、有没有出错（照实写） |
+| shots | 截图文件名（2 张） |
+| scores | { fun, polish, mobile, ai_use } 各 1～5，按评分标准打 |
+| status | ok（玩满 5 分钟、已评分） / short（没玩满 5 分钟，不评分） / broken（打不开、玩不了） / skipped（不符合收录条件，写原因） |
+
+## 试玩过的和只收集的（12-04 主人改定）
+
+上线前不要求每款试玩，先收作者简介和社区评论，试玩上线后每天补。
+
+| 字段 | 说明 |
+|---|---|
+| played | true = 按计时规矩试玩过（有 played_at / played_end / play_minutes / scores / play_notes）；false = 只收集了简介和评论（scores 必须是 null，不写编辑分） |
+| intro_notes | 作者简介的中文要点 3～5 条（我们自己的概括，不复制原文） |
+| intro_url | 作者简介出处 |
+| community | { rating, rating_count, comments_count, notes（玩家普遍好评 / 差评的中文概括，带依据条数）, quote（可选，最多一句短原话）, quote_url, sources（看过的评论页） } |
+
+## 能否嵌入（12-04 改定）
+
+| 字段 | 说明 |
+|---|---|
+| embed | 只有作者原话、作者给的嵌入代码或平台公开条文明确允许别的网站嵌入，才写 yes；否则 no。站内玩还要主人点头，目前一律去作者页面玩 |
+| embed_basis | embed=yes 时必填：author_words / author_embed_code / platform_terms |
+| embed_quote | embed=yes 时必填：原话或条文原文 |
+| embed_source | embed=yes 时必填：原话或条文所在网址（不能是游戏文件地址，如 itch.io/embed-upload/…） |
+| embed_evidence | 文字说明 |
+| frame_loads | 技术上能不能在框架里加载（yes / no）；这不是许可 |
+| frame_loads_evidence | 加载测试的地址和结果 |
+
+检查：test/catalog-embed.test.ts。

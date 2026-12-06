@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight.",
+    "ja": "谷ののろし台を守るタワーディフェンスで、雪マップの増設が遅れて8ウェーブ目に火が消えてしまいました。",
+    "zh": "一款守山谷烽火台的塔防，我们在雪地地图补塔太晚，眼看着火在第八波熄灭了。"
+  },
+  "detail": {
+    "title": {
+      "en": "Cinderwatch: Tower Defense Made with Claude Fable 5.2",
+      "ja": "Cinderwatch｜Claude Fable 5.2で作ったタワーディフェンス - Neko Arcade",
+      "zh": "Cinderwatch：用 Claude Fable 5.2 做的塔防游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Cinderwatch is a free browser tower defense game made with Claude Fable 5.2. Place archers, cannons and storm towers to keep the beacon lit.",
+      "ja": "CinderwatchはClaude Fable 5.2で作られた無料のブラウザ用タワーディフェンス。弓兵や大砲、嵐の塔でのろしを守ります。プレイメモと評価をまとめました。",
+      "zh": "Cinderwatch 是用 Claude Fable 5.2 做的免费网页塔防：摆放弓手、火炮和风暴塔，守住烽火。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Cinderwatch",
+      "ja": "Cinderwatch",
+      "zh": "Cinderwatch"
+    },
+    "lead": {
+      "en": "We played two maps of this valley tower defense, and zooming out early turned out to be the real survival tip.",
+      "ja": "谷を守るタワーディフェンスを2マップ遊んでみて、まず画面を引くのがいちばんのコツだと分かりました。",
+      "zh": "这款山谷塔防我们玩了两张图，早点把地图缩小才是真正的保命技巧。"
+    },
+    "body": {
+      "en": "## Our two runs\n\nYou drop archers, cannons, storm towers and guards along a valley to keep the beacon lit. On our first run the map switched to snow after wave five, we were too slow adding extra towers, and the fire died on wave eight. We restarted on the desert map, stacked firepower at the entrance and the bridge before filling in the back, and held to wave six.\n\n## What helped and what annoyed us\n\nThe game flashes short warnings whenever enemy types switch, which saves you from getting caught off guard. What tripped us up was the follow camera—when it tracks the fight, the tiny build spots are a pain to click, so we ended up zooming out whenever we needed to place towers.\n\n## On phones\n\nOn a 390-pixel touch screen, tapping a spot and double-tapping the archer icon built a tower cleanly, dropping our gold from 150 to 80. It feels solid on mobile, just like on desktop.\n\n## About the maker\n\nKevin Ngo built Cinderwatch with Claude Fable 5.2, and it's surprisingly polished for an AI-made game. It's hosted on GitHub Pages, so you'll hop over to the author's page to play.",
+      "ja": "## 2回遊んでみて\n\n谷に沿って弓兵、大砲、嵐の塔、守備兵を置いてのろし台を守るタワーディフェンスです。1回目は5ウェーブ後に雪マップへ切り替わってから増設が間に合わず、8ウェーブ目で火が消えました。砂漠マップでやり直して入口と橋に火力を集中させてから後ろを固めたら、6ウェーブ目まで粘れました。\n\n## 良かった点と気になった点\n\n敵のタイプが変わるたびに短い予告が出るので、急な変化にも気づきやすいです。逆にちょっとやりづらかったのはカメラで、戦闘を追いかけている最中は小さな建設マスが押しにくく、結局マップを引いて配置していました。\n\n## スマホだと\n\n390ピクセル幅のタッチ画面でも、マスをタップしてから弓兵アイコンを2回タップすればすんなり建ち、ゴールドが150から80に減りました。スマホでも普通に遊べる手触りです。\n\n## 作った人\n\nKevin NgoさんがClaude Fable 5.2で作ったゲームで、AI活用の仕上がりはかなり高め。GitHub Pages公開なので、作者のページへ飛んで遊ぶ形です。",
+      "zh": "## 我们玩的两局\n\n你要沿着山谷摆弓手、火炮、风暴塔和守卫，守住烽火台的火。我们第一局打完第五波切到了雪地，补塔慢了半拍，第八波火就灭了。后来重开沙漠图，先在入口和桥头集中火力，再给后段补塔，撑到了第六波。\n\n## 顺手和别扭的地方\n\n敌人换类型时会弹出简短提示，不会让你措手不及。最让人头疼的是跟随镜头——镜头跟着战斗走的时候，小地块很难点中，我们最后都是把地图缩小了再摆塔。\n\n## 手机上\n\n在 390 像素宽的触屏上，点一下地块再连点两下弓手图标就能顺利建塔，金币从 150 降到 80。手机和电脑上玩起来都挺稳的。\n\n## 作者\n\n作者是 Kevin Ngo，用 Claude Fable 5.2 做的，以 AI 做的游戏来说完成度挺让人意外。游戏挂在 GitHub Pages 上，需要点去作者页面玩。"
+    }
+  }
+}

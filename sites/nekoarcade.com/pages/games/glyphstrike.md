@@ -1,0 +1,238 @@
+---
+{
+  "title": "Glyphstrike: 3D Spell-Drawing Duel Made with Claude",
+  "description": "Glyphstrike is a free 3D browser mage duel made with Claude where you draw glyphs to cast spells and claim territory. Includes our play notes and ratings.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "Glyphstrike",
+    "lead": "WASD dodging meets single-stroke spell casting in a slick 3D arena—we went a full three minutes against flame apprentice Tito and took him to empty HP once before losing on time.",
+    "cover_alt": "Screenshot of Glyphstrike",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on GuilhermIIP's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "glyphstrike",
+      "no": "84",
+      "title": "Glyphstrike",
+      "author": "GuilhermIIP",
+      "author_url": "https://guilhermiip.itch.io/",
+      "url": "https://guilhermiip.itch.io/glyphstrike",
+      "platform": "itch.io",
+      "model": "Claude",
+      "model_src": "https://guilhermiip.itch.io/glyphstrike",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-06",
+      "is_played": true,
+      "score": "3.6",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 3,
+        "ai_use": 3
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-glyphstrike.8297615cd0.png",
+      "community": "",
+      "community_src": "https://guilhermiip.itch.io/glyphstrike#comments"
+    },
+    "related": [
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/games/heir-guitar",
+        "external": false
+      },
+      {
+        "no": "33",
+        "title": "ちいさな勇者のダンジョン",
+        "model": "Claude Code / Codex / Suno",
+        "score": "4.0",
+        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
+        "href": "/games/little-heros-dungeon-asobiai",
+        "external": false
+      },
+      {
+        "no": "51",
+        "title": "Prompt Panic",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
+        "href": "/games/prompt-panic",
+        "external": false
+      },
+      {
+        "no": "71",
+        "title": "We Are Car Carriers",
+        "model": "Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
+        "href": "/games/we-are-car-carriers",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## Our duel
+
+The goal is to knock your rival back and claim all six arena zones—or hold more when the three-minute timer ends. We cleared the first three tutorial lessons (moving, landing two triangle fireballs, dodging three hits), skipped Lesson 4 after our shield circles wouldn't register, poked around glyph practice and the 5-chapter, 15-stage campaign, then jumped into Stage 1 against Tito. We fired off fireballs, lightning, dashes, and life drain, filled the arcane bar for an awakening prompt, and dropped Tito to empty HP once, before losing at the buzzer for 30 XP (Lv 1, 30/100).
+
+## What works & what trips up
+
+The 3D arena and menus feel surprisingly put together, with floor mana-regen rings, mid-fight spell awakenings, six-spell deck building, English/Portuguese switching, and working local saves. The main headache is shape recognition: triangles, Vs, and 3s went off fine, while drawing a circle for a shield failed us over and over in Lesson 4. The bottom-right fullscreen button also nudges into the "Esc changes deck" hint a little.
+
+## On phones & credits
+
+On a 390-pixel phone screen, you can tap into quick duel and finger-draw triangle fireballs without accidentally scrolling the page, but the fixed 960-pixel embed isn't adapted for narrow screens and there's no virtual joystick or tap-to-move (it still tells you to use WASD), so it's only partially playable. Built by GuilhermIIP using Claude.

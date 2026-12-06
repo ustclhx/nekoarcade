@@ -1,0 +1,17 @@
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ content.ui.home }}">{{@icon}}<span class="brand-text"><span class="brand-name">Neko Arcade</span><span class="brand-tag">{{ content.ui.tagline }}</span></span></a>
+    {{#if page.languages}}<details class="langs">
+      <summary aria-label="{{ content.ui.lang_label }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>{{#each page.languages as l}}{{#if l.current}}<span>{{ l.label }}</span>{{/if}}{{/each}}</summary>
+      <nav aria-label="{{ content.ui.lang_label }}">{{#each page.languages as l}}<a href="{{ l.url }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{{#if l.current}} aria-current="page"{{/if}}>{{ l.label }}</a>{{/each}}</nav>
+    </details>{{/if}}
+  </div>
+  <nav class="tabs" aria-label="{{ content.ui.nav_label }}">
+    <div class="wrap tabs-row">
+      <a href="{{ content.ui.home }}"{{#if content.tab == "all"}} aria-current="page"{{/if}}>{{ content.ui.tab_all }}</a>
+      <a href="{{ content.ui.prefix }}/claude-games"{{#if content.tab == "claude"}} aria-current="page"{{/if}}>{{ content.ui.tab_claude }}</a>
+      <a href="{{ content.ui.prefix }}/new"{{#if content.tab == "new"}} aria-current="page"{{/if}}>{{ content.ui.tab_new }}</a>
+      <a href="{{ content.ui.prefix }}/best"{{#if content.tab == "best"}} aria-current="page"{{/if}}>{{ content.ui.tab_best }}</a>
+    </div>
+  </nav>
+</header>

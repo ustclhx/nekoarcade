@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-06",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Deliver colored pollen as a bee to brighten a gray meadow; by Day 2 we were zapping storm clouds into rainbows with puns.",
+    "ja": "ミツバチになって花粉で仲間を元気づけるゲーム、2日目にはダジャレで雨雲を虹に変えて飛び回りました。",
+    "zh": "当小蜜蜂采花粉帮草地小伙伴打气，第二天还能拿双关语把阴云轰成彩虹，草地一点点恢复颜色。"
+  },
+  "detail": {
+    "title": {
+      "en": "Bee Positive: Cozy Bee Delivery Game Made with Claude",
+      "ja": "Bee Positive｜ミツバチの花粉配達ゲーム - Neko Arcade",
+      "zh": "Bee Positive：治愈系小蜜蜂送花粉游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Bee Positive is a free browser game made with Claude where you deliver colored pollen and zap storm clouds with puns. Includes our play notes and ratings.",
+      "ja": "Bee PositiveはClaudeで作られた無料のブラウザゲーム。ミツバチになって花粉を届け、ダジャレで雨雲を虹に変えます。試遊メモと評価つき。",
+      "zh": "Bee Positive 是用 Claude 做的免费网页游戏：化身小蜜蜂送花粉、用双关语把阴云变彩虹。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Bee Positive",
+      "ja": "Bee Positive ─ ミツバチの花粉配達ゲーム",
+      "zh": "Bee Positive（小蜜蜂送花粉）"
+    },
+    "lead": {
+      "en": "We buzzed through Day 1 cheering up Sunny, Dot, and Shelly in just over a minute, then spent Day 2 turning grumpy storm clouds into rainbows with puns.",
+      "ja": "1日目は1分ちょっとで仲間たちを笑顔にしてクリア、2日目はダジャレで雨雲を虹に変えながら飛び回った、ほっこり系のミツバチゲームです。",
+      "zh": "我们一分多钟就哄好了第一天的小伙伴，第二天则忙着一边送花粉一边用双关语把阴云轰成彩虹。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou fly around gathering glowing pollen (up to three at a time) and matching each friend's bubble color so the meadow slowly gets its color back. We cleared Day 1 in 1:08 with 1/3 honey drops—cheering up Sunny the sunflower, Dot the ladybug, and Shelly the snail—then moved into Day 2, grabbed another 1/3 honey drops, started helping flowers and Ribbit the frog, and kept hitting Space to blast storm clouds into rainbows.\n\n## What stood out & little snags\n\nThe all-code art looks clean and warm, the edge-of-screen guide bubbles keep you from getting lost, and zapping clouds into rainbows feels genuinely soothing. A few little bumps showed up: Day 1 wraps up right after you cheer up the last friend before you can grab leftover honey drops, getting pinned against the left edge by clouds on Day 2 stuns you out of firing puns for a moment, and speech bubbles overlap now and then (on itch.io, the page's top-right button also sits over Pause).\n\n## On phones & credits\n\nTapping to start and dragging to fly both respond on a 390-pixel touch screen, though the itch.io embed scales down into a small strip at the top so text and targets feel cramped and only partially playable. Made by Jiin Jeon (lutimize) using Claude (English interface).",
+      "ja": "## 遊んでみて\n\n光る花から花粉を3つまで集め、吹き出しの色に合わせてしょんぼりした仲間へ届けると、草原に少しずつ色が戻ってきます。1日目は1分08秒でクリア（ハチミツ1/3）して、ひまわりのSunny、てんとう虫のDot、カタツムリのShellyを元気づけました。2日目はスペースキーのダジャレ衝撃波で雨雲を虹に変えながら、花やカエルのRibbitへ花粉を運びつつハチミツを1/3回収したところまで進めています。\n\n## よかった点と引っかかった点\n\nコードだけで描かれた画面がすっきり可愛くて、画面端のガイド吹き出しも直感的。雨雲をダジャレで虹にする手触りがとにかく和みます。ただ、1日目は最後の仲間を笑顔にした瞬間にすぐ精算へ入ってしまい残りのハチミツを拾えず、2日目は左端で雨雲に押し込まれて連続で気絶すると一瞬ダジャレが出せなくなりました。吹き出し同士が重なることもあり、itch.ioページ側の右上ボタンがPauseに被る点も少し気になります。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタップ開始やドラッグ移動は反応しますが、itch.ioの埋め込み枠ごと縮小されて上部に小さく収まるため、文字も的も小さめで部分的なプレイにとどまります。作者は Jiin Jeon (lutimize)、Claude を使って制作（英語）。",
+      "zh": "## 我们玩下来\n\n操控小蜜蜂采发光花朵的花粉（一次最多带 3 份），按气泡提示的颜色送给低落的小伙伴，草地就会慢慢恢复色彩。我们 1 分 08 秒打通了第 1 天，捡到 1/3 蜂蜜滴，哄好了向日葵 Sunny、瓢虫 Dot 和蜗牛 Shelly；进到第 2 天后也拿到 1/3 蜂蜜滴，给花朵和青蛙 Ribbit 送了一部分花粉，还一路按空格放双关语冲击波，把撞掉花粉的阴云一次次震成彩虹。\n\n## 亮点和小毛病\n\n全代码画出来的草地干净讨喜，画面边缘的指引气泡很直观，双关语把阴云震成彩虹的反馈特别治愈。不过第 1 天哄好最后一位朋友就直接结算，来不及捡剩下的蜂蜜滴；第 2 天被阴云顶在左边界连续撞晕时，暂时发不出双关语；对话气泡偶尔也会叠在一起（另外 itch.io 页面右上角的按钮会挡到暂停键）。\n\n## 手机和作者\n\n390 像素宽的触屏上点按开局和拖动飞行都有响应，只是 itch.io 嵌入页整体缩成顶部一小条，字和目标偏小，只能算部分可玩。作者 Jiin Jeon (lutimize)，使用 Claude 制作（英文界面）。"
+    }
+  }
+}

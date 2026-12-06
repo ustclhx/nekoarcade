@@ -1,0 +1,33 @@
+// 「能否嵌入」只认作者原话、作者给的嵌入代码或平台公开条文；「能在框架里加载」是另一回事，记在 frame_loads。
+// 出过的事：51 款只凭 itch.io/embed-upload/编号 能加载就标了 embed=yes（2026-12-04 saas总管 抽查退回）。
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+
+const dir = join(import.meta.dirname, '..', 'catalog');
+const files = existsSync(dir) ? readdirSync(dir).filter((f) => /^catalog-.*\.jsonl$/.test(f)) : [];
+const BASIS = ['author_words', 'author_embed_code', 'platform_terms', 'owner_approved'];
+// 主人逐款同意的名单：只有名单里的才能写 owner_approved（2026-12-04 主人同意原预览里的 17 款）
+const approvals = existsSync(join(dir, 'owner-approvals.json')) ? (JSON.parse(readFileSync(join(dir, 'owner-approvals.json'), 'utf8')) as { embed?: { date: string; ids: string[] } }) : {};
+
+for (const f of files) {
+  test(`${f}：能否嵌入的依据合格`, () => {
+    for (const line of readFileSync(join(dir, f), 'utf8').split('\n')) {
+      if (!line.trim()) continue;
+      const r = JSON.parse(line);
+      const where = `${f} 里的 ${r.id}`;
+      if (r.embed !== 'yes') continue;
+      assert.ok(BASIS.includes(r.embed_basis), `${where}：embed=yes 要写 embed_basis（${BASIS.join(' / ')}）；只是能在框架里加载的，embed 写 no，加载情况记在 frame_loads`);
+      if (r.embed_basis === 'owner_approved') {
+        assert.ok(approvals.embed?.date && approvals.embed.ids.includes(r.id), `${where}：owner_approved 只给 catalog/owner-approvals.json 名单里的游戏（主人逐款同意、写了日期）；不在名单里的要先问主人`);
+        assert.equal(r.frame_loads, 'yes', `${where}：主人同意站内玩的也要实测能在框架里加载（frame_loads=yes）`);
+        continue;
+      }
+      assert.ok(typeof r.embed_quote === 'string' && r.embed_quote.trim().length >= 8, `${where}：embed=yes 要在 embed_quote 里抄下作者原话或条文原文`);
+      const url = String(r.embed_source ?? '');
+      assert.ok(/^https:\/\//.test(url), `${where}：embed_source 写原话或条文所在的网址`);
+      assert.ok(!/itch\.io\/embed-upload\//.test(url) && !/itch\.zone/.test(url), `${where}：游戏文件地址能加载不算依据，embed_source 要指向作者说明或平台条文`);
+    }
+  });
+}

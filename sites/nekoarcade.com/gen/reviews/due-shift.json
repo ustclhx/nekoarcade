@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars.",
+    "ja": "給料日前に支払いを組んで1ラウンド目で撃沈したけど、支払日と定期券をずらしたら星3つ取れたクレカやりくりゲーム。",
+    "zh": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
+  },
+  "detail": {
+    "title": {
+      "en": "Due Shift: A Credit Card Due Date Game Made with Claude",
+      "ja": "Due Shift｜Claude Codeで作った家計シミュレーション - Neko Arcade",
+      "zh": "Due Shift：用 Claude Code 做的信用卡账单模拟游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Due Shift is a free browser game made with Claude Code: plan bills, savings and card purchases over 30 days and learn how statement dates move your debt.",
+      "ja": "Due ShiftはClaude Codeで作られた無料のブラウザゲーム。30日間の支払い、貯金、カードの買い物を組み立てて、締め日で借金がどう変わるかを体験できます。",
+      "zh": "Due Shift 是用 Claude Code 做的免费网页游戏：在 30 天里安排账单、存款和刷卡，看账单日怎样改变欠款。"
+    },
+    "h1": {
+      "en": "Due Shift",
+      "ja": "Due Shift",
+      "zh": "Due Shift"
+    },
+    "lead": {
+      "en": "It's a sharp 30-day sim about credit card timing, and we played all the way through to see how strict the math gets.",
+      "ja": "クレカの支払いタイミングを30日間でやりくりするシミュレーションで、ルールのシビアさまで確かめながら最後まで遊びました。",
+      "zh": "这款讲 30 天刷卡和还款节奏的模拟小游戏非常干脆利落，我们完整通关后还专门试了它的规则有多严。"
+    },
+    "body": {
+      "en": "## How our runs went\n\nEach month you pick the dates for bills, savings and purchases, then watch your cash and card debt shift day by day. We blew round one right away because a payment hit on day 18, before payday; moving it to day 24 and buying the bus pass a day later got us three stars, and we finished the full run with nine stars.\n\n## Testing the rules\n\nOn a replay, we tried paying only the minimum on the same round-three spending—it left 152.40 fictional credits owed, just past the 150 cap. That kind of strict, consistent math is what makes it fun. The day-by-day log makes it easy to spot which bill tripped you up, though reopening the results every time you want to compare plans gets a little tedious.\n\n## On phones\n\nOn a 390-pixel touch screen, tapping the practice receipt moved us straight into step two without a hitch.\n\n## About the maker\n\nMade by coo001 with Claude Code, and it's one of the more polished games we've tried. Everything runs on fictional credits, just for the game.",
+      "ja": "## 遊んでみて\n\n月ごとの支払日や貯金、買い物のタイミングを決めて、現金とカード残高の動きを見ていくゲームです。1ラウンド目は給料日より前の18日に支払いを入れてさっそく失敗。24日にずらして定期券も1日遅らせたら星3つになり、1周目は合計星9つでクリアできました。\n\n## ルールの厳しさとちょっと面倒なところ\n\n2周目に3ラウンド目を同じ買い物で最低額だけ払ってみたら、架空ポイントの残債が152.40になって上限150をギリギリ突破。このシビアさが面白いです。日ごとの記録でどの支払いが原因かすぐ追えるのは助かりますが、別案を見比べるたびに結果を開き直すのは少し手間でした。\n\n## スマホだと\n\n390ピクセル幅のタッチ画面でも、練習用のレシートをタップしてそのままステップ2へ進めました。\n\n## 作った人\n\ncoo001さんがClaude Codeで作ったゲームで、全体の仕上がりはかなり丁寧。金額はすべてゲーム内の架空ポイントです。",
+      "zh": "## 我们玩下来\n\n每个月你都要排好账单、储蓄和消费的日期，再看着现金和卡债一天天变化。我们第一轮一上来就翻了车，因为第 18 天的付款排在了发薪日前面；改到第 24 天、把公交卡晚一天买之后就拿了三星，第一遍完整通关一共九星。\n\n## 顺手试了试规则\n\n重玩时，我们故意在第三轮用同一组消费只还最低额，结果留下 152.40 虚拟点数的欠款，刚好撞破 150 的上限。这种不放水的规矩反而让人觉得有意思。逐日记录能一眼看出是哪笔钱卡住了，唯一有点烦的是，想来回比对不同方案时总得反复点开结果。\n\n## 手机上\n\n在 390 像素宽的触屏上，点一下练习收据就顺利推到了第二步，没出什么岔子。\n\n## 作者\n\n作者是 coo001，用 Claude Code 做的，在我们试过的游戏里打磨得算相当细。里面的金额都是虚拟点数，纯属游戏设定。"
+    }
+  }
+}

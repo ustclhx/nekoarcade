@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Drag expedition loot into bins, the market, or the next team's stash: smart sell-or-save tension, though big deliveries crowd the screen.",
+    "ja": "探検隊の荷物を売るか次の隊に残すか仕分ける倉庫ゲームで、駆け引きは楽しいのに大量入荷すると画面がぎっしり。",
+    "zh": "把探险队带回的货拖进分类箱、市集或留给下一队：卖货和备货的拉扯挺带感，就是货一多界面偏挤。"
+  },
+  "detail": {
+    "title": {
+      "en": "Stockroom: Sorting and Shop Game Made with Claude",
+      "ja": "Stockroom｜Claudeで作った倉庫整理ゲーム - Neko Arcade",
+      "zh": "Stockroom：用 Claude 做的仓库整理经营游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Stockroom is a free browser game made with Claude: sort expedition loot, sell at the market and prepare the next team. Our play notes and score.",
+      "ja": "StockroomはClaudeで作られた無料のブラウザゲーム。探検隊の戦利品を仕分けて市場で売り、次の隊の準備をします。プレイメモと評価です。",
+      "zh": "Stockroom 是用 Claude 做的免费网页游戏：分拣探险队的战利品、拿去市集卖，再为下一队备货。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Stockroom",
+      "ja": "Stockroom",
+      "zh": "Stockroom"
+    },
+    "lead": {
+      "en": "Instead of leading the expedition, you run the storeroom behind it—and after expanding the counter and packing medicine for our eighth team, the sell-or-stash pull really clicked.",
+      "ja": "探検に出る側ではなく裏方の倉庫を回すゲームで、カウンターを広げて8番目の隊の薬を用意するころには「売るか残すか」のジレンマにしっかりハマっていました。",
+      "zh": "你不带队出去探险，而是守在后方管仓库——扩完柜台、给第八队备好药之后，那种「卖掉还是留着」的拉扯感挺让人上头。"
+    },
+    "body": {
+      "en": "## Our run\n\nTeams come back with piles of gear, and you drag everything into sorting bins, toss it on the market, or hold back what the next crew needs. Picking up from our previous save, we expanded the counter, wrapped up the seventh team, and got the medicine ready for the eighth.\n\nThe color-coded categories make sorting readable right away, and it only takes a few moves to feel how selling for cash and stocking for the next team tug against each other. The rough edge shows up when a huge haul dumps onto the counter at once—the top-and-bottom layout and all the numbers start feeling pretty cramped.\n\n## On phones\n\nTouch dragging works cleanly on a 390-pixel screen: we dragged an item over to the market and watched our coins tick up from 844 to 856.\n\n## Made by\n\nBuilt by Raigh using Claude.",
+      "ja": "## 遊んでみて\n\n探検隊が持ち帰った荷物を分類箱や市場にドラッグしつつ、次の隊が欲しがる分を取り置く流れです。前のセーブの続きからカウンターを拡張し、7番目の隊をさばいて8番目の隊向けの薬を用意しました。\n\n分類の色分けがぱっと見で分かりやすく、数回動かすだけで「売って稼ぐか、次のために残すか」の駆け引きが見えてきます。ただ、一気に大量の品がカウンターへ流れ込むと、上下の区画も数値もぎっしり詰まって少し見づらくなります。\n\n## スマホでは\n\n390ピクセル幅のタッチ操作でも問題なくドラッグできて、品物を市場へ放り込んだらコインが844から856に増えました。\n\n## 作者\n\nRaigh さんの作品で、Claude を使用とのこと。",
+      "zh": "## 我们玩下来\n\n探索队带回一堆物资，你得逐件拖进分类箱或丢去市集，同时给下一队留好要用的东西。我们接着上次的存档扩了柜台，处理完第七支队伍，又给第八队备好了药品。\n\n分类颜色很好认，上手拖几下就能感受到卖货赚金币和留货备战之间的互相牵扯。不过柜台突然涌进一大批物品时，上下分区加上一堆数值会显得偏密，看着有点挤。\n\n## 手机上\n\n390 像素宽的触屏拖动挺顺畅：我们把一件物品拖到市集，金币直接从 844 涨到了 856。\n\n## 作者\n\nRaigh 制作，使用了 Claude。"
+    }
+  }
+}

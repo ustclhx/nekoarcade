@@ -1,0 +1,23 @@
+{
+  "_说明": "详情页放开收录的批次（saas总管 12-04 定）：英日成对放开，第一批 5 款（英日共 10 页），之后每天 2～4 款；没列进来的详情页照常在线，但不收录、不进站点地图。中文版全部不收录。",
+  "batches": [
+    {
+      "date": "2026-12-04",
+      "ids": [
+        "cinderwatch",
+        "due-shift",
+        "little-heros-dungeon-asobiai",
+        "we-are-car-carriers",
+        "heir-guitar"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "ids": [
+        "prompt-panic",
+        "wobbly-cup-yamamu",
+        "tamagolabo"
+      ]
+    }
+  ]
+}

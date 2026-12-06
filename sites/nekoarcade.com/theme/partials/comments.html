@@ -1,0 +1,15 @@
+<section class="comments">
+  <h2>{{ content.ui.comments_h2 }} <span data-gf-comment-count></span></h2>
+  <form class="c-form" data-gf-comment-form>
+    <p class="c-replying" data-gf-reply-to></p>
+    <label>{{ content.ui.c_name }}<input name="name" maxlength="40" autocomplete="nickname"></label>
+    <label>{{ content.ui.c_text }}<textarea name="text" rows="3" required></textarea></label>
+    <div class="c-actions"><button class="btn" type="submit">{{ content.ui.c_send }}</button><button type="button" class="btn-line" data-gf-reply-cancel>{{ content.ui.c_cancel }}</button></div>
+    <p class="c-msg" data-gf-comment-msg></p>
+  </form>
+  <div class="c-list" data-gf-comments data-empty-text="{{ content.ui.c_empty }}">
+    <template data-gf-comment-tpl>
+      <div class="c-item"><p class="c-head"><b data-gf-c-name></b> <span class="c-owner" data-gf-c-owner>{{ content.ui.c_owner }}</span> <time data-gf-c-time></time></p><p class="c-to" data-gf-c-to></p><p data-gf-c-text></p><button type="button" class="c-reply" data-gf-c-reply>{{ content.ui.c_reply }}</button><div class="c-replies" data-gf-c-replies></div></div>
+    </template>
+  </div>
+</section>

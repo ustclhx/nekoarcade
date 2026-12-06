@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "The maker pitches 12 fold-and-cut paper puzzles; commenters love the unfold reveal, though two wished the target had a grid.",
+    "ja": "紙を折って切って広げる全12面の切り紙パズルらしく、開く瞬間が気持ちいいと好評な一方、マス目希望の声も出ています。",
+    "zh": "作者做了 12 关折纸剪缺口解谜；评论里大家很爱展开那一下，也有两位希望目标图加上网格好估尺寸。"
+  },
+  "detail": {
+    "title": {
+      "en": "SNIP: Paper Cutting Puzzle Game Made with Claude Code",
+      "ja": "SNIP｜折って切って広げる切り紙パズル - Neko Arcade",
+      "zh": "SNIP：折纸剪纸解谜游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "SNIP is a free browser paper-cutting puzzle made with Claude Code: fold, cut and unfold to match the pattern. What the author says and what players think.",
+      "ja": "SNIPはClaude Codeで作られた無料のブラウザ切り紙パズル。折って切って広げ、お手本の模様を作ります。作者の説明とプレイヤーの声をまとめました。",
+      "zh": "SNIP 是用 Claude Code 做的免费网页剪纸解谜：折、剪、展开，拼出目标图案。整理了作者介绍和玩家看法。"
+    },
+    "h1": {
+      "en": "SNIP",
+      "ja": "SNIP",
+      "zh": "SNIP"
+    },
+    "lead": {
+      "en": "We haven't tried SNIP ourselves yet, so here's the gist from the maker and the 21 comments around this 12-level paper-cutting puzzle.",
+      "ja": "SNIPはまだ遊べていないので、全12ステージの切り紙パズルについて作者の説明と21件のコメントから見えてきた話をまとめました。",
+      "zh": "SNIP 我们还没亲自上手，这里先整理了作者对这 12 关剪纸解谜的介绍，以及 21 条玩家评论里都在聊什么。"
+    },
+    "body": {
+      "en": "## What the author says\n\nQuantumWhisker describes folding a square of paper, snipping notches along the edges, and unfolding it to see how close you got to the target pattern. There are 12 levels across four groups—starting from a single fold and building up to a six-pointed snowflake—with a full run taking roughly 10 minutes. Fewer folds and cuts plus a closer match earn more stars, and finished cutouts hang on a garland.\n\nThere's also a free-cut mode with an on-device shape guesser that tries to figure out what your cutout looks like. The author notes it was built with Claude Code / Claude.\n\n## What players say\n\nAcross its page and jam entry, SNIP has picked up 21 comments. Five people called out how fresh and genuinely puzzle-like the cut-and-unfold loop feels. On the nitpick side, two commenters said sizes are tricky to eyeball and asked for a grid on the target image too, while one player hit 100% on the snowflake and still only got two stars. Another wanted to jump straight into cutting snowflakes and couldn't spot where—QuantumWhisker chimed in to point them to free-cut mode on the main menu.\n\n## Before you play\n\nWe haven't played or scored this one yet. You can try it right here or on the author's page, and dig into the full thread in the [comments](https://quantumwhisker.itch.io/snip).",
+      "ja": "## 作者の話\n\nQuantumWhisker さんの説明によると、正方形の紙を折ってふちに切り込みを入れ、広げてお手本と見比べるパズルだそうです。全12ステージが4グループに分かれていて、1回折りから六角の雪の結晶まで1周およそ10分。お手本に近く、折って切る回数が少ないほど星が増え、できた切り紙はガーランドに飾れるとのことです。\n\n自由に切れるモードには端末上で動く形当て機能も入っていて、切った輪郭が何か推測してくれるそうです。制作には Claude Code / Claude を使ったと明記されています。\n\n## プレイヤーの声\n\n本家ページとゲームジャム側を合わせて21件のコメントが集まっています。いちばん多いのは「切って広げる手触りが新鮮でちゃんとパズルしている」という声（5件）。一方で、サイズ感がつかみにくいのでお手本にもマス目がほしいという意見が2件、雪の結晶を100%にしたのに星2つだったという報告が1件ありました。自由に雪の結晶を切りたいけれど入口がわからないという人へは、作者からメインメニューに自由切り紙があると返信がついています。\n\n## 遊ぶ前に\n\nこちらではまだ未プレイ・未採点です。このページでも作者のページでも遊べるので、細かいやり取りも含めて気になる人は[コメント欄](https://quantumwhisker.itch.io/snip)をのぞいてみてください。",
+      "zh": "## 作者怎么说\n\nQuantumWhisker 介绍说，玩法是折一张方纸、在边上剪缺口，再展开跟目标图案比对。一共 12 关分四组，从一次对折一直到六角雪花，完整玩一轮大约 10 分钟。剪得越像、折剪次数越少，星级越高，过关的剪纸还能挂到装饰串上。\n\n自由剪纸模式里带了个在本机运行的图形猜测器，会试着认出你剪出来的轮廓。作者写明用了 Claude Code / Claude。\n\n## 玩家怎么说\n\n游戏页和比赛页加起来有 21 条评论。最多人提到（5 条）的是剪开再展开的玩法很新鲜，真有解谜感。吐槽也有几处：两位玩家觉得尺寸不好估，建议目标图上也加个网格；有位玩家把雪花做到 100% 还是只拿了两星；还有人想直接剪雪花却找不到入口，作者回复说主菜单里就有自由剪纸。\n\n## 玩之前\n\n这款我们还没玩过、也没打分。你可以直接在这页或作者页面试试，完整讨论在[评论区](https://quantumwhisker.itch.io/snip)。"
+    }
+  }
+}

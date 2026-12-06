@@ -1,0 +1,8 @@
+<dl class="facts">
+  <div><dt>{{ content.ui.f_author }}</dt><dd><a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></dd></div>
+  <div><dt>{{ content.ui.f_model }}</dt><dd>{{ content.g.model }}{{#if content.g.model_src}} (<a href="{{ content.g.model_src }}" target="_blank" rel="noopener">{{ content.ui.f_source }}</a>){{/if}}</dd></div>
+  <div><dt>{{ content.ui.f_where }}</dt><dd><a href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.g.platform }} ↗</a></dd></div>
+  {{#if content.g.mobile_text}}<div><dt>{{ content.ui.f_mobile }}</dt><dd>{{ content.g.mobile_text }}</dd></div>{{/if}}
+  {{#if content.g.community}}<div><dt>{{ content.ui.f_community }}</dt><dd>{{#if content.g.community_src}}<a href="{{ content.g.community_src }}" target="_blank" rel="noopener">{{ content.g.community }}</a>{{else}}{{ content.g.community }}{{/if}}</dd></div>{{/if}}
+  {{#if content.g.is_played}}<div><dt>{{ content.ui.f_played }}</dt><dd>{{ content.g.played }}</dd></div>{{/if}}
+</dl>

@@ -1,0 +1,238 @@
+---
+{
+  "title": "Galatea — Neptune VI: Moon Explorer Made with Claude Code",
+  "description": "Galatea — Neptune VI is a free browser exploration game made with Claude Code: drive a rover across Neptune's icy moon and upgrade gear. Play notes & ratings.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "Galatea — Neptune VI",
+    "lead": "Cruising an icy moon in low gravity with giant Neptune hanging overhead feels great—we restarted two relay towers, bought our first gear upgrade, and drove from daylight through night into dawn.",
+    "cover_alt": "Screenshot of Galatea — Neptune VI",
+    "play_label": "Play on GitHub Pages",
+    "embed_note": "Plays on @yangon (GitHub30)'s GitHub Pages page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "galatea-neptune-vi",
+      "no": "83",
+      "title": "Galatea — Neptune VI",
+      "author": "@yangon (GitHub30)",
+      "author_url": "https://qiita.com/yangon",
+      "url": "https://github30.github.io/web-neptune-vi/?lang=ja",
+      "platform": "GitHub Pages",
+      "model": "Claude Code",
+      "model_src": "https://qiita.com/yangon/items/434ea2d3e32f3499c32c",
+      "mobile_text": "Plays well with touch",
+      "played": "2026-12-06",
+      "is_played": true,
+      "score": "3.8",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 4,
+        "ai_use": 3
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
+      "community": "",
+      "community_src": "https://qiita.com/yangon/items/434ea2d3e32f3499c32c"
+    },
+    "related": [
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/games/heir-guitar",
+        "external": false
+      },
+      {
+        "no": "33",
+        "title": "ちいさな勇者のダンジョン",
+        "model": "Claude Code / Codex / Suno",
+        "score": "4.0",
+        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
+        "href": "/games/little-heros-dungeon-asobiai",
+        "external": false
+      },
+      {
+        "no": "51",
+        "title": "Prompt Panic",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
+        "href": "/games/prompt-panic",
+        "external": false
+      },
+      {
+        "no": "71",
+        "title": "We Are Car Carriers",
+        "model": "Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
+        "href": "/games/we-are-car-carriers",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## Out on the ice
+
+You explore Neptune's icy moon on foot, by jetpack, or in a six-wheel rover, chasing light pillars to restart relay towers and collecting crystals to sell back at base. In our session we brought two relay towers online (+¢400 total), sold one crystal (+¢25), and spent ¢300 at the outpost terminal for Lv.1 gear (speed, O₂, and jetpack; Lv.2 asks for ¢600, leaving us ¢125). We also drove through a full day-to-night-to-dawn cycle with headlights on, and our save stayed put after a refresh.
+
+## Smooth visuals & control quirks
+
+Powered by Rust and WebGPU (needs a WebGPU-capable browser), it ran smoothly around 120 fps on desktop, and the low-gravity jumps, rover drifts, giant Neptune sky, and night headlights really sell the mood. The big snag on desktop is strict pointer lock: if your browser won't lock the cursor, the start screen blocks you with no drag-to-look fallback (we had to flip on touch input mode at desktop size just to enter). Also, the "E 降りる" exit hint sits right over the center of the rover while driving, and parking too close to a tower makes getting in and interacting fight over the E key.
+
+## On phones & credits
+
+On a 390×844 portrait phone it ran cleanly at 91 fps and reflowed without overlap: left-side stick to move, right-side swipe to look, and hold for the jetpack all worked, with only the small right-side buttons still labeled E/F/R/L. Made by @yangon (GitHub30) using Claude Code (Japanese and English).

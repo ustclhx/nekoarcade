@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-04",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Seat travellers, brew tea and rush soup out—our wizard tipped extra on day two, while two impatient guests walked out.",
+    "ja": "旅人を席へ通してお茶とスープを運ぶ宿屋シム、2日目は魔法使いからチップをもらいつつ2人に帰られました。",
+    "zh": "安排旅人落座、煮茶熬汤端上桌，我们第二天刚从巫师那拿到额外小费，就有两位客人等不及走了。"
+  },
+  "detail": {
+    "title": {
+      "en": "Lantern Inn Demo: A Cozy Inn Game Made with Claude Code",
+      "ja": "Lantern Inn（体験版）｜Claude Codeで作った宿屋経営ゲーム - Neko Arcade",
+      "zh": "Lantern Inn 试玩版：用 Claude Code 做的旅店经营游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Lantern Inn is a free browser demo made with Claude Code: seat guests, cook and serve during a lantern festival week. Our notes and score from a full session.",
+      "ja": "Lantern InnはClaude Codeで作られた無料のブラウザ体験版。ランタン祭りの1週間、客を案内して料理を出す宿屋経営ゲームのプレイメモと評価です。",
+      "zh": "Lantern Inn 是用 Claude Code 做的免费网页试玩版：在灯笼节这一周接待客人、做饭上菜。附我们的试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Lantern Inn (Demo)",
+      "ja": "Lantern Inn（体験版）",
+      "zh": "Lantern Inn（试玩版）"
+    },
+    "lead": {
+      "en": "A cosy little inn-serving demo where we played three days and quickly learned how fast a busy room snowballs.",
+      "ja": "お茶やスープを運ぶ小さな宿屋の体験版、3日分遊んだだけで忙しい時間のワタワタ感がしっかり味わえました。",
+      "zh": "一款挺温馨的小旅店上菜试玩版，我们玩了三天，很快就体会到客多起来有多手忙脚乱。"
+    },
+    "body": {
+      "en": "## How it plays\n\nTravellers drop in, and you juggle seating them, brewing tea or cooking soup to order, and carrying plates from the tray to their tables. Clear icons track both guest patience and what's cooking on the stove, and the coins you earn unlock new gear.\n\n## Our three days\n\nDay one went smoothly: 8 guests served, nobody walked out, 48 coins in the till. On day two a wizard tipped extra for fast service, though two other guests ran out of patience and left. We spent our coins on an oven and got bread onto tables by day three. One snag when things get hectic: clicking a new spot while your character is still walking cancels the current action, so frantic clicking actually slows you down.\n\n## On phones & credits\n\nOn a 390-pixel screen, portrait mode tells you to rotate, and once you're in landscape both touch play and pause work fine. Made by Lemon Porch with Claude Code—this is a demo.\n",
+      "ja": "## どんなゲーム？\n\nやって来る旅人を席に案内して、注文どおりにお茶やスープを作り、トレーからテーブルへ運びます。お客さんの残り我慢ゲージも鍋の進み具合もアイコンで見やすく、稼いだコインで新しい器具を解放していく流れです。\n\n## 3日間やってみて\n\n1日目は8人全員さばいて誰も帰らず48コイン。2日目は魔法使いに素早く出して追加チップをもらえたのに、別の2人が待ちきれず退店してしまいました。コインでオーブンを買い、3日目にはパンも提供。ただ、キャラが歩いている途中で別の場所をクリックすると今の行動がキャンセルされるので、焦って連打するとかえって空回りします。\n\n## スマホと作者\n\n390ピクセルの縦画面だと横持ちにするよう案内が出て、横にすればタッチ操作も一時停止も効きました。作者はLemon Porchで、Claude Code製。こちらは体験版です。\n",
+      "zh": "## 玩什么\n\n旅人进门后，你得给他们排座、按单煮茶熬汤，再把做好的餐点从托盘端到桌边。客人的耐心和炉具进度都有清楚的图示，赚来的金币用来解锁新设备。\n\n## 玩了三天\n\n第一天挺顺利：招待 8 个人、一个没走，赚了 48 枚币。第二天给巫师及时上菜多拿了小费，但另外两位客人等不及走了。攒够钱解锁烤炉后，第三天总算端上了面包。忙起来有个小别扭：角色还在走路时点新目标会直接打断当前动作，越急着乱点反而越慢。\n\n## 手机和作者\n\n390 像素宽的竖屏会让你转成横屏，横过来之后触屏和暂停都能正常用。作者 Lemon Porch，用 Claude Code 做的，目前是试玩版。\n"
+    }
+  }
+}
