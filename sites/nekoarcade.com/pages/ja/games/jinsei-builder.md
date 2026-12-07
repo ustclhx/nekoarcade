@@ -223,7 +223,7 @@
     ]
   },
   "game_id": "g_0c3m2v3q273q0g",
-  "noindex": true
+  "noindex": false
 }
 ---
 ## 8歳から55歳まで遊んだ記録

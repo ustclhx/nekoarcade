@@ -222,7 +222,7 @@
       }
     ]
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## How our run went
