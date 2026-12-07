@@ -1,4 +1,4 @@
-// 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 index-batches.json 列过的，英日成对；每页都明确写 noindex。
+// 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 index-batches.json 列过的，英日成对；每页都明确写 noindex；放开那天就是 lastmod（12-07）。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -26,4 +26,12 @@ test('批次：日期递增、一款只放开一次；第一批之后每批 2～
     if (i > 0) { assert.ok(b.date > batches.batches[i - 1]!.date, b.date); assert.ok(b.ids.length >= 2 && b.ids.length <= 4, `${b.date} 放开了 ${b.ids.length} 款，要 2～4 款`); }
     for (const id of b.ids) { assert.ok(!seen.has(id), `${id} 放开了两次`); seen.add(id); }
   });
+});
+test('放开的英日详情页，内容更新日期（站点地图 lastmod）是放开那天', () => {
+  for (const b of batches.batches)
+    for (const id of b.ids)
+      for (const dir of [join(pages, 'games'), join(pages, 'ja', 'games')]) {
+        const m = meta(join(dir, `${id}.md`)) as { content?: { modified?: string } };
+        assert.equal(m.content?.modified, b.date, `${dir}/${id}.md：放开日要写进 content.modified，改 gen/build.ts 的 write`);
+      }
 });
