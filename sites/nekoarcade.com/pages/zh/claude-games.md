@@ -206,6 +206,20 @@
         "blurb": "球撞到倒地球员和门将会乱弹的软趴趴一对一足球，我们首场 6–5 险胜，接着三连败。"
       },
       {
+        "no": "91",
+        "title": "Sketching Fish",
+        "author": "hf-doodle-studio",
+        "model": "Claude / Google Gemini",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/sketching-fish",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在蜡笔素描本里按单键踩节奏钓鱼，我们在湖泊图鉴里钓上了两条文具主题鱼，还翻看了四个区域的图鉴。"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -344,6 +358,20 @@
         "platform": "GitHub Pages",
         "ext": "在 GitHub Pages",
         "blurb": "送完最后一份礼物被反锁的像素恐怖逃脱：我们在走廊背对小孩被抓，二周目直接输密码还撞出彩蛋。"
+      },
+      {
+        "no": "92",
+        "title": "Zero Charge",
+        "author": "Focaccai",
+        "model": "Claude Opus 5 / Google Gemini / Suno",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/zero-charge",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "一块电池同时当燃料、血量和车灯的 3D 霓虹摩托跑酷，我们开过载冲过 696m，最高跑到 867m 撞毁。"
       },
       {
         "no": "16",
@@ -486,6 +514,20 @@
         "blurb": "看行情卖饭团的和风点击游戏：我们初代捏出 10.6 万个，还研发出「鮭おにぎり Lv1」。"
       },
       {
+        "no": "87",
+        "title": "Escape the Everyday Rooms",
+        "author": "errguess40",
+        "model": "Claude Opus 5.5",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/escape-the-everyday-rooms",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "干净利落的日式 3D 点击密室逃脱，我们找到螺丝刀拆了衣柜木板，又靠乱序书架破译 945 打开抽屉拿到了第 2 张纸条。"
+      },
+      {
         "no": "11",
         "title": "Claude Code Quest",
         "author": "吉川 聡史 / COMIXAI",
@@ -528,6 +570,20 @@
         "blurb": "这款让植物蔓延的解谜我们过了前四关、卡在第五关；路线挺有层次，但重置失灵和手机裁边有点拖后腿。"
       },
       {
+        "no": "88",
+        "title": "Ikuta '73",
+        "author": "plinth",
+        "model": "Claude Code (Opus 5) / Grok Build",
+        "score": "3.2",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/ikuta-73",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "1973 年夏天川崎多摩区的第一人称割草生活模拟，我们在电线杆和远处的摩天轮下从早七点溜达到七点半。"
+      },
+      {
         "no": "46",
         "title": "One Paperclip",
         "author": "David0524",
@@ -540,6 +596,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "我们做221个小任务从不到1美元攒到16.59虚拟美元，日志和手机点按都顺，就是太重复了。"
+      },
+      {
+        "no": "90",
+        "title": "パラダイス ビルダー asobiai版",
+        "author": "ことやん",
+        "model": "Claude / Gemini",
+        "score": "2.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/paradise-builder-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "在 asobiai.games",
+        "blurb": "Asobiai 上的方块立体海岛建造模拟，我们开了随机群岛一路跑进第 4 年 4 月，看了建筑树、补给船和升镇目标。"
       },
       {
         "no": "20",

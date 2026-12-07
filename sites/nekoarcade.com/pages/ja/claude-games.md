@@ -206,6 +206,20 @@
         "blurb": "転んだ選手やキーパーにボールが跳ね返るふにゃふにゃ1対1サッカー、初戦6-5で勝ったあと3連敗しました。"
       },
       {
+        "no": "91",
+        "title": "Sketching Fish",
+        "author": "hf-doodle-studio",
+        "model": "Claude / Google Gemini",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/sketching-fish",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "クレヨンのスケッチブックで遊ぶワンボタンのリズム釣り。湖の魚を2種釣り上げ、4つの図鑑を覗き込みました。"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -344,6 +358,20 @@
         "platform": "GitHub Pages",
         "ext": "GitHub Pages",
         "blurb": "最後の配達で閉じ込められるサンタのホラー、廊下で背を向けて捕まったあと2周目は番号直打ちの隠し演出まで見ました。"
+      },
+      {
+        "no": "92",
+        "title": "Zero Charge",
+        "author": "Focaccai",
+        "model": "Claude Opus 5 / Google Gemini / Suno",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/zero-charge",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "バッテリーが燃料兼ライトになる3Dネオンバイク疾走ゲーム。過充電で障害物を吹き飛ばしつつ867mまで走りました。"
       },
       {
         "no": "16",
@@ -486,6 +514,20 @@
         "blurb": "相場を見て売り店を広げる和風おにぎりクリッカー、初代で10.6万個握って「鮭おにぎり Lv1」まで開発しました。"
       },
       {
+        "no": "87",
+        "title": "Escape the Everyday Rooms",
+        "author": "errguess40",
+        "model": "Claude Opus 5.5",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/escape-the-everyday-rooms",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "すっきりした3Dの王道脱出ゲーム。ドライバーで板を外し、巻数が並ばない本棚の謎945を解いて引き出しを開けました。"
+      },
+      {
         "no": "11",
         "title": "Claude Code Quest",
         "author": "吉川 聡史 / COMIXAI",
@@ -528,6 +570,20 @@
         "blurb": "植物を広げるパズルは4面まで抜けて5面で詰まり、設計は面白いのにリセット不調とスマホの見切れが惜しい。"
       },
       {
+        "no": "88",
+        "title": "Ikuta '73",
+        "author": "plinth",
+        "model": "Claude Code (Opus 5) / Grok Build",
+        "score": "3.2",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/ikuta-73",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "1973年夏の川崎・多摩区を歩く一人称シム。電線と遠くの観覧車を眺めながら、朝7時から7時30分まで庭を巡りました。"
+      },
+      {
         "no": "46",
         "title": "One Paperclip",
         "author": "David0524",
@@ -540,6 +596,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "221回タスクをこなして16.59仮想ドルまで増やしたものの、ログやスマホ操作が快適なぶん、同じ連打が続きます。"
+      },
+      {
+        "no": "90",
+        "title": "パラダイス ビルダー asobiai版",
+        "author": "ことやん",
+        "model": "Claude / Gemini",
+        "score": "2.8",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/paradise-builder-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "asobiai.games",
+        "blurb": "Asobiaiで遊べる立体ブロックの島づくりシム。補給船が寄る群島を4年目4月まで見守りながら建築ツリーを確かめました。"
       },
       {
         "no": "20",

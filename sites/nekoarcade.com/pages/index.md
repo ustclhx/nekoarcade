@@ -229,6 +229,34 @@
         "blurb": "Floppy one-on-one physics football where balls bounce off fallen players—we edged our opener 6–5, then dropped three straight."
       },
       {
+        "no": "89",
+        "title": "なんでもキャノン",
+        "author": "だいこんだいこん",
+        "model": "ChatGPT / Codex",
+        "score": "4.0",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/nandemo-cannon-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "on asobiai.games",
+        "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
+      },
+      {
+        "no": "91",
+        "title": "Sketching Fish",
+        "author": "hf-doodle-studio",
+        "model": "Claude / Google Gemini",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/sketching-fish",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "One-button rhythm fishing inside a crayon sketchbook; we landed two stationery-themed lake fish and flipped through all four area books."
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -367,6 +395,20 @@
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
         "blurb": "Pixel horror where Santa gets locked in: we were caught pausing in the hallway, then hit a creepy Easter egg skipping clues."
+      },
+      {
+        "no": "92",
+        "title": "Zero Charge",
+        "author": "Focaccai",
+        "model": "Claude Opus 5 / Google Gemini / Suno",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/zero-charge",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "A neon 3D cyberbike runner where your battery is your only headlight; we burned OVERCHARGE past 696m and hit 867m before wrecking."
       },
       {
         "no": "16",
@@ -509,6 +551,20 @@
         "blurb": "A cozy Japanese rice-ball clicker with market prices and recipes: we hit 106,000 onigiri and unlocked a salmon recipe in our first generation."
       },
       {
+        "no": "87",
+        "title": "Escape the Everyday Rooms",
+        "author": "errguess40",
+        "model": "Claude Opus 5.5",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/escape-the-everyday-rooms",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "A crisp Japanese 3D point-and-click escape room; we unscrewed the closet board, cracked the shuffled bookshelf code 945, and unlocked Memo 2."
+      },
+      {
         "no": "11",
         "title": "Claude Code Quest",
         "author": "吉川 聡史 / COMIXAI",
@@ -551,6 +607,20 @@
         "blurb": "A plant-spreading puzzle we cleared through level four before stalling on five; clever routing, but reset bugs and a cropped phone screen hurt."
       },
       {
+        "no": "88",
+        "title": "Ikuta '73",
+        "author": "plinth",
+        "model": "Claude Code (Opus 5) / Grok Build",
+        "score": "3.2",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/ikuta-73",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "A quiet 1973 Kawasaki lawn-mowing sim with Murakami-style narration; we wandered the sunlit yard from 7:00 to 7:30 am beneath power lines and a distant Ferris wheel."
+      },
+      {
         "no": "46",
         "title": "One Paperclip",
         "author": "David0524",
@@ -563,6 +633,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "We clicked 221 tasks to turn under $1 into $16.59 virtual cash; the income log and phone taps work smoothly, just super repetitive."
+      },
+      {
+        "no": "90",
+        "title": "パラダイス ビルダー asobiai版",
+        "author": "ことやん",
+        "model": "Claude / Gemini",
+        "score": "2.8",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/paradise-builder-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "on asobiai.games",
+        "blurb": "A voxel island city-builder on Asobiai with supply ships and a full town tech tree; we watched our archipelago run to Year 4 while testing its tools."
       },
       {
         "no": "20",
@@ -1336,18 +1420,18 @@
       }
     ],
     "sign": {
-      "count": "86 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape",
+      "count": "92 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/paradise-builder-asobiai /games/sketching-fish /games/zero-charge",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "SANTA ESCAPE — サンタは かえれない"
+        "title": "Zero Charge"
       },
       {
         "label": "New",
-        "title": "おにぎりクリッカー"
+        "title": "Sketching Fish"
       },
       {
         "label": "Top rated",

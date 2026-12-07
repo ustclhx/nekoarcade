@@ -1,0 +1,238 @@
+---
+{
+  "title": "Zero Charge: Cyberpunk 3D Battery Runner Made with Claude Opus 5",
+  "description": "Zero Charge is a free 3D browser cyberpunk runner coded with Claude Opus 5. Ride a dead city on one battery and smash barriers with OVERCHARGE. Includes our play notes and ratings.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "Zero Charge",
+    "lead": "Your battery fuels the bike, shields collisions, and lights up dark skyscrapers as you fly past—until you burn it to smash straight through.",
+    "cover_alt": "Screenshot of Zero Charge",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on Focaccai's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "zero-charge",
+      "no": "92",
+      "title": "Zero Charge",
+      "author": "Focaccai",
+      "author_url": "https://focaccai.itch.io/",
+      "url": "https://focaccai.itch.io/zero-charge",
+      "platform": "itch.io",
+      "model": "Claude Opus 5 / Google Gemini / Suno",
+      "model_src": "https://focaccai.itch.io/zero-charge",
+      "mobile_text": "Best on a computer",
+      "played": "2026-12-07",
+      "is_played": true,
+      "score": "3.6",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "",
+      "community": "5 / 5 on itch.io (1 ratings)",
+      "community_src": "https://focaccai.itch.io/zero-charge#comments"
+    },
+    "related": [
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/games/heir-guitar",
+        "external": false
+      },
+      {
+        "no": "33",
+        "title": "ちいさな勇者のダンジョン",
+        "model": "Claude Code / Codex / Suno",
+        "score": "4.0",
+        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
+        "href": "/games/little-heros-dungeon-asobiai",
+        "external": false
+      },
+      {
+        "no": "51",
+        "title": "Prompt Panic",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
+        "href": "/games/prompt-panic",
+        "external": false
+      },
+      {
+        "no": "71",
+        "title": "We Are Car Carriers",
+        "model": "Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
+        "href": "/games/we-are-car-carriers",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+You pilot the last powered cyberbike down a blacked-out 3D grid, steering over glowing recharge pads while dodging red walls and laser gates toward a 2000m level goal. After checking the Help screen and 5-level unlock track (starting on Grid 1 — the outskirts), we ran multiple attempts with mouse and keyboard steering, crossed 384m into The Blocks, held Shift to trigger OVERCHARGE past 696m, and peaked at 867m before wrecking.
+
+## What stood out & little snags
+
+Tying fuel, health, and city lighting to a single battery bar gives the jam theme real punch: vertical neon strips ignite on dark buildings as you pass, and OVERCHARGE shifts your cyan trail into blazing magenta particles. The main desktop snag is that pressing Space to jump scrolls the outer itch.io page out of view unless you play fullscreen, and clicking retry buttons inside the small frame takes careful aim. No crashes or errors popped up.
+
+## On phones & credits
+
+On a 390-pixel portrait touch screen, the tall header artwork pushes the 960×540 canvas into a small mid-page strip, and repeated taps on CLICK TO START did not enter the menu cleanly in our test, so we marked mobile as not playable. Made by Focaccai with Claude Opus 5 for all gameplay and systems, Google Gemini for key art and title, and Suno for the soundtrack; see player feedback in the [comments](https://focaccai.itch.io/zero-charge#comments).

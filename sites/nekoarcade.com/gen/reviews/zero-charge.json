@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-07",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A neon 3D cyberbike runner where your battery is your only headlight; we burned OVERCHARGE past 696m and hit 867m before wrecking.",
+    "ja": "バッテリーが燃料兼ライトになる3Dネオンバイク疾走ゲーム。過充電で障害物を吹き飛ばしつつ867mまで走りました。",
+    "zh": "一块电池同时当燃料、血量和车灯的 3D 霓虹摩托跑酷，我们开过载冲过 696m，最高跑到 867m 撞毁。"
+  },
+  "detail": {
+    "title": {
+      "en": "Zero Charge: Cyberpunk 3D Battery Runner Made with Claude Opus 5",
+      "ja": "Zero Charge｜バッテリーが光になる3Dサイバーバイク走 - Neko Arcade",
+      "zh": "Zero Charge：霓虹电池 3D 摩托跑酷游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Zero Charge is a free 3D browser cyberpunk runner coded with Claude Opus 5. Ride a dead city on one battery and smash barriers with OVERCHARGE. Includes our play notes and ratings.",
+      "ja": "Zero ChargeはClaude Opus 5でコード制作された無料の3Dブラウザランナー。停電都市をバッテリー一つで疾走し、過充電で壁を突破します。試遊メモと評価つき。",
+      "zh": "Zero Charge 是用 Claude Opus 5 编写玩法的免费 3D 赛博摩托网页跑酷：在停电都市靠唯一电池照明冲刺、过载撞障。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Zero Charge",
+      "ja": "Zero Charge ─ 停電都市の3Dサイバーバイク走",
+      "zh": "Zero Charge（零电量冲刺）"
+    },
+    "lead": {
+      "en": "Your battery fuels the bike, shields collisions, and lights up dark skyscrapers as you fly past—until you burn it to smash straight through.",
+      "ja": "走るほど暗いビルの窓が灯り、シフト長押しのOVERCHARGEでピンクの光跡を引きながら障害物を突き破る爽快3Dランナーです。",
+      "zh": "一块电池既管续航又照亮黑暗都市，长按 Shift 还能把尾迹烧成品红直接硬撞障壁。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou pilot the last powered cyberbike down a blacked-out 3D grid, steering over glowing recharge pads while dodging red walls and laser gates toward a 2000m level goal. After checking the Help screen and 5-level unlock track (starting on Grid 1 — the outskirts), we ran multiple attempts with mouse and keyboard steering, crossed 384m into The Blocks, held Shift to trigger OVERCHARGE past 696m, and peaked at 867m before wrecking.\n\n## What stood out & little snags\n\nTying fuel, health, and city lighting to a single battery bar gives the jam theme real punch: vertical neon strips ignite on dark buildings as you pass, and OVERCHARGE shifts your cyan trail into blazing magenta particles. The main desktop snag is that pressing Space to jump scrolls the outer itch.io page out of view unless you play fullscreen, and clicking retry buttons inside the small frame takes careful aim. No crashes or errors popped up.\n\n## On phones & credits\n\nOn a 390-pixel portrait touch screen, the tall header artwork pushes the 960×540 canvas into a small mid-page strip, and repeated taps on CLICK TO START did not enter the menu cleanly in our test, so we marked mobile as not playable. Made by Focaccai with Claude Opus 5 for all gameplay and systems, Google Gemini for key art and title, and Suno for the soundtrack; see player feedback in the [comments](https://focaccai.itch.io/zero-charge#comments).",
+      "ja": "## 遊んでみて\n\n停電した3Dの電脳都市をネオンバイクで駆け抜け、充電パネルを踏んで残量を保ちながら2000m先のゴールを目指すランナーです。HELPと全5ステージ構成を確認してから第1ステージ「GRID — the outskirts」へ出走。マウスとキーボードで左右に避けつつ384mの「THE BLOCKS」を抜けて、696m付近ではShift長押しのOVERCHARGEを発動し、最高867mまで走ってクラッシュ（WRECKED）となりました。\n\n## よかった点と引っかかった点\n\n燃料・耐久・街の明かりを1本のバッテリーにまとめた発想が鋭く、通過に合わせて暗いビルの縦ライトが灯る演出や、過充電で青白い光跡が鮮やかなピンクに変わる手触りが爽快でした。Three.jsの3D描画も滑らかです。気になったのはitch.ioの非全屏ページだとスペースキーのジャンプで外側のページが下へスクロールしてしまう点。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅の縦画面では上部の大きなバナー下に960×540の枠が小さく押し込まれ、「CLICK TO START」を何度かタップしてもメニューへ進めなかったため、スマホは非対応判定としました。作者は Focaccai、ゲーム処理全般に Claude Opus 5、キーアートに Google Gemini、音楽に Suno を使用。感想は[コメント欄](https://focaccai.itch.io/zero-charge#comments)をご覧ください。",
+      "zh": "## 我们玩下来\n\n你要驾驶停电都市里最后一台带电光轨摩托，在 3D 暗街里一边压充能板续航、躲避红墙和激光障碍，一边向 2000m 关卡终点冲刺。我们先看了 HELP 说明和 5 关解锁结构，随后在第 1 关「GRID — the outskirts」跑了多局，用鼠标和键盘穿梭冲过 384m 的「THE BLOCKS」，在 696m 按住 Shift 发动 OVERCHARGE 硬闯，最好成绩跑到 867m 后撞毁结算（WRECKED）。\n\n## 亮点和小毛病\n\n把燃料、血量和环境照明绑在同一条电量槽上的点子很贴题：飞驰时两侧暗楼逐条亮灯，开过载时青色尾迹瞬间燃成品红并迸出粒子，Three.js 画面也很顺滑。毛病在于在 itch.io 非全屏页里按空格跳跃会把外层网页往下滚出视口，结算后重开也得对准按钮点。全程没有报错或卡死。\n\n## 手机和作者\n\n390 像素宽竖屏触屏上，上方大图把 960×540 游戏框挤在页面中部一小条，多次点按 CLICK TO START 都未能切进菜单，判定手机不可玩。作者 Focaccai，用 Claude Opus 5 写全部玩法和系统，Google Gemini 做主视觉与标题，Suno 配乐；玩家讨论可看[评论区](https://focaccai.itch.io/zero-charge#comments)。"
+    }
+  }
+}

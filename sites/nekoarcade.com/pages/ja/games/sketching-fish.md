@@ -1,0 +1,238 @@
+---
+{
+  "title": "Sketching Fish｜クレヨン画のリズム釣りゲーム - Neko Arcade",
+  "description": "Sketching FishはClaudeとGoogle Geminiで制作された無料のブラウザ釣りゲーム。コード描きのクレヨン湖でリズムに合わせて魚を釣ります。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Sketching Fish ─ クレヨン画のリズム釣り",
+    "lead": "画像素材を一切使わずコードだけで描かれたクレヨン画の中で、魚ごとのリズムをワンボタンで追いかける釣りゲームです。",
+    "cover_alt": "Sketching Fishのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのhf-doodle-studioさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "sketching-fish",
+      "no": "91",
+      "title": "Sketching Fish",
+      "author": "hf-doodle-studio",
+      "author_url": "https://hf-doodle-studio.itch.io/",
+      "url": "https://hf-doodle-studio.itch.io/sketching-fish",
+      "platform": "itch.io",
+      "model": "Claude / Google Gemini",
+      "model_src": "https://hf-doodle-studio.itch.io/sketching-fish",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-07",
+      "is_played": true,
+      "score": "3.8",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 3,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "",
+      "community": "itch.ioで 5 / 5（1件）",
+      "community_src": "https://hf-doodle-studio.itch.io/sketching-fish#comments"
+    },
+    "related": [
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/ja/games/heir-guitar",
+        "external": false
+      },
+      {
+        "no": "33",
+        "title": "ちいさな勇者のダンジョン",
+        "model": "Claude Code / Codex / Suno",
+        "score": "4.0",
+        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
+        "href": "/ja/games/little-heros-dungeon-asobiai",
+        "external": false
+      },
+      {
+        "no": "51",
+        "title": "Prompt Panic",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
+        "href": "/ja/games/prompt-panic",
+        "external": false
+      },
+      {
+        "no": "71",
+        "title": "We Are Car Carriers",
+        "model": "Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
+        "href": "/ja/games/we-are-car-carriers",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+クリックかスペースキーで糸を垂らし、魚がかかったら湖の中央で縮む輪のリズムに合わせて引き上げます。20回ほど竿を振って湖図鑑2/30種を解放し、星1の魚で初獲得ボーナスの+5コインを受け取ったほか、2ページ目の星3魚（7コイン）も釣り上げました。v2.0で並んでいた湖・海・沼・氷湖の4図鑑と輪の色一覧も確認しています。
+
+## よかった点と引っかかった点
+
+画像ファイルなしでリアルタイムに揺れるクレヨン線や太陽を横切る紙飛行機が可愛く、読み込みも一瞬で多言語にも自動で合います。ワンボタンで直感的に遊べるのも好印象でした。一方でitch.ioの通常画面では右上のフォローやジャム表示が釣果・逃した数のカウンタに重なり、図鑑ウインドウも外側の余白を狙って押さないと閉じにくい場面がありました。エラーやフリーズはありません。
+
+## スマホと作者
+
+390ピクセル幅のスマホでも「開始」タップから湖画面へ問題なく入れ、ワンタップ操作自体は相性が良いものの、縦画面のitch.io枠では1280×800の画面が上部に小さく収まるため横向きや全画面が前提の部分対応です。作者は hf-doodle-studio、コードと描画処理に Claude、3曲のBGMに Google Gemini を使用。感想は[コメント欄](https://hf-doodle-studio.itch.io/sketching-fish#comments)でも読めます。

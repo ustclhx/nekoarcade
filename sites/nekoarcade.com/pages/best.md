@@ -192,6 +192,34 @@
         "blurb": "Floppy one-on-one physics football where balls bounce off fallen players—we edged our opener 6–5, then dropped three straight."
       },
       {
+        "no": "89",
+        "title": "なんでもキャノン",
+        "author": "だいこんだいこん",
+        "model": "ChatGPT / Codex",
+        "score": "4.0",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/nandemo-cannon-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "on asobiai.games",
+        "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
+      },
+      {
+        "no": "91",
+        "title": "Sketching Fish",
+        "author": "hf-doodle-studio",
+        "model": "Claude / Google Gemini",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/sketching-fish",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "One-button rhythm fishing inside a crayon sketchbook; we landed two stationery-themed lake fish and flipped through all four area books."
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -332,46 +360,18 @@
         "blurb": "Pixel horror where Santa gets locked in: we were caught pausing in the hallway, then hit a creepy Easter egg skipping clues."
       },
       {
-        "no": "16",
-        "title": "ドットアンドボックス",
-        "author": "hide",
-        "model": "Claude Code",
+        "no": "92",
+        "title": "Zero Charge",
+        "author": "Focaccai",
+        "model": "Claude Opus 5 / Google Gemini / Suno",
         "score": "3.6",
         "basis": "Played and scored by us",
-        "cover": "/_a/cover-dots-and-boxes-hide.c57f76e356.webp",
-        "href": "https://hifukasawa77-lgtm.github.io/main/dots-and-boxes.html",
-        "external": true,
-        "platform": "GitHub Pages",
-        "ext": "on GitHub Pages",
-        "blurb": "Classic dots and boxes where late chain captures flip the board, and Hard mode on 3×3 beat us four straight times."
-      },
-      {
-        "no": "26",
-        "title": "ほし工場",
-        "author": "Asobiai 公式",
-        "model": "Claude Code / Codex",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-hoshi-factory-asobiai.89fb0fd5e5.webp",
-        "href": "https://asobiai.games/g/igyog3h5fi?hl=ja",
-        "external": true,
-        "platform": "asobiai.games",
-        "ext": "on asobiai.games",
-        "blurb": "We reached 64 stars a second hiring fireflies and cat apprentices; saving up drags a bit, though the time estimate and phone layout shine."
-      },
-      {
-        "no": "32",
-        "title": "Lantern Inn (Demo)",
-        "author": "Lemon Porch",
-        "model": "Claude Code",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-lantern-inn-demo.6608221841.png",
-        "href": "/games/lantern-inn-demo",
+        "cover": "",
+        "href": "/games/zero-charge",
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Seat travellers, brew tea and rush soup out—our wizard tipped extra on day two, while two impatient guests walked out."
+        "blurb": "A neon 3D cyberbike runner where your battery is your only headlight; we burned OVERCHARGE past 696m and hit 867m before wrecking."
       }
     ]
   },

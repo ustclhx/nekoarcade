@@ -192,6 +192,34 @@
         "blurb": "転んだ選手やキーパーにボールが跳ね返るふにゃふにゃ1対1サッカー、初戦6-5で勝ったあと3連敗しました。"
       },
       {
+        "no": "89",
+        "title": "なんでもキャノン",
+        "author": "だいこんだいこん",
+        "model": "ChatGPT / Codex",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/nandemo-cannon-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "asobiai.games",
+        "blurb": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。"
+      },
+      {
+        "no": "91",
+        "title": "Sketching Fish",
+        "author": "hf-doodle-studio",
+        "model": "Claude / Google Gemini",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/sketching-fish",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "クレヨンのスケッチブックで遊ぶワンボタンのリズム釣り。湖の魚を2種釣り上げ、4つの図鑑を覗き込みました。"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -332,46 +360,18 @@
         "blurb": "最後の配達で閉じ込められるサンタのホラー、廊下で背を向けて捕まったあと2周目は番号直打ちの隠し演出まで見ました。"
       },
       {
-        "no": "16",
-        "title": "ドットアンドボックス",
-        "author": "hide",
-        "model": "Claude Code",
+        "no": "92",
+        "title": "Zero Charge",
+        "author": "Focaccai",
+        "model": "Claude Opus 5 / Google Gemini / Suno",
         "score": "3.6",
         "basis": "プレイして評価済み",
-        "cover": "/_a/cover-dots-and-boxes-hide.c57f76e356.webp",
-        "href": "https://hifukasawa77-lgtm.github.io/main/dots-and-boxes.html",
-        "external": true,
-        "platform": "GitHub Pages",
-        "ext": "GitHub Pages",
-        "blurb": "序盤はのんびり進むのに終盤の連続取りで一気にひっくり返るドットアンドボックス、3×3のむずかしいは4連敗でした。"
-      },
-      {
-        "no": "26",
-        "title": "ほし工場",
-        "author": "Asobiai 公式",
-        "model": "Claude Code / Codex",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-hoshi-factory-asobiai.89fb0fd5e5.webp",
-        "href": "https://asobiai.games/g/igyog3h5fi?hl=ja",
-        "external": true,
-        "platform": "asobiai.games",
-        "ext": "asobiai.games",
-        "blurb": "ホタルやネコ見習いで毎秒64個まで育ててみて、貯め時間は単調なものの、残り時間表示とスマホの縦配置が快適でした。"
-      },
-      {
-        "no": "32",
-        "title": "Lantern Inn (Demo)",
-        "author": "Lemon Porch",
-        "model": "Claude Code",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-lantern-inn-demo.6608221841.png",
-        "href": "/ja/games/lantern-inn-demo",
+        "cover": "",
+        "href": "/ja/games/zero-charge",
         "external": false,
         "platform": "itch.io",
         "ext": "itch.io",
-        "blurb": "旅人を席へ通してお茶とスープを運ぶ宿屋シム、2日目は魔法使いからチップをもらいつつ2人に帰られました。"
+        "blurb": "バッテリーが燃料兼ライトになる3Dネオンバイク疾走ゲーム。過充電で障害物を吹き飛ばしつつ867mまで走りました。"
       }
     ]
   },

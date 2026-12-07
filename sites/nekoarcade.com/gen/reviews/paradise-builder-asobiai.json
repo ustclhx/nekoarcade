@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-07",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A voxel island city-builder on Asobiai with supply ships and a full town tech tree; we watched our archipelago run to Year 4 while testing its tools.",
+    "ja": "Asobiaiで遊べる立体ブロックの島づくりシム。補給船が寄る群島を4年目4月まで見守りながら建築ツリーを確かめました。",
+    "zh": "Asobiai 上的方块立体海岛建造模拟，我们开了随机群岛一路跑进第 4 年 4 月，看了建筑树、补给船和升镇目标。"
+  },
+  "detail": {
+    "title": {
+      "en": "Paradise Builder (Asobiai Edition): Voxel Island Sim Made with Claude & Gemini",
+      "ja": "パラダイス ビルダー asobiai版｜立体島の街づくりシム - Neko Arcade",
+      "zh": "パラダイス ビルダー asobiai版：方块海岛建设模拟 - Neko Arcade"
+    },
+    "description": {
+      "en": "Paradise Builder (Asobiai Edition) is a free Japanese voxel island city-builder made with Claude, Gemini, and Godot. Pick a seed, lay roads, and grow a village into a metropolis. Includes our play notes and ratings.",
+      "ja": "パラダイス ビルダー asobiai版はClaudeとGemini、Godotで作られた無料の街づくりブラウザゲーム。シード値と地形を選んで島を育てます。試遊メモと評価つき。",
+      "zh": "パラダイス ビルダー asobiai版 是用 Claude、Gemini 和 Godot 做的免费方块海岛建设网页游戏。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Paradise Builder (Asobiai Edition)",
+      "ja": "パラダイス ビルダー asobiai版",
+      "zh": "パラダイス ビルダー asobiai版（乐园建造者）"
+    },
+    "lead": {
+      "en": "A cozy SimCity-style voxel archipelago with charming sunset art and an ambitious building tree, held back a bit by finicky web-canvas popups.",
+      "ja": "夕焼けのタイトル絵や補給船の行き来が和む箱庭シムですが、ブラウザ上のポップアップ操作には少しクセがありました。",
+      "zh": "日落封面和小船靠岸都很讨喜的类模拟城市海岛箱庭，不过网页画布里的弹窗点击有点挑位置。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou enter an optional map seed and choose from five island layouts (Auto, Single Island, Twin Islands, Archipelago, or Peninsula) before building up a voxel island village. We generated a random archipelago seed (3232898016), inspected the Village-to-Town goals (population 12/45, 3 farms, 2 gardens), checked the two-row building bar ranging from roads and houses up to workshops, light towers, and airstrips, selected the Farm tool, and watched the simulation run to Year 4 Month 4 as gold climbed from 1,716 to 2,688 and supply-ship deliveries lifted food from 34 to 78.\n\n## What stood out & little snags\n\nThe sunset title illustration, colorful voxel terrain, clear progression milestones, and little cargo boat docking at the pier give the island real warmth, and the simulation ran steadily without crashing. On the downside, Godot took around 18 seconds to load, opening the terrain dropdown on the title screen left it sticky to dismiss until we reloaded, the in-game island chief tutorial box was similarly finicky about closing clicks, and text in the left advice panel wraps tightly.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, Asobiai fits the 16:9 frame cleanly at the top without horizontal overflow, but the dense two-row 12-column build bar and side status panels shrink far too small to read or tap reliably, and the author only lists keyboard and mouse controls (not playable on phones). Made by ことやん using Claude, Gemini, and Godot; see the AI play note on the [game page](https://asobiai.games/g/xq7pqu8ma6?hl=ja).",
+      "ja": "## 遊んでみて\n\nシード値と5種類の地形タイプ（おまかせ・一島・双子島・群島・半島）から立体ブロックの島を作って育てる建設シムです。ランダム群島（Seed 3232898016）で始め、「村→町」の条件（人口12/45、実りの畑0/3、花園0/2）や、道路・家・畑から星屑の市場・からくり工房・軽飛行場まで並ぶ2段の建築メニュー、右側の回転・拡大・光と汚染範囲ボタンを確認。畑ツールを選びつつ4年目4月まで時間を進め、金貨が1716から2688へ、補給船の入港で食料が34から78へ増える流れを見届けました。\n\n## よかった点と引っかかった点\n\n夕焼けのタイトル絵や親しみやすいブロック地形、目標の分かりやすさ、波止場へ船が着く細かな動きに温かみがあります。一方でGodotの初回起動に約18秒かかり、タイトルの地形プルダウンを開くと閉じづらく再読み込みが必要だったほか、島長の案内ウインドウもクリック位置にシビアで閉じにくく、左のアドバイス欄も改行が詰まり気味でした。クラッシュやエラーはありません。\n\n## スマホと作者\n\n390ピクセル幅では16:9枠自体ははみ出さず収まりますが、下部の2段メニューや左右の情報欄が極端に小さくなって正確に押しづらく、操作表記もキーボードとマウスのみのためスマホ非対応としました。作者は ことやん、使用ツールは Claude・Gemini・Godot。AIプレイ感想は[作品ページ](https://asobiai.games/g/xq7pqu8ma6?hl=ja)で確認できます。",
+      "zh": "## 我们玩下来\n\n开局可输入地图种子并在五种地形（自动、一岛、双子岛、群岛、半岛）里挑一张方块海岛从村子建起。我们载入随机群岛（Seed 3232898016），查看了「村→町」目标（人口 12/45、农田 0/3、花园 0/2）、底部两排从道路民宅一直排到市场、工房和轻型机场的建筑栏，以及右侧视角和光/污染范围面板；点选农田工具并观察岛屿一路运行到第 4 年 4 月，金币从 1716 涨到 2688，食料也随着补给船靠岸从 34 涨到 78。\n\n## 亮点和小毛病\n\n日落插画和方块海岛观感温馨，升级目标与建筑树规划清晰，小货船驶向栈桥卸货的细节很有生活气。毛病在于 Godot 网页版首次载入约需 18 秒，标题页地形下拉菜单点开后偏难收起（重开才恢复），进岛后的岛长引导弹窗按钮也比较挑点击位置，左侧建议栏的文字换行偏挤。全程无崩溃报错。\n\n## 手机和作者\n\n390 像素宽触屏上虽然画面按 16:9 完整收进顶部框内不溢出，但两排建造菜单和左右信息栏缩得过小难以读清和点准，且作者仅标注键鼠操作，判定手机不可玩。作者 ことやん，工具栏标明使用 Claude、Gemini 与 Godot；页面留言可看[作品页](https://asobiai.games/g/xq7pqu8ma6?hl=ja)。"
+    }
+  }
+}
