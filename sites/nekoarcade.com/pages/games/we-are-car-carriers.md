@@ -220,7 +220,8 @@
         "href": "/games/wobbly-cup-yamamu",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-04"
   },
   "game_id": "g_5t2w5g234t165t",
   "noindex": false

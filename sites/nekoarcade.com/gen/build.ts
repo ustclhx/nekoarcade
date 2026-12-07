@@ -82,10 +82,16 @@ const pagesDir = join(site, 'pages');
 rmSync(pagesDir, { recursive: true, force: true });
 // 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 catalog/index-batches.json 里列过的（英日成对），其余在线但不收录。
 // 每页都明确写 noindex（true / false）：引擎 page_upsert 省略的字段保留旧值，不写就改不回来。
-const released = new Set((JSON.parse(readFileSync(join(root, 'catalog', 'index-batches.json'), 'utf8')) as { batches: { ids: string[] }[] }).batches.flatMap((b) => b.ids));
+const batches = (JSON.parse(readFileSync(join(root, 'catalog', 'index-batches.json'), 'utf8')) as { batches: { date: string; ids: string[] }[] }).batches;
+const released = new Set(batches.flatMap((b) => b.ids));
+// 放开收录那天就是这页的内容更新日期（站点地图 lastmod），增长官按放开日统计收录周期（saas总管 12-07）。中文版不收录，不改。
+const releasedOn = new Map(batches.flatMap((b) => b.ids.map((id) => [id, b.date] as const)));
+const releaseDateOf = (path: string) => (path.startsWith('/zh/') ? undefined : releasedOn.get(/\/games\/([^/]+)$/.exec(path)?.[1] ?? ''));
 const noindexOf = (path: string) => path === '/zh' || path.startsWith('/zh/') || (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!));
 const write = (path: string, meta: Record<string, unknown>, body: string) => {
   meta = { ...meta, noindex: noindexOf(path) };
+  const day = releaseDateOf(path);
+  if (day) meta = { ...meta, content: { ...(meta.content as Record<string, unknown>), modified: day } };
   const f = join(pagesDir, pageFile(path));
   mkdirSync(dirname(f), { recursive: true });
   writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
