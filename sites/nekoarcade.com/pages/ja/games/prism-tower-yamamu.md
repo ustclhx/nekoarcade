@@ -222,7 +222,7 @@
       }
     ]
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## 9ウェーブ目までの流れ

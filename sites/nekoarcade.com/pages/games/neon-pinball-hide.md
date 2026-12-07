@@ -222,7 +222,7 @@
       }
     ]
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## Our run
