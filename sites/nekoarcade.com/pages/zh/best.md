@@ -192,6 +192,34 @@
         "blurb": "球撞到倒地球员和门将会乱弹的软趴趴一对一足球，我们首场 6–5 险胜，接着三连败。"
       },
       {
+        "no": "90",
+        "title": "なんでもキャノン",
+        "author": "だいこんだいこん",
+        "model": "ChatGPT / Codex",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/nandemo-cannon-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "在 asobiai.games",
+        "blurb": "把冰箱、洗衣机、椅子和泰迪熊统统塞进大炮往框里叠的物理计分游戏，我们打完 15 发稳稳叠出 2080 分。"
+      },
+      {
+        "no": "91",
+        "title": "Sketching Fish",
+        "author": "hf-doodle-studio",
+        "model": "Claude / Google Gemini",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/sketching-fish",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在蜡笔素描本里按单键踩节奏钓鱼，我们在湖泊图鉴里钓上了两条文具主题鱼，还翻看了四个区域的图鉴。"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -332,46 +360,18 @@
         "blurb": "送完最后一份礼物被反锁的像素恐怖逃脱：我们在走廊背对小孩被抓，二周目直接输密码还撞出彩蛋。"
       },
       {
-        "no": "16",
-        "title": "ドットアンドボックス",
-        "author": "hide",
-        "model": "Claude Code",
+        "no": "92",
+        "title": "Zero Charge",
+        "author": "Focaccai",
+        "model": "Claude Opus 5 / Google Gemini / Suno",
         "score": "3.6",
         "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-dots-and-boxes-hide.c57f76e356.webp",
-        "href": "https://hifukasawa77-lgtm.github.io/main/dots-and-boxes.html",
-        "external": true,
-        "platform": "GitHub Pages",
-        "ext": "在 GitHub Pages",
-        "blurb": "残局能连着收格翻盘的点格棋，我们试了 3×3 困难模式，直接四连败。"
-      },
-      {
-        "no": "26",
-        "title": "ほし工場",
-        "author": "Asobiai 公式",
-        "model": "Claude Code / Codex",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-hoshi-factory-asobiai.89fb0fd5e5.webp",
-        "href": "https://asobiai.games/g/igyog3h5fi?hl=ja",
-        "external": true,
-        "platform": "asobiai.games",
-        "ext": "在 asobiai.games",
-        "blurb": "我们雇萤火虫和猫学徒把产星拉到每秒64颗，攒星等升级有点重复，但时间预估和手机排版很舒服。"
-      },
-      {
-        "no": "32",
-        "title": "Lantern Inn (Demo)",
-        "author": "Lemon Porch",
-        "model": "Claude Code",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-lantern-inn-demo.6608221841.png",
-        "href": "/zh/games/lantern-inn-demo",
+        "cover": "",
+        "href": "/zh/games/zero-charge",
         "external": false,
         "platform": "itch.io",
         "ext": "在 itch.io",
-        "blurb": "安排旅人落座、煮茶熬汤端上桌，我们第二天刚从巫师那拿到额外小费，就有两位客人等不及走了。"
+        "blurb": "一块电池同时当燃料、血量和车灯的 3D 霓虹摩托跑酷，我们开过载冲过 696m，最高跑到 867m 撞毁。"
       }
     ]
   },

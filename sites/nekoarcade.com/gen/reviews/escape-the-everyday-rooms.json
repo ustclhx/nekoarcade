@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-07",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "A crisp Japanese 3D point-and-click escape room; we unscrewed the closet board, cracked the shuffled bookshelf code 945, and unlocked Memo 2.",
+    "ja": "すっきりした3Dの王道脱出ゲーム。ドライバーで板を外し、巻数が並ばない本棚の謎945を解いて引き出しを開けました。",
+    "zh": "干净利落的日式 3D 点击密室逃脱，我们找到螺丝刀拆了衣柜木板，又靠乱序书架破译 945 打开抽屉拿到了第 2 张纸条。"
+  },
+  "detail": {
+    "title": {
+      "en": "Escape the Everyday Rooms: 3D Browser Escape Room Made with Claude Opus 5.5",
+      "ja": "Escape the Everyday Rooms｜3Dブラウザ脱出ゲーム - Neko Arcade",
+      "zh": "Escape the Everyday Rooms：日式 3D 网页密室逃脱 - Neko Arcade"
+    },
+    "description": {
+      "en": "Escape the Everyday Rooms is a free Japanese/English 3D browser escape game made with Claude Opus 5.5 and Three.js. Search the room, inspect clues, and unlock puzzles. Includes our play notes and ratings.",
+      "ja": "Escape the Everyday RoomsはClaude Opus 5.5とThree.jsで作られた無料の3Dブラウザ脱出ゲーム（日英対応）。部屋を調べて謎を解きます。試遊メモと評価つき。",
+      "zh": "Escape the Everyday Rooms 是用 Claude Opus 5.5 和 Three.js 做的免费日英双语 3D 网页密室逃脱。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Escape the Everyday Rooms",
+      "ja": "Escape the Everyday Rooms（ありふれた部屋からの脱出）",
+      "zh": "Escape the Everyday Rooms（日常房间逃脱）"
+    },
+    "lead": {
+      "en": "A classic, uncluttered 3D room-escape puzzle where checking every book spine pays off better than assuming they sit in order.",
+      "ja": "見やすい3D空間で物を調べ、意外なひっかけのある本棚パズルを解いていく王道の短編脱出ゲームです。",
+      "zh": "一款界面清爽、谜题带点小反转的 3D 密室逃脱，连书架上的十本同款绿皮书都藏着真伪顺序的坑。"
+    },
+    "body": {
+      "en": "## What we played\n\nSwitching to Japanese on the title screen, we rotated across all four walls of the locked bedroom, pulled a screwdriver from the potted plant to unscrew the wooden plank nailed across the closet (finding the closet itself still locked), and unfolded a crumpled note from the trash can reading \"Red → Blue → Yellow.\" Inspecting the ten identical green volumes on the bookshelf revealed their volume numbers were shuffled on the shelf—Red in Vol. 9, Blue in Vol. 4, Yellow in Vol. 5—giving us 945 to open the 3-digit desk drawer lock and collect Memo 2, plus we checked the manual Save menu.\n\n## What stood out & little snags\n\nThe Three.js room and furniture look clean and readable, hotspots respond right away with accessible labels, and hiding shuffled volume numbers inside identical spines makes a genuinely clever \"aha\" moment. Small drawbacks: there is no background music and no autosave (manual save only), and the visual bookmark positions on the shelf feel slightly offset from the clickable book slots until you pull a few volumes out. Zero crashes or bugs during play.\n\n## On phones & credits\n\nTapping hotspots and arrows works on a 390-pixel touch screen, but the 800-pixel-wide itch.io embed does not scale down and overflows off the right edge, cutting off half the room, the right-turn arrow, and the rightmost inventory slots unless you pan or fullscreen (partially playable). Made by errguess40 using Claude Opus 5.5 for coding assistance, Japanese-to-English translation, and 3D furniture/prop modeling; see feedback in the [comments](https://errguess40.itch.io/escape-the-everyday-rooms#comments).",
+      "ja": "## 遊んでみて\n\nタイトルで日本語へ切り替えて開始し、4面の壁を調べ回りました。観葉植物からドライバーを見つけてクローゼットの板を外し（本体は施錠）、ゴミ箱の丸めた紙から「赤→青→黄」のメモ1を入手。本棚に並ぶ同じ装丁の『世界の謎解き全集』10冊を一冊ずつ引き出して確認すると、赤い栞が第9巻、青い栞が第4巻、黄色い栞が第5巻にあり、机の3桁錠へ「945」を入れてメモ2を手に入れました。右下のセーブメニューも確認しています。\n\n## よかった点と引っかかった点\n\nThree.jsの家具や小物がすっきり見やすく、クリック反応やボタンの作りも丁寧です。背表紙に巻数がなく順番どおりでもない本棚の仕掛けは、思わずうなる気持ちよさがありました。一方でBGMとオートセーブはなく手動セーブのみ、本棚の栞の見た目位置と選択枠にもわずかなズレ感があり数冊引き出して確かめる必要がありました。動作は安定して無エラーです。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタップ操作自体は反応しますが、横800ピクセルのitch.io枠が縮小されず右へはみ出し、部屋の右半分や右向き矢印、道具欄の後半が画面外に切れるため横スクロールや全画面が要る部分対応です。作者は errguess40、コード補助・英訳・家具や小物の3Dモデル作成に Claude Opus 5.5 を利用。プレイヤーの声は[コメント欄](https://errguess40.itch.io/escape-the-everyday-rooms#comments)にあります。",
+      "zh": "## 我们玩下来\n\n在标题页切成日语后，我们绕着反锁卧室的四面墙逐一搜查：先从盆栽里摸出螺丝刀拆掉了钉在衣柜上的木板（衣柜本身仍上锁），又从垃圾桶捡到皱纸团展开得到「メモ1（赤→青→黄）」。接着检查书架上 10 本封面完全相同的《世界の謎解き全集》，逐本抽出核对夹着红、蓝、黄书签的真实卷数，凑出 945 成功打开书桌三位密码锁拿到「メモ2」，还测试了右下角菜单的手动存档。\n\n## 亮点和小毛病\n\nThree.js 房间和家具建模干净清爽，热区响应利索且按钮标签规范；书架「背脊无卷号、实际卷数乱序」的反直觉设计解开时很有成就感。小毛病是没有背景音乐和自动存档（需手动保存），书架书签的视觉位置和点击槽位略有错位感，得多翻几本确认。全程无报错卡死。\n\n## 手机和作者\n\n390 像素宽触屏上点物件和转向都能响应，但 800 宽的 itch.io 嵌入框没有自适应缩小而是向右溢出，裁掉了右半边房间、右转箭头和后两格道具栏，需要横滑或全屏，算部分可玩。作者 errguess40，使用 Claude Opus 5.5 协助编写代码、日译英文本以及家具与小物 3D 建模；玩家评价可看[评论区](https://errguess40.itch.io/escape-the-everyday-rooms#comments)。"
+    }
+  }
+}

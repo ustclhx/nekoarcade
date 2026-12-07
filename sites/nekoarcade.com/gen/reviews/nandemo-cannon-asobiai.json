@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-07",
+  "group": [],
+  "blurb": {
+    "en": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points.",
+    "ja": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。",
+    "zh": "把冰箱、洗衣机、椅子和泰迪熊统统塞进大炮往框里叠的物理计分游戏，我们打完 15 发稳稳叠出 2080 分。"
+  },
+  "detail": {
+    "title": {
+      "en": "Nandemo Cannon: Physics Furniture-Stacking Cannon Game Made with ChatGPT & Codex",
+      "ja": "なんでもキャノン｜家電も家具も撃ち込む物理積み上げゲーム - Neko Arcade",
+      "zh": "なんでもキャノン：万物大炮物理叠罗汉游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Nandemo Cannon is a free Japanese browser physics game made with ChatGPT, Codex, and Godot. Launch 15 household items into the target zone to stack a high score. Includes our play notes and ratings.",
+      "ja": "なんでもキャノンはChatGPT・Codex・Godotで作られた無料のブラウザ物理ゲーム。15個の家具や家電を大砲で枠内に積んで得点を競います。試遊メモと評価つき。",
+      "zh": "なんでもキャノン 是用 ChatGPT、Codex 和 Godot 做的免费网页物理大炮叠罗汉游戏：连射 15 件家居杂物堆高分。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Nandemo Cannon",
+      "ja": "なんでもキャノン",
+      "zh": "なんでもキャノン（万物大炮）"
+    },
+    "lead": {
+      "en": "Aim the dotted arc, fire fifteen appliances and household knick-knacks into a narrow box, and pray your fridge-and-chair tower holds.",
+      "ja": "点線の弾道を見ながら家電や雑貨を15連発で枠内へぶち込み、ぐらつく山で高得点を狙う痛快物理ゲームです。",
+      "zh": "照着抛物线虚线把十五件家电家具轰进框里叠罗汉，最后连烤面包机都得稳稳架上去。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou drag across the playfield (or slide the bottom bars) to adjust cannon angle and power, then click to launch 15 household items so as many as possible stay stacked inside the dashed zone. We played all 15 shots of Stage 01, tweaking angle between 35° and 59° and power around 61%–65% to stack a fridge, two washing machines, wooden chairs, a toolbox, a suitcase, balls, a teddy bear, a potted flower, and a final toaster for 2,080 points (seed 71DC83F970D049E5).\n\n## What stood out & little snags\n\nThe thick-outlined pixel art props look hilarious tumbling into a precarious heap, the dotted trajectory preview and next-item indicator make aiming effortless, and the snappy physics make every shot feel rewarding. Minor snags: the Retry/Map/Next buttons along the bottom of the result modal felt finicky to trigger on desktop, and on the title screen the audio credit links sit right under the Start button where an off-center tap can open an external tab. Zero crashes or freezes.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, Asobiai launches the game cleanly in fullscreen letterbox mode; tapping Start and tapping to fire the opening fridge into the zone (330 points on shot 1) worked right away, with only the bottom sliders feeling a bit tight in portrait—fully playable on phones. Made by だいこんだいこん with ChatGPT, Codex (GPT6 Astra xhigh / GPT6 Chat xhigh), and Godot; read player notes on the [game page](https://asobiai.games/g/yik3ox4h8m?hl=ja).",
+      "ja": "## 遊んでみて\n\n画面中央のドラッグや下のスライダーで角度と火力を合わせ、15個の「モノ」を大砲で枠内に積んで得点を競う2D物理ゲームです。ステージ01を15発すべてプレイし、角度35°〜59°・火力61%〜65%の間で微調整しながら冷蔵庫、洗濯機2台、木製イス、工具箱、スーツケース、ボール類、ぬいぐるみ、植木鉢、締めのトースターまで枠内へ積み上げて2080点（シード 71DC83F970D049E5）を出しました。\n\n## よかった点と引っかかった点\n\n太枠のドット絵アイテムがどさどさ重なる絵面がとにかくおかしく、予告の点線と「つぎ」の表示が分かりやすくてテンポよく撃ち込めます。少し気になったのは、結果ポップアップ下部の「やりなおす／マップ／つぎへ」ボタンがPC枠内でやや反応しにくかった点と、タイトル画面の「はじめる」直下に素材クレジットの外部リンクが近く誤タップしやすい点。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホではAsobiaiが自動で全画面の黒帯表示になり、「はじめる」タップから1発目の冷蔵庫を枠内へ撃ち込んで330点を取るまで快適でした。縦持ちだと下のスライダーはやや小さめですがそのまま遊べます。作者は だいこんだいこん、ChatGPT・Codex（クレジット表記 GPT6 Astra xhigh / GPT6 Chat xhigh）とGodotで制作。感想は[作品ページ](https://asobiai.games/g/yik3ox4h8m?hl=ja)へ。",
+      "zh": "## 我们玩下来\n\n在画面中央拖拽或拉动底部滑块调好角度与火力，点击大炮就能把 15 件家具、家电和杂物轰进虚线框里叠罗汉计分。我们完整打完了第 1 关全部 15 发，把角度在 35°～59°、火力在 61%～65% 之间微调，将冰箱、两台洗衣机、木椅、工具箱、行李箱、篮球、足球、泰迪熊、花盆和压轴的烤面包机稳稳叠进框内，结算拿下 2080 分（种子 71DC83F970D049E5）。\n\n## 亮点和小毛病\n\n粗描边像素杂物歪歪扭扭堆成一山的画面特别逗趣，抛物线虚线和「つぎ」下一发预告清晰易懂，物理碰撞和发射节奏都很爽快。小毛病是结算弹窗底部的重玩/选关/下一关按钮在桌面网页框里偏挑点击响应，且标题页「はじめる」下方紧贴音频素材外链，稍微点偏就会跳出新标签页。全程无报错卡死。\n\n## 手机和作者\n\n390 像素宽触屏上 Asobiai 会直接以全屏黑边模式打开，点按开局和点击画面把第一台冰箱射进框内拿到 0330 分都很顺手，仅竖屏下底部滑块偏小，可以直接玩。作者 だいこんだいこん，标明使用 ChatGPT、Codex（致谢写 GPT6 Astra xhigh / GPT6 Chat xhigh）与 Godot 制作；更多感想可看[作品页](https://asobiai.games/g/yik3ox4h8m?hl=ja)。"
+    }
+  }
+}

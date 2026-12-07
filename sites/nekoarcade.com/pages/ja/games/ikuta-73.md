@@ -1,0 +1,238 @@
+---
+{
+  "title": "Ikuta '73｜1973年夏の庭歩き・草刈りシム - Neko Arcade",
+  "description": "Ikuta '73はClaude Code (Opus 5)とGrok Buildで制作された無料のブラウザ一人称シム。1973年夏の川崎で日差しと体力をやりくりします。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Ikuta '73 ─ 1973年夏の多摩区シム",
+    "lead": "木陰や時計を気にしながら、1973年夏の住宅街の空気をゆっくり味わう一人称の生活シミュレーションです。",
+    "cover_alt": "Ikuta '73のゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのplinthさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "ikuta-73",
+      "no": "89",
+      "title": "Ikuta '73",
+      "author": "plinth",
+      "author_url": "https://plinthcybernetics.itch.io/",
+      "url": "https://plinthcybernetics.itch.io/ikuta-73",
+      "platform": "itch.io",
+      "model": "Claude Code (Opus 5) / Grok Build",
+      "model_src": "https://plinthcybernetics.itch.io/ikuta-73",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-07",
+      "is_played": true,
+      "score": "3.2",
+      "scores": {
+        "fun": 3,
+        "polish": 3,
+        "mobile": 3,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "",
+      "community": "",
+      "community_src": "https://plinthcybernetics.itch.io/ikuta-73#comments"
+    },
+    "related": [
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/ja/games/heir-guitar",
+        "external": false
+      },
+      {
+        "no": "33",
+        "title": "ちいさな勇者のダンジョン",
+        "model": "Claude Code / Codex / Suno",
+        "score": "4.0",
+        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
+        "href": "/ja/games/little-heros-dungeon-asobiai",
+        "external": false
+      },
+      {
+        "no": "51",
+        "title": "Prompt Panic",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
+        "href": "/ja/games/prompt-panic",
+        "external": false
+      },
+      {
+        "no": "71",
+        "title": "We Are Car Carriers",
+        "model": "Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
+        "href": "/ja/games/we-are-car-carriers",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+1973年夏の川崎・多摩区で叔父の草刈り仕事を手伝う一人称シムです。蒸し暑い東京の夏を語る手書きの冒頭テキストを読み進め、最初の民家の庭へ。木陰の隅や芝生、駐車された白いハッチバック、玄関先を歩き回りながら、Tキーで時計を確認して朝7:00から7:19、7:25、7:30へと時間が進む様子を確かめました。
+
+## よかった点と引っかかった点
+
+青空と電線、ブロック塀に落ちる木陰、塀越しにのぞく遠くの観覧車まで昭和の夏の空気が濃く、タッチ操作を検知すると操作ガイドが画面に出る配慮も好印象です。一方でGodotの初回読み込みは約15秒かかり、冒頭はEキー送り専用のためスペースを押すとitch.ioのページ自体がスクロールしてしまいます。庭に入った直後の導線が薄く、PCの視点移動がポインターロック前提で通常のマウスドラッグに非対応な点も引っかかりました。
+
+## スマホと作者
+
+390ピクセル幅のスマホでも左半分ドラッグ移動と右半分ドラッグ視点移動が反応しますが、縦画面のitch.io埋め込みでは1280×720の画面が上部の細い帯になり、縦スワイプで外ページが動きやすいため部分対応にとどまります。作者は plinth、コード・効果音・モデリング・QAに Claude Code (Opus 5)、タイトルとレンズフレアに Grok Build (4.5) を使用（本文は作者の執筆）。ほかの反応は[コメント欄](https://plinthcybernetics.itch.io/ikuta-73#comments)へ。

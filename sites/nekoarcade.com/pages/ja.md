@@ -229,6 +229,34 @@
         "blurb": "転んだ選手やキーパーにボールが跳ね返るふにゃふにゃ1対1サッカー、初戦6-5で勝ったあと3連敗しました。"
       },
       {
+        "no": "90",
+        "title": "なんでもキャノン",
+        "author": "だいこんだいこん",
+        "model": "ChatGPT / Codex",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/nandemo-cannon-asobiai",
+        "external": false,
+        "platform": "asobiai.games",
+        "ext": "asobiai.games",
+        "blurb": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。"
+      },
+      {
+        "no": "91",
+        "title": "Sketching Fish",
+        "author": "hf-doodle-studio",
+        "model": "Claude / Google Gemini",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/sketching-fish",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "クレヨンのスケッチブックで遊ぶワンボタンのリズム釣り。湖の魚を2種釣り上げ、4つの図鑑を覗き込みました。"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -367,6 +395,20 @@
         "platform": "GitHub Pages",
         "ext": "GitHub Pages",
         "blurb": "最後の配達で閉じ込められるサンタのホラー、廊下で背を向けて捕まったあと2周目は番号直打ちの隠し演出まで見ました。"
+      },
+      {
+        "no": "92",
+        "title": "Zero Charge",
+        "author": "Focaccai",
+        "model": "Claude Opus 5 / Google Gemini / Suno",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/zero-charge",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "バッテリーが燃料兼ライトになる3Dネオンバイク疾走ゲーム。過充電で障害物を吹き飛ばしつつ867mまで走りました。"
       },
       {
         "no": "16",
@@ -509,6 +551,20 @@
         "blurb": "相場を見て売り店を広げる和風おにぎりクリッカー、初代で10.6万個握って「鮭おにぎり Lv1」まで開発しました。"
       },
       {
+        "no": "88",
+        "title": "Escape the Everyday Rooms",
+        "author": "errguess40",
+        "model": "Claude Opus 5.5",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/escape-the-everyday-rooms",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "すっきりした3Dの王道脱出ゲーム。ドライバーで板を外し、巻数が並ばない本棚の謎945を解いて引き出しを開けました。"
+      },
+      {
         "no": "11",
         "title": "Claude Code Quest",
         "author": "吉川 聡史 / COMIXAI",
@@ -537,6 +593,20 @@
         "blurb": "果物や野菜を入れて全5面クリア、タッチ操作は快適でしたが、水位100%なのに残り17 Lと出る表示には戸惑いました。"
       },
       {
+        "no": "87",
+        "title": "COLA BREAK:SHAKE ＆ SHOT",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/cola-break-shake-shot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "マウスを激しく振って炭酸圧をため、泡の放物線で紙飛行機や羊を押し返す防衛シューター。2回目に200点を記録しました。"
+      },
+      {
         "no": "53",
         "title": "Regrowth",
         "author": "quantumcodemonk",
@@ -549,6 +619,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "植物を広げるパズルは4面まで抜けて5面で詰まり、設計は面白いのにリセット不調とスマホの見切れが惜しい。"
+      },
+      {
+        "no": "89",
+        "title": "Ikuta '73",
+        "author": "plinth",
+        "model": "Claude Code (Opus 5) / Grok Build",
+        "score": "3.2",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/ikuta-73",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "1973年夏の川崎・多摩区を歩く一人称シム。電線と遠くの観覧車を眺めながら、朝7時から7時30分まで庭を巡りました。"
       },
       {
         "no": "46",
@@ -1336,18 +1420,18 @@
       }
     ],
     "sign": {
-      "count": "86本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape",
+      "count": "92本",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "SANTA ESCAPE — サンタは かえれない"
+        "title": "Zero Charge"
       },
       {
         "label": "新着",
-        "title": "おにぎりクリッカー"
+        "title": "Sketching Fish"
       },
       {
         "label": "最高評価",

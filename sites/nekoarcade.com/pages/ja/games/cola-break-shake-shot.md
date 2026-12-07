@@ -1,0 +1,238 @@
+---
+{
+  "title": "COLA BREAK:SHAKE ＆ SHOT｜コーラを振って撃つ防衛シューティング - Neko Arcade",
+  "description": "COLA BREAK:SHAKE ＆ SHOTはAntigravityやGemini 3.1 Flash Image、Stable Diffusion、Sunoなどで制作された無料のブラウザ防衛シューティング。マウスを振って圧力をため泡で敵を倒します。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "COLA BREAK:SHAKE ＆ SHOT",
+    "lead": "マウスを上下に振る動きをそのまま炭酸チャージに落とし込んだ、手触り抜群のゲームジャム優勝作です。",
+    "cover_alt": "COLA BREAK:SHAKE ＆ SHOTのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのこぐわらのAIゲーム開発部さんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "cola-break-shake-shot",
+      "no": "87",
+      "title": "COLA BREAK:SHAKE ＆ SHOT",
+      "author": "こぐわらのAIゲーム開発部",
+      "author_url": "https://koguwara.itch.io/",
+      "url": "https://koguwara.itch.io/cola-break-shake-shot",
+      "platform": "itch.io",
+      "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320",
+      "mobile_text": "パソコン向き",
+      "played": "2026-12-07",
+      "is_played": true,
+      "score": "3.4",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 1,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 1,
+          "segs": [
+            "f",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320"
+    },
+    "related": [
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/ja/games/heir-guitar",
+        "external": false
+      },
+      {
+        "no": "33",
+        "title": "ちいさな勇者のダンジョン",
+        "model": "Claude Code / Codex / Suno",
+        "score": "4.0",
+        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
+        "href": "/ja/games/little-heros-dungeon-asobiai",
+        "external": false
+      },
+      {
+        "no": "51",
+        "title": "Prompt Panic",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
+        "href": "/ja/games/prompt-panic",
+        "external": false
+      },
+      {
+        "no": "71",
+        "title": "We Are Car Carriers",
+        "model": "Claude Code",
+        "score": "4.0",
+        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
+        "href": "/ja/games/we-are-car-carriers",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+マウスを上下に激しく振ってボトルの炭酸圧を高め、左クリック長押しでキャップを開けて紙飛行機と羊の群れを泡の放物線で押し返す防衛シューターです。タイトルで日本語（JP）に切り替えて2回プレイし、PRESSUREゲージを振ってため、CAP STATEがCLOSEDからOPENへ切り替わってから空と地上の敵へ連射しつつ床のコーヒー豆を吸着回収。200点・コーヒー豆1/5・残量75%まで進め、ゲームオーバー画面の新記録表示やRESTART・画像保存ボタンも確かめました。
+
+## よかった点と引っかかった点
+
+マウスを振る動作と泡の飛び方が気持ちよく連動し、方眼紙の背景や赤髪キャラの可愛さ、画面切り替わりの飲み物が注がれる演出も丁寧です。4言語切替とワンクリック画像保存も気が利いています。細かい引っかかりは、JPを選んでもプレイ中の上部HUD（SCOREやPRESSUREなど）が英語のまま残る点と、itch.io右上のジャム表示が枠の端にわずかに掛かる点。エラーやフリーズはありません。
+
+## スマホと作者
+
+390ピクセル幅の縦画面では800×600の画面が縮小されず右へはみ出し、敵の出現側や言語ボタン、START GAMEの半分が切れるうえ、マウス振り＋左右クリック前提のためスマホ非対応としました。作者は こぐわらのAIゲーム開発部、使用ツールは Antigravity・Gemini 3.1 Flash Image・Stable Diffusion・Suno・ElevenLabs。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320)で読めます。

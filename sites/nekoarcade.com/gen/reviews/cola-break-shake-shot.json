@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-07",
+  "group": [],
+  "blurb": {
+    "en": "Shake your mouse to pressurize a cola bottle and spray fizzy arcs at paper planes and sheep; we scored 200 points on our second run.",
+    "ja": "マウスを激しく振って炭酸圧をため、泡の放物線で紙飛行機や羊を押し返す防衛シューター。2回目に200点を記録しました。",
+    "zh": "上下狂晃鼠标给可乐瓶加压，按住左键喷碳酸泡泡击退纸飞机和绵羊的防守射击，我们在第二局打到 200 分。"
+  },
+  "detail": {
+    "title": {
+      "en": "COLA BREAK:SHAKE & SHOT: Mouse-Shaking Cola Defense Shooter Made with AI",
+      "ja": "COLA BREAK:SHAKE ＆ SHOT｜コーラを振って撃つ防衛シューティング - Neko Arcade",
+      "zh": "COLA BREAK:SHAKE ＆ SHOT：摇晃可乐喷射防守射击游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "COLA BREAK:SHAKE & SHOT is a free browser defense shooter built with Antigravity, Gemini 3.1 Flash Image, Stable Diffusion, Suno, and ElevenLabs. Shake your mouse to charge pressure and blast oncoming enemies. Includes our play notes and ratings.",
+      "ja": "COLA BREAK:SHAKE ＆ SHOTはAntigravityやGemini 3.1 Flash Image、Stable Diffusion、Sunoなどで制作された無料のブラウザ防衛シューティング。マウスを振って圧力をため泡で敵を倒します。試遊メモと評価つき。",
+      "zh": "COLA BREAK:SHAKE ＆ SHOT 是用 Antigravity、Gemini 3.1 Flash Image、Stable Diffusion、Suno 等工具做的免费网页防守射击：摇鼠标给可乐加压、喷射泡泡退敌。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "COLA BREAK:SHAKE ＆ SHOT",
+      "ja": "COLA BREAK:SHAKE ＆ SHOT",
+      "zh": "COLA BREAK:SHAKE ＆ SHOT（可乐摇摇射）"
+    },
+    "lead": {
+      "en": "A tactile jam winner that turns frantic vertical mouse-shaking into soda pressure and rewards you with a five-bean Coffee Break.",
+      "ja": "マウスを上下に振る動きをそのまま炭酸チャージに落とし込んだ、手触り抜群のゲームジャム優勝作です。",
+      "zh": "把上下狂晃鼠标的手感直接变成给可乐瓶加压的创意小游戏，还拿下了一届 AI 游戏创作赛冠军。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou shake your mouse up and down to pump up pressure inside a cola bottle, then hold left-click to pop the cap and spray a parabolic stream of fizz at flying paper planes and marching sheep. Switching the title screen to Japanese (JP), we played two runs—shaking to fill the PRESSURE bar, waiting for CAP STATE to switch from CLOSED to OPEN before sweeping bubbles across air and ground lanes, and magnet-collecting dropped beans along the floor—reaching 200 points with 1/5 coffee beans and 75% cola left before hitting the Game Over screen with RESTART and image-save buttons.\n\n## What stood out & little snags\n\nTurning physical mouse movement into bottle pressure feels genuinely satisfying, the graph-paper backdrop and red-haired character look adorable, liquid-pour transitions between screens feel slick, and four-language switching plus one-click score-image saving are thoughtful touches. A couple of small snags: switching to JP translates the title and Game Over screens while leaving the in-game top HUD in English, and itch.io's top-right jam badges brush the canvas edge. No crashes or errors occurred.\n\n## On phones & credits\n\nOn a 390-pixel portrait touch screen, the 800×600 canvas does not shrink and overflows past the right edge, cutting off the enemy spawn side, language buttons, and half of Start Game—and gameplay relies on mouse shaking plus left/right clicks, so mobile is marked not playable. Made by こぐわらのAIゲーム開発部 using Antigravity, Gemini 3.1 Flash Image, Stable Diffusion, Suno, and ElevenLabs SFX; read player praise and suggestions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320).",
+      "ja": "## 遊んでみて\n\nマウスを上下に激しく振ってボトルの炭酸圧を高め、左クリック長押しでキャップを開けて紙飛行機と羊の群れを泡の放物線で押し返す防衛シューターです。タイトルで日本語（JP）に切り替えて2回プレイし、PRESSUREゲージを振ってため、CAP STATEがCLOSEDからOPENへ切り替わってから空と地上の敵へ連射しつつ床のコーヒー豆を吸着回収。200点・コーヒー豆1/5・残量75%まで進め、ゲームオーバー画面の新記録表示やRESTART・画像保存ボタンも確かめました。\n\n## よかった点と引っかかった点\n\nマウスを振る動作と泡の飛び方が気持ちよく連動し、方眼紙の背景や赤髪キャラの可愛さ、画面切り替わりの飲み物が注がれる演出も丁寧です。4言語切替とワンクリック画像保存も気が利いています。細かい引っかかりは、JPを選んでもプレイ中の上部HUD（SCOREやPRESSUREなど）が英語のまま残る点と、itch.io右上のジャム表示が枠の端にわずかに掛かる点。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅の縦画面では800×600の画面が縮小されず右へはみ出し、敵の出現側や言語ボタン、START GAMEの半分が切れるうえ、マウス振り＋左右クリック前提のためスマホ非対応としました。作者は こぐわらのAIゲーム開発部、使用ツールは Antigravity・Gemini 3.1 Flash Image・Stable Diffusion・Suno・ElevenLabs。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320)で読めます。",
+      "zh": "## 我们玩下来\n\n上下猛晃鼠标给可乐瓶充压，再按住左键等瓶盖拧开，沿抛物线喷出碳酸泡泡击退空中纸飞机和地面绵羊。我们在标题页切成日语（JP）打了两局，反复体验摇鼠标冲高 PRESSURE 压力条、等 CAP STATE 从 CLOSED 变成 OPEN 后扫射空地敌人并贴地吸附咖啡豆，最高打到 200 分、收到 1/5 颗咖啡豆（可乐余量 75%），还看到了结算页的「新記録達成！」和重开、保存图片按钮。\n\n## 亮点和小毛病\n\n摇鼠标蓄压配抛物线气泡喷射的物理手感很解压，方格本美术和红发小男孩角色讨喜，开局和结算时的液体倾倒转场丝滑，四国语言切换和一键存图也很贴心。小毛病是标题页切成 JP 后，局内顶部 HUD（SCORE / PRESSURE / COLA LEFT 等）仍保持英文，且 itch.io 右上角的比赛浮标会轻微擦到画布边缘。全程无报错卡死。\n\n## 手机和作者\n\n390 像素宽竖屏上，800×600 画布没有自适应缩小而是向右溢出，裁掉了右半边出怪区、语言按钮和半个开始键，加上玩法依赖摇鼠标和左右键，判定手机不可玩。作者 こぐわらのAIゲーム開発部，参赛页标明使用 Antigravity、Gemini 3.1 Flash Image、Stable Diffusion、Suno 与 ElevenLabs 音效；真人玩家的夸奖与建议可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320)。"
+    }
+  }
+}
