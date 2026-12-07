@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Paradise Builder (Asobiai Edition): Voxel Island Sim Made with Claude & Gemini",
-  "description": "Paradise Builder (Asobiai Edition) is a free Japanese voxel island city-builder made with Claude, Gemini, and Godot. Pick a seed, lay roads, and grow a village into a metropolis. Includes our play notes and ratings.",
+  "title": "COLA BREAK:SHAKE & SHOT: Mouse-Shaking Cola Defense Shooter Made with AI",
+  "description": "COLA BREAK:SHAKE & SHOT is a free browser defense shooter built with Antigravity, Gemini 3.1 Flash Image, Stable Diffusion, Suno, and ElevenLabs. Shake your mouse to charge pressure and blast oncoming enemies. Includes our play notes and ratings.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -89,61 +89,61 @@
       "home": "/"
     },
     "tab": "",
-    "h1": "Paradise Builder (Asobiai Edition)",
-    "lead": "A cozy SimCity-style voxel archipelago with charming sunset art and an ambitious building tree, held back a bit by finicky web-canvas popups.",
-    "cover_alt": "Screenshot of パラダイス ビルダー asobiai版",
-    "play_label": "Play on asobiai.games",
-    "embed_note": "Plays on ことやん's asobiai.games page. We link to the original instead of copying it.",
+    "h1": "COLA BREAK:SHAKE ＆ SHOT",
+    "lead": "A tactile jam winner that turns frantic vertical mouse-shaking into soda pressure and rewards you with a five-bean Coffee Break.",
+    "cover_alt": "Screenshot of COLA BREAK:SHAKE ＆ SHOT",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on こぐわらのAIゲーム開発部's itch.io page. We link to the original instead of copying it.",
     "takedown": "/contact",
     "g": {
-      "id": "paradise-builder-asobiai",
-      "no": "90",
-      "title": "パラダイス ビルダー asobiai版",
-      "author": "ことやん",
-      "author_url": "https://asobiai.games/u/user1647",
-      "url": "https://asobiai.games/g/xq7pqu8ma6?hl=ja",
-      "platform": "asobiai.games",
-      "model": "Claude / Gemini",
-      "model_src": "https://asobiai.games/g/xq7pqu8ma6?hl=ja",
+      "id": "cola-break-shake-shot",
+      "no": "87",
+      "title": "COLA BREAK:SHAKE ＆ SHOT",
+      "author": "こぐわらのAIゲーム開発部",
+      "author_url": "https://koguwara.itch.io/",
+      "url": "https://koguwara.itch.io/cola-break-shake-shot",
+      "platform": "itch.io",
+      "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320",
       "mobile_text": "Best on a computer",
       "played": "2026-12-07",
       "is_played": true,
-      "score": "2.8",
+      "score": "3.4",
       "scores": {
-        "fun": 3,
-        "polish": 3,
-        "mobile": 2,
-        "ai_use": 3
+        "fun": 4,
+        "polish": 4,
+        "mobile": 1,
+        "ai_use": 4
       },
       "parts": [
         {
           "label": "Fun",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         },
         {
           "label": "Polish",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         },
         {
           "label": "Phone",
-          "value": 2,
+          "value": 1,
           "segs": [
             "f",
-            "f",
+            "",
             "",
             "",
             ""
@@ -151,19 +151,19 @@
         },
         {
           "label": "AI use",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         }
       ],
       "cover": "",
       "community": "",
-      "community_src": "https://asobiai.games/g/xq7pqu8ma6?hl=ja"
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320"
     },
     "related": [
       {
@@ -227,12 +227,12 @@
 ---
 ## What we played
 
-You enter an optional map seed and choose from five island layouts (Auto, Single Island, Twin Islands, Archipelago, or Peninsula) before building up a voxel island village. We generated a random archipelago seed (3232898016), inspected the Village-to-Town goals (population 12/45, 3 farms, 2 gardens), checked the two-row building bar ranging from roads and houses up to workshops, light towers, and airstrips, selected the Farm tool, and watched the simulation run to Year 4 Month 4 as gold climbed from 1,716 to 2,688 and supply-ship deliveries lifted food from 34 to 78.
+You shake your mouse up and down to pump up pressure inside a cola bottle, then hold left-click to pop the cap and spray a parabolic stream of fizz at flying paper planes and marching sheep. Switching the title screen to Japanese (JP), we played two runs—shaking to fill the PRESSURE bar, waiting for CAP STATE to switch from CLOSED to OPEN before sweeping bubbles across air and ground lanes, and magnet-collecting dropped beans along the floor—reaching 200 points with 1/5 coffee beans and 75% cola left before hitting the Game Over screen with RESTART and image-save buttons.
 
 ## What stood out & little snags
 
-The sunset title illustration, colorful voxel terrain, clear progression milestones, and little cargo boat docking at the pier give the island real warmth, and the simulation ran steadily without crashing. On the downside, Godot took around 18 seconds to load, opening the terrain dropdown on the title screen left it sticky to dismiss until we reloaded, the in-game island chief tutorial box was similarly finicky about closing clicks, and text in the left advice panel wraps tightly.
+Turning physical mouse movement into bottle pressure feels genuinely satisfying, the graph-paper backdrop and red-haired character look adorable, liquid-pour transitions between screens feel slick, and four-language switching plus one-click score-image saving are thoughtful touches. A couple of small snags: switching to JP translates the title and Game Over screens while leaving the in-game top HUD in English, and itch.io's top-right jam badges brush the canvas edge. No crashes or errors occurred.
 
 ## On phones & credits
 
-On a 390-pixel touch screen, Asobiai fits the 16:9 frame cleanly at the top without horizontal overflow, but the dense two-row 12-column build bar and side status panels shrink far too small to read or tap reliably, and the author only lists keyboard and mouse controls (not playable on phones). Made by ことやん using Claude, Gemini, and Godot; see the AI play note on the [game page](https://asobiai.games/g/xq7pqu8ma6?hl=ja).
+On a 390-pixel portrait touch screen, the 800×600 canvas does not shrink and overflows past the right edge, cutting off the enemy spawn side, language buttons, and half of Start Game—and gameplay relies on mouse shaking plus left/right clicks, so mobile is marked not playable. Made by こぐわらのAIゲーム開発部 using Antigravity, Gemini 3.1 Flash Image, Stable Diffusion, Suno, and ElevenLabs SFX; read player praise and suggestions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320).

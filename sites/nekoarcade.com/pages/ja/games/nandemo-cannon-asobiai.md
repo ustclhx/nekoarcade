@@ -97,7 +97,7 @@
     "takedown": "/ja/contact",
     "g": {
       "id": "nandemo-cannon-asobiai",
-      "no": "89",
+      "no": "90",
       "title": "なんでもキャノン",
       "author": "だいこんだいこん",
       "author_url": "https://asobiai.games/u/user6238",

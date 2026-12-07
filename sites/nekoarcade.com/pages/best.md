@@ -192,7 +192,7 @@
         "blurb": "Floppy one-on-one physics football where balls bounce off fallen players—we edged our opener 6–5, then dropped three straight."
       },
       {
-        "no": "89",
+        "no": "90",
         "title": "なんでもキャノン",
         "author": "だいこんだいこん",
         "model": "ChatGPT / Codex",

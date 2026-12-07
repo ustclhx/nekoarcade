@@ -229,7 +229,7 @@
         "blurb": "転んだ選手やキーパーにボールが跳ね返るふにゃふにゃ1対1サッカー、初戦6-5で勝ったあと3連敗しました。"
       },
       {
-        "no": "89",
+        "no": "90",
         "title": "なんでもキャノン",
         "author": "だいこんだいこん",
         "model": "ChatGPT / Codex",
@@ -551,7 +551,7 @@
         "blurb": "相場を見て売り店を広げる和風おにぎりクリッカー、初代で10.6万個握って「鮭おにぎり Lv1」まで開発しました。"
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -593,6 +593,20 @@
         "blurb": "果物や野菜を入れて全5面クリア、タッチ操作は快適でしたが、水位100%なのに残り17 Lと出る表示には戸惑いました。"
       },
       {
+        "no": "87",
+        "title": "COLA BREAK:SHAKE ＆ SHOT",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/cola-break-shake-shot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "マウスを激しく振って炭酸圧をため、泡の放物線で紙飛行機や羊を押し返す防衛シューター。2回目に200点を記録しました。"
+      },
+      {
         "no": "53",
         "title": "Regrowth",
         "author": "quantumcodemonk",
@@ -607,7 +621,7 @@
         "blurb": "植物を広げるパズルは4面まで抜けて5面で詰まり、設計は面白いのにリセット不調とスマホの見切れが惜しい。"
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -633,20 +647,6 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "221回タスクをこなして16.59仮想ドルまで増やしたものの、ログやスマホ操作が快適なぶん、同じ連打が続きます。"
-      },
-      {
-        "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "プレイして評価済み",
-        "cover": "",
-        "href": "/ja/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "asobiai.games",
-        "blurb": "Asobiaiで遊べる立体ブロックの島づくりシム。補給船が寄る群島を4年目4月まで見守りながら建築ツリーを確かめました。"
       },
       {
         "no": "20",
@@ -1421,7 +1421,7 @@
     ],
     "sign": {
       "count": "92本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/paradise-builder-asobiai /ja/games/sketching-fish /ja/games/zero-charge",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [

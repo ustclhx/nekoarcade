@@ -514,7 +514,7 @@
         "blurb": "相場を見て売り店を広げる和風おにぎりクリッカー、初代で10.6万個握って「鮭おにぎり Lv1」まで開発しました。"
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -570,7 +570,7 @@
         "blurb": "植物を広げるパズルは4面まで抜けて5面で詰まり、設計は面白いのにリセット不調とスマホの見切れが惜しい。"
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -596,20 +596,6 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "221回タスクをこなして16.59仮想ドルまで増やしたものの、ログやスマホ操作が快適なぶん、同じ連打が続きます。"
-      },
-      {
-        "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "プレイして評価済み",
-        "cover": "",
-        "href": "/ja/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "asobiai.games",
-        "blurb": "Asobiaiで遊べる立体ブロックの島づくりシム。補給船が寄る群島を4年目4月まで見守りながら建築ツリーを確かめました。"
       },
       {
         "no": "20",

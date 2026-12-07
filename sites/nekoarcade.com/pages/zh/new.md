@@ -123,20 +123,6 @@
       },
       {
         "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "我们玩过并打了分",
-        "cover": "",
-        "href": "/zh/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "在 asobiai.games",
-        "blurb": "Asobiai 上的方块立体海岛建造模拟，我们开了随机群岛一路跑进第 4 年 4 月，看了建筑树、补给船和升镇目标。"
-      },
-      {
-        "no": "89",
         "title": "なんでもキャノン",
         "author": "だいこんだいこん",
         "model": "ChatGPT / Codex",
@@ -150,7 +136,7 @@
         "blurb": "把冰箱、洗衣机、椅子和泰迪熊统统塞进大炮往框里叠的物理计分游戏，我们打完 15 发稳稳叠出 2080 分。"
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -164,7 +150,7 @@
         "blurb": "1973 年夏天川崎多摩区的第一人称割草生活模拟，我们在电线杆和远处的摩天轮下从早七点溜达到七点半。"
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -176,6 +162,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "干净利落的日式 3D 点击密室逃脱，我们找到螺丝刀拆了衣柜木板，又靠乱序书架破译 945 打开抽屉拿到了第 2 张纸条。"
+      },
+      {
+        "no": "87",
+        "title": "COLA BREAK:SHAKE ＆ SHOT",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/cola-break-shake-shot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "上下狂晃鼠标给可乐瓶加压，按住左键喷碳酸泡泡击退纸飞机和绵羊的防守射击，我们在第二局打到 200 分。"
       },
       {
         "no": "86",

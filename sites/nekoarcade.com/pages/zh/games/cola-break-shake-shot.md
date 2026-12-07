@@ -1,7 +1,7 @@
 ---
 {
-  "title": "パラダイス ビルダー asobiai版：方块海岛建设模拟 - Neko Arcade",
-  "description": "パラダイス ビルダー asobiai版 是用 Claude、Gemini 和 Godot 做的免费方块海岛建设网页游戏。附试玩记录和评分。",
+  "title": "COLA BREAK:SHAKE ＆ SHOT：摇晃可乐喷射防守射击游戏 - Neko Arcade",
+  "description": "COLA BREAK:SHAKE ＆ SHOT 是用 Antigravity、Gemini 3.1 Flash Image、Stable Diffusion、Suno 等工具做的免费网页防守射击：摇鼠标给可乐加压、喷射泡泡退敌。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -89,61 +89,61 @@
       "home": "/zh"
     },
     "tab": "",
-    "h1": "パラダイス ビルダー asobiai版（乐园建造者）",
-    "lead": "日落封面和小船靠岸都很讨喜的类模拟城市海岛箱庭，不过网页画布里的弹窗点击有点挑位置。",
-    "cover_alt": "パラダイス ビルダー asobiai版 游戏画面",
-    "play_label": "去 asobiai.games 玩",
-    "embed_note": "这款游戏在 ことやん 的 asobiai.games 页面玩，本站不搬运，只放链接。",
+    "h1": "COLA BREAK:SHAKE ＆ SHOT（可乐摇摇射）",
+    "lead": "把上下狂晃鼠标的手感直接变成给可乐瓶加压的创意小游戏，还拿下了一届 AI 游戏创作赛冠军。",
+    "cover_alt": "COLA BREAK:SHAKE ＆ SHOT 游戏画面",
+    "play_label": "去 itch.io 玩",
+    "embed_note": "这款游戏在 こぐわらのAIゲーム開発部 的 itch.io 页面玩，本站不搬运，只放链接。",
     "takedown": "/zh/contact",
     "g": {
-      "id": "paradise-builder-asobiai",
-      "no": "90",
-      "title": "パラダイス ビルダー asobiai版",
-      "author": "ことやん",
-      "author_url": "https://asobiai.games/u/user1647",
-      "url": "https://asobiai.games/g/xq7pqu8ma6?hl=ja",
-      "platform": "asobiai.games",
-      "model": "Claude / Gemini",
-      "model_src": "https://asobiai.games/g/xq7pqu8ma6?hl=ja",
+      "id": "cola-break-shake-shot",
+      "no": "87",
+      "title": "COLA BREAK:SHAKE ＆ SHOT",
+      "author": "こぐわらのAIゲーム開発部",
+      "author_url": "https://koguwara.itch.io/",
+      "url": "https://koguwara.itch.io/cola-break-shake-shot",
+      "platform": "itch.io",
+      "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320",
       "mobile_text": "建议用电脑",
       "played": "2026-12-07",
       "is_played": true,
-      "score": "2.8",
+      "score": "3.4",
       "scores": {
-        "fun": 3,
-        "polish": 3,
-        "mobile": 2,
-        "ai_use": 3
+        "fun": 4,
+        "polish": 4,
+        "mobile": 1,
+        "ai_use": 4
       },
       "parts": [
         {
           "label": "好玩",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         },
         {
           "label": "完成度",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         },
         {
           "label": "手机",
-          "value": 2,
+          "value": 1,
           "segs": [
             "f",
-            "f",
+            "",
             "",
             "",
             ""
@@ -151,19 +151,19 @@
         },
         {
           "label": "AI 用得巧",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         }
       ],
       "cover": "",
       "community": "",
-      "community_src": "https://asobiai.games/g/xq7pqu8ma6?hl=ja"
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320"
     },
     "related": [
       {
@@ -227,12 +227,12 @@
 ---
 ## 我们玩下来
 
-开局可输入地图种子并在五种地形（自动、一岛、双子岛、群岛、半岛）里挑一张方块海岛从村子建起。我们载入随机群岛（Seed 3232898016），查看了「村→町」目标（人口 12/45、农田 0/3、花园 0/2）、底部两排从道路民宅一直排到市场、工房和轻型机场的建筑栏，以及右侧视角和光/污染范围面板；点选农田工具并观察岛屿一路运行到第 4 年 4 月，金币从 1716 涨到 2688，食料也随着补给船靠岸从 34 涨到 78。
+上下猛晃鼠标给可乐瓶充压，再按住左键等瓶盖拧开，沿抛物线喷出碳酸泡泡击退空中纸飞机和地面绵羊。我们在标题页切成日语（JP）打了两局，反复体验摇鼠标冲高 PRESSURE 压力条、等 CAP STATE 从 CLOSED 变成 OPEN 后扫射空地敌人并贴地吸附咖啡豆，最高打到 200 分、收到 1/5 颗咖啡豆（可乐余量 75%），还看到了结算页的「新記録達成！」和重开、保存图片按钮。
 
 ## 亮点和小毛病
 
-日落插画和方块海岛观感温馨，升级目标与建筑树规划清晰，小货船驶向栈桥卸货的细节很有生活气。毛病在于 Godot 网页版首次载入约需 18 秒，标题页地形下拉菜单点开后偏难收起（重开才恢复），进岛后的岛长引导弹窗按钮也比较挑点击位置，左侧建议栏的文字换行偏挤。全程无崩溃报错。
+摇鼠标蓄压配抛物线气泡喷射的物理手感很解压，方格本美术和红发小男孩角色讨喜，开局和结算时的液体倾倒转场丝滑，四国语言切换和一键存图也很贴心。小毛病是标题页切成 JP 后，局内顶部 HUD（SCORE / PRESSURE / COLA LEFT 等）仍保持英文，且 itch.io 右上角的比赛浮标会轻微擦到画布边缘。全程无报错卡死。
 
 ## 手机和作者
 
-390 像素宽触屏上虽然画面按 16:9 完整收进顶部框内不溢出，但两排建造菜单和左右信息栏缩得过小难以读清和点准，且作者仅标注键鼠操作，判定手机不可玩。作者 ことやん，工具栏标明使用 Claude、Gemini 与 Godot；页面留言可看[作品页](https://asobiai.games/g/xq7pqu8ma6?hl=ja)。
+390 像素宽竖屏上，800×600 画布没有自适应缩小而是向右溢出，裁掉了右半边出怪区、语言按钮和半个开始键，加上玩法依赖摇鼠标和左右键，判定手机不可玩。作者 こぐわらのAIゲーム開発部，参赛页标明使用 Antigravity、Gemini 3.1 Flash Image、Stable Diffusion、Suno 与 ElevenLabs 音效；真人玩家的夸奖与建议可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320)。

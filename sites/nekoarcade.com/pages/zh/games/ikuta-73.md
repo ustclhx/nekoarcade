@@ -97,7 +97,7 @@
     "takedown": "/zh/contact",
     "g": {
       "id": "ikuta-73",
-      "no": "88",
+      "no": "89",
       "title": "Ikuta '73",
       "author": "plinth",
       "author_url": "https://plinthcybernetics.itch.io/",

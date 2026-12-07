@@ -229,7 +229,7 @@
         "blurb": "球撞到倒地球员和门将会乱弹的软趴趴一对一足球，我们首场 6–5 险胜，接着三连败。"
       },
       {
-        "no": "89",
+        "no": "90",
         "title": "なんでもキャノン",
         "author": "だいこんだいこん",
         "model": "ChatGPT / Codex",
@@ -551,7 +551,7 @@
         "blurb": "看行情卖饭团的和风点击游戏：我们初代捏出 10.6 万个，还研发出「鮭おにぎり Lv1」。"
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -593,6 +593,20 @@
         "blurb": "我们通了五关果蔬沉浮还逼电脑溢水，触屏顺手，就是显示100%却剩17 L把我们看懵了。"
       },
       {
+        "no": "87",
+        "title": "COLA BREAK:SHAKE ＆ SHOT",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/cola-break-shake-shot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "上下狂晃鼠标给可乐瓶加压，按住左键喷碳酸泡泡击退纸飞机和绵羊的防守射击，我们在第二局打到 200 分。"
+      },
+      {
         "no": "53",
         "title": "Regrowth",
         "author": "quantumcodemonk",
@@ -607,7 +621,7 @@
         "blurb": "这款让植物蔓延的解谜我们过了前四关、卡在第五关；路线挺有层次，但重置失灵和手机裁边有点拖后腿。"
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -633,20 +647,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "我们做221个小任务从不到1美元攒到16.59虚拟美元，日志和手机点按都顺，就是太重复了。"
-      },
-      {
-        "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "我们玩过并打了分",
-        "cover": "",
-        "href": "/zh/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "在 asobiai.games",
-        "blurb": "Asobiai 上的方块立体海岛建造模拟，我们开了随机群岛一路跑进第 4 年 4 月，看了建筑树、补给船和升镇目标。"
       },
       {
         "no": "20",
@@ -1421,7 +1421,7 @@
     ],
     "sign": {
       "count": "92 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/paradise-builder-asobiai /zh/games/sketching-fish /zh/games/zero-charge",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [

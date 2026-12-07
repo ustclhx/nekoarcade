@@ -123,20 +123,6 @@
       },
       {
         "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "プレイして評価済み",
-        "cover": "",
-        "href": "/ja/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "asobiai.games",
-        "blurb": "Asobiaiで遊べる立体ブロックの島づくりシム。補給船が寄る群島を4年目4月まで見守りながら建築ツリーを確かめました。"
-      },
-      {
-        "no": "89",
         "title": "なんでもキャノン",
         "author": "だいこんだいこん",
         "model": "ChatGPT / Codex",
@@ -150,7 +136,7 @@
         "blurb": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。"
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -164,7 +150,7 @@
         "blurb": "1973年夏の川崎・多摩区を歩く一人称シム。電線と遠くの観覧車を眺めながら、朝7時から7時30分まで庭を巡りました。"
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -176,6 +162,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "すっきりした3Dの王道脱出ゲーム。ドライバーで板を外し、巻数が並ばない本棚の謎945を解いて引き出しを開けました。"
+      },
+      {
+        "no": "87",
+        "title": "COLA BREAK:SHAKE ＆ SHOT",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/cola-break-shake-shot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "マウスを激しく振って炭酸圧をため、泡の放物線で紙飛行機や羊を押し返す防衛シューター。2回目に200点を記録しました。"
       },
       {
         "no": "86",

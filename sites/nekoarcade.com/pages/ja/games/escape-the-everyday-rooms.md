@@ -97,7 +97,7 @@
     "takedown": "/ja/contact",
     "g": {
       "id": "escape-the-everyday-rooms",
-      "no": "87",
+      "no": "88",
       "title": "Escape the Everyday Rooms",
       "author": "errguess40",
       "author_url": "https://errguess40.itch.io/",

@@ -514,7 +514,7 @@
         "blurb": "A cozy Japanese rice-ball clicker with market prices and recipes: we hit 106,000 onigiri and unlocked a salmon recipe in our first generation."
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -570,7 +570,7 @@
         "blurb": "A plant-spreading puzzle we cleared through level four before stalling on five; clever routing, but reset bugs and a cropped phone screen hurt."
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -596,20 +596,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "We clicked 221 tasks to turn under $1 into $16.59 virtual cash; the income log and phone taps work smoothly, just super repetitive."
-      },
-      {
-        "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "Played and scored by us",
-        "cover": "",
-        "href": "/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "on asobiai.games",
-        "blurb": "A voxel island city-builder on Asobiai with supply ships and a full town tech tree; we watched our archipelago run to Year 4 while testing its tools."
       },
       {
         "no": "20",

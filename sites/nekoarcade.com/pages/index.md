@@ -229,7 +229,7 @@
         "blurb": "Floppy one-on-one physics football where balls bounce off fallen players—we edged our opener 6–5, then dropped three straight."
       },
       {
-        "no": "89",
+        "no": "90",
         "title": "なんでもキャノン",
         "author": "だいこんだいこん",
         "model": "ChatGPT / Codex",
@@ -551,7 +551,7 @@
         "blurb": "A cozy Japanese rice-ball clicker with market prices and recipes: we hit 106,000 onigiri and unlocked a salmon recipe in our first generation."
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -593,6 +593,20 @@
         "blurb": "We cleared all five fruit-tank stages and made the computer overflow; great on touch, though showing 100% with 17 L left confused us."
       },
       {
+        "no": "87",
+        "title": "COLA BREAK:SHAKE ＆ SHOT",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/cola-break-shake-shot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Shake your mouse to pressurize a cola bottle and spray fizzy arcs at paper planes and sheep; we scored 200 points on our second run."
+      },
+      {
         "no": "53",
         "title": "Regrowth",
         "author": "quantumcodemonk",
@@ -607,7 +621,7 @@
         "blurb": "A plant-spreading puzzle we cleared through level four before stalling on five; clever routing, but reset bugs and a cropped phone screen hurt."
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -633,20 +647,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "We clicked 221 tasks to turn under $1 into $16.59 virtual cash; the income log and phone taps work smoothly, just super repetitive."
-      },
-      {
-        "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "Played and scored by us",
-        "cover": "",
-        "href": "/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "on asobiai.games",
-        "blurb": "A voxel island city-builder on Asobiai with supply ships and a full town tech tree; we watched our archipelago run to Year 4 while testing its tools."
       },
       {
         "no": "20",
@@ -1421,7 +1421,7 @@
     ],
     "sign": {
       "count": "92 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/paradise-builder-asobiai /games/sketching-fish /games/zero-charge",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [

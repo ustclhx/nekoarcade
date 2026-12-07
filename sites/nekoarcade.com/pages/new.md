@@ -123,20 +123,6 @@
       },
       {
         "no": "90",
-        "title": "パラダイス ビルダー asobiai版",
-        "author": "ことやん",
-        "model": "Claude / Gemini",
-        "score": "2.8",
-        "basis": "Played and scored by us",
-        "cover": "",
-        "href": "/games/paradise-builder-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "on asobiai.games",
-        "blurb": "A voxel island city-builder on Asobiai with supply ships and a full town tech tree; we watched our archipelago run to Year 4 while testing its tools."
-      },
-      {
-        "no": "89",
         "title": "なんでもキャノン",
         "author": "だいこんだいこん",
         "model": "ChatGPT / Codex",
@@ -150,7 +136,7 @@
         "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
       },
       {
-        "no": "88",
+        "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
         "model": "Claude Code (Opus 5) / Grok Build",
@@ -164,7 +150,7 @@
         "blurb": "A quiet 1973 Kawasaki lawn-mowing sim with Murakami-style narration; we wandered the sunlit yard from 7:00 to 7:30 am beneath power lines and a distant Ferris wheel."
       },
       {
-        "no": "87",
+        "no": "88",
         "title": "Escape the Everyday Rooms",
         "author": "errguess40",
         "model": "Claude Opus 5.5",
@@ -176,6 +162,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "A crisp Japanese 3D point-and-click escape room; we unscrewed the closet board, cracked the shuffled bookshelf code 945, and unlocked Memo 2."
+      },
+      {
+        "no": "87",
+        "title": "COLA BREAK:SHAKE ＆ SHOT",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/cola-break-shake-shot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Shake your mouse to pressurize a cola bottle and spray fizzy arcs at paper planes and sheep; we scored 200 points on our second run."
       },
       {
         "no": "86",

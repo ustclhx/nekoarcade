@@ -1,7 +1,7 @@
 ---
 {
-  "title": "パラダイス ビルダー asobiai版｜立体島の街づくりシム - Neko Arcade",
-  "description": "パラダイス ビルダー asobiai版はClaudeとGemini、Godotで作られた無料の街づくりブラウザゲーム。シード値と地形を選んで島を育てます。試遊メモと評価つき。",
+  "title": "COLA BREAK:SHAKE ＆ SHOT｜コーラを振って撃つ防衛シューティング - Neko Arcade",
+  "description": "COLA BREAK:SHAKE ＆ SHOTはAntigravityやGemini 3.1 Flash Image、Stable Diffusion、Sunoなどで制作された無料のブラウザ防衛シューティング。マウスを振って圧力をため泡で敵を倒します。試遊メモと評価つき。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -89,61 +89,61 @@
       "home": "/ja"
     },
     "tab": "",
-    "h1": "パラダイス ビルダー asobiai版",
-    "lead": "夕焼けのタイトル絵や補給船の行き来が和む箱庭シムですが、ブラウザ上のポップアップ操作には少しクセがありました。",
-    "cover_alt": "パラダイス ビルダー asobiai版のゲーム画面",
-    "play_label": "asobiai.gamesで遊ぶ",
-    "embed_note": "このゲームはasobiai.gamesのことやんさんのページで遊べます。コピーせずそのままリンクしています。",
+    "h1": "COLA BREAK:SHAKE ＆ SHOT",
+    "lead": "マウスを上下に振る動きをそのまま炭酸チャージに落とし込んだ、手触り抜群のゲームジャム優勝作です。",
+    "cover_alt": "COLA BREAK:SHAKE ＆ SHOTのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのこぐわらのAIゲーム開発部さんのページで遊べます。コピーせずそのままリンクしています。",
     "takedown": "/ja/contact",
     "g": {
-      "id": "paradise-builder-asobiai",
-      "no": "90",
-      "title": "パラダイス ビルダー asobiai版",
-      "author": "ことやん",
-      "author_url": "https://asobiai.games/u/user1647",
-      "url": "https://asobiai.games/g/xq7pqu8ma6?hl=ja",
-      "platform": "asobiai.games",
-      "model": "Claude / Gemini",
-      "model_src": "https://asobiai.games/g/xq7pqu8ma6?hl=ja",
+      "id": "cola-break-shake-shot",
+      "no": "87",
+      "title": "COLA BREAK:SHAKE ＆ SHOT",
+      "author": "こぐわらのAIゲーム開発部",
+      "author_url": "https://koguwara.itch.io/",
+      "url": "https://koguwara.itch.io/cola-break-shake-shot",
+      "platform": "itch.io",
+      "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320",
       "mobile_text": "パソコン向き",
       "played": "2026-12-07",
       "is_played": true,
-      "score": "2.8",
+      "score": "3.4",
       "scores": {
-        "fun": 3,
-        "polish": 3,
-        "mobile": 2,
-        "ai_use": 3
+        "fun": 4,
+        "polish": 4,
+        "mobile": 1,
+        "ai_use": 4
       },
       "parts": [
         {
           "label": "おもしろさ",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         },
         {
           "label": "完成度",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         },
         {
           "label": "スマホ",
-          "value": 2,
+          "value": 1,
           "segs": [
             "f",
-            "f",
+            "",
             "",
             "",
             ""
@@ -151,19 +151,19 @@
         },
         {
           "label": "AIの使い方",
-          "value": 3,
+          "value": 4,
           "segs": [
             "f",
             "f",
             "f",
-            "",
+            "f",
             ""
           ]
         }
       ],
       "cover": "",
       "community": "",
-      "community_src": "https://asobiai.games/g/xq7pqu8ma6?hl=ja"
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320"
     },
     "related": [
       {
@@ -227,12 +227,12 @@
 ---
 ## 遊んでみて
 
-シード値と5種類の地形タイプ（おまかせ・一島・双子島・群島・半島）から立体ブロックの島を作って育てる建設シムです。ランダム群島（Seed 3232898016）で始め、「村→町」の条件（人口12/45、実りの畑0/3、花園0/2）や、道路・家・畑から星屑の市場・からくり工房・軽飛行場まで並ぶ2段の建築メニュー、右側の回転・拡大・光と汚染範囲ボタンを確認。畑ツールを選びつつ4年目4月まで時間を進め、金貨が1716から2688へ、補給船の入港で食料が34から78へ増える流れを見届けました。
+マウスを上下に激しく振ってボトルの炭酸圧を高め、左クリック長押しでキャップを開けて紙飛行機と羊の群れを泡の放物線で押し返す防衛シューターです。タイトルで日本語（JP）に切り替えて2回プレイし、PRESSUREゲージを振ってため、CAP STATEがCLOSEDからOPENへ切り替わってから空と地上の敵へ連射しつつ床のコーヒー豆を吸着回収。200点・コーヒー豆1/5・残量75%まで進め、ゲームオーバー画面の新記録表示やRESTART・画像保存ボタンも確かめました。
 
 ## よかった点と引っかかった点
 
-夕焼けのタイトル絵や親しみやすいブロック地形、目標の分かりやすさ、波止場へ船が着く細かな動きに温かみがあります。一方でGodotの初回起動に約18秒かかり、タイトルの地形プルダウンを開くと閉じづらく再読み込みが必要だったほか、島長の案内ウインドウもクリック位置にシビアで閉じにくく、左のアドバイス欄も改行が詰まり気味でした。クラッシュやエラーはありません。
+マウスを振る動作と泡の飛び方が気持ちよく連動し、方眼紙の背景や赤髪キャラの可愛さ、画面切り替わりの飲み物が注がれる演出も丁寧です。4言語切替とワンクリック画像保存も気が利いています。細かい引っかかりは、JPを選んでもプレイ中の上部HUD（SCOREやPRESSUREなど）が英語のまま残る点と、itch.io右上のジャム表示が枠の端にわずかに掛かる点。エラーやフリーズはありません。
 
 ## スマホと作者
 
-390ピクセル幅では16:9枠自体ははみ出さず収まりますが、下部の2段メニューや左右の情報欄が極端に小さくなって正確に押しづらく、操作表記もキーボードとマウスのみのためスマホ非対応としました。作者は ことやん、使用ツールは Claude・Gemini・Godot。AIプレイ感想は[作品ページ](https://asobiai.games/g/xq7pqu8ma6?hl=ja)で確認できます。
+390ピクセル幅の縦画面では800×600の画面が縮小されず右へはみ出し、敵の出現側や言語ボタン、START GAMEの半分が切れるうえ、マウス振り＋左右クリック前提のためスマホ非対応としました。作者は こぐわらのAIゲーム開発部、使用ツールは Antigravity・Gemini 3.1 Flash Image・Stable Diffusion・Suno・ElevenLabs。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320)で読めます。
