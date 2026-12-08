@@ -1,7 +1,7 @@
 ---
 {
-  "title": "COLA BREAK:SHAKE & SHOT: Mouse-Shaking Cola Defense Shooter Made with AI",
-  "description": "COLA BREAK:SHAKE & SHOT is a free browser defense shooter built with Antigravity, Gemini 3.1 Flash Image, Stable Diffusion, Suno, and ElevenLabs. Shake your mouse to charge pressure and blast oncoming enemies. Includes our play notes and ratings.",
+  "title": "COLA BREAK: Shake & Shot – Cola Defense Shooter Made with AI",
+  "description": "COLA BREAK:SHAKE & SHOT is a free browser defense shooter made with AI tools. Shake the mouse to build cola pressure and blast enemies. Play notes and ratings.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",

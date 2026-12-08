@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Ikuta '73: 1973 Tokyo Summer Lawn-Mowing Sim Made with Claude Code",
-  "description": "Ikuta '73 is a free browser first-person slice-of-life sim built with Claude Code (Opus 5) and Grok Build. Manage sun stamina in 1973 Kawasaki. Includes our play notes and ratings.",
+  "title": "Ikuta '73: 1973 Summer Lawn-Mowing Sim Made with Claude Code",
+  "description": "Ikuta '73 is a free first-person browser sim built with Claude Code and Grok Build. Manage sun and stamina in 1973 Kawasaki. Our play notes and ratings.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
