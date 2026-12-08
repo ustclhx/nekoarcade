@@ -35,11 +35,12 @@ test('放开的英日详情页，内容更新日期（站点地图 lastmod）是
         assert.equal(m.content?.modified, b.date, `${dir}/${id}.md：放开日要写进 content.modified，改 gen/build.ts 的 write`);
       }
 });
-test('放开的英日详情页，标题不超过 60 字、描述不超过 160 字（引擎体检的上限，超了搜索结果里会被截断）', () => {
+test('放开的英日详情页，标题不超过 60、描述不超过 160（按引擎体检的算法：字符串 length，标题先去首尾空白；超了搜索结果里会被截断）', () => {
   for (const id of released)
     for (const dir of [join(pages, 'games'), join(pages, 'ja', 'games')]) {
       const m = meta(join(dir, `${id}.md`)) as { title?: string; description?: string };
-      assert.ok([...(m.title ?? '')].length <= 60, `${dir}/${id}.md 标题 ${[...(m.title ?? '')].length} 字：改 gen/reviews/${id}.json 的 detail.title`);
-      assert.ok([...(m.description ?? '')].length <= 160, `${dir}/${id}.md 描述 ${[...(m.description ?? '')].length} 字：改 gen/reviews/${id}.json 的 detail.description`);
+      const t = (m.title ?? '').trim().length, d = (m.description ?? '').length;
+      assert.ok(t <= 60, `${dir}/${id}.md 标题 ${t}：改 gen/reviews/${id}.json 的 detail.title`);
+      assert.ok(d <= 160, `${dir}/${id}.md 描述 ${d}：改 gen/reviews/${id}.json 的 detail.description`);
     }
 });
