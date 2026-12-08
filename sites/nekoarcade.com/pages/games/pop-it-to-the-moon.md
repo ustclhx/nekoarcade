@@ -231,7 +231,7 @@ You hold one button to heat a frying pan over flames and release to catch popped
 
 ## What stood out & little snags
 
-The hand-drawn art feels warm and lively, watching popcorn swallow the kitchen, house, and street makes progression tangibly funny, and browser auto-save picks right back up where you left off. A few small snags appeared: there is no post-batch breakdown of unpopped versus burnt kernels, the upgrade highlight cycles quickly enough to misclick, and pressing P did not pause unless keyboard focus was inside the canvas. No crashes or errors occurred.
+The hand-drawn style feels warm and lively, watching popcorn swallow the kitchen, house, and street makes progression tangibly funny, and browser auto-save picks right back up where you left off. A few small snags appeared: there is no post-batch breakdown of unpopped versus burnt kernels, the upgrade highlight cycles quickly enough to misclick, and pressing P did not pause unless keyboard focus was inside the canvas. No crashes or errors occurred.
 
 ## On phones & credits
 
