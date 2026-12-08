@@ -159,6 +159,20 @@
         "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/zh/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "单键按住加热、松手接爆米花的增量小游戏，我们一路埋过碗、厨房、房屋和街道，堆进了城市阶段。"
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -255,6 +269,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "在蜡笔素描本里按单键踩节奏钓鱼，我们在湖泊图鉴里钓上了两条文具主题鱼，还翻看了四个区域的图鉴。"
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
+        "href": "/zh/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
       },
       {
         "no": "19",
@@ -397,6 +425,20 @@
         "blurb": "送完最后一份礼物被反锁的像素恐怖逃脱：我们在走廊背对小孩被抓，二周目直接输密码还撞出彩蛋。"
       },
       {
+        "no": "96",
+        "title": "Sleepwalk Stage",
+        "author": "YAMA GAMING STUDIO",
+        "model": "Claude",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-sleepwalk-stage.518c9cef1f.jpg",
+        "href": "/zh/games/sleepwalk-stage",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "不操控梦游主演、改点舞台活板门、屏风和升降台护送他回床的剧场像素解谜，我们以 3/3 满梦境连过第 1 幕前 3 关。"
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -409,6 +451,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "一块电池同时当燃料、血量和车灯的 3D 霓虹摩托跑酷，我们开过载冲过 696m，最高跑到 867m 撞毁。"
+      },
+      {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
+        "href": "/zh/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
       },
       {
         "no": "16",
@@ -563,6 +619,34 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "干净利落的日式 3D 点击密室逃脱，我们找到螺丝刀拆了衣柜木板，又靠乱序书架破译 945 打开抽屉拿到了第 2 张纸条。"
+      },
+      {
+        "no": "94",
+        "title": "HAPPY BIRTHDAY THE EARTH!!!",
+        "author": "ryokucha-yunomi",
+        "model": "KIRO / Gemini",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-happy-birthday-the-earth.feadc956c5.png",
+        "href": "/zh/games/happy-birthday-the-earth",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "萌系地球从冥王代一路吹灭各时代生日蜡烛的科普点击游戏，我们打倒首只饼干 Boss 并把进度推到了原生代第 198 根蜡烛。"
+      },
+      {
+        "no": "93",
+        "title": "ECHO NOEIN: 残響戦線",
+        "author": "noanoa",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
+        "href": "/zh/games/echo-noein-battlefront",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
       },
       {
         "no": "11",
@@ -1420,18 +1504,18 @@
       }
     ],
     "sign": {
-      "count": "92 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge",
+      "count": "98 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "Zero Charge"
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is"
       },
       {
         "label": "新收录",
-        "title": "Sketching Fish"
+        "title": "Wool done! (a counting sheep game)"
       },
       {
         "label": "评分最高",
@@ -1459,6 +1543,15 @@
       },
       {
         "rank": "3RD",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "model_px": true,
+        "score": "4.0",
+        "href": "/zh/games/pop-it-to-the-moon",
+        "external": false
+      },
+      {
+        "rank": "4TH",
         "title": "HEIR GUITAR",
         "model": "Claude / Gemini",
         "model_px": true,
@@ -1467,21 +1560,12 @@
         "external": false
       },
       {
-        "rank": "4TH",
+        "rank": "5TH",
         "title": "ちいさな勇者のダンジョン",
         "model": "Claude Code / Codex / Suno",
         "model_px": true,
         "score": "4.0",
         "href": "/zh/games/little-heros-dungeon-asobiai",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Prompt Panic",
-        "model": "Claude",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/zh/games/prompt-panic",
         "external": false
       }
     ],

@@ -330,5 +330,29 @@
   "santa-escape": {
     "src": "/_a/cover-santa-escape.bd4a1dd00b.png",
     "from": "https://raw.githubusercontent.com/poe125/zenn_content/main/articles/images/santa_title.png"
+  },
+  "pop-it-to-the-moon": {
+    "src": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+    "from": "https://img.itch.zone/aW1nLzMyOTg2ODI5LnBuZw==/original/LkeaAE.png"
+  },
+  "sleepwalk-stage": {
+    "src": "/_a/cover-sleepwalk-stage.518c9cef1f.jpg",
+    "from": "https://img.itch.zone/aW1nLzMyMjQ2MTkwLmpwZWc=/original/S3XvwO.jpeg"
+  },
+  "wool-done": {
+    "src": "/_a/cover-wool-done.01994aa380.png",
+    "from": "https://img.itch.zone/aW1nLzMyMzIyMzU0LnBuZw==/original/HMiG6C.png"
+  },
+  "echo-noein-battlefront": {
+    "src": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
+    "from": "https://img.itch.zone/aW1nLzMyMTQ1MDUzLnBuZw==/original/UN76eL.png"
+  },
+  "yurei-no-iru-heya": {
+    "src": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
+    "from": "https://img.itch.zone/aW1nLzI4MzU4MTQwLnBuZw==/original/IQI%2FPx.png"
+  },
+  "happy-birthday-the-earth": {
+    "src": "/_a/cover-happy-birthday-the-earth.feadc956c5.png",
+    "from": "https://img.itch.zone/aW1nLzMxMzQxNDI1LnBuZw==/original/UtYhXo.png"
   }
 }

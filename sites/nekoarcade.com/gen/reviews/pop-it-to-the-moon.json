@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-08",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "One-button popcorn incremental where holding heats the pan and letting go catches the pop; we buried the bowl, kitchen, house, and street on our way into the city.",
+    "ja": "長押しで加熱、離してキャッチするワンボタンのポップコーン育成ゲーム。ボウルからキッチン、家、通りまで埋め尽くし、街の途中まで積み上げました。",
+    "zh": "单键按住加热、松手接爆米花的增量小游戏，我们一路埋过碗、厨房、房屋和街道，堆进了城市阶段。"
+  },
+  "detail": {
+    "title": {
+      "en": "Pop it to the Moon!: One-Button Popcorn Game Made with Claude",
+      "ja": "Pop it to the Moon!｜ワンボタンのポップコーン育成ゲーム - Neko Arcade",
+      "zh": "Pop it to the Moon!：单键爆米花增量网页游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Pop it to the Moon! is a free browser incremental game made with Claude where one button heats the pan, catches popcorn, and picks upgrades. Includes our play notes and ratings.",
+      "ja": "Pop it to the Moon!はClaudeで制作された無料のワンボタン・ブラウザゲーム。長押しでポップコーンを弾けさせ、街や月まで埋め尽くします。試遊メモと評価つき。",
+      "zh": "Pop it to the Moon! 是用 Claude 做的免费单键爆米花增量网页游戏：按住加热、松手接住爆米花一路堆向月球。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Pop it to the Moon!",
+      "ja": "Pop it to the Moon! ─ ワンボタンのポップコーン育成",
+      "zh": "Pop it to the Moon!（爆米花堆上月球）"
+    },
+    "lead": {
+      "en": "Hold a second too long and the batch burns, let go early and you leave triple-value red kernels behind—all controlled by a single press.",
+      "ja": "1秒長すぎれば焦げ、早すぎれば3倍価値の赤い粒を逃してしまう——加熱から強化選びまでボタンひとつで完結するポップコーンゲームです。",
+      "zh": "多按一秒就烤焦，松早了又错过抵三颗的红玉米粒——加热、接锅和挑升级全靠一个键搞定。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou hold one button to heat a frying pan over flames and release to catch popped kernels before they scorch, piling popcorn higher across escalating backdrops. We cleared four milestones in a row—Bury the bowl (25), Bury the kitchen (85), Bury the house (220), and Bury the street (480)—and reached 649 of 900 in the fifth stage, Bury the city, with a +242% bonus. Along the way we timed catches around late-popping red kernels worth 3 each and tapped cycling upgrade tickets to unlock Hot stove, Wide pan, Thick pot, and Auto popper.\n\n## What stood out & little snags\n\nThe hand-drawn style feels warm and lively, watching popcorn swallow the kitchen, house, and street makes progression tangibly funny, and browser auto-save picks right back up where you left off. A few small snags appeared: there is no post-batch breakdown of unpopped versus burnt kernels, the upgrade highlight cycles quickly enough to misclick, and pressing P did not pause unless keyboard focus was inside the canvas. No crashes or errors occurred.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, tapping to resume and holding to pop both respond smoothly and single-finger play fits phones well, though the 450-pixel portrait frame clips roughly 60 pixels on the right edge (cutting off the pause icon and bonus badge), making it partially playable. Made by NMNV for Slapjam AI #3 with code, art, music, and sound effects generated using Claude; see player notes in the [comments](https://itch.io/jam/slapjam-ai-3/rate/5471285).",
+      "ja": "## 遊んでみて\n\nワンボタン長押しでフライパンを熱し、焦げる前に離してポップコーンを受け止め、山をどんどん高く積み上げるインクリメンタルゲームです。Bury the bowl（25）、Bury the kitchen（85）、Bury the house（220）、Bury the street（480）の4段階を立て続けに突破し、5段階目の Bury the city は 649/900（ボーナス +242%）まで進めました。遅れて弾ける3倍価値の赤い粒を狙う駆け引きや、順番に光る強化カードをタップして Hot stove・Wide pan・Thick pot・Auto popper を取る流れも体験しています。\n\n## よかった点と引っかかった点\n\n手描き風の絵柄が可愛らしく、キッチンから家・通りへとポップコーンが景色を飲み込んでいく変化が愉快です。自動セーブで途中からすぐ再開できるのも好印象でした。気になった点として、1回ごとの未爆・焦げ粒の内訳表示がなく、強化カードの点滅サイクルもやや速めで押し損ねやすいほか、Pキーの一時停止はキャンバスにフォーカスがないと効きませんでした。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタップ再開や長押し加熱は滑らかに反応し、片手操作と相性が良いものの、450ピクセル幅の縦画面が右端60ピクセルほど見切れて一時停止ボタンやボーナス表示が欠けるため部分対応です。作者は NMNV（Slapjam AI #3 参加作）、コード・絵・音楽・効果音のすべてに Claude を使用。プレイヤーの感想は[コメント欄](https://itch.io/jam/slapjam-ai-3/rate/5471285)で読めます。",
+      "zh": "## 我们玩下来\n\n长按单键给平底锅加热、在烤焦前松手接住爆开的玉米粒，让爆米花堆越积越高。我们连续通过了四个阶段——Bury the bowl（25）、Bury the kitchen（85）、Bury the house（220）与 Bury the street（480），第五阶段 Bury the city 推进到 649/900（加成 +242%）。中途既体验了在黄玉米与晚爆抵 3 颗的红玉米之间抓松手时机，也通过轮流亮起的单键选卡拿到了 Hot stove、Wide pan、Thick pot 与 Auto popper。\n\n## 亮点和小毛病\n\n手绘风美术讨喜，看着爆米花从碗一路淹没厨房、房屋和街道的视觉反馈很解压，自动存档也能无缝接着玩。小毛病是每锅结束后没有未爆和烤焦粒数的统计明细，升级卡轮转稍快容易手滑点错，且未聚焦画布内部时按 P 键不会触发暂停。全程没有报错或卡死。\n\n## 手机和作者\n\n390 像素宽触屏上点按续玩和长按加热响应顺手、单指玩法天然适合手机，但 450 宽的竖屏框架右侧约 60 像素被裁切（右缘暂停键和加成角标超出屏幕），算部分可玩。作者 NMNV（Slapjam AI #3 参赛作），代码、美术、配乐和音效均使用 Claude 生成；玩家反馈可看[评论区](https://itch.io/jam/slapjam-ai-3/rate/5471285)。"
+    }
+  }
+}

@@ -185,6 +185,15 @@
         "external": false
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/zh/games/pop-it-to-the-moon",
+        "external": false
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "model": "Claude / Gemini",
@@ -209,15 +218,6 @@
         "score": "4.0",
         "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
         "href": "/zh/games/we-are-car-carriers",
-        "external": false
-      },
-      {
-        "no": "76",
-        "title": "WOBBLY CUP ─ ドタバタ物理サッカー",
-        "model": "Claude / Claude Code",
-        "score": "4.0",
-        "cover": "/_a/cover-wobbly-cup-yamamu.15778973e7.png",
-        "href": "/zh/games/wobbly-cup-yamamu",
         "external": false
       }
     ]

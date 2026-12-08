@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-08",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep.",
+    "ja": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。",
+    "zh": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
+  },
+  "detail": {
+    "title": {
+      "en": "Wool done!: Cozy Counting-Sheep Sleep Game Made with Claude & Gemini",
+      "ja": "Wool done!｜睡眠段階を巡る羊数えドット絵ゲーム - Neko Arcade",
+      "zh": "Wool done!：睡眠阶段像素风数羊增量游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Wool done! (a counting sheep game) is a free browser incremental built with Claude and Gemini drafts cleaned by hand in Aseprite. Breed sheep, fend off bad thoughts, and unlock 54 sleep facts. Includes our play notes and ratings.",
+      "ja": "Wool done! (a counting sheep game)はClaudeのコードとGemini原案＋手描きドット絵で制作された無料ブラウザゲーム。羊を育て悪い考えを追い払い、54の睡眠豆知識を集めます。試遊メモと評価つき。",
+      "zh": "Wool done! (a counting sheep game) 是用 Claude 写代码、Gemini 出草图再手修像素的免费网页数羊增量游戏。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Wool done! (a counting sheep game)",
+      "ja": "Wool done! ─ 睡眠段階の羊数えゲーム",
+      "zh": "Wool done!（数羊入睡）"
+    },
+    "lead": {
+      "en": "Every round walks through N1 dozing off, N2 pasture shearing, N3 fence-jumping counts, and REM dreams—peppered with real sleep science facts.",
+      "ja": "入眠N1・牧場N2・柵跳びカウントN3・夢のREMまで実際の睡眠段階をなぞり、合間に本物の睡眠豆知識も集まる温かなドット絵ゲームです。",
+      "zh": "每一夜都按 N1 入睡、N2 牧场剪毛、N3 深睡跳栅栏计数和 REM 梦境展开，每段还穿插真实睡眠冷知识。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou pick an insomniac dreamer, shear wool and shoo away bad thoughts and pests during N2 Light Sleep, spend wool on pasture upgrades with keys 1–7, and watch your flock jump the fence in N3 Deep Sleep to hit the night's goal. Playing as Nonna Peena, we ran two full Night 1 sessions: on Normal mode we fended off \"Did I turn off the gas?\" and \"Where are my glasses?\" clouds plus Bigio the tabby cat, triggered her Sunday Ragù pot, expanded the pen and bought sheep, and counted 25 of 39 sheep for +5 Dream Dust; on Easy mode we played a second run and watched sheep leap the fence one by one in N3 Deep Sleep alongside a fact about sleepwalking.\n\n## What stood out & little snags\n\nThe 26-color hand-cleaned pixel art looks genuinely authored, tying gameplay to real sleep stages and 54 sourced sleep facts gives the incremental loop real charm, and the post-jam tutorial modal and multi-dreamer roster feel thoughtful. A few snags stood out: the default 640×360 canvas is quite small, itch.io's fullscreen icon overlaps the bottom-right Sound and Go to sleep buttons, Normal mode's Night 1 target of 39 sheep feels tight, and the Game Over popup places a prominent banner for another game right above Try again. No crashes or errors occurred.\n\n## On phones & credits\n\nOn a 390-pixel portrait touch screen, taps register to start the game, but the 640×360 frame does not scale down and clips roughly 250 pixels off the right side—cutting off the right half of the pasture, fence, and Go to sleep button—so portrait mobile is marked not playable. Made in 72 hours by GG Vibes Games with Phaser 3 code and sleep-fact text by Claude (Anthropic) and concept art drafts by Gemini repainted by hand in Aseprite; see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359616).",
+      "ja": "## 遊んでみて\n\n眠れないキャラクターを選び、N2浅睡眠の牧場で羊の毛を刈りつつ悪い考えや邪魔者を追い払い、1〜7キーで牧場を強化してN3深睡眠の柵跳びカウント目標達成を目指します。Nonna Peena で第1夜を2回プレイし、Normalでは「ガスを消したか」「眼鏡はどこ」の黒い雲や居座る大猫Bigioを追い払い、特製ラグー鍋の発動や柵の拡張・羊の購入も重ねて25/39匹でゲームオーバー（夢の欠片+5）。続くEasyモードで再挑戦し、N3深睡眠で羊が1匹ずつ柵を跳び越える演出と夢遊病の豆知識まで見届けました。\n\n## よかった点と引っかかった点\n\n26色パレットで手修正されたドット絵が統一感抜群で、睡眠段階と54種の睡眠豆知識を仕組みに落とし込んだ発想に温かみがあります。チュートリアル選択や複数キャラも丁寧です。一方、初期サイズ640×360の枠はやや小さく、itch.io右下の全画面アイコンがSoundやGo to sleepに被る点、Normal1夜目の目標39匹がやや厳しい点、ゲームオーバー画面の上半分に作者の別作宣伝が載って誤クリックしやすい点は気になりました。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅の縦画面スマホではタップ自体は反応するものの、640×360の枠が縮小されず右側約250ピクセルがはみ出して見切れ、牧場の右半分や柵・右下ボタンが画面外に切れるためスマホ非対応としました。作者は GG Vibes Games、Phaser 3コードと英文・豆知識に Claude、背景やキャラ原案に Gemini（Asepriteで手描き清書）を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359616)で読めます。",
+      "zh": "## 我们玩下来\n\n挑一位失眠角色进入梦境，在 N2 浅睡牧场里点剪羊毛、赶走坏念头云和专属捣蛋鬼，用 1～7 键买扩栏和设施，最后在 N3 深睡期数小羊跳过栅栏达标。我们选 Nonna Peena 打了两局第 1 夜：首局普通模式赶走「关煤气了吗」「眼镜去哪了」坏念头云和卧在牧场中间的大猫 Bigio，触发周日肉酱锅并扩栏买羊，最终在 N3 数到 25/39 只羊结算 +5 梦尘；第二局切 Easy 模式再战，完整看到 N3 深睡期小羊一只只跳过木栅栏并弹出关于梦游的睡眠冷知识。\n\n## 亮点和小毛病\n\n按 26 色板手修的像素画风极其统一可爱，把睡眠四阶段和 54 条有出处的睡眠冷知识融进数羊循环很有巧思，新增的教程弹窗与多角色设计也用心。毛病在于 640×360 默认画幅偏小、itch.io 右下角全屏图标会压到 Sound on 和 Go to sleep 按钮，普通模式首夜 39 只目标偏紧，且 Game Over 窗口上方挂着作者另一款游戏的推广框容易误点跳外链。全程无报错卡死。\n\n## 手机和作者\n\n390 像素宽竖屏触屏上点按虽能开局，但 640×360 画布没有自适应缩小，右侧约 250 像素完全裁出视野，看不到右半边牧场、栅栏与右下按钮，判定竖屏不可玩。作者 GG Vibes Games，用 Claude（Anthropic）编写全部 Phaser 3 代码与睡眠冷知识文本，用 Gemini 生成初稿后在 Aseprite 手修像素；玩家评价可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359616)。"
+    }
+  }
+}

@@ -122,6 +122,20 @@
         "blurb": "給料日前に支払いを組んで1ラウンド目で撃沈したけど、支払日と定期券をずらしたら星3つ取れたクレカやりくりゲーム。"
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/ja/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "長押しで加熱、離してキャッチするワンボタンのポップコーン育成ゲーム。ボウルからキッチン、家、通りまで埋め尽くし、街の途中まで積み上げました。"
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -218,6 +232,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "クレヨンのスケッチブックで遊ぶワンボタンのリズム釣り。湖の魚を2種釣り上げ、4つの図鑑を覗き込みました。"
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
+        "href": "/ja/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
       },
       {
         "no": "19",
@@ -344,34 +372,6 @@
         "platform": "GitHub Pages",
         "ext": "GitHub Pages",
         "blurb": "海王星の氷衛星を6輪バギーやジェットパックで駆ける低重力探索、中継塔を2基直して夜明けまで走りました。"
-      },
-      {
-        "no": "86",
-        "title": "SANTA ESCAPE — サンタは かえれない",
-        "author": "kk-ro",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-santa-escape.bd4a1dd00b.png",
-        "href": "/ja/games/santa-escape",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "GitHub Pages",
-        "blurb": "最後の配達で閉じ込められるサンタのホラー、廊下で背を向けて捕まったあと2周目は番号直打ちの隠し演出まで見ました。"
-      },
-      {
-        "no": "92",
-        "title": "Zero Charge",
-        "author": "Focaccai",
-        "model": "Claude Opus 5 / Google Gemini / Suno",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "",
-        "href": "/ja/games/zero-charge",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "バッテリーが燃料兼ライトになる3Dネオンバイク疾走ゲーム。過充電で障害物を吹き飛ばしつつ867mまで走りました。"
       }
     ]
   },

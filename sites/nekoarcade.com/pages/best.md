@@ -122,6 +122,20 @@
         "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars."
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "One-button popcorn incremental where holding heats the pan and letting go catches the pop; we buried the bowl, kitchen, house, and street on our way into the city."
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -218,6 +232,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "One-button rhythm fishing inside a crayon sketchbook; we landed two stationery-themed lake fish and flipped through all four area books."
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
+        "href": "/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
       },
       {
         "no": "19",
@@ -344,34 +372,6 @@
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
         "blurb": "Drift a six-wheel rover across Neptune's icy moon: we restarted two relay towers, upgraded our gear, and drove through night into dawn."
-      },
-      {
-        "no": "86",
-        "title": "SANTA ESCAPE — サンタは かえれない",
-        "author": "kk-ro",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-santa-escape.bd4a1dd00b.png",
-        "href": "/games/santa-escape",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "on GitHub Pages",
-        "blurb": "Pixel horror where Santa gets locked in: we were caught pausing in the hallway, then hit a creepy Easter egg skipping clues."
-      },
-      {
-        "no": "92",
-        "title": "Zero Charge",
-        "author": "Focaccai",
-        "model": "Claude Opus 5 / Google Gemini / Suno",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "",
-        "href": "/games/zero-charge",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "A neon 3D cyberbike runner where your battery is your only headlight; we burned OVERCHARGE past 696m and hit 867m before wrecking."
       }
     ]
   },

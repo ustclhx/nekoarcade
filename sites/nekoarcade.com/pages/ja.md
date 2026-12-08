@@ -159,6 +159,20 @@
         "blurb": "給料日前に支払いを組んで1ラウンド目で撃沈したけど、支払日と定期券をずらしたら星3つ取れたクレカやりくりゲーム。"
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/ja/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "長押しで加熱、離してキャッチするワンボタンのポップコーン育成ゲーム。ボウルからキッチン、家、通りまで埋め尽くし、街の途中まで積み上げました。"
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -255,6 +269,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "クレヨンのスケッチブックで遊ぶワンボタンのリズム釣り。湖の魚を2種釣り上げ、4つの図鑑を覗き込みました。"
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
+        "href": "/ja/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
       },
       {
         "no": "19",
@@ -397,6 +425,20 @@
         "blurb": "最後の配達で閉じ込められるサンタのホラー、廊下で背を向けて捕まったあと2周目は番号直打ちの隠し演出まで見ました。"
       },
       {
+        "no": "96",
+        "title": "Sleepwalk Stage",
+        "author": "YAMA GAMING STUDIO",
+        "model": "Claude",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-sleepwalk-stage.518c9cef1f.jpg",
+        "href": "/ja/games/sleepwalk-stage",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夢遊病の主演俳優ではなく舞台の仕掛けを操作してベッドへ導くパズル。第1幕の1〜3面をすべて夢3/3でクリアしました。"
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -409,6 +451,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "バッテリーが燃料兼ライトになる3Dネオンバイク疾走ゲーム。過充電で障害物を吹き飛ばしつつ867mまで走りました。"
+      },
+      {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
+        "href": "/ja/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "雨夜の和室で正座するフルボイスの幽霊に手がかりを聞きながら謎を解く脱出ゲーム。レトロTVを通電し、2つの道具と状況別の助言を引き出しました。"
       },
       {
         "no": "16",
@@ -563,6 +619,34 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "すっきりした3Dの王道脱出ゲーム。ドライバーで板を外し、巻数が並ばない本棚の謎945を解いて引き出しを開けました。"
+      },
+      {
+        "no": "94",
+        "title": "HAPPY BIRTHDAY THE EARTH!!!",
+        "author": "ryokucha-yunomi",
+        "model": "KIRO / Gemini",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-happy-birthday-the-earth.feadc956c5.png",
+        "href": "/ja/games/happy-birthday-the-earth",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "地球が冥王代から現代までの誕生日ろうそくを吹き消すキュートなクリッカー。最初のボスを突破し、スノーボールアースの原生代198本目まで進めました。"
+      },
+      {
+        "no": "93",
+        "title": "ECHO NOEIN: 残響戦線",
+        "author": "noanoa",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
+        "href": "/ja/games/echo-noein-battlefront",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "Claudeで約3時間のうちに組み上げられた見下ろし型ドット絵メカローグライト。1回目はショットガン僚機を連れて廃道へ、2回目はその機体に乗り換えて沖合ステージへ出撃しました。"
       },
       {
         "no": "11",
@@ -1420,18 +1504,18 @@
       }
     ],
     "sign": {
-      "count": "92本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge",
+      "count": "98本",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "Zero Charge"
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is"
       },
       {
         "label": "新着",
-        "title": "Sketching Fish"
+        "title": "Wool done! (a counting sheep game)"
       },
       {
         "label": "最高評価",
@@ -1459,6 +1543,15 @@
       },
       {
         "rank": "3RD",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "model_px": true,
+        "score": "4.0",
+        "href": "/ja/games/pop-it-to-the-moon",
+        "external": false
+      },
+      {
+        "rank": "4TH",
         "title": "HEIR GUITAR",
         "model": "Claude / Gemini",
         "model_px": true,
@@ -1467,21 +1560,12 @@
         "external": false
       },
       {
-        "rank": "4TH",
+        "rank": "5TH",
         "title": "ちいさな勇者のダンジョン",
         "model": "Claude Code / Codex / Suno",
         "model_px": true,
         "score": "4.0",
         "href": "/ja/games/little-heros-dungeon-asobiai",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Prompt Panic",
-        "model": "Claude",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/ja/games/prompt-panic",
         "external": false
       }
     ],

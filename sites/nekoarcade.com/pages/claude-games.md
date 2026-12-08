@@ -136,6 +136,20 @@
         "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars."
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "One-button popcorn incremental where holding heats the pan and letting go catches the pop; we buried the bowl, kitchen, house, and street on our way into the city."
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -218,6 +232,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "One-button rhythm fishing inside a crayon sketchbook; we landed two stationery-themed lake fish and flipped through all four area books."
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
+        "href": "/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
       },
       {
         "no": "19",
@@ -360,6 +388,20 @@
         "blurb": "Pixel horror where Santa gets locked in: we were caught pausing in the hallway, then hit a creepy Easter egg skipping clues."
       },
       {
+        "no": "96",
+        "title": "Sleepwalk Stage",
+        "author": "YAMA GAMING STUDIO",
+        "model": "Claude",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-sleepwalk-stage.518c9cef1f.jpg",
+        "href": "/games/sleepwalk-stage",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Control theater trapdoors, folding screens, and stage lifts instead of the sleepwalking lead actor; we cleared Act I Scenes 1–3 with all 3/3 dreams."
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -372,6 +414,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "A neon 3D cyberbike runner where your battery is your only headlight; we burned OVERCHARGE past 696m and hit 867m before wrecking."
+      },
+      {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
+        "href": "/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints."
       },
       {
         "no": "16",
@@ -526,6 +582,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "A crisp Japanese 3D point-and-click escape room; we unscrewed the closet board, cracked the shuffled bookshelf code 945, and unlocked Memo 2."
+      },
+      {
+        "no": "93",
+        "title": "ECHO NOEIN: 残響戦線",
+        "author": "noanoa",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
+        "href": "/games/echo-noein-battlefront",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Top-down pixel mecha roguelite shooter built with Claude in about three hours; we sortied onto a ruined highway with a shotgun wingman, then switched to pilot that mech ourselves on an offshore sea arena."
       },
       {
         "no": "11",
