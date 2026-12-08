@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-wool-done.01994aa380.png",
       "community": "2 / 5 on itch.io (1 ratings)",
       "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359616"
     },
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/games/pop-it-to-the-moon",
         "external": false
       },
@@ -227,7 +227,7 @@
 ---
 ## What we played
 
-You pick an insomniac dreamer, shear wool and shoo away bad thoughts and pests during N2 Light Sleep, spend wool on pasture upgrades with keys 1–7, and watch your flock jump the fence in N3 Deep Sleep to hit the night's goal. Playing as Nonna Peena, we ran two full Night 1 sessions: on Normal mode we fended off "Did I turn off the gas?" and "Where are my glasses?" clouds plus Bigio the tabby cat, triggered her Sunday Ragù pot, and counted 25 of 39 sheep for +5 Dream Dust; on Easy mode we expanded the pen and watched sheep leap the fence one by one in N3 Deep Sleep alongside a fact about sleepwalking.
+You pick an insomniac dreamer, shear wool and shoo away bad thoughts and pests during N2 Light Sleep, spend wool on pasture upgrades with keys 1–7, and watch your flock jump the fence in N3 Deep Sleep to hit the night's goal. Playing as Nonna Peena, we ran two full Night 1 sessions: on Normal mode we fended off "Did I turn off the gas?" and "Where are my glasses?" clouds plus Bigio the tabby cat, triggered her Sunday Ragù pot, expanded the pen and bought sheep, and counted 25 of 39 sheep for +5 Dream Dust; on Easy mode we played a second run and watched sheep leap the fence one by one in N3 Deep Sleep alongside a fact about sleepwalking.
 
 ## What stood out & little snags
 

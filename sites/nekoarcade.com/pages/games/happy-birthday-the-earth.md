@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-happy-birthday-the-earth.feadc956c5.png",
       "community": "",
       "community_src": "https://itch.io/jam/ai-jam-5/rate/5228691"
     },
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/games/pop-it-to-the-moon",
         "external": false
       },
@@ -231,7 +231,7 @@ You click rapidly to puff wind out of a cute Earth, extinguish 460 candles spann
 
 ## What stood out & little snags
 
-Watching Earth and its candles transform across eras—volcano torches in the Hadean, vents in the Archean, and icy microbe candles in the Proterozoic—keeps the clicker loop genuinely endearing, backed by bite-sized tanuki professor facts, bilingual Japanese/English switching, and browser auto-save. A few rough edges showed up: the yellow tutorial banner briefly overlaps top HUD numbers, the upgrade drawer slightly clips its bottom row, the first boss renders as a plain beige circle, and itch.io's top-right Follow button sits right over the in-game Sound toggle. No crashes or errors occurred.
+Watching Earth and its candles transform across eras—volcano torches in the Hadean, vents in the Archean, and jellyfish-shaped candles in the Proterozoic—keeps the clicker loop genuinely endearing, backed by bite-sized tanuki professor facts, bilingual Japanese/English switching, and browser auto-save. A few rough edges showed up: the yellow tutorial banner briefly overlaps top HUD numbers, the upgrade drawer slightly clips its bottom row, the first boss renders as a plain beige circle, and itch.io's top-right Follow button sits right over the in-game Sound toggle. No crashes or errors occurred.
 
 ## On phones & credits
 

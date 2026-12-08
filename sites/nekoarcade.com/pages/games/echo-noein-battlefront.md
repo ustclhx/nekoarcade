@@ -161,9 +161,9 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
       "community": "4.7 / 5 on itch.io (6 ratings)",
-      "community_src": "https://noanoa.itch.io/echo-noein-battlefront#comments"
+      "community_src": "https://noanoa.itch.io/echo-noein-battlefront"
     },
     "related": [
       {
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/games/pop-it-to-the-moon",
         "external": false
       },
@@ -235,4 +235,4 @@ The pixel night-skyline title screen and "EiDoS" pseudo-OS sortie/garage menus l
 
 ## On phones & credits
 
-On a 390-pixel portrait touch screen, both the title menu and the EiDoS sortie window overflow horizontally—clipping the stage list and half of the launch button—and combat relies on keyboard movement and Space dash with no virtual joystick, so mobile is marked not playable. Made by noanoa using Claude AI (reusing pixel assets from another hobby project); view community ratings on the [itch.io page](https://noanoa.itch.io/echo-noein-battlefront#comments).
+On a 390-pixel portrait touch screen, both the title menu and the EiDoS sortie window overflow horizontally—clipping the stage list and half of the launch button—and combat relies on keyboard movement and Space dash with no virtual joystick, so mobile is marked not playable. Made by noanoa using Claude AI (reusing pixel assets from another hobby project); view community ratings on the [itch.io page](https://noanoa.itch.io/echo-noein-battlefront).

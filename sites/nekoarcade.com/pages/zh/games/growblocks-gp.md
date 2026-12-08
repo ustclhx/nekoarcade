@@ -139,7 +139,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/zh/games/pop-it-to-the-moon",
         "external": false
       },

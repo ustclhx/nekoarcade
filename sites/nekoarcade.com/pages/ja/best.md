@@ -128,7 +128,7 @@
         "model": "Claude",
         "score": "4.0",
         "basis": "プレイして評価済み",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/ja/games/pop-it-to-the-moon",
         "external": false,
         "platform": "itch.io",
@@ -240,26 +240,12 @@
         "model": "Claude / Gemini",
         "score": "3.8",
         "basis": "プレイして評価済み",
-        "cover": "",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
         "href": "/ja/games/wool-done",
         "external": false,
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "",
-        "href": "/ja/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "雨夜の和室で正座するフルボイスの幽霊に手がかりを聞きながら謎を解く脱出ゲーム。レトロTVを通電し、2つの道具と状況別の助言を引き出しました。"
       },
       {
         "no": "19",
@@ -372,6 +358,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "ミツバチになって花粉で仲間を元気づけるゲーム、2日目にはダジャレで雨雲を虹に変えて飛び回りました。"
+      },
+      {
+        "no": "83",
+        "title": "Galatea — Neptune VI",
+        "author": "@yangon (GitHub30)",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
+        "href": "/ja/games/galatea-neptune-vi",
+        "external": false,
+        "platform": "GitHub Pages",
+        "ext": "GitHub Pages",
+        "blurb": "海王星の氷衛星を6輪バギーやジェットパックで駆ける低重力探索、中継塔を2基直して夜明けまで走りました。"
       }
     ]
   },

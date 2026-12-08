@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
       "community": "itch.io 上 5 / 5（1 人评分）",
       "community_src": "https://itch.io/jam/slapjam-ai-3/rate/5471285"
     },
@@ -227,11 +227,11 @@
 ---
 ## 我们玩下来
 
-长按单键给平底锅加热、在烤焦前松手接住爆开的玉米粒，让爆米花堆越积越高。我们一路连续埋过五个阶段：从 Bury the bowl（25）、Bury the kitchen（85）、Bury the house（220）到 Bury the street（480），推进至 Bury the city 的 649/900（加成 +242%）。中途既体验了在黄玉米与晚爆抵 3 颗的红玉米之间抓松手时机，也通过轮流亮起的单键选卡拿到了 Hot stove、Wide pan、Thick pot 与 Auto popper。
+长按单键给平底锅加热、在烤焦前松手接住爆开的玉米粒，让爆米花堆越积越高。我们连续通过了四个阶段——Bury the bowl（25）、Bury the kitchen（85）、Bury the house（220）与 Bury the street（480），第五阶段 Bury the city 推进到 649/900（加成 +242%）。中途既体验了在黄玉米与晚爆抵 3 颗的红玉米之间抓松手时机，也通过轮流亮起的单键选卡拿到了 Hot stove、Wide pan、Thick pot 与 Auto popper。
 
 ## 亮点和小毛病
 
-手绘涂鸦美术讨喜，看着爆米花从碗一路淹没厨房、房屋和街道的视觉反馈很解压，自动存档也能无缝接着玩。小毛病是每锅结束后没有未爆和烤焦粒数的统计明细，升级卡轮转稍快容易手滑点错，且未聚焦画布内部时按 P 键不会触发暂停。全程没有报错或卡死。
+手绘风美术讨喜，看着爆米花从碗一路淹没厨房、房屋和街道的视觉反馈很解压，自动存档也能无缝接着玩。小毛病是每锅结束后没有未爆和烤焦粒数的统计明细，升级卡轮转稍快容易手滑点错，且未聚焦画布内部时按 P 键不会触发暂停。全程没有报错或卡死。
 
 ## 手机和作者
 

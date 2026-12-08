@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-sleepwalk-stage.518c9cef1f.jpg",
       "community": "",
       "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359730"
     },
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/zh/games/pop-it-to-the-moon",
         "external": false
       },

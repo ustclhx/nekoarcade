@@ -161,9 +161,9 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
       "community": "itch.ioで 4.7 / 5（6件）",
-      "community_src": "https://noanoa.itch.io/echo-noein-battlefront#comments"
+      "community_src": "https://noanoa.itch.io/echo-noein-battlefront"
     },
     "related": [
       {
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/ja/games/pop-it-to-the-moon",
         "external": false
       },
@@ -235,4 +235,4 @@ WASDまたは矢印キーで機体を動かし、Spaceでブースト回避し�
 
 ## スマホと作者
 
-390ピクセル幅の縦画面スマホではタイトルもEiDoS出撃画面も横方向にはみ出して作戦区域や出撃ボタンの半分が切れ、操作もWASD＋Space前提で仮想パッドがないためスマホ非対応としました。作者は noanoa、Claude AI（くっぴー）で約3時間かけて制作（素材は別プロジェクトから流用）。評価は[itch.ioページ](https://noanoa.itch.io/echo-noein-battlefront#comments)で確認できます。
+390ピクセル幅の縦画面スマホではタイトルもEiDoS出撃画面も横方向にはみ出して作戦区域や出撃ボタンの半分が切れ、操作もWASD＋Space前提で仮想パッドがないためスマホ非対応としました。作者は noanoa、Claude AI（くっぴー）で約3時間かけて制作（素材は別プロジェクトから流用）。評価は[itch.ioページ](https://noanoa.itch.io/echo-noein-battlefront)で確認できます。

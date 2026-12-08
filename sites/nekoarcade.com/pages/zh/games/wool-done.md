@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-wool-done.01994aa380.png",
       "community": "itch.io 上 2 / 5（1 人评分）",
       "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359616"
     },
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/zh/games/pop-it-to-the-moon",
         "external": false
       },
@@ -227,7 +227,7 @@
 ---
 ## 我们玩下来
 
-挑一位失眠角色进入梦境，在 N2 浅睡牧场里点剪羊毛、赶走坏念头云和专属捣蛋鬼，用 1～7 键买扩栏和设施，最后在 N3 深睡期数小羊跳过栅栏达标。我们选 Nonna Peena 打了两局第 1 夜：首局普通模式赶走「关煤气了吗」「眼镜去哪了」坏念头云和卧在牧场中间的大猫 Bigio，触发周日肉酱锅后在 N3 数到 25/39 只羊结算 +5 梦尘；第二局切 Easy 模式扩栏再战，完整看到 N3 深睡期小羊一只只跳过木栅栏并弹出关于梦游的睡眠冷知识。
+挑一位失眠角色进入梦境，在 N2 浅睡牧场里点剪羊毛、赶走坏念头云和专属捣蛋鬼，用 1～7 键买扩栏和设施，最后在 N3 深睡期数小羊跳过栅栏达标。我们选 Nonna Peena 打了两局第 1 夜：首局普通模式赶走「关煤气了吗」「眼镜去哪了」坏念头云和卧在牧场中间的大猫 Bigio，触发周日肉酱锅并扩栏买羊，最终在 N3 数到 25/39 只羊结算 +5 梦尘；第二局切 Easy 模式再战，完整看到 N3 深睡期小羊一只只跳过木栅栏并弹出关于梦游的睡眠冷知识。
 
 ## 亮点和小毛病
 

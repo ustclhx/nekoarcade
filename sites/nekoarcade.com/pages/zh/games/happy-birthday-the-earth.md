@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-happy-birthday-the-earth.feadc956c5.png",
       "community": "",
       "community_src": "https://itch.io/jam/ai-jam-5/rate/5228691"
     },
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/zh/games/pop-it-to-the-moon",
         "external": false
       },

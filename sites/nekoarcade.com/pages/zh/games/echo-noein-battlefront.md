@@ -161,9 +161,9 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
       "community": "itch.io 上 4.7 / 5（6 人评分）",
-      "community_src": "https://noanoa.itch.io/echo-noein-battlefront#comments"
+      "community_src": "https://noanoa.itch.io/echo-noein-battlefront"
     },
     "related": [
       {
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/zh/games/pop-it-to-the-moon",
         "external": false
       },
@@ -235,4 +235,4 @@
 
 ## 手机和作者
 
-390 像素宽竖屏上标题与 EiDoS 菜单均左右溢出截断（选关区与半个出击键被裁掉），加上战斗依赖键盘移动与 Space 冲刺、没有触屏虚拟摇杆，判定手机不可玩。作者 noanoa，使用 Claude AI 制作（美术素材沿用作者个人项目）；6 条玩家公开评分可见[原页](https://noanoa.itch.io/echo-noein-battlefront#comments)。
+390 像素宽竖屏上标题与 EiDoS 菜单均左右溢出截断（选关区与半个出击键被裁掉），加上战斗依赖键盘移动与 Space 冲刺、没有触屏虚拟摇杆，判定手机不可玩。作者 noanoa，使用 Claude AI 制作（美术素材沿用作者个人项目）；6 条玩家公开评分可见[原页](https://noanoa.itch.io/echo-noein-battlefront)。

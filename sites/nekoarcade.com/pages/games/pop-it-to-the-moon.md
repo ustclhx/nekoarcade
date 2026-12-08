@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
       "community": "5 / 5 on itch.io (1 ratings)",
       "community_src": "https://itch.io/jam/slapjam-ai-3/rate/5471285"
     },
@@ -227,11 +227,11 @@
 ---
 ## What we played
 
-You hold one button to heat a frying pan over flames and release to catch popped kernels before they scorch, piling popcorn higher across escalating backdrops. We climbed through five milestones in a row—Bury the bowl (25), Bury the kitchen (85), Bury the house (220), and Bury the street (480)—reaching 649 of 900 in Bury the city with a +242% bonus. Along the way we timed catches around late-popping red kernels worth 3 each and tapped cycling upgrade tickets to unlock Hot stove, Wide pan, Thick pot, and Auto popper.
+You hold one button to heat a frying pan over flames and release to catch popped kernels before they scorch, piling popcorn higher across escalating backdrops. We cleared four milestones in a row—Bury the bowl (25), Bury the kitchen (85), Bury the house (220), and Bury the street (480)—and reached 649 of 900 in the fifth stage, Bury the city, with a +242% bonus. Along the way we timed catches around late-popping red kernels worth 3 each and tapped cycling upgrade tickets to unlock Hot stove, Wide pan, Thick pot, and Auto popper.
 
 ## What stood out & little snags
 
-The hand-drawn sketchbook art feels warm and lively, watching popcorn swallow the kitchen, house, and street makes progression tangibly funny, and browser auto-save picks right back up where you left off. A few small snags appeared: there is no post-batch breakdown of unpopped versus burnt kernels, the upgrade highlight cycles quickly enough to misclick, and pressing P did not pause unless keyboard focus was inside the canvas. No crashes or errors occurred.
+The hand-drawn art feels warm and lively, watching popcorn swallow the kitchen, house, and street makes progression tangibly funny, and browser auto-save picks right back up where you left off. A few small snags appeared: there is no post-batch breakdown of unpopped versus burnt kernels, the upgrade highlight cycles quickly enough to misclick, and pressing P did not pause unless keyboard focus was inside the canvas. No crashes or errors occurred.
 
 ## On phones & credits
 

@@ -108,12 +108,12 @@
       "mobile_text": "Playable, with rough spots",
       "played": "2026-12-08",
       "is_played": true,
-      "score": "3.8",
+      "score": "3.6",
       "scores": {
         "fun": 4,
         "polish": 4,
         "mobile": 3,
-        "ai_use": 4
+        "ai_use": 3
       },
       "parts": [
         {
@@ -151,17 +151,17 @@
         },
         {
           "label": "AI use",
-          "value": 4,
+          "value": 3,
           "segs": [
             "f",
             "f",
             "f",
-            "f",
+            "",
             ""
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
       "community": "4 / 5 on itch.io (1 ratings)",
       "community_src": "https://gongcun116.itch.io/yurei-no-iru-heya#comments"
     },
@@ -189,7 +189,7 @@
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/games/pop-it-to-the-moon",
         "external": false
       },

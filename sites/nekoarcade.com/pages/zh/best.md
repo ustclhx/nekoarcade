@@ -128,7 +128,7 @@
         "model": "Claude",
         "score": "4.0",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/zh/games/pop-it-to-the-moon",
         "external": false,
         "platform": "itch.io",
@@ -240,26 +240,12 @@
         "model": "Claude / Gemini",
         "score": "3.8",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
         "href": "/zh/games/wool-done",
         "external": false,
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "",
-        "href": "/zh/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
       },
       {
         "no": "19",
@@ -372,6 +358,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "当小蜜蜂采花粉帮草地小伙伴打气，第二天还能拿双关语把阴云轰成彩虹，草地一点点恢复颜色。"
+      },
+      {
+        "no": "83",
+        "title": "Galatea — Neptune VI",
+        "author": "@yangon (GitHub30)",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
+        "href": "/zh/games/galatea-neptune-vi",
+        "external": false,
+        "platform": "GitHub Pages",
+        "ext": "在 GitHub Pages",
+        "blurb": "在海王星冰卫星低重力开六轮车、飞喷气背包：我们重启两座中继塔、升了装备，一路开到天亮。"
       }
     ]
   },

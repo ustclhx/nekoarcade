@@ -128,7 +128,7 @@
         "model": "Claude",
         "score": "4.0",
         "basis": "Played and scored by us",
-        "cover": "",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/games/pop-it-to-the-moon",
         "external": false,
         "platform": "itch.io",
@@ -240,26 +240,12 @@
         "model": "Claude / Gemini",
         "score": "3.8",
         "basis": "Played and scored by us",
-        "cover": "",
+        "cover": "/_a/cover-wool-done.01994aa380.png",
         "href": "/games/wool-done",
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "",
-        "href": "/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints."
       },
       {
         "no": "19",
@@ -372,6 +358,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Deliver colored pollen as a bee to brighten a gray meadow; by Day 2 we were zapping storm clouds into rainbows with puns."
+      },
+      {
+        "no": "83",
+        "title": "Galatea — Neptune VI",
+        "author": "@yangon (GitHub30)",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
+        "href": "/games/galatea-neptune-vi",
+        "external": false,
+        "platform": "GitHub Pages",
+        "ext": "on GitHub Pages",
+        "blurb": "Drift a six-wheel rover across Neptune's icy moon: we restarted two relay towers, upgraded our gear, and drove through night into dawn."
       }
     ]
   },
