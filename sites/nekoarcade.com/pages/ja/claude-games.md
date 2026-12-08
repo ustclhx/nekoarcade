@@ -136,6 +136,20 @@
         "blurb": "給料日前に支払いを組んで1ラウンド目で撃沈したけど、支払日と定期券をずらしたら星3つ取れたクレカやりくりゲーム。"
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "長押しで加熱、離してキャッチするワンボタンのポップコーン育成ゲーム。ボウルからキッチン、家、通りまで埋め尽くし、街の途中まで積み上げました。"
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -218,6 +232,34 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "クレヨンのスケッチブックで遊ぶワンボタンのリズム釣り。湖の魚を2種釣り上げ、4つの図鑑を覗き込みました。"
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
+      },
+      {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "雨夜の和室で正座するフルボイスの幽霊に手がかりを聞きながら謎を解く脱出ゲーム。レトロTVを通電し、2つの道具と状況別の助言を引き出しました。"
       },
       {
         "no": "19",
@@ -358,6 +400,20 @@
         "platform": "GitHub Pages",
         "ext": "GitHub Pages",
         "blurb": "最後の配達で閉じ込められるサンタのホラー、廊下で背を向けて捕まったあと2周目は番号直打ちの隠し演出まで見ました。"
+      },
+      {
+        "no": "96",
+        "title": "Sleepwalk Stage",
+        "author": "YAMA GAMING STUDIO",
+        "model": "Claude",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/sleepwalk-stage",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夢遊病の主演俳優ではなく舞台の仕掛けを操作してベッドへ導くパズル。第1幕の1〜3面をすべて夢3/3でクリアしました。"
       },
       {
         "no": "92",
@@ -526,6 +582,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "すっきりした3Dの王道脱出ゲーム。ドライバーで板を外し、巻数が並ばない本棚の謎945を解いて引き出しを開けました。"
+      },
+      {
+        "no": "93",
+        "title": "ECHO NOEIN: 残響戦線",
+        "author": "noanoa",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/echo-noein-battlefront",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "Claudeで約3時間のうちに組み上げられた見下ろし型ドット絵メカロークライト。僚機を連れて廃道と沖合の2ステージへ出撃しました。"
       },
       {
         "no": "11",

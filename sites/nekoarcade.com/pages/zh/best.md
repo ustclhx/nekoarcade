@@ -122,6 +122,20 @@
         "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "单键按住加热、松手接爆米花的增量小游戏，我们一路埋过碗、厨房、房屋和街道，堆进了城市阶段。"
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -218,6 +232,34 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "在蜡笔素描本里按单键踩节奏钓鱼，我们在湖泊图鉴里钓上了两条文具主题鱼，还翻看了四个区域的图鉴。"
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
+      },
+      {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
       },
       {
         "no": "19",
@@ -330,48 +372,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "当小蜜蜂采花粉帮草地小伙伴打气，第二天还能拿双关语把阴云轰成彩虹，草地一点点恢复颜色。"
-      },
-      {
-        "no": "83",
-        "title": "Galatea — Neptune VI",
-        "author": "@yangon (GitHub30)",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
-        "href": "/zh/games/galatea-neptune-vi",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "在 GitHub Pages",
-        "blurb": "在海王星冰卫星低重力开六轮车、飞喷气背包：我们重启两座中继塔、升了装备，一路开到天亮。"
-      },
-      {
-        "no": "86",
-        "title": "SANTA ESCAPE — サンタは かえれない",
-        "author": "kk-ro",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-santa-escape.bd4a1dd00b.png",
-        "href": "/zh/games/santa-escape",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "在 GitHub Pages",
-        "blurb": "送完最后一份礼物被反锁的像素恐怖逃脱：我们在走廊背对小孩被抓，二周目直接输密码还撞出彩蛋。"
-      },
-      {
-        "no": "92",
-        "title": "Zero Charge",
-        "author": "Focaccai",
-        "model": "Claude Opus 5 / Google Gemini / Suno",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "",
-        "href": "/zh/games/zero-charge",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "一块电池同时当燃料、血量和车灯的 3D 霓虹摩托跑酷，我们开过载冲过 696m，最高跑到 867m 撞毁。"
       }
     ]
   },

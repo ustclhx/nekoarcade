@@ -136,6 +136,20 @@
         "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
       },
       {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "author": "NMNV",
+        "model": "Claude",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/pop-it-to-the-moon",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "单键按住加热、松手接爆米花的增量小游戏，我们一路埋过碗、厨房、房屋和街道，堆进了城市阶段。"
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "author": "Zucchini Basket Games",
@@ -218,6 +232,34 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "在蜡笔素描本里按单键踩节奏钓鱼，我们在湖泊图鉴里钓上了两条文具主题鱼，还翻看了四个区域的图鉴。"
+      },
+      {
+        "no": "97",
+        "title": "Wool done! (a counting sheep game)",
+        "author": "GG Vibes Games",
+        "model": "Claude / Gemini",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/wool-done",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
+      },
+      {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
       },
       {
         "no": "19",
@@ -358,6 +400,20 @@
         "platform": "GitHub Pages",
         "ext": "在 GitHub Pages",
         "blurb": "送完最后一份礼物被反锁的像素恐怖逃脱：我们在走廊背对小孩被抓，二周目直接输密码还撞出彩蛋。"
+      },
+      {
+        "no": "96",
+        "title": "Sleepwalk Stage",
+        "author": "YAMA GAMING STUDIO",
+        "model": "Claude",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/sleepwalk-stage",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "不操控梦游主演、改点舞台活板门、屏风和升降台护送他回床的剧场像素解谜，我们以 3/3 满梦境连过第 1 幕前 3 关。"
       },
       {
         "no": "92",
@@ -526,6 +582,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "干净利落的日式 3D 点击密室逃脱，我们找到螺丝刀拆了衣柜木板，又靠乱序书架破译 945 打开抽屉拿到了第 2 张纸条。"
+      },
+      {
+        "no": "93",
+        "title": "ECHO NOEIN: 残響戦線",
+        "author": "noanoa",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/echo-noein-battlefront",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，我们带着霰弹枪僚机先后出击了废道公路和海上炮台两张地图。"
       },
       {
         "no": "11",

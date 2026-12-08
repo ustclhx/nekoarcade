@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-08",
+  "group": [],
+  "blurb": {
+    "en": "Charming clicker where an expressive Earth blows out birthday torches across geological eras; we beat the Hadean cookie boss and reached candle 198 in the Proterozoic.",
+    "ja": "地球が冥王代から現代までの誕生日ろうそくを吹き消すキュートなクリッカー。最初のボスを突破し、スノーボールアースの原生代198本目まで進めました。",
+    "zh": "萌系地球从冥王代一路吹灭各时代生日蜡烛的科普点击游戏，我们打倒首只饼干 Boss 并把进度推到了原生代第 198 根蜡烛。"
+  },
+  "detail": {
+    "title": {
+      "en": "HAPPY BIRTHDAY THE EARTH!!!: Geological History Clicker Made with KIRO & Gemini",
+      "ja": "HAPPY BIRTHDAY THE EARTH!!!｜地球史を辿るろうそく消しクリッカー - Neko Arcade",
+      "zh": "HAPPY BIRTHDAY THE EARTH!!!：地球地质史吹蜡烛点击游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "HAPPY BIRTHDAY THE EARTH!!! is a free browser clicker made by ryokucha-yunomi with KIRO and Gemini where you blow out birthday candles from the Hadean eon to today. Includes our play notes and ratings.",
+      "ja": "HAPPY BIRTHDAY THE EARTH!!!はryokucha-yunomi氏がKIROとGeminiで制作した無料ブラウザクリッカー。冥王代から現代までのろうそくを吹き消しながら地球史を辿れます。試遊メモと評価つき。",
+      "zh": "HAPPY BIRTHDAY THE EARTH!!! 是日本作者 ryokucha-yunomi 用 KIRO 和 Gemini 做的免费科普点击网页游戏：帮地球从冥王代一路吹灭生日蜡烛到现代。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "HAPPY BIRTHDAY THE EARTH!!!",
+      "ja": "HAPPY BIRTHDAY THE EARTH!!!",
+      "zh": "HAPPY BIRTHDAY THE EARTH!!!（地球生日快乐）"
+    },
+    "lead": {
+      "en": "Turning 4.6 billion years of Earth history into birthday torches—complete with an evolving planet face, era-themed candles, and a scholar tanuki.",
+      "ja": "地球46億年の歴史を誕生日ろうそくに見立て、時代ごとに地球の表情やろうそくの姿、博士タヌキの解説が変わっていく癒やし系クリッカーです。",
+      "zh": "把地球 46 亿年地质史变成吹生日蜡烛，每进一个时代地球长相、蜡烛造型和博士狸猫的科普都会跟着变。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou click rapidly to puff wind out of a cute Earth, extinguish 460 candles spanning geological eras, and spend energy on wind, auto-blow, and charge upgrades. Playing in Japanese from the Hadean eon (4.6–4.0 billion years ago), we unlocked Auto Charge Release, Auto Wind, Auto Energy Gain, Earth Size, Wind Power, and Charge Speed, defeated the first 500-HP boss (\"Rain-making Cookie\") at candle 90 to enter the ocean-forming Archean, and pushed past the second boss into the icy Proterozoic (\"Snowball Earth\") up to 198 of 460 candles.\n\n## What stood out & little snags\n\nWatching Earth and its candles transform across eras—volcano torches in the Hadean, vents in the Archean, and icy microbe candles in the Proterozoic—keeps the clicker loop genuinely endearing, backed by bite-sized tanuki professor facts, bilingual Japanese/English switching, and browser auto-save. A few rough edges showed up: the yellow tutorial banner briefly overlaps top HUD numbers, the upgrade drawer slightly clips its bottom row, the first boss renders as a plain beige circle, and itch.io's top-right Follow button sits right over the in-game Sound toggle. No crashes or errors occurred.\n\n## On phones & credits\n\nOn a 390-pixel portrait touch screen, tap-only clicking suits phones and saved progress carries over to Continue, but itch.io shrinks the 1280×720 canvas into a narrow top band so upgrade buttons and science text look tiny without fullscreen or landscape (partially playable). Made by ryokucha-yunomi for AI Browser Game Jam 5 using KIRO for code and SFX and Gemini (Free) for art and BGM; read player feedback in the [comments](https://itch.io/jam/ai-jam-5/rate/5228691).",
+      "ja": "## 遊んでみて\n\n画面クリックで地球に息を吹かせ、地質時代ごとのろうそく全460本を消しながら風力や自動化を強化していくクリッカーゲームです。日本語表示の「冥王代（約46〜40億年前）」から始め、自動チャージ解放・自動送風・自動エネルギー取得・地球の大きさ・風力・チャージ速度などを順次購入。90本目の初ボス「雨ふらしクッキー」（HP 500）を突破して海が生まれる「太古代」へ進み、さらに次のボスも越えて全球凍結の「原生代」198/460本まで吹き消しました。\n\n## よかった点と引っかかった点\n\n冥王代のマグマと火山ろうそくから太古代、スノーボールアースとクラゲ風ろうそくの原生代へと地球の姿も火種もガラッと変わるのが可愛く、博士タヌキの短い豆知識や日英切替・自動セーブも親しみやすい作りです。惜しい点として、開始直後の黄色いガイドが上部数値に少し被り、強化パネルの下端もわずかに見切れるほか、最初のボス「雨ふらしクッキー」が単色の丸表示にとどまり、itch.io右上のフォロー表示がゲーム内のサウンドボタンに重なります。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタップ連打の仕組みは相性が良く「つづきから」のセーブも残るものの、itch.io枠で1280×720の画面全体が上部の細い帯に縮小されるため、縦画面では強化ボタンや解説文が小さく全画面や横向き前提の部分対応です。作者は ryokucha-yunomi（AI Browser Game Jam 5 参加作）、コードと効果音に KIRO、絵とBGMに Gemini（Free）を使用。プレイヤーの感想は[コメント欄](https://itch.io/jam/ai-jam-5/rate/5228691)で読めます。",
+      "zh": "## 我们玩下来\n\n连点画面让萌系地球吹灭跨越各大地质时代的 460 根生日蜡烛，并用攒下的能量升级风力、自动送风与自动蓄力。我们切到日语从「冥王代（約46〜40億年前）」开局，先后买下自动蓄力释放、自动送风、自动获取能量、地球大小、风力与蓄力速度等升级，打倒第 90 根处 500 血的第一只 Boss「雨ふらしクッキー」迈入海洋初现的「太古代」，又跨过第二只 Boss 来到冰雪覆盖的「原生代（雪球地球）」，一共吹灭到 198/460 根蜡烛。\n\n## 亮点和小毛病\n\n地球表情和蜡烛样式会随时代同步切换——冥王代火山烛、太古代热泉喷口、原生代冰球与水母形蜡烛——配上底部博士狸猫简短的地质科普很有亲和力，解锁自动蓄力后节奏明快，还支持日/英切换与自动存档。小毛病是开局黄色引导条会短暂压住顶栏数值、强化面板底端略有裁切、第一只 Boss「雨ふらしクッキー」只显示为纯色圆饼，且 itch.io 右上角关注按钮正好盖住游戏里的「サウンド」开关。全程无报错卡死。\n\n## 手机和作者\n\n390 像素宽触屏上纯点击玩法适合手机且自动保留存档（「つづきから」可用），但 itch.io 将 1280×720 画面整块缩进顶部窄条，竖屏下强化按钮与科普字偏小，需要横屏或全屏，算部分可玩。作者 ryokucha-yunomi（AI Browser Game Jam 5 参赛作），代码与音效用 KIRO、美术与配乐用 Gemini（Free）；玩家反馈可看[评论区](https://itch.io/jam/ai-jam-5/rate/5228691)。"
+    }
+  }
+}

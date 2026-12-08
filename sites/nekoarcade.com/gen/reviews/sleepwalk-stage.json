@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-08",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Control theater trapdoors, folding screens, and stage lifts instead of the sleepwalking lead actor; we cleared Act I Scenes 1–3 with all 3/3 dreams.",
+    "ja": "夢遊病の主演俳優ではなく舞台の仕掛けを操作してベッドへ導くパズル。第1幕の1〜3面をすべて夢3/3でクリアしました。",
+    "zh": "不操控梦游主演、改点舞台活板门、屏风和升降台护送他回床的剧场像素解谜，我们以 3/3 满梦境连过第 1 幕前 3 关。"
+  },
+  "detail": {
+    "title": {
+      "en": "Sleepwalk Stage: Pixel Theater Puzzle Game Made with Claude",
+      "ja": "Sleepwalk Stage｜舞台装置を操る夢遊パズルゲーム - Neko Arcade",
+      "zh": "Sleepwalk Stage：剧场舞台机关像素解谜游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Sleepwalk Stage is a free browser puzzle game made with Claude where you toggle theater trapdoors, screens, and lifts to guide a sleepwalking actor to bed. Includes our play notes and ratings.",
+      "ja": "Sleepwalk StageはClaudeを相棒に制作された無料のブラウザパズル。落とし戸や衝立、昇降台を操作して夢遊状態の俳優をベッドへ導きます。試遊メモと評価つき。",
+      "zh": "Sleepwalk Stage 是用 Claude 做的免费剧场像素解谜网页游戏：操控活板门、折屏与升降台护送梦游主演安全上床。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Sleepwalk Stage",
+      "ja": "Sleepwalk Stage ─ 舞台装置の夢遊パズル",
+      "zh": "Sleepwalk Stage（梦游舞台）"
+    },
+    "lead": {
+      "en": "Opening night is sold out and the star is sleepwalking in pajamas—so you click trapdoors, screens, and lifts to keep him off the orchestra cymbals.",
+      "ja": "満員の初日公演で主演がパジャマのまま夢遊状態に——落とし戸や衝立、昇降台を操ってシンバルに落ちる前にベッドへ送り届ける劇場パズルです。",
+      "zh": "首演夜全场座无虚席，主演却穿着睡衣梦游登台，只能靠你点按舞台布景机关护送他避开乐池铜钹回到床上。"
+    },
+    "body": {
+      "en": "## What we played\n\nInstead of moving the actor directly, you click stage props—closing trapdoors, raising folding screens to turn him around, and riding the stage lift—to guide him into bed across 11 scenes in three acts. After watching the sold-out opening cutscene and accidentally dropping him onto the cymbals once (\"HE WOKE UP!\"), we cleared Act I Scenes 1, 2, and 3 with 3/3 floating dreams each, reached Scene 4, toggled 2x speed with F, and verified saved progress on the scene-select board.\n\n## What stood out & little snags\n\nThe red velvet curtains, spotlight beam, hanging paper moon, and audience roses tossed on every clear give it a cohesive theater charm, while one-line top hints make each new prop effortless to learn. Two minor snags came up: the stage lift hitbox spans the whole vertical shaft, so clicking it a beat early traps the actor pacing at the bottom until you press R to restart, and itch.io's top-right badges brush the restart button. No crashes or errors occurred.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, tapping to start and choosing scenes respond accurately and tap-only controls fit touch screens well, though itch.io scales the 960×540 canvas down into a small strip at the top in portrait, making props small unless played fullscreen or in landscape (partially playable). Made in 72 hours by YAMA GAMING STUDIO directing Claude (Anthropic) for code, procedural pixel art, Web Audio sound, and level testing; read player reactions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359730).",
+      "ja": "## 遊んでみて\n\n夢遊病の主演俳優を直接動かすのではなく、落とし戸を閉じたり衝立を立てて向きを変えたり、舞台昇降台を動かしたりしてベッドまで導く全3幕11シーンのパズルです。満員御礼の導入デモを見たあと、1面でうっかりシンバルに落として起こしてしまう演出（HE WOKE UP!）も体験しつつ、第1幕の1〜3面をすべて夢3/3でクリア。4面まで進めてFキーの2倍速やステージ選択・自動セーブも確かめました。\n\n## よかった点と引っかかった点\n\n赤い緞帳やスポットライト、糸で吊られた紙の月、クリア時に客席から投げ込まれるバラまで劇場らしい統一感があり、各面の短い案内文のおかげで新しい仕掛けもすぐ理解できます。引っかかった点は、昇降台のクリック判定が縦のシャフト全体に広がっており、一瞬早く押すと俳優が井戸の底で往復して詰むこと（Rキーで即やり直し可能）と、itch.io右上の表示がリスタートボタンに少し重なる点です。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタップ開始やシーン選択は的確に反応し、タップ専用操作自体は合っているものの、itch.io枠で960×540画面が上部に小さく収まるため縦画面では仕掛けが小さく、横向きや全画面前提の部分対応です。作者は YAMA GAMING STUDIO、Ultimate AI-Powered Game Jam #7 の72時間制作で Claude（Anthropic）をコード・ドット絵・Web Audio音源・テストまで一貫活用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359730)でも読めます。",
+      "zh": "## 我们玩下来\n\n全作共三幕 11 关，玩家不能直接移动梦游主演，而是点击活板门、折屏转向和舞台升降台等机关把他安全送回床上。我们看完整段满座开幕过场，第 1 关先失误见到了掉进乐池撞响铜钹惊醒（HE WOKE UP!）的演出，随后连续以 3/3 满梦境打通第 1 幕第 1～3 关，推进到第 4 关并实际测试了 F 键 2 倍速与选关存档。\n\n## 亮点和小毛病\n\n红幕布、追光灯、纸月亮和过关时观众抛来的玫瑰把剧场氛围做得很完整，全代码像素美术清爽利落，每关顶栏的一句话提示也很容易上手。小毛病在于升降台热区覆盖整条竖井，稍早点升会让主角走进井底来回卡住（需按 R 重来），另外 itch.io 右上角浮标会轻微压到重开按钮。全程没有报错或卡死。\n\n## 手机和作者\n\n390 像素宽触屏上点按开始和进选关响应准确、纯点按操作契合手机，只是 itch.io 将 960×540 画布整体缩进顶部一小条，竖屏下机关偏小，需要横屏或全屏才顺手，算部分可玩。作者 YAMA GAMING STUDIO，在 72 小时比赛里指导 Claude（Anthropic）完成全部代码、程序化像素图、合成音效与关卡测试；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359730)。"
+    }
+  }
+}
