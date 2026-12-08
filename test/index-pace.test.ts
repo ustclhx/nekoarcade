@@ -1,4 +1,4 @@
-// 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 index-batches.json 列过的，英日成对；每页都明确写 noindex；放开那天就是 lastmod（12-07）。
+// 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 index-batches.json 列过的，英日成对；每页都明确写 noindex；放开那天就是 lastmod（12-07）；放开的页标题、描述不超长（12-08）。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -34,4 +34,12 @@ test('放开的英日详情页，内容更新日期（站点地图 lastmod）是
         const m = meta(join(dir, `${id}.md`)) as { content?: { modified?: string } };
         assert.equal(m.content?.modified, b.date, `${dir}/${id}.md：放开日要写进 content.modified，改 gen/build.ts 的 write`);
       }
+});
+test('放开的英日详情页，标题不超过 60 字、描述不超过 160 字（引擎体检的上限，超了搜索结果里会被截断）', () => {
+  for (const id of released)
+    for (const dir of [join(pages, 'games'), join(pages, 'ja', 'games')]) {
+      const m = meta(join(dir, `${id}.md`)) as { title?: string; description?: string };
+      assert.ok([...(m.title ?? '')].length <= 60, `${dir}/${id}.md 标题 ${[...(m.title ?? '')].length} 字：改 gen/reviews/${id}.json 的 detail.title`);
+      assert.ok([...(m.description ?? '')].length <= 160, `${dir}/${id}.md 描述 ${[...(m.description ?? '')].length} 字：改 gen/reviews/${id}.json 的 detail.description`);
+    }
 });

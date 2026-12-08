@@ -1,7 +1,7 @@
 ---
 {
   "title": "Sketching Fish: Crayon Rhythm Fishing Game Made with Claude",
-  "description": "Sketching Fish is a free browser rhythm fishing game written with Claude and Google Gemini. Cast into a code-drawn crayon lake and reel in stationery-themed fish. Includes our play notes and ratings.",
+  "description": "Sketching Fish is a free browser rhythm fishing game made with Claude and Gemini. Reel in stationery fish on a crayon lake. Our play notes and ratings.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
