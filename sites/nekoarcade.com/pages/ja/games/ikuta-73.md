@@ -220,9 +220,10 @@
         "href": "/ja/games/prompt-panic",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-08"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## 遊んでみて
