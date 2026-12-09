@@ -1,0 +1,238 @@
+---
+{
+  "title": "RITSU: FIRST MIX｜音楽×オートチェス - Neko Arcade",
+  "description": "RITSU: FIRST MIXはこぐわらのAIゲーム開発部による無料の音楽×オートチェス。ユニット編成で曲を作りDJバトルに挑みます。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "RITSU: FIRST MIX ─ 編成がそのまま曲になるDJオートチェス",
+    "lead": "ドラムやベースなどの音楽ユニットを夢のステージへ並べるだけで曲が組み上がり、そのままDJバトルへ挑める新感覚の音楽×オートチェスです。",
+    "cover_alt": "RITSU: FIRST MIXのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのこぐわらのAIゲーム開発部さんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "ritsu-first-mix",
+      "no": "102",
+      "title": "RITSU: FIRST MIX",
+      "author": "こぐわらのAIゲーム開発部",
+      "author_url": "https://koguwara.itch.io/",
+      "url": "https://koguwara.itch.io/ritsu-first-mix",
+      "platform": "itch.io",
+      "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366731",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-09",
+      "is_played": true,
+      "score": "4.0",
+      "scores": {
+        "fun": 5,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+      "community": "itch.ioで 5 / 5（1件）",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366731"
+    },
+    "related": [
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/ja/games/pop-it-to-the-moon",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/ja/games/heir-guitar",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+ゴールドで音楽ユニットを集めてステージに並べ、単体試聴やシナジーを確認しながら自動で進む4フェーズ（INTRO・BUILD・DROP・FINALE）のDJバトルに挑むゲームです。日本語で放課後の宿題から始まる導入ストーリーを読み、ジャム後に追加されたチュートリアルと平均基礎点表示を確認したのち、地下クラブのラウンド1/15へ。DJ Lv.3へ上げて TIDAL SUB・808 KICK・MOON BASS・SCARAB RIM を購入し、3体をステージに並べてEDMユニット2体でシナジーを発動させリアルタイム演奏を試しました。続く第1回戦の DJ ECLIPSE 戦では、INTRO（8対5）、BUILD（15対8）、DROP（23対10）と連続優勢のまま FINALE 16/16 小節まで駆け抜けています。
+
+## よかった点と引っかかった点
+
+キャラクターイラストと地下クラブの演出が華やかで、編成そのものが楽曲ミックスに変わる手触りが抜群。4言語対応や自動セーブ、ユニット図鑑（4/16記録）も丁寧です。気になった点として、ベンチに並んだカードの下端が下の「ショップ」見出しと重なり、カード底部の「配置」ボタンをマウスで直接押せない状態になったほか、チュートリアル中のハイライト枠でも一部クリックが遮られました。エラーやフリーズはありません。
+
+## スマホと作者
+
+390ピクセル幅のスマホでは横はみ出しがなく「ゲームを再開」セーブも残るものの、16:9の盤面が上下黒帯つきで約390×219に縮み文字が極小になるため横画面前提の部分対応です。作者は こぐわらのAIゲーム開発部（Ultimate AI-Powered Game Jam #7 優勝作）、ChatGPT・Stable Diffusion・ElevenLabs を使用。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366731)で読めます。

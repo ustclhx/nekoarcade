@@ -131,6 +131,34 @@
     "tab": "all",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/zh/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "单键传送带倒茶小游戏：遇到 POUR 杯时按住，把茶倒进两条虚线之间；我们刷到了最高分 11，竖屏手机玩起来也很顺手。"
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/zh/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "扮演梦境事务所夜班职员，把排队来客与地点拼成三格梦境胶片；第 1 晚我们把恐惧压得过低，结果主角跳过最后排练、讲到第 3 页忘词。"
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -157,6 +185,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/zh/games/ritsu-first-mix",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把实时混音和自走棋结合的 Jam 冠军作：每上场一名角色都会实时叠加音轨，我们派两名 EDM 角色领衔 3 人阵容在第 1 回合连占三阶段上风。"
       },
       {
         "no": "95",
@@ -249,7 +291,7 @@
         "model": "ChatGPT / Codex",
         "score": "4.0",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-nandemo-cannon-asobiai.25c730c28e.jpg",
         "href": "/zh/games/nandemo-cannon-asobiai",
         "external": false,
         "platform": "asobiai.games",
@@ -263,7 +305,7 @@
         "model": "Claude / Google Gemini",
         "score": "3.8",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-sketching-fish.d00db4c963.gif",
         "href": "/zh/games/sketching-fish",
         "external": false,
         "platform": "itch.io",
@@ -445,7 +487,7 @@
         "model": "Claude Opus 5 / Google Gemini / Suno",
         "score": "3.6",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-zero-charge.42e5ce150b.png",
         "href": "/zh/games/zero-charge",
         "external": false,
         "platform": "itch.io",
@@ -465,6 +507,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
+      },
+      {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
+        "href": "/zh/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
       },
       {
         "no": "16",
@@ -613,7 +669,7 @@
         "model": "Claude Opus 5.5",
         "score": "3.6",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-escape-the-everyday-rooms.2481492ccc.png",
         "href": "/zh/games/escape-the-everyday-rooms",
         "external": false,
         "platform": "itch.io",
@@ -647,6 +703,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
+      },
+      {
+        "no": "100",
+        "title": "Dreamstravaganza - 夢想天外",
+        "author": "SukimaStock",
+        "model": "ChatGPT / Suno",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dreamstravaganza.4bf30b28a4.png",
+        "href": "/zh/games/dreamstravaganza",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "先拖动剧场红幕上投映的三个影子改变形状，拉开帷幕后自己捏的钟楼和巨型橘子会直接化作梦境里的舞台与平台，氛围奇特迷人。"
       },
       {
         "no": "11",
@@ -683,7 +753,7 @@
         "model": "Antigravity / Gemini 3.1 Flash Image / Stable Diffusion / Suno / ElevenLabs",
         "score": "3.4",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-cola-break-shake-shot.c58efede34.png",
         "href": "/zh/games/cola-break-shake-shot",
         "external": false,
         "platform": "itch.io",
@@ -711,7 +781,7 @@
         "model": "Claude Code (Opus 5) / Grok Build",
         "score": "3.2",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-ikuta-73.406518b3be.png",
         "href": "/zh/games/ikuta-73",
         "external": false,
         "platform": "itch.io",
@@ -731,6 +801,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "我们做221个小任务从不到1美元攒到16.59虚拟美元，日志和手机点按都顺，就是太重复了。"
+      },
+      {
+        "no": "99",
+        "title": "Change Calibur Dream",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Gemini",
+        "score": "2.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
+        "href": "/zh/games/change-calibur-dream",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "扮演有自我意识的圣剑附身骑士战斗的 3D 动作游戏；我们清空了教堂 15 只杂鱼触发开门，但键盘视角和贴墙穿模比较粗糙。"
       },
       {
         "no": "20",
@@ -893,7 +977,7 @@
         "model": "Claude / NovelAI",
         "score": "",
         "basis": "据作者和玩家介绍",
-        "cover": "",
+        "cover": "/_a/cover-butsuzou-race-yamamu.a69240fb34.webp",
         "href": "https://yamamu-youtube.jp/ai-games/play/butsuzou-race.html",
         "external": true,
         "platform": "yamamu-youtube.jp",
@@ -1504,27 +1588,45 @@
       }
     ],
     "sign": {
-      "count": "98 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya",
+      "count": "104 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is"
+        "title": "Change Calibur Dream"
       },
       {
         "label": "新收录",
-        "title": "Wool done! (a counting sheep game)"
+        "title": "Splice the Night"
       },
       {
         "label": "评分最高",
-        "title": "Cinderwatch"
+        "title": "Fill to the Line"
       }
     ],
     "board": [
       {
         "rank": "1ST",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "model_px": true,
+        "score": "4.2",
+        "href": "/zh/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "rank": "2ND",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "model_px": true,
+        "score": "4.2",
+        "href": "/zh/games/splice-the-night",
+        "external": false
+      },
+      {
+        "rank": "3RD",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
         "model_px": true,
@@ -1533,7 +1635,7 @@
         "external": false
       },
       {
-        "rank": "2ND",
+        "rank": "4TH",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "model": "Claude Code",
         "model_px": true,
@@ -1542,30 +1644,12 @@
         "external": false
       },
       {
-        "rank": "3RD",
-        "title": "Pop it to the Moon!",
-        "model": "Claude",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/zh/games/pop-it-to-the-moon",
-        "external": false
-      },
-      {
-        "rank": "4TH",
-        "title": "HEIR GUITAR",
-        "model": "Claude / Gemini",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/zh/games/heir-guitar",
-        "external": false
-      },
-      {
         "rank": "5TH",
-        "title": "ちいさな勇者のダンジョン",
-        "model": "Claude Code / Codex / Suno",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
         "model_px": true,
         "score": "4.0",
-        "href": "/zh/games/little-heros-dungeon-asobiai",
+        "href": "/zh/games/ritsu-first-mix",
         "external": false
       }
     ],

@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-09",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1.",
+    "ja": "4拍子の子守唄に合わせて行進・カタパルト発射・ガードを羊部隊へ指示するリズムゲームで、ステージ1でstreak 2とREM bonus 1を発動しました。",
+    "zh": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
+  },
+  "detail": {
+    "title": {
+      "en": "Sleepless Sheep: Rhythm Sheep Game Made with Claude",
+      "ja": "Sleepless Sheep｜リズム羊指揮ゲーム - Neko Arcade",
+      "zh": "Sleepless Sheep：节奏打鼓指挥羊群 - Neko Arcade"
+    },
+    "description": {
+      "en": "Sleepless Sheep is a free browser rhythm game built with Claude as an AI assistant where you drum 4-beat commands to lead sheep against nightmares.",
+      "ja": "Sleepless SheepはClaudeの支援で制作された無料リズム戦略ブラウザゲーム。4拍子のドラムで羊部隊を指揮し悪夢を追い払います。試遊メモと評価つき。",
+      "zh": "Sleepless Sheep 是在 Claude 协助下制作的免费节奏策略网页游戏：按四拍敲鼓指挥绵羊行军、发射和举盾赶走梦魇。附试玩记录。"
+    },
+    "h1": {
+      "en": "Sleepless Sheep",
+      "ja": "Sleepless Sheep ─ ドラムで導く眠りの羊部隊",
+      "zh": "Sleepless Sheep（失眠羊群节奏指挥）"
+    },
+    "lead": {
+      "en": "Follow the 1-2-3-4 beat with J, K, and L to march your nightcapped herd, fire the wooden sheep catapult, raise a guard, and build REM bonuses.",
+      "ja": "1・2・3・4のビートに合わせてJ・K・Lキーを叩き、行進・羊カタパルト発射・ガードの4拍コマンドでREMボーナスを重ねるリズムゲームです。",
+      "zh": "跟着 1-2-3-4 拍号敲击 J/K/L 三音，用四拍指令指挥睡帽羊群行军、木制投石机发射绵羊和举盾，并叠加 REM 加成。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou command Sergeant Bleh's sheep herd by drumming four notes on the beat—MARCH (J K J K), LAUNCH (J K L L) to fire sheep from a wooden catapult, and GUARD (L K J J) to shield the herd—then waiting four beats while the herd responds. We watched the opening pixel cutscene where goddess Kaymuse sends Sergeant Bleh off from her throne, completed the Stage 1 MARCH practice, advanced up to the red-eyed nightmare foe, chained MARCH and LAUNCH commands to trigger streak 2 and REM bonus 1, and checked the P-key pause menu (Resume, How to play, Full screen, Restart stage, Exit to title).\n\n## What stood out & little snags\n\nThe starry moonlit pixel art, nightcapped sheep, and wooden sheep catapult are immediately endearing, and the bottom prompt highlights the active note while previewing the next command during the herd's answer beats. The main friction is splitting your eyes between the 1-2-3-4 beat boxes at the top right and the key prompts at the bottom while hitting a fairly strict beat window; also, itch.io's bottom-right fullscreen icon sits right over the game's Sound on button (and the cutscene Skip button sits near the page's top-right buttons). No crashes or errors occurred.\n\n## On phones & credits\n\nTapping Start on a 390-pixel touch screen enters the opening cleanly and the game includes touch pads meant for landscape play, though itch.io shrinks the 960x540 frame into a small portrait strip where cutscene prompts still show keyboard keys—partially playable without rotating or going fullscreen. Made by vendatta77 for Ultimate AI-Powered Game Jam #7, with code, pixel art (via klad.studio), and synthesized lullaby audio built with Claude as an AI assistant; see player notes in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157).",
+      "ja": "## 遊んでみて\n\n子守唄の4拍子に合わせてJ・K・Lキーで4音コマンドを入力し、羊部隊の行進（MARCH）、木製カタパルト発射（LAUNCH）、防御（GUARD）を指示して4拍待つリズム戦略ゲームです。王座の女神KaymuseがSergeant Blehへ出撃を命じるドット絵の開幕劇を見たあと、ステージ1のMARCH練習から赤い目の悪夢の前まで進軍。MARCHとLAUNCHをつないで streak 2 と REM bonus 1 を発動させ、Pキーの一時停止メニュー（再開・遊び方・全画面・リトライ・タイトル）も確認しました。\n\n## よかった点と引っかかった点\n\n三日月と星空の下を歩くナイトキャップ姿の羊たちやカタパルトのドット絵が可愛く、画面下で次に押すキーが光り、羊の応答中も次のコマンドを予告してくれます。一方で、右上の1〜4拍表示と画面下のキー表示が離れていて視線移動が忙しく、リズム判定もややシビア。また、右下のSound onボタンにitch.ioの全画面アイコンが重なっており、開幕右上のSkipもページ側のボタンに近接しています。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタップで開幕へ入れ、横向き向けのタッチパッドも備えていますが、縦画面では960×540枠ごと上部に小さく縮み開幕表示もキーボード表記のままのため部分対応です。作者は vendatta77（Ultimate AI-Powered Game Jam #7 参加作）、コード・ドット絵（klad.studio経由）・シンセ音源を Claude の支援で制作。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157)で読めます。",
+      "zh": "## 我们玩下来\n\n跟着摇篮曲 1-2-3-4 拍号敲击 J/K/L 三音，用四拍指令操控羊群行军（MARCH）、木制投石机发射绵羊（LAUNCH）和举盾（GUARD），敲完四拍再等羊群回应四拍。我们看完了女神 Kaymuse 在王座派遣 Sergeant Bleh 出征的像素开场，进第 1 关练完 MARCH 推进到红眼梦魇怪前，陆续打出 MARCH 与 LAUNCH 触发 streak 2 和 REM bonus 1 加成，也测试了 P 键暂停菜单（继续、玩法说明、全屏、重开本关、返回标题）。\n\n## 亮点和小毛病\n\n暗蓝星空弯月、戴睡帽的小羊和木制投石机像素画风很讨喜，底部既会实时点亮下一拍按键，也会在羊群回应时预告下一条指令。毛病是右上角 1-2-3-4 拍号和底部按键提示相隔太远、玩起来视线来回切换较累且节拍判定偏严，游戏右下角的 Sound on 按钮正好被 itch.io 全屏图标压住（开场右上角 Skip 也贴近页面浮动栏）；全程无报错卡死。\n\n## 手机和作者\n\n390 像素宽触屏点按 Start 能顺利进开场，作者也做了横屏触控三音键，但竖屏下 960×540 画布被 itch.io 缩成顶部窄条且过场仍提示键盘按键，需横屏或全屏，算部分可玩。作者 vendatta77（Ultimate AI-Powered Game Jam #7 参赛作），代码、像素美术（配合 klad.studio）与合成摇篮曲均在 Claude 协助下制作；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157)。"
+    }
+  }
+}

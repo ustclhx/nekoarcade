@@ -94,6 +94,34 @@
     "tab": "best",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "On POUR cups, hold one button to pour tea between the two dashed lines; we reached Best 11, and the portrait canvas plays cleanly on phones."
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three."
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -120,6 +148,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars."
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/games/ritsu-first-mix",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Music-making auto-chess that won Ultimate AI-Powered Game Jam #7: every unit you place layers live audio tracks, and our 3-unit squad with two EDM units led Round 1 across all three early phases."
       },
       {
         "no": "95",
@@ -212,7 +254,7 @@
         "model": "ChatGPT / Codex",
         "score": "4.0",
         "basis": "Played and scored by us",
-        "cover": "",
+        "cover": "/_a/cover-nandemo-cannon-asobiai.25c730c28e.jpg",
         "href": "/games/nandemo-cannon-asobiai",
         "external": false,
         "platform": "asobiai.games",
@@ -226,7 +268,7 @@
         "model": "Claude / Google Gemini",
         "score": "3.8",
         "basis": "Played and scored by us",
-        "cover": "",
+        "cover": "/_a/cover-sketching-fish.d00db4c963.gif",
         "href": "/games/sketching-fish",
         "external": false,
         "platform": "itch.io",
@@ -330,48 +372,6 @@
         "platform": "tamagolabo.vercel.app",
         "ext": "on tamagolabo.vercel.app",
         "blurb": "We popped a forest egg into the incubator and sent an evolved creature out with a fire crab in this phone-friendly idle lab."
-      },
-      {
-        "no": "80",
-        "title": "Zestville",
-        "author": "macappkit",
-        "model": "Claude",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-zestville.adc3d1a2b6.png",
-        "href": "/games/zestville",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Lemonade-stand sim where wrong weather forecasts keep you honest—we peaked at 84 cups on day 13 and ended with 252.10."
-      },
-      {
-        "no": "81",
-        "title": "Bee Positive",
-        "author": "Jiin Jeon (lutimize)",
-        "model": "Claude",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-bee-positive.dfcb6891a6.png",
-        "href": "/games/bee-positive",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Deliver colored pollen as a bee to brighten a gray meadow; by Day 2 we were zapping storm clouds into rainbows with puns."
-      },
-      {
-        "no": "83",
-        "title": "Galatea — Neptune VI",
-        "author": "@yangon (GitHub30)",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
-        "href": "/games/galatea-neptune-vi",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "on GitHub Pages",
-        "blurb": "Drift a six-wheel rover across Neptune's icy moon: we restarted two relay towers, upgraded our gear, and drove through night into dawn."
       }
     ]
   },

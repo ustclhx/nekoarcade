@@ -94,6 +94,34 @@
     "tab": "best",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/zh/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "单键传送带倒茶小游戏：遇到 POUR 杯时按住，把茶倒进两条虚线之间；我们刷到了最高分 11，竖屏手机玩起来也很顺手。"
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/zh/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "扮演梦境事务所夜班职员，把排队来客与地点拼成三格梦境胶片；第 1 晚我们把恐惧压得过低，结果主角跳过最后排练、讲到第 3 页忘词。"
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -120,6 +148,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/zh/games/ritsu-first-mix",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把实时混音和自走棋结合的 Jam 冠军作：每上场一名角色都会实时叠加音轨，我们派两名 EDM 角色领衔 3 人阵容在第 1 回合连占三阶段上风。"
       },
       {
         "no": "95",
@@ -212,7 +254,7 @@
         "model": "ChatGPT / Codex",
         "score": "4.0",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-nandemo-cannon-asobiai.25c730c28e.jpg",
         "href": "/zh/games/nandemo-cannon-asobiai",
         "external": false,
         "platform": "asobiai.games",
@@ -226,7 +268,7 @@
         "model": "Claude / Google Gemini",
         "score": "3.8",
         "basis": "我们玩过并打了分",
-        "cover": "",
+        "cover": "/_a/cover-sketching-fish.d00db4c963.gif",
         "href": "/zh/games/sketching-fish",
         "external": false,
         "platform": "itch.io",
@@ -330,48 +372,6 @@
         "platform": "tamagolabo.vercel.app",
         "ext": "在 tamagolabo.vercel.app",
         "blurb": "这款手机上很顺手的放置研究所，我们塞进一颗森林蛋，还派进化后的生物和火属性螃蟹组队去探险了。"
-      },
-      {
-        "no": "80",
-        "title": "Zestville",
-        "author": "macappkit",
-        "model": "Claude",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-zestville.adc3d1a2b6.png",
-        "href": "/zh/games/zestville",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "会碰上假预报的柠檬水摊经营，我们第 13 天卖了 84 杯，跑完 14 天攒到 252.10 虚拟美元。"
-      },
-      {
-        "no": "81",
-        "title": "Bee Positive",
-        "author": "Jiin Jeon (lutimize)",
-        "model": "Claude",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-bee-positive.dfcb6891a6.png",
-        "href": "/zh/games/bee-positive",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "当小蜜蜂采花粉帮草地小伙伴打气，第二天还能拿双关语把阴云轰成彩虹，草地一点点恢复颜色。"
-      },
-      {
-        "no": "83",
-        "title": "Galatea — Neptune VI",
-        "author": "@yangon (GitHub30)",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
-        "href": "/zh/games/galatea-neptune-vi",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "在 GitHub Pages",
-        "blurb": "在海王星冰卫星低重力开六轮车、飞喷气背包：我们重启两座中继塔、升了装备，一路开到天亮。"
       }
     ]
   },

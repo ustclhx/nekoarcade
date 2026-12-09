@@ -1,0 +1,238 @@
+---
+{
+  "title": "Splice the Night｜夢の編集窓口ゲーム - Neko Arcade",
+  "description": "Splice the NightはClaude Code制作の無料ピクセルアート夢編集ゲーム。手がかりを読んで来客を選び、5夜の夢を紡ぎます。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Splice the Night ─ 夢の窓口で夜を繋ぐパズル",
+    "lead": "依頼人の日記とファイルを手がかりに、窓口の来客とスロットで引いた場所を3コマのフィルムへ編集するパズルで、感情は高すぎても低すぎても裏目に出ます。",
+    "cover_alt": "Splice the Nightのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのpizza-pestoさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "splice-the-night",
+      "no": "104",
+      "title": "Splice the Night",
+      "author": "pizza-pesto",
+      "author_url": "https://pizza-pesto.itch.io/",
+      "url": "https://pizza-pesto.itch.io/splice-the-night",
+      "platform": "itch.io",
+      "model": "Claude Code",
+      "model_src": "https://pizza-pesto.itch.io/splice-the-night",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-09",
+      "is_played": true,
+      "score": "4.2",
+      "scores": {
+        "fun": 5,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 5
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        }
+      ],
+      "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+      "community": "itch.ioで 5 / 5（1件）",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5361141"
+    },
+    "related": [
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/ja/games/ritsu-first-mix",
+        "external": false
+      },
+      {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/ja/games/pop-it-to-the-moon",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/ja/games/heir-guitar",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+夢の管理局の夜勤係モルフェウスとして、5夜にわたり依頼人ミラの夢を3コマのフィルムに編集するパズルです。窓口の来客をフィルムへドラッグして招き入れるかベルで追い返し、スロットで引いた場所カードと組み合わせます（最終コマは効果2倍）。今回は第1夜（月曜）を通しでプレイ。翌朝のプレゼンに怯える日記と顧客ファイル0331号（サボテンのジェラルドと暮らす31歳の会計士）を確認し、1人目の羊#47に質問したうえで海カードと第1コマへ配置。恐怖値が高い状態で来た母親はベルで断り、フィナーレ枠にRyuu the Hero＋×1.5の空、第2枠に×1.5のアトリエを置いて、物理の落第テスト「The D-minus」を追い返し、サングラス姿の偽いとこも目撃しました。LIGHTS OUTで舞台風の夢を見届けた翌朝は、FEAR 10 / PAST 40 / HOPE 45 / LOVE 35 に着地。安心しすぎて最終リハーサルを飛ばした結果、スライド3枚目で言葉が飛んでしまい「Ryuu the Hero in THE SKY」が一番響いたと告げられました。
+
+## よかった点と引っかかった点
+
+スクリプト生成のピクセルアートがコーヒー染みのついたファイルや机上の小物まで統一感たっぷり。来客ごとの小気味よいセリフと「恐怖を下げすぎても失敗する」翌朝レポートの納得感も秀逸で、設定から英語・ロシア語・日本語や文字速度を切り替えられます。一方で、第1夜の開幕に6段落もの説明文が一気に出る点、ファイル閲覧中にEscを押すとファイルが閉じず設定画面が開いてしまう点、ドラッグ配置に丁寧な操作が要る点は少し引っかかりました。エラーやフリーズはありません。
+
+## スマホと作者
+
+390ピクセル幅のスマホでは960×540の画面全体が横長に縮小され、細かいピクセル文字の判読や小さな枠へのカードドラッグが窮屈なため部分対応です。作者は pizza-pesto（Ultimate AI-Powered Game Jam #7 参加作）、コード・ピクセル描画スクリプト・執筆補助・翻訳に Claude（Claude Code）を使用。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5361141)で読めます。

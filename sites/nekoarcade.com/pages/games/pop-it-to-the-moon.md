@@ -167,6 +167,24 @@
     },
     "related": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
@@ -185,39 +203,21 @@
         "external": false
       },
       {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/games/ritsu-first-mix",
+        "external": false
+      },
+      {
         "no": "24",
         "title": "HEIR GUITAR",
         "model": "Claude / Gemini",
         "score": "4.0",
         "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
         "href": "/games/heir-guitar",
-        "external": false
-      },
-      {
-        "no": "33",
-        "title": "ちいさな勇者のダンジョン",
-        "model": "Claude Code / Codex / Suno",
-        "score": "4.0",
-        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
-        "href": "/games/little-heros-dungeon-asobiai",
-        "external": false
-      },
-      {
-        "no": "51",
-        "title": "Prompt Panic",
-        "model": "Claude",
-        "score": "4.0",
-        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
-        "href": "/games/prompt-panic",
-        "external": false
-      },
-      {
-        "no": "71",
-        "title": "We Are Car Carriers",
-        "model": "Claude Code",
-        "score": "4.0",
-        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
-        "href": "/games/we-are-car-carriers",
         "external": false
       }
     ],
