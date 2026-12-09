@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-09",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "One-button conveyor tea pouring where each cup has dashed fill lines and later jobs flip what the button does; we reached Best 11.",
+    "ja": "ベルトコンベアを流れるカップにワンボタンで点線までお茶を注ぐゲーム。自己ベスト11まで伸ばし、縦画面スマホでも快適でした。",
+    "zh": "单键传送带倒茶小游戏，把茶水稳稳倒进杯身两条虚线之间，我们刷到了最高分 11，竖屏手机玩起来也顺手。"
+  },
+  "detail": {
+    "title": {
+      "en": "Fill to the Line: One-Button Tea Game Made with Claude",
+      "ja": "Fill to the Line｜ワンボタンお茶注ぎゲーム - Neko Arcade",
+      "zh": "Fill to the Line：单键传送带倒茶游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Fill to the Line is a free browser one-button game made with Claude Code where you pour tea between dashed lines on moving cups. Includes play notes.",
+      "ja": "Fill to the LineはClaude Code制作の無料ブラウザゲーム。ベルトを流れるカップの点線まで長押しでお茶を注ぎます。試遊メモと評価つき。",
+      "zh": "Fill to the Line 是用 Claude Code 做的免费单键网页游戏：按住给传送带上的杯子倒茶到虚线之间。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Fill to the Line",
+      "ja": "Fill to the Line ─ ワンボタンのお茶注ぎゲーム",
+      "zh": "Fill to the Line（倒茶到虚线）"
+    },
+    "lead": {
+      "en": "Hold to pour between two dashed lines while cups glide past a smiling blue kettle, and keep three hearts intact before the cafe closes.",
+      "ja": "にっこり笑う青い急須の下を流れるカップへ、2本の点線の間に収まるよう長押しで注ぐワンボタン・カフェゲームです。",
+      "zh": "看着笑眯眯的蓝茶壶，长按把茶倒进移动小杯的两条虚线之间，在三颗心扣光前尽量多送出合格饮品。"
+    },
+    "body": {
+      "en": "## What we played\n\nCups glide along a conveyor belt under a kettle, each marked with two dashed lines and a tag telling you what your single button does—pouring in Job 1, stopping the fast belt under an auto-pouring kettle in Job 2, and mixing both in Job 3. We played multiple runs with both mouse hold and Spacebar in Job 1 of 3 (POUR cups), pushing our local record to Best 11 while seeing steaming smiling cups on good pours, frowning \"TOO LITTLE\" misses, dark puddles on the belt from spills, and the \"CAFE CLOSED\" restart screen after losing all three hearts.\n\n## What stood out & little snags\n\nThe all-code art gives the kettle and pastel mugs charming expressions, the dashed fill window is clear at a glance, releasing stops the pour cleanly, and your Best score stays saved locally. Two tiny snags appeared: finishing a run with a single cup displays \"Served 1 cups.\", and the opening \"HOLD = POUR\" prompt overlaps slightly with the \"POUR\" tag on the first cup. No errors or freezes occurred.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the native 360x640 portrait canvas fits neatly with zero clipping or horizontal scroll, single-finger tap-to-start and hold-to-pour respond crisply, and our Best 11 score carried over—fully playable on phones. Made by plainrecordlabs for Slapjam #3 using Claude Code for all code, code-drawn art, and browser-synthesized audio; see player reactions in the [comments](https://itch.io/jam/slapjam-ai-3/rate/5467569).",
+      "ja": "## 遊んでみて\n\nベルトコンベアを流れるカップに、急須から2本の点線の間へ収まるようお茶を注ぐワンボタンゲームです。第1シフトは長押しで注ぐPOURカップ、第2シフトはベルトを止めるSTOPカップ、第3シフトでは両方が混ざります。今回はマウス長押しとスペースキーの両方で第1シフト（JOB 1 OF 3）を繰り返し遊び、最高スコア BEST 11 を記録。ちょうど良く注げたカップが湯気を立てて笑う様子や、足りないときの「TOO LITTLE」、こぼしてベルトにシミが残る演出、ハート3つを失って閉店する「CAFE CLOSED」からの再挑戦まで一通り確かめました。\n\n## よかった点と引っかかった点\n\nコードで描かれた急須や色とりどりのカップの表情が愛らしく、点線の目安も一目でわかります。離した瞬間にピタッと止まる手触りが心地よく、BESTスコアも自動で保存されました。細かい点では、1杯だけ成功して終わったときに「Served 1 cups.」と複数形のまま表示される箇所と、開始直後の大きな「HOLD = POUR」文字がカップ上の「POUR」タグに少し重なる点が気になりました。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホでも360×640の縦画面キャンバスが横はみ出しなしで綺麗に収まり、片手のタップ開始と長押し注ぎもスムーズでBEST 11の記録もそのまま引き継がれました（完全対応）。作者は plainrecordlabs（Slapjam #3 参加作）、コード・描画・合成音のすべてを Claude Code で制作。プレイヤーの感想は[コメント欄](https://itch.io/jam/slapjam-ai-3/rate/5467569)で読めます。",
+      "zh": "## 我们玩下来\n\n杯子沿传送带经过蓝茶壶下方，长按把茶水倒进杯身两条虚线之间即可得分；作者还给三个班次设计了不同的按键职责——第一段全 POUR 按住倒茶，第二段全 STOP 按住刹停传送带，第三段两者混排。我们在桌面分别用鼠标长按和空格键在第一班次 JOB 1 OF 3 连续玩了多局，把本地最高分刷到 BEST 11，完整体验了倒准后小杯冒热气微笑、倒少弹出 TOO LITTLE 皱眉、洒茶在传送带上留渍以及三心扣光弹出 CAFE CLOSED 重开的循环。\n\n## 亮点和小毛病\n\n纯代码画出来的蓝茶壶和各色小杯表情治愈，虚线区间一眼就能看清，松手停倒的手感很干脆，本地也会记住最高分。小毛病是只成功一杯就结束时界面会写成「Served 1 cups.」，且开局浮现的「HOLD = POUR」提示字会轻微压到第一只杯子顶部的「POUR」标签；全程没有报错或卡死。\n\n## 手机和作者\n\n390 像素宽触屏实测中，360×640 竖屏画布刚好居中放进屏幕且零横向溢出，单指点按开局和长按倒茶都很顺手，BEST 11 记录也同步保留，手机端完全可玩。作者 plainrecordlabs（Slapjam #3 参赛作），全作逻辑、代码绘图与浏览器合成音频均由 Claude Code 完成；玩家反馈可看[评论区](https://itch.io/jam/slapjam-ai-3/rate/5467569)。"
+    }
+  }
+}

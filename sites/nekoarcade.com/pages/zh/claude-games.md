@@ -108,6 +108,34 @@
     "tab": "claude",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "单键传送带倒茶小游戏，把茶水稳稳倒进杯身两条虚线之间，我们刷到了最高分 11，竖屏手机玩起来也顺手。"
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "扮演梦境事务所夜班职员，审查排队来客并搭配地点拼成三格梦境胶片；第 1 晚我们把恐惧压太低，结果主角睡太香反而演讲忘词。"
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -428,6 +456,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
+      },
+      {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "",
+        "href": "/zh/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "踩着四拍摇篮曲鼓点指挥睡帽羊群前进、投石机发射绵羊和开盾；我们在第 1 关打出了连击与 REM 加成。"
       },
       {
         "no": "16",

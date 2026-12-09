@@ -108,6 +108,34 @@
     "tab": "claude",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ベルトコンベアを流れるカップにワンボタンで点線までお茶を注ぐゲーム。自己ベスト11まで伸ばし、縦画面スマホでも快適でした。"
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夢の管理局の夜勤窓口で来客と場所を3コマのフィルムに繋ぎ、女性の夢を編集するパズル。第1夜は恐怖を下げすぎて逆に予行演習を飛ばす展開に。"
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -428,6 +456,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "雨夜の和室で正座するフルボイスの幽霊に手がかりを聞きながら謎を解く脱出ゲーム。レトロTVを通電し、2つの道具と状況別の助言を引き出しました。"
+      },
+      {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "4拍子のリズムに合わせてドラムを叩き、羊部隊の行進やカタパルト発射を指示するゲーム。ステージ1で連続成功とREMボーナスを発動しました。"
       },
       {
         "no": "16",

@@ -1,0 +1,238 @@
+---
+{
+  "title": "Change Calibur Dream: 3D Browser Action Game",
+  "description": "Change Calibur Dream is a free 3D browser action game by Kacchyan where a living holy sword fights through a church and village. Includes play notes.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "Change Calibur Dream",
+    "lead": "Awaken as a talking holy sword in a knight's body, slash through 15 chapel foes to unseal the central door, and form pacts to swap bodies across three areas.",
+    "cover_alt": "Screenshot of Change Calibur Dream",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on Kacchyan's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "change-calibur-dream",
+      "no": "99",
+      "title": "Change Calibur Dream",
+      "author": "Kacchyan",
+      "author_url": "https://garakutaya.itch.io/",
+      "url": "https://garakutaya.itch.io/change-calibur-dream",
+      "platform": "itch.io",
+      "model": "ChatGPT / Gemini",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380807",
+      "mobile_text": "Best on a computer",
+      "played": "2026-12-09",
+      "is_played": true,
+      "score": "2.4",
+      "scores": {
+        "fun": 3,
+        "polish": 2,
+        "mobile": 1,
+        "ai_use": 3
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 1,
+          "segs": [
+            "f",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        }
+      ],
+      "cover": "",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380807"
+    },
+    "related": [
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "",
+        "href": "/games/ritsu-first-mix",
+        "external": false
+      },
+      {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/games/pop-it-to-the-moon",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+You play a sentient holy sword borrowing a knight's body to search for her twin sister across a church, goblin village, and demon castle, with optional pact guardians letting you swap between knight, goblin, and villager forms. After waiting for the ~50 MB TinCLE package to download, we started from the Japanese menu, read the opening exchange between sword and knight, pressed J to launch combat, and cleared all 15 enemies inside the church using WASD, L lock-on, J combos, and K dodges. Picking up hearts at full health raised our max HP from 25 to 35 (finishing the fight at 17/35 HP) and unsealed the central door, where we navigated past the pews to spot the outdoor village ground and the optional pact marker near the altar.
+
+## What stood out & little snags
+
+The title illustration looks striking, dialogue pauses combat automatically, F3 toggles Japanese and English on the fly, and full-HP heart pickups raising max HP give clear early progression. On keyboard, however, arrow-key camera controls clash awkwardly with attack keys, the in-game 3D chapel looks far rougher than the cover art, hugging the doorway or stone pillars lets the character and camera clip straight through geometry, and the 50 MB initial download takes a noticeable wait. No crashes occurred.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the 50 MB build loads into a centered title card, but the game relies strictly on keyboard/mouse or a gamepad with zero on-screen touch controls, making it unplayable on phones. Made by Kacchyan for Ultimate AI-Powered Game Jam #7 using ChatGPT and Gemini for images, sound, and code; see player impressions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380807).

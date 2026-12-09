@@ -108,6 +108,34 @@
     "tab": "claude",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "One-button conveyor tea pouring where each cup has dashed fill lines and later jobs flip what the button does; we reached Best 11."
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Work the dream office night desk as Morpheus, screening quirky guests and places onto a 3-frame reel for Mira; Night 1 proved too little fear backfires too."
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -428,6 +456,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints."
+      },
+      {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep and fire the sheep catapult at nightmares; we hit a streak and REM bonus in Stage 1."
       },
       {
         "no": "16",

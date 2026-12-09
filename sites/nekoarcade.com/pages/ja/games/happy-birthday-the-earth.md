@@ -167,6 +167,24 @@
     },
     "related": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
@@ -185,39 +203,21 @@
         "external": false
       },
       {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "",
+        "href": "/ja/games/ritsu-first-mix",
+        "external": false
+      },
+      {
         "no": "95",
         "title": "Pop it to the Moon!",
         "model": "Claude",
         "score": "4.0",
         "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
         "href": "/ja/games/pop-it-to-the-moon",
-        "external": false
-      },
-      {
-        "no": "24",
-        "title": "HEIR GUITAR",
-        "model": "Claude / Gemini",
-        "score": "4.0",
-        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
-        "href": "/ja/games/heir-guitar",
-        "external": false
-      },
-      {
-        "no": "33",
-        "title": "ちいさな勇者のダンジョン",
-        "model": "Claude Code / Codex / Suno",
-        "score": "4.0",
-        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
-        "href": "/ja/games/little-heros-dungeon-asobiai",
-        "external": false
-      },
-      {
-        "no": "51",
-        "title": "Prompt Panic",
-        "model": "Claude",
-        "score": "4.0",
-        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
-        "href": "/ja/games/prompt-panic",
         "external": false
       }
     ]

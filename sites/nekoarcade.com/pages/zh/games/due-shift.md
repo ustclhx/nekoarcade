@@ -167,12 +167,39 @@
     },
     "related": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/zh/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/zh/games/splice-the-night",
+        "external": false
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
         "score": "4.2",
         "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
         "href": "/zh/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "",
+        "href": "/zh/games/ritsu-first-mix",
         "external": false
       },
       {
@@ -191,33 +218,6 @@
         "score": "4.0",
         "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
         "href": "/zh/games/heir-guitar",
-        "external": false
-      },
-      {
-        "no": "33",
-        "title": "ちいさな勇者のダンジョン",
-        "model": "Claude Code / Codex / Suno",
-        "score": "4.0",
-        "cover": "/_a/cover-little-heros-dungeon-asobiai.88dfed3ae2.webp",
-        "href": "/zh/games/little-heros-dungeon-asobiai",
-        "external": false
-      },
-      {
-        "no": "51",
-        "title": "Prompt Panic",
-        "model": "Claude",
-        "score": "4.0",
-        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
-        "href": "/zh/games/prompt-panic",
-        "external": false
-      },
-      {
-        "no": "71",
-        "title": "We Are Car Carriers",
-        "model": "Claude Code",
-        "score": "4.0",
-        "cover": "/_a/cover-we-are-car-carriers.5c69ac237a.png",
-        "href": "/zh/games/we-are-car-carriers",
         "external": false
       }
     ]

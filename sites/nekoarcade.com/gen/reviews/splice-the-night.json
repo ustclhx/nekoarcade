@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-09",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Work the dream office night desk as Morpheus, screening quirky guests and places onto a 3-frame reel for Mira; Night 1 proved too little fear backfires too.",
+    "ja": "夢の管理局の夜勤窓口で来客と場所を3コマのフィルムに繋ぎ、女性の夢を編集するパズル。第1夜は恐怖を下げすぎて逆に予行演習を飛ばす展開に。",
+    "zh": "扮演梦境事务所夜班职员，审查排队来客并搭配地点拼成三格梦境胶片；第 1 晚我们把恐惧压太低，结果主角睡太香反而演讲忘词。"
+  },
+  "detail": {
+    "title": {
+      "en": "Splice the Night: Dream Office Game Made with Claude",
+      "ja": "Splice the Night｜夢の編集窓口ゲーム - Neko Arcade",
+      "zh": "Splice the Night：梦境事务所窗口解谜 - Neko Arcade"
+    },
+    "description": {
+      "en": "Splice the Night is a free pixel-art browser puzzle made with Claude Code where you edit Mira's dreams at a night desk. Includes our play notes and ratings.",
+      "ja": "Splice the NightはClaude Code制作の無料ピクセルアート夢編集ゲーム。手がかりを読んで来客を選び、5夜の夢を紡ぎます。試遊メモと評価つき。",
+      "zh": "Splice the Night 是用 Claude Code 做的免费像素风梦境剪辑解谜网页游戏：审客、摇地点、识破伪装替主角编梦。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Splice the Night",
+      "ja": "Splice the Night ─ 夢の窓口で夜を繋ぐパズル",
+      "zh": "Splice the Night（梦境夜班剪辑室）"
+    },
+    "lead": {
+      "en": "Read Mira's clues, question strangers at the window, pull the place slot machine, and splice a three-frame dream reel where too little feeling hurts just as much as too much.",
+      "ja": "依頼人の日記とファイルを手がかりに、窓口へ並ぶ奇妙な来客と場所カードを3コマのフィルムへ編集する、雰囲気抜群の夢管理ゲームです。",
+      "zh": "读日记、翻档案、盘问排队来客、拉老虎机摇梦境场景，再把三格胶片拼成一整晚的梦——情绪太高不行，压太低也会出事。"
+    },
+    "body": {
+      "en": "## What we played\n\nAs Morpheus on the night desk, you decide which strangers enter Mira's dream across five nights by dragging guest cards and slot-machine places onto a three-frame film reel (with the final frame counting double) or ringing the bell to turn visitors away. We played all the way through Night 1 (Monday): reading Mira's Sunday diary about her presentation nerves, checking Client File No. 0331 (a 31-year-old accountant living with her cactus Gerald), questioning Sheep #47 and placing it with the Sea in Frame 1, ringing Mom away while Fear sat high, pairing Ryuu the Hero with the x1.5 Sky finale plus the x1.5 Art Studio, dismissing ninth-grade physics exam \"The D-minus\", and spotting the sunglass-wearing impostor \"Mira's Cousin\". After clicking Lights Out and watching the stage-style dream play out, Monday morning settled at Fear 10, Past 40, Hope 45, and Love 35—so relaxed that Mira skipped her final rehearsal and blanked on slide three, with \"Ryuu the Hero in THE SKY\" flagged as what hurt most.\n\n## What stood out & little snags\n\nThe script-drawn pixel art—complete with coffee-ring stains on the dossier and animated desk props—looks cohesive and atmospheric, the witty guest chatter lands well, the \"too little fear backfires\" morning report is clever, and Settings offers English, Russian, Japanese, and text-speed options. A few snags showed up: Night 1 opens with a dense six-paragraph rules sheet before you touch anything, pressing Escape while reading the dossier opens Settings instead of closing the folder, and cards needed deliberate mouse dragging to seat cleanly into reel slots. No errors or freezes occurred.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, itch.io scales the 960x540 desktop layout down into a narrow strip where fine pixel text and card dragging into small reel boxes feel cramped, making it only partially playable. Made by pizza-pesto for Ultimate AI-Powered Game Jam #7 using Claude in Claude Code for the HTML5 code, Python pixel-art scripts, writing assistance, and translations (with Freesound effects and Pixabay jazz); see player impressions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5361141).",
+      "ja": "## 遊んでみて\n\n夢の管理局の夜勤係モルフェウスとして、5夜にわたり依頼人ミラの夢を3コマのフィルムに編集するパズルです。窓口の来客をフィルムへドラッグして招き入れるかベルで追い返し、スロットで引いた場所カードと組み合わせます（最終コマは効果2倍）。今回は第1夜（月曜）を通しでプレイ。翌朝のプレゼンに怯える日記と顧客ファイル0331号（サボテンのジェラルドと暮らす31歳の会計士）を確認し、1人目の羊#47に質問したうえで海カードと第1コマへ配置。恐怖値が高い状態で来た母親はベルで断り、フィナーレ枠にRyuu the Hero＋×1.5の空、第2枠に×1.5のアトリエを置いて、物理の落第テスト「The D-minus」を追い返し、サングラス姿の偽いとこも目撃しました。LIGHTS OUTで舞台風の夢を見届けた翌朝は、FEAR 10 / PAST 40 / HOPE 45 / LOVE 35 に着地。安心しすぎて最終リハーサルを飛ばした結果、スライド3枚目で数字を忘れてしまい「Ryuu the Hero in THE SKY」が一番響いたと告げられました。\n\n## よかった点と引っかかった点\n\nスクリプト生成のピクセルアートがコーヒー染みのついたファイルや机上の小物まで統一感たっぷり。来客ごとの小気味よいセリフと「恐怖を下げすぎても失敗する」翌朝レポートの納得感も秀逸で、設定から英語・ロシア語・日本語や文字速度を切り替えられます。一方で、第1夜の開幕に6段落もの説明文が一気に出る点、ファイル閲覧中にEscを押すとファイルが閉じず設定画面が開いてしまう点、ドラッグ配置に丁寧な操作が要る点は少し引っかかりました。エラーやフリーズはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは960×540の画面全体が横長に縮小され、細かいピクセル文字の判読や小さな枠へのカードドラッグが窮屈なため部分対応です。作者は pizza-pesto（Ultimate AI-Powered Game Jam #7 参加作）、コード・ピクセル描画スクリプト・執筆補助・翻訳に Claude（Claude Code）を使用。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5361141)で読めます。",
+      "zh": "## 我们玩下来\n\n扮演梦境事务所夜班职员 Morpheus，连续五晚根据线索和档案，把排队来客拖进三格胶片（压轴第三格权重翻倍）或按铃送走，再搭配老虎机摇出的梦境地点替 Mira 编梦。我们完整打通了第 1 晚（周一）：先读了 Mira 担心演讲忘词的周日日记，翻开 0331 号档案（31 岁会计、独居养仙人掌 Gerald），盘问首位访客 Sheep #47 后连同大海放进第 1 格，在高恐惧状态下按铃送走 Mom，把 Ryuu the Hero 与 ×1.5 云端夜空安排进压轴格并给第 2 格配了 ×1.5 画室，按铃请走物理不及格试卷 The D-minus，还见到了戴墨镜的假表哥 Mira's Cousin。点击 LIGHTS OUT 看完剧场式梦境后，周一早晨四项情绪定格在 FEAR 10 / PAST 40 / HOPE 45 / LOVE 35——因为恐惧压得太低，她睡得太香反而跳过最后排练、讲到第 3 页忘词，报告点名最伤的是 Ryuu the Hero in THE SKY。\n\n## 亮点和小毛病\n\n用脚本绘制的像素桌面和带咖啡渍的档案袋极具质感，访客吐槽幽默，情绪“过低也会适得其反”的次日因果结算非常惊艳，设置里还提供英/俄/日三语和文本速度选项。小毛病是第 1 晚开局直接抛出六段纯文字规则信息量偏大、看档案时按 Esc 会直接弹出设置而非关闭档案，且拖卡片进槽位需要慢慢拖准；全程无报错卡死。\n\n## 手机和作者\n\n390 像素宽触屏下，itch.io 把 960×540 桌面画布整页缩进窄条，细密像素文字和小卡片拖拽在竖屏下都很吃力，只能算部分可玩。作者 pizza-pesto（Ultimate AI-Powered Game Jam #7 参赛作），使用 Claude Code 编写游戏逻辑、像素绘制脚本与多语翻译（音效配乐来自 Freesound 与 Pixabay）；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5361141)。"
+    }
+  }
+}

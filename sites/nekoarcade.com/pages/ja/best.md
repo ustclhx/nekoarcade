@@ -94,6 +94,34 @@
     "tab": "best",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ベルトコンベアを流れるカップにワンボタンで点線までお茶を注ぐゲーム。自己ベスト11まで伸ばし、縦画面スマホでも快適でした。"
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夢の管理局の夜勤窓口で来客と場所を3コマのフィルムに繋ぎ、女性の夢を編集するパズル。第1夜は恐怖を下げすぎて逆に予行演習を飛ばす展開に。"
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -120,6 +148,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "給料日前に支払いを組んで1ラウンド目で撃沈したけど、支払日と定期券をずらしたら星3つ取れたクレカやりくりゲーム。"
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "",
+        "href": "/ja/games/ritsu-first-mix",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "Ultimate AI-Powered Game Jam #7 優勝作の音楽×オートチェス。ユニットを置くたび生音が増え、3体編成のEDMシナジーで第1回戦の序盤3フェーズを優勢に進めました。"
       },
       {
         "no": "95",
@@ -330,48 +372,6 @@
         "platform": "tamagolabo.vercel.app",
         "ext": "tamagolabo.vercel.app",
         "blurb": "森のタマゴをふ化器に入れ、進化させたケモノコと火属性のカニを探索へ送り出してきた、スマホで遊びやすい放置研究所。"
-      },
-      {
-        "no": "80",
-        "title": "Zestville",
-        "author": "macappkit",
-        "model": "Claude",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-zestville.adc3d1a2b6.png",
-        "href": "/ja/games/zestville",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "外れる天気予報に振り回されるレモネード屋台経営、13日目に84杯売れて14日終了時に252.10ドル貯まりました。"
-      },
-      {
-        "no": "81",
-        "title": "Bee Positive",
-        "author": "Jiin Jeon (lutimize)",
-        "model": "Claude",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-bee-positive.dfcb6891a6.png",
-        "href": "/ja/games/bee-positive",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "ミツバチになって花粉で仲間を元気づけるゲーム、2日目にはダジャレで雨雲を虹に変えて飛び回りました。"
-      },
-      {
-        "no": "83",
-        "title": "Galatea — Neptune VI",
-        "author": "@yangon (GitHub30)",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-galatea-neptune-vi.bd7dc653be.jpg",
-        "href": "/ja/games/galatea-neptune-vi",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "GitHub Pages",
-        "blurb": "海王星の氷衛星を6輪バギーやジェットパックで駆ける低重力探索、中継塔を2基直して夜明けまで走りました。"
       }
     ]
   },

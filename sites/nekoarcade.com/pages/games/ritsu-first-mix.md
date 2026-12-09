@@ -1,0 +1,238 @@
+---
+{
+  "title": "RITSU: FIRST MIX: Music Auto-Chess Browser Game",
+  "description": "RITSU: FIRST MIX is a free browser music auto-chess by こぐわらのAIゲーム開発部 where recruiting DJ units builds a live track. Includes our play notes and ratings.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "RITSU: FIRST MIX",
+    "lead": "Recruit drums, bass, and synth characters onto a dream club stage so your lineup literally becomes the track—no rhythm-game reflexes needed.",
+    "cover_alt": "Screenshot of RITSU: FIRST MIX",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on こぐわらのAIゲーム開発部's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "ritsu-first-mix",
+      "no": "102",
+      "title": "RITSU: FIRST MIX",
+      "author": "こぐわらのAIゲーム開発部",
+      "author_url": "https://koguwara.itch.io/",
+      "url": "https://koguwara.itch.io/ritsu-first-mix",
+      "platform": "itch.io",
+      "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366731",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-09",
+      "is_played": true,
+      "score": "4.0",
+      "scores": {
+        "fun": 5,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "",
+      "community": "5 / 5 on itch.io (1 ratings)",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366731"
+    },
+    "related": [
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/games/pop-it-to-the-moon",
+        "external": false
+      },
+      {
+        "no": "24",
+        "title": "HEIR GUITAR",
+        "model": "Claude / Gemini",
+        "score": "4.0",
+        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
+        "href": "/games/heir-guitar",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+You spend gold to recruit musical units, preview individual parts, trigger genre synergies, and face rival DJs across four live phases (Intro, Build, Drop, Finale). Playing in Japanese, we watched the school-homework opening story, checked the post-jam DJ tutorial, solo-preview buttons, and base-score readouts, then entered Underground Club Round 1/15. We upgraded to DJ Lv. 3, recruited TIDAL SUB, 808 KICK, MOON BASS, and SCARAB RIM, deployed the first three onto our 3/3 stage to activate EDM 2/2 and audition the live mix, and launched Round 1 against DJ ECLIPSE—leading Intro (8–5), Build (15–8), and Drop (23–10) into bar 16/16 of the Finale.
+
+## What stood out & little snags
+
+The character art and underground club presentation feel polished, turning auto-chess drafting into real-time music layering is a standout hook, and four languages plus auto-save (keeping our 4/16 collection and round progress) are built in. One clear UI snag came up: bench unit cards extend slightly over the "Shop" heading below, blocking mouse clicks on each card's bottom deploy button (we had to focus and press Enter to deploy), and the tutorial highlight overlay can also intercept clicks. No crashes or errors occurred.
+
+## On phones & credits
+
+On a 390-pixel screen, the page avoids horizontal overflow and preserves the Resume save state, but the 16:9 board shrinks into a letterboxed 390x219 strip where shop cards and stats are too small for portrait play—partially playable only in landscape. Made by こぐわらのAIゲーム開発部 (1st place in Ultimate AI-Powered Game Jam #7) using ChatGPT, Stable Diffusion, and ElevenLabs; see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366731).

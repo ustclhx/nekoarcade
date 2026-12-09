@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-09",
+  "group": [],
+  "blurb": {
+    "en": "3D browser action game where you play a living holy sword borrowing a knight's body; we cleared all 15 church enemies to unseal the door, though keyboard camera and wall clipping get rough.",
+    "ja": "意思を持つ聖剣として騎士の身体で戦う3Dアクション。教会の雑魚15体を倒して開門まで進めましたが、キーボード視点や壁のめり込みは粗削りでした。",
+    "zh": "扮演有自我意识的圣剑附身骑士战斗的 3D 动作游戏；我们清空了教堂 15 只杂鱼触发开门，但键盘视角和贴墙穿模比较粗糙。"
+  },
+  "detail": {
+    "title": {
+      "en": "Change Calibur Dream: 3D Browser Action Game",
+      "ja": "Change Calibur Dream｜聖剣3Dアクション - Neko Arcade",
+      "zh": "Change Calibur Dream：圣剑附身 3D 动作游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Change Calibur Dream is a free 3D browser action game by Kacchyan where a living holy sword fights through a church and village. Includes play notes.",
+      "ja": "Change Calibur DreamはKacchyan作の無料3Dブラウザアクション。意思を持つ聖剣として騎士の身体で戦い、契約で姿を切り替えます。試遊メモと評価つき。",
+      "zh": "Change Calibur Dream 是 Kacchyan 制作的免费 3D 网页动作游戏：扮演圣剑附身骑士通关教堂并结契切换身体。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Change Calibur Dream",
+      "ja": "Change Calibur Dream ─ 聖剣が身体を借りて戦う3Dアクション",
+      "zh": "Change Calibur Dream（圣剑换身 3D 动作）"
+    },
+    "lead": {
+      "en": "Awaken as a talking holy sword in a knight's body, slash through 15 chapel foes to unseal the central door, and form pacts to swap bodies across three areas.",
+      "ja": "意思を持つ聖剣となって騎士の身体で目覚め、教会の敵を倒して村や魔王城へ挑み、契約相手から別の身体も借りられる3Dアクションです。",
+      "zh": "化身有意志的圣剑借用骑士身体苏醒，清空教堂杂鱼打开大门，还能在后续区域击败目标结契切换不同身体。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou play a sentient holy sword borrowing a knight's body to search for her twin sister across a church, goblin village, and demon castle, with optional pact guardians letting you swap between knight, goblin, and villager forms. After waiting for the ~50 MB TinCLE package to download, we started from the Japanese menu, read the opening exchange between sword and knight, pressed J to launch combat, and cleared all 15 enemies inside the church using WASD, L lock-on, J combos, and K dodges. Picking up hearts at full health raised our max HP from 25 to 35 (finishing the fight at 17/35 HP) and unsealed the central door, where we navigated past the pews to spot the outdoor village ground and the optional pact marker near the altar.\n\n## What stood out & little snags\n\nThe title illustration looks striking, dialogue pauses combat automatically, F3 toggles Japanese and English on the fly, and full-HP heart pickups raising max HP give clear early progression. On keyboard, however, arrow-key camera controls clash awkwardly with attack keys, the in-game 3D chapel looks far rougher than the cover art, hugging the doorway or stone pillars lets the character and camera clip straight through geometry, and the 50 MB initial download takes a noticeable wait. No crashes occurred.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the 50 MB build loads into a centered title card, but the game relies strictly on keyboard/mouse or a gamepad with zero on-screen touch controls, making it unplayable on phones. Made by Kacchyan for Ultimate AI-Powered Game Jam #7 using ChatGPT and Gemini for images, sound, and code; see player impressions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380807).",
+      "ja": "## 遊んでみて\n\n双子の妹を探す聖剣として騎士の身体を借り、教会・ゴブリンの村・魔王城を巡る3Dアクションです。契約相手を倒して契約すると身体の切り替えもできます。約50MBのTinCLEデータを読み込んだあと日本語メニューから開始し、聖剣と騎士の開幕会話を見届けてJキーで戦闘開始。WASD移動・Lロックオン・J連撃・K回避で教会内の雑魚15体をすべて撃破し、満タン時のハート取得で最大HPを25から35へ伸ばしました（戦闘後はHP 17/35）。「開門: 中央の扉から外へ」が点灯したあと、長椅子を回り込んで中央の扉から外の村エリアの地面と、祭壇付近の「任意の契約相手」表示まで確認しています。\n\n## よかった点と引っかかった点\n\nタイトルイラストが華やかで、会話中は自動で戦闘が止まりF3キーでいつでも日英を切り替えられる点や、満タン時ハートで最大HPが増える手応えは良好です。一方で、キーボード操作では矢印キーのカメラ回転と攻撃キーの相性が悪く動きがぎこちないほか、3D実機画面と表紙イラストの差が大きく、扉の枠や石柱に近づくとキャラクターやカメラが壁へめり込んでしまいました。約50MBの初回読み込み待ちもやや長めです。クラッシュはありません。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタイトル画面までは読み込めますが、仮想パッドやタッチ操作ボタンが一切なくキーボードかゲームパッド前提のため、スマホでは遊べません（非対応）。作者は Kacchyan（Ultimate AI-Powered Game Jam #7 参加作）、ChatGPT と Gemini を使用。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380807)で読めます。",
+      "zh": "## 我们玩下来\n\n扮演有自我意识的圣剑借用骑士身体，穿行教堂、哥布林村庄与魔王城寻找双胞胎妹妹的 3D 动作游戏，击败可选契约对手按 E 结契后还能切换不同身体。等约 50MB 的 TinCLE 资源下载完毕后，我们从日语主菜单开局，看完圣剑与骑士的开场对话并按 J 键开战，用 WASD 移动、L 锁定、J 连击与 K 闪避清空了教堂内的 15 只杂鱼；满血捡心把最大 HP 从 25 提到 35（战后剩 HP 17/35），成功触发「開門: 中央の扉から外へ」，并绕过长椅走向中央大门看到了门外的村庄地块和祭坛旁的「任意の契約相手」标记。\n\n## 亮点和小毛病\n\n开场标题插画华丽，对话中自动暂停战斗并支持 F3 随时切换日/英双语，满血吃心涨血量上限的正反馈清晰。毛病是键鼠下用方向键调视角容易与攻击键打架、走位手感僵硬，实机 3D 教堂与标题插画质感反差明显，贴近大门门板与石柱时角色模型和镜头都会直接穿模，且 50MB 首次加载等待偏久；全程无报错崩溃。\n\n## 手机和作者\n\n390 像素宽触屏下虽能加载出居中缩小的标题画面，但游戏完全依赖键鼠或手柄、没有任何虚拟触控按键，手机无法游玩。作者 Kacchyan（Ultimate AI-Powered Game Jam #7 参赛作），使用 ChatGPT 与 Gemini 辅助图像、音效与代码；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380807)。"
+    }
+  }
+}

@@ -131,6 +131,34 @@
     "tab": "all",
     "cards": [
       {
+        "no": "101",
+        "title": "Fill to the Line",
+        "author": "plainrecordlabs",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/fill-to-the-line",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "One-button conveyor tea pouring where each cup has dashed fill lines and later jobs flip what the button does; we reached Best 11."
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "author": "pizza-pesto",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/splice-the-night",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Work the dream office night desk as Morpheus, screening quirky guests and places onto a 3-frame reel for Mira; Night 1 proved too little fear backfires too."
+      },
+      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -157,6 +185,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars."
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/ritsu-first-mix",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Music-making auto-chess that won Ultimate AI-Powered Game Jam #7: every unit you place layers live audio tracks, and our 3-unit EDM squad led Round 1 across all three early phases."
       },
       {
         "no": "95",
@@ -467,6 +509,20 @@
         "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints."
       },
       {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep and fire the sheep catapult at nightmares; we hit a streak and REM bonus in Stage 1."
+      },
+      {
         "no": "16",
         "title": "ドットアンドボックス",
         "author": "hide",
@@ -649,6 +705,20 @@
         "blurb": "Top-down pixel mecha roguelite shooter built with Claude in about three hours; we sortied onto a ruined highway with a shotgun wingman, then switched to pilot that mech ourselves on an offshore sea arena."
       },
       {
+        "no": "100",
+        "title": "Dreamstravaganza - 夢想天外",
+        "author": "SukimaStock",
+        "model": "ChatGPT / Suno",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/dreamstravaganza",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Drag three shadows on a theater curtain to reshape them, then explore a surreal dream where your sculpted clock tower and giant orange become the world itself."
+      },
+      {
         "no": "11",
         "title": "Claude Code Quest",
         "author": "吉川 聡史 / COMIXAI",
@@ -731,6 +801,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "We clicked 221 tasks to turn under $1 into $16.59 virtual cash; the income log and phone taps work smoothly, just super repetitive."
+      },
+      {
+        "no": "99",
+        "title": "Change Calibur Dream",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Gemini",
+        "score": "2.4",
+        "basis": "Played and scored by us",
+        "cover": "",
+        "href": "/games/change-calibur-dream",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "3D browser action game where you play a living holy sword borrowing a knight's body; we cleared all 15 church enemies to unseal the door, though keyboard camera and wall clipping get rough."
       },
       {
         "no": "20",
@@ -1504,27 +1588,45 @@
       }
     ],
     "sign": {
-      "count": "98 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya",
+      "count": "104 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is"
+        "title": "Change Calibur Dream"
       },
       {
         "label": "New",
-        "title": "Wool done! (a counting sheep game)"
+        "title": "Splice the Night"
       },
       {
         "label": "Top rated",
-        "title": "Cinderwatch"
+        "title": "Fill to the Line"
       }
     ],
     "board": [
       {
         "rank": "1ST",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "model_px": true,
+        "score": "4.2",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "rank": "2ND",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "model_px": true,
+        "score": "4.2",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "rank": "3RD",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
         "model_px": true,
@@ -1533,7 +1635,7 @@
         "external": false
       },
       {
-        "rank": "2ND",
+        "rank": "4TH",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "model": "Claude Code",
         "model_px": true,
@@ -1542,30 +1644,12 @@
         "external": false
       },
       {
-        "rank": "3RD",
-        "title": "Pop it to the Moon!",
-        "model": "Claude",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/games/pop-it-to-the-moon",
-        "external": false
-      },
-      {
-        "rank": "4TH",
-        "title": "HEIR GUITAR",
-        "model": "Claude / Gemini",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/games/heir-guitar",
-        "external": false
-      },
-      {
         "rank": "5TH",
-        "title": "ちいさな勇者のダンジョン",
-        "model": "Claude Code / Codex / Suno",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
         "model_px": true,
         "score": "4.0",
-        "href": "/games/little-heros-dungeon-asobiai",
+        "href": "/games/ritsu-first-mix",
         "external": false
       }
     ],
