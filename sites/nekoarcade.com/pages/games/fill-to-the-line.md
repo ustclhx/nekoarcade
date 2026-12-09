@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Fill to the Line",
-    "lead": "Hold to pour tea between two dashed lines as cups glide past a smiling blue kettle, keeping three hearts intact before the cafe closes.",
+    "lead": "Pour tea between the two dashed lines as cups glide past a smiling blue kettle; on POUR cups you hold to pour and let go to stop.",
     "cover_alt": "Screenshot of Fill to the Line",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on plainrecordlabs's itch.io page. We link to the original instead of copying it.",

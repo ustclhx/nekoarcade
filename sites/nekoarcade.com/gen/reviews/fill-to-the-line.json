@@ -4,9 +4,9 @@
     "claude"
   ],
   "blurb": {
-    "en": "Hold one button to pour tea between the two dashed lines on moving cups; we reached Best 11 and the portrait canvas plays cleanly on phones.",
-    "ja": "ベルトを流れるカップの2本の点線の間へワンボタンでお茶を注ぐゲームで、自己ベスト11を記録し、縦画面スマホでも快適に遊べました。",
-    "zh": "单键传送带倒茶小游戏，按住把茶倒进移动小杯的两条虚线之间，我们刷到了最高分 11，竖屏手机玩起来也很顺手。"
+    "en": "On POUR cups, hold one button to pour tea between the two dashed lines; we reached Best 11, and the portrait canvas plays cleanly on phones.",
+    "ja": "流れるPOURカップの2本の点線の間へ長押しでお茶を注ぐワンボタンゲームで、自己ベスト11を記録し、縦画面スマホでも快適に遊べました。",
+    "zh": "单键传送带倒茶小游戏：遇到 POUR 杯时按住，把茶倒进两条虚线之间；我们刷到了最高分 11，竖屏手机玩起来也很顺手。"
   },
   "detail": {
     "title": {
@@ -17,7 +17,7 @@
     "description": {
       "en": "Fill to the Line is a free browser one-button game made with Claude Code where you pour tea between two dashed lines on moving cups. Includes play notes.",
       "ja": "Fill to the LineはClaude Code制作の無料ワンボタンブラウザゲーム。流れるカップの2本の点線の間へお茶を注ぎます。試遊メモと評価つき。",
-      "zh": "Fill to the Line 是用 Claude Code 做的免费单键网页游戏：按住给传送带上的杯子倒茶到两条虚线之间。附试玩记录和评分。"
+      "zh": "Fill to the Line 是用 Claude Code 做的免费单键网页游戏：把茶倒进传送带上杯子的两条虚线之间。附试玩记录和评分。"
     },
     "h1": {
       "en": "Fill to the Line",
@@ -25,9 +25,9 @@
       "zh": "Fill to the Line（倒茶到虚线）"
     },
     "lead": {
-      "en": "Hold to pour tea between two dashed lines as cups glide past a smiling blue kettle, keeping three hearts intact before the cafe closes.",
-      "ja": "にっこり笑う青い急須の下を流れるカップの2本の点線の間へ長押しでお茶を注ぎ、ハート3つを守りながら閉店まで注ぎ続けるワンボタンゲームです。",
-      "zh": "按住把笑眯眯蓝茶壶里的茶倒进移动小杯的两条虚线之间，在三颗心扣光打烊前尽量多倒成合格饮品。"
+      "en": "Pour tea between the two dashed lines as cups glide past a smiling blue kettle; on POUR cups you hold to pour and let go to stop.",
+      "ja": "にっこり笑う青い急須の下を流れるカップの2本の点線の間へお茶を注ぐゲーム。POURカップでは長押しで注ぎ、指を離すと止まります。",
+      "zh": "杯子从笑眯眯的蓝茶壶下经过时，把茶倒进两条虚线之间：遇到 POUR 杯按住倒茶，松手就停。"
     },
     "body": {
       "en": "## What we played\n\nCups glide along a conveyor belt under a blue kettle, each marked with two dashed lines and a tag telling you what your single button does—holding to pour in Job 1 (POUR cups), holding to stop the fast belt under an auto-pouring kettle in Job 2 (STOP cups), and mixing both in Job 3; pouring too little, overfilling, or spilling onto the belt costs one of your three hearts. We played multiple runs with both mouse hold and Spacebar in Job 1 of 3, pushing our local record to Best 11 while seeing steaming smiling cups on good pours, frowning \"TOO LITTLE\" misses, dark puddles on the belt from spills, and the \"CAFE CLOSED\" restart screen after losing all three hearts.\n\n## What stood out & little snags\n\nThe all-code art gives the kettle and pastel mugs charming expressions, the dashed fill window is clear at a glance, releasing stops the pour cleanly, and your Best score stays saved locally. Two tiny snags appeared: finishing a run with a single cup displays \"Served 1 cups.\", and the opening \"HOLD = POUR\" prompt overlaps slightly with the \"POUR\" tag on the first cup. No errors or freezes occurred.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the native 360x640 portrait canvas fits cleanly in the center with zero clipping or horizontal scroll, single-finger tap-to-start and hold-to-pour respond crisply, and our Best 11 score carried over—fully playable on phones. Made by plainrecordlabs for Slapjam #3 using Claude Code for all code, code-drawn art, and browser-synthesized audio; see player reactions in the [comments](https://itch.io/jam/slapjam-ai-3/rate/5467569).",

@@ -142,7 +142,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Hold one button to pour tea between the two dashed lines on moving cups; we reached Best 11 and the portrait canvas plays cleanly on phones."
+        "blurb": "On POUR cups, hold one button to pour tea between the two dashed lines; we reached Best 11, and the portrait canvas plays cleanly on phones."
       },
       {
         "no": "104",

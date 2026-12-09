@@ -1,7 +1,7 @@
 ---
 {
   "title": "Fill to the Line：单键传送带倒茶游戏 - Neko Arcade",
-  "description": "Fill to the Line 是用 Claude Code 做的免费单键网页游戏：按住给传送带上的杯子倒茶到两条虚线之间。附试玩记录和评分。",
+  "description": "Fill to the Line 是用 Claude Code 做的免费单键网页游戏：把茶倒进传送带上杯子的两条虚线之间。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Fill to the Line（倒茶到虚线）",
-    "lead": "按住把笑眯眯蓝茶壶里的茶倒进移动小杯的两条虚线之间，在三颗心扣光打烊前尽量多倒成合格饮品。",
+    "lead": "杯子从笑眯眯的蓝茶壶下经过时，把茶倒进两条虚线之间：遇到 POUR 杯按住倒茶，松手就停。",
     "cover_alt": "Fill to the Line 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 plainrecordlabs 的 itch.io 页面玩，本站不搬运，只放链接。",
