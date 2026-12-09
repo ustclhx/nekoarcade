@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-nandemo-cannon-asobiai.25c730c28e.jpg",
       "community": "",
       "community_src": "https://asobiai.games/g/yik3ox4h8m?hl=ja"
     },
@@ -171,7 +171,7 @@
         "title": "Fill to the Line",
         "model": "Claude Code",
         "score": "4.2",
-        "cover": "",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
         "href": "/ja/games/fill-to-the-line",
         "external": false
       },
@@ -180,7 +180,7 @@
         "title": "Splice the Night",
         "model": "Claude Code",
         "score": "4.2",
-        "cover": "",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
         "href": "/ja/games/splice-the-night",
         "external": false
       },
@@ -207,7 +207,7 @@
         "title": "RITSU: FIRST MIX",
         "model": "ChatGPT / Stable Diffusion / ElevenLabs",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
         "href": "/ja/games/ritsu-first-mix",
         "external": false
       },

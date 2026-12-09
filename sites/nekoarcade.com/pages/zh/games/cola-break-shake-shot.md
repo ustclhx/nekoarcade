@@ -161,7 +161,7 @@
           ]
         }
       ],
-      "cover": "",
+      "cover": "/_a/cover-cola-break-shake-shot.c58efede34.png",
       "community": "",
       "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-1/rate/4744320"
     },
@@ -171,7 +171,7 @@
         "title": "Fill to the Line",
         "model": "Claude Code",
         "score": "4.2",
-        "cover": "",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
         "href": "/zh/games/fill-to-the-line",
         "external": false
       },
@@ -180,7 +180,7 @@
         "title": "Splice the Night",
         "model": "Claude Code",
         "score": "4.2",
-        "cover": "",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
         "href": "/zh/games/splice-the-night",
         "external": false
       },
@@ -207,7 +207,7 @@
         "title": "RITSU: FIRST MIX",
         "model": "ChatGPT / Stable Diffusion / ElevenLabs",
         "score": "4.0",
-        "cover": "",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
         "href": "/zh/games/ritsu-first-mix",
         "external": false
       },
