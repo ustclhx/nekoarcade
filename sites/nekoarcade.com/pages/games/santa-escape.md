@@ -220,9 +220,10 @@
         "href": "/games/prompt-panic",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-09"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## Two runs in the dark

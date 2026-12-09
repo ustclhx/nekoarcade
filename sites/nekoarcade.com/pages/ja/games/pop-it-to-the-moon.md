@@ -220,9 +220,10 @@
         "href": "/ja/games/we-are-car-carriers",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-09"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## 遊んでみて
