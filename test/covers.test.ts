@@ -14,6 +14,6 @@ test('做了详情页、有 cover_url 的游戏，封面已导进 gen/covers.jso
       const g = JSON.parse(l) as { id: string; cover_url?: string };
       if (!reviewed.has(g.id) || !g.cover_url) continue;
       assert.equal(covers[g.id]?.from, g.cover_url, `${g.id} 的封面没导或已过期：跑 npm run covers（要连得上引擎），再 npm run build`);
-      assert.match(covers[g.id]!.src, /^\/_a\/[^/]+$/, `${g.id} 的封面 src 不是本站素材地址（/_a/…）：跑 npm run covers 重导，再 npm run build`);
+      assert.match(covers[g.id]!.src, /^\/_a\/cover-[a-z0-9-]+\.[0-9a-f]{10}\.(png|jpg|webp|gif|avif|svg)$/, `${g.id} 的封面 src 不是本站素材地址（/_a/…）：跑 npm run covers 重导，再 npm run build`);
     }
 });

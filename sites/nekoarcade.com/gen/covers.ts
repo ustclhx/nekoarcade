@@ -19,7 +19,7 @@ let n = 0;
 for (const id of Object.keys(reviews)) {
   const g = plays.get(id);
   const from = g?.cover_url ?? '';
-  if (!from || (covers[id]?.from === from && /^\/_a\/[^/]+$/.test(covers[id]!.src))) continue;
+  if (!from || (covers[id]?.from === from && /^\/_a\/cover-[a-z0-9-]+\.[0-9a-f]{10}\.(png|jpg|webp|gif|avif|svg)$/.test(covers[id]!.src))) continue;
   const ext = (/\.(png|jpe?g|webp|gif|avif|svg)(\?|$)/i.exec(from)?.[1] ?? 'png').toLowerCase().replace('jpeg', 'jpg');
   try {
     const r = await call<{ url: string }>('asset_put', { site: 'nekoarcade.com', url: from, name: `cover-${id}.${ext}`, note: `作者公开的封面：${g!.title}（${g!.author}），来源 ${from}` });
