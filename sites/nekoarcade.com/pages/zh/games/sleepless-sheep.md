@@ -1,7 +1,7 @@
 ---
 {
   "title": "Sleepless Sheep：节奏打鼓指挥羊群 - Neko Arcade",
-  "description": "Sleepless Sheep 是用 Claude 做的免费节奏策略网页游戏：按四拍敲鼓指挥绵羊与投石机赶走梦魇。附试玩记录和评分。",
+  "description": "Sleepless Sheep 是在 Claude 协助下制作的免费节奏策略网页游戏：按四拍敲鼓指挥绵羊行军、发射和举盾赶走梦魇。附试玩记录。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Sleepless Sheep（失眠羊群节奏指挥）",
-    "lead": "跟着 1-2-3-4 拍号敲击 J/K/L 三音，用四拍指令让睡帽羊群行军、用木制投石机发射绵羊并叠加 REM 加成。",
+    "lead": "跟着 1-2-3-4 拍号敲击 J/K/L 三音，用四拍指令指挥睡帽羊群行军、木制投石机发射绵羊和举盾，并叠加 REM 加成。",
     "cover_alt": "Sleepless Sheep 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 vendatta77 的 itch.io 页面玩，本站不搬运，只放链接。",
@@ -235,4 +235,4 @@
 
 ## 手机和作者
 
-390 像素宽触屏点按 Start 能顺利进开场，作者也做了横屏触控三音键，但竖屏下 960×540 画布被 itch.io 缩成顶部窄条且过场仍提示键盘按键，需横屏或全屏，算部分可玩。作者 vendatta77（Ultimate AI-Powered Game Jam #7 参赛作），代码、像素美术（配合 klad.studio）与合成摇篮曲均用 Claude 完成；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157)。
+390 像素宽触屏点按 Start 能顺利进开场，作者也做了横屏触控三音键，但竖屏下 960×540 画布被 itch.io 缩成顶部窄条且过场仍提示键盘按键，需横屏或全屏，算部分可玩。作者 vendatta77（Ultimate AI-Powered Game Jam #7 参赛作），代码、像素美术（配合 klad.studio）与合成摇篮曲均在 Claude 协助下制作；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157)。

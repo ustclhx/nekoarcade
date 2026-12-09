@@ -1,7 +1,7 @@
 ---
 {
   "title": "Fill to the Line: One-Button Tea Game Made with Claude",
-  "description": "Fill to the Line is a free browser one-button game made with Claude Code where you pour tea between dashed lines on moving cups. Includes play notes.",
+  "description": "Fill to the Line is a free browser one-button game made with Claude Code where you pour tea between two dashed lines on moving cups. Includes play notes.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Fill to the Line",
-    "lead": "Hold to pour between two dashed lines while cups glide past a smiling blue kettle, and keep three hearts intact before the cafe closes.",
+    "lead": "Hold to pour tea between two dashed lines as cups glide past a smiling blue kettle, keeping three hearts intact before the cafe closes.",
     "cover_alt": "Screenshot of Fill to the Line",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on plainrecordlabs's itch.io page. We link to the original instead of copying it.",
@@ -227,7 +227,7 @@
 ---
 ## What we played
 
-Cups glide along a conveyor belt under a kettle, each marked with two dashed lines and a tag telling you what your single button does—pouring in Job 1, stopping the fast belt under an auto-pouring kettle in Job 2, and mixing both in Job 3. We played multiple runs with both mouse hold and Spacebar in Job 1 of 3 (POUR cups), pushing our local record to Best 11 while seeing steaming smiling cups on good pours, frowning "TOO LITTLE" misses, dark puddles on the belt from spills, and the "CAFE CLOSED" restart screen after losing all three hearts.
+Cups glide along a conveyor belt under a blue kettle, each marked with two dashed lines and a tag telling you what your single button does—holding to pour in Job 1 (POUR cups), holding to stop the fast belt under an auto-pouring kettle in Job 2 (STOP cups), and mixing both in Job 3; pouring too little, overfilling, or spilling onto the belt costs one of your three hearts. We played multiple runs with both mouse hold and Spacebar in Job 1 of 3, pushing our local record to Best 11 while seeing steaming smiling cups on good pours, frowning "TOO LITTLE" misses, dark puddles on the belt from spills, and the "CAFE CLOSED" restart screen after losing all three hearts.
 
 ## What stood out & little snags
 
@@ -235,4 +235,4 @@ The all-code art gives the kettle and pastel mugs charming expressions, the dash
 
 ## On phones & credits
 
-On a 390-pixel touch screen, the native 360x640 portrait canvas fits neatly with zero clipping or horizontal scroll, single-finger tap-to-start and hold-to-pour respond crisply, and our Best 11 score carried over—fully playable on phones. Made by plainrecordlabs for Slapjam #3 using Claude Code for all code, code-drawn art, and browser-synthesized audio; see player reactions in the [comments](https://itch.io/jam/slapjam-ai-3/rate/5467569).
+On a 390-pixel touch screen, the native 360x640 portrait canvas fits cleanly in the center with zero clipping or horizontal scroll, single-finger tap-to-start and hold-to-pour respond crisply, and our Best 11 score carried over—fully playable on phones. Made by plainrecordlabs for Slapjam #3 using Claude Code for all code, code-drawn art, and browser-synthesized audio; see player reactions in the [comments](https://itch.io/jam/slapjam-ai-3/rate/5467569).

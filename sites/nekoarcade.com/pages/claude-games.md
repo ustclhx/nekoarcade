@@ -119,7 +119,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "One-button conveyor tea pouring where each cup has dashed fill lines and later jobs flip what the button does; we reached Best 11."
+        "blurb": "Hold one button to pour tea between the two dashed lines on moving cups; we reached Best 11 and the portrait canvas plays cleanly on phones."
       },
       {
         "no": "104",
@@ -133,7 +133,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Work the dream office night desk as Morpheus, screening quirky guests and places onto a 3-frame reel for Mira; Night 1 proved too little fear backfires too."
+        "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three."
       },
       {
         "no": "09",
@@ -469,7 +469,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep and fire the sheep catapult at nightmares; we hit a streak and REM bonus in Stage 1."
+        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1."
       },
       {
         "no": "16",

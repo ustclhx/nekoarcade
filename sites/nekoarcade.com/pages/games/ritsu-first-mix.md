@@ -227,11 +227,11 @@
 ---
 ## What we played
 
-You spend gold to recruit musical units, preview individual parts, trigger genre synergies, and face rival DJs across four live phases (Intro, Build, Drop, Finale). Playing in Japanese, we watched the school-homework opening story, checked the post-jam DJ tutorial, solo-preview buttons, and base-score readouts, then entered Underground Club Round 1/15. We upgraded to DJ Lv. 3, recruited TIDAL SUB, 808 KICK, MOON BASS, and SCARAB RIM, deployed the first three onto our 3/3 stage to activate EDM 2/2 and audition the live mix, and launched Round 1 against DJ ECLIPSE—leading Intro (8–5), Build (15–8), and Drop (23–10) into bar 16/16 of the Finale.
+You spend gold to recruit musical units, preview individual parts, trigger genre synergies, and face rival DJs across four live phases (Intro, Build, Drop, Finale). Playing in Japanese, we watched the school-homework opening story, checked the post-jam DJ tutorial, solo-preview buttons, and base-score readouts, then entered Underground Club Round 1/15. We upgraded to DJ Lv. 3, recruited TIDAL SUB, 808 KICK, MOON BASS, and SCARAB RIM, deployed the first three onto our 3/3 stage so two EDM units triggered the EDM synergy and auditioned the live mix, and launched Round 1 against DJ ECLIPSE—leading Intro (8–5), Build (15–8), and Drop (23–10) into bar 16/16 of the Finale.
 
 ## What stood out & little snags
 
-The character art and underground club presentation feel polished, turning auto-chess drafting into real-time music layering is a standout hook, and four languages plus auto-save (keeping our 4/16 collection and round progress) are built in. One clear UI snag came up: bench unit cards extend slightly over the "Shop" heading below, blocking mouse clicks on each card's bottom deploy button (we had to focus and press Enter to deploy), and the tutorial highlight overlay can also intercept clicks. No crashes or errors occurred.
+The character art and underground club presentation feel polished, turning auto-chess drafting into real-time music layering is a standout hook, and four languages plus auto-save (keeping our 4/16 collection and round progress) are built in. One clear UI snag came up: bench unit cards extend slightly over the "Shop" heading below, blocking mouse clicks on each card's bottom deploy button, and the tutorial highlight overlay can also intercept clicks. No crashes or errors occurred.
 
 ## On phones & credits
 

@@ -1,7 +1,7 @@
 ---
 {
   "title": "Change Calibur Dream: 3D Browser Action Game",
-  "description": "Change Calibur Dream is a free 3D browser action game by Kacchyan where a living holy sword fights through a church and village. Includes play notes.",
+  "description": "Change Calibur Dream is a free 3D browser action game by Kacchyan where a living holy sword fights in a knight's body and forms pacts to swap bodies.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Change Calibur Dream",
-    "lead": "Awaken as a talking holy sword in a knight's body, slash through 15 chapel foes to unseal the central door, and form pacts to swap bodies across three areas.",
+    "lead": "Awaken as a living holy sword in a knight's body, clear all 15 church enemies to open the central door, and form pacts to swap bodies across three areas.",
     "cover_alt": "Screenshot of Change Calibur Dream",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Kacchyan's itch.io page. We link to the original instead of copying it.",
@@ -227,11 +227,11 @@
 ---
 ## What we played
 
-You play a sentient holy sword borrowing a knight's body to search for her twin sister across a church, goblin village, and demon castle, with optional pact guardians letting you swap between knight, goblin, and villager forms. After waiting for the ~50 MB TinCLE package to download, we started from the Japanese menu, read the opening exchange between sword and knight, pressed J to launch combat, and cleared all 15 enemies inside the church using WASD, L lock-on, J combos, and K dodges. Picking up hearts at full health raised our max HP from 25 to 35 (finishing the fight at 17/35 HP) and unsealed the central door, where we navigated past the pews to spot the outdoor village ground and the optional pact marker near the altar.
+You play a sentient holy sword borrowing a knight's body to search for her twin sister across a church, goblin village, and demon castle, with optional pact guardians letting you swap between knight, goblin, and villager forms. After waiting for the ~50 MB TinCLE package to download, we started from the Japanese menu, read the opening exchange between sword and knight, pressed J to launch combat, and cleared all 15 church enemies with WASD, L lock-on, J combos, and K dodges to open the central door (picking up hearts at full health raised our max HP from 25 to 35, and we finished the fight at 17/35 HP). We then navigated past the pews toward the central doorway, spotting the outdoor village ground and the optional pact marker near the altar.
 
 ## What stood out & little snags
 
-The title illustration looks striking, dialogue pauses combat automatically, F3 toggles Japanese and English on the fly, and full-HP heart pickups raising max HP give clear early progression. On keyboard, however, arrow-key camera controls clash awkwardly with attack keys, the in-game 3D chapel looks far rougher than the cover art, hugging the doorway or stone pillars lets the character and camera clip straight through geometry, and the 50 MB initial download takes a noticeable wait. No crashes occurred.
+The title illustration looks striking, dialogue pauses combat automatically, F3 toggles Japanese and English on the fly, and picking up hearts at full health raises your max HP for clear early progression. On keyboard, however, arrow-key camera controls clash awkwardly with attack keys, the in-game 3D chapel looks far rougher than the cover art, hugging the doorway or stone pillars lets the character and camera clip straight through geometry, and the 50 MB initial download takes a noticeable wait. No crashes occurred.
 
 ## On phones & credits
 

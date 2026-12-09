@@ -1,7 +1,7 @@
 ---
 {
   "title": "Sleepless Sheep｜リズム羊指揮ゲーム - Neko Arcade",
-  "description": "Sleepless SheepはClaude制作の無料リズム戦略ブラウザゲーム。4拍子のドラムで羊部隊を指揮し悪夢を追い払います。試遊メモと評価つき。",
+  "description": "Sleepless SheepはClaudeの支援で制作された無料リズム戦略ブラウザゲーム。4拍子のドラムで羊部隊を指揮し悪夢を追い払います。試遊メモと評価つき。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Sleepless Sheep ─ ドラムで導く眠りの羊部隊",
-    "lead": "1・2・3・4のビートに合わせてJ・K・Lキーを叩き、行進・羊カタパルト・ガードの4拍コマンドで悪夢に立ち向かうリズムゲームです。",
+    "lead": "1・2・3・4のビートに合わせてJ・K・Lキーを叩き、行進・羊カタパルト発射・ガードの4拍コマンドでREMボーナスを重ねるリズムゲームです。",
     "cover_alt": "Sleepless Sheepのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのvendatta77さんのページで遊べます。コピーせずそのままリンクしています。",
@@ -235,4 +235,4 @@
 
 ## スマホと作者
 
-390ピクセル幅のスマホでもタップで開幕へ入れ、横向き向けのタッチパッドも備えていますが、縦画面では960×540枠ごと上部に小さく縮み開幕表示もキーボード表記のままのため部分対応です。作者は vendatta77（Ultimate AI-Powered Game Jam #7 参加作）、コード・ドット絵（klad.studio経由）・シンセ音源を Claude で制作。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157)で読めます。
+390ピクセル幅のスマホでもタップで開幕へ入れ、横向き向けのタッチパッドも備えていますが、縦画面では960×540枠ごと上部に小さく縮み開幕表示もキーボード表記のままのため部分対応です。作者は vendatta77（Ultimate AI-Powered Game Jam #7 参加作）、コード・ドット絵（klad.studio経由）・シンセ音源を Claude の支援で制作。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157)で読めます。

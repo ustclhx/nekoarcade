@@ -1,7 +1,7 @@
 ---
 {
   "title": "Dreamstravaganza: Surreal Shadow-Theater Browser Game",
-  "description": "Dreamstravaganza by SukimaStock lets you reshape three curtain shadows that turn into the platforms and sights of a surreal dream world. With play notes.",
+  "description": "Dreamstravaganza by SukimaStock lets you reshape three shadows on a red curtain that turn into platforms and sights in a dream world. With play notes.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Dreamstravaganza - 夢想天外",
-    "lead": "Reshape three silhouettes behind a velvet stage curtain, watch them reveal themselves as a clock tower, orange, and cityscape, then walk across the dream you sculpted.",
+    "lead": "Reshape three shadows projected on a red theater curtain, watch them reveal a clock tower, an orange, and a cityscape, then walk across the dream you sculpted.",
     "cover_alt": "Screenshot of Dreamstravaganza - 夢想天外",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on SukimaStock's itch.io page. We link to the original instead of copying it.",
@@ -227,7 +227,7 @@
 ---
 ## What we played
 
-You begin by dragging three shadows projected on a red theater curtain (with undo, redo, and brush-size controls) before raising the curtain to reveal what each shape turned into. Playing in Japanese, our three sculpted shadows revealed a flattened Clock Tower, a floating Mikan orange, and a lit Cityscape; stepping into the dream placed our red-cloaked character right on top of our own flat clock tower, jumping past stepping pads toward our giant floating orange. Dropping off the roof transitioned seamlessly into a surreal cloud-fall sequence surrounded by drifting umbrellas, billowing curtains, and lampshades (using four-way cloud controls) before looping back onto the tower.
+You begin by dragging three shadows projected on a red theater curtain (with undo, redo, and brush-size controls) before raising the curtain to reveal what each shape turned into. Playing in Japanese, our three sculpted shadows revealed a flattened Clock Tower, a floating Mikan orange, and a Cityscape; stepping into the dream placed our red-cloaked character right on top of our own flat clock tower, with stepping pads and our giant floating orange ahead. Jumping right and dropping off transitioned seamlessly into a surreal cloud-fall sequence surrounded by drifting umbrellas, billowing curtains, and lampshades (using four-way cloud controls) before looping back onto the tower.
 
 ## What stood out & little snags
 

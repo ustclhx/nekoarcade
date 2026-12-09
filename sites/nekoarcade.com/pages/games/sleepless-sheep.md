@@ -1,7 +1,7 @@
 ---
 {
   "title": "Sleepless Sheep: Rhythm Sheep Game Made with Claude",
-  "description": "Sleepless Sheep is a free browser rhythm game made with Claude where you drum 4-beat commands to lead a sheep herd against nightmares. Includes play notes.",
+  "description": "Sleepless Sheep is a free browser rhythm game built with Claude as an AI assistant where you drum 4-beat commands to lead sheep against nightmares.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Sleepless Sheep",
-    "lead": "Follow the 1-2-3-4 beat with J, K, and L to march your nightcapped herd, fire the wooden sheep catapult, and stack REM bonuses.",
+    "lead": "Follow the 1-2-3-4 beat with J, K, and L to march your nightcapped herd, fire the wooden sheep catapult, raise a guard, and build REM bonuses.",
     "cover_alt": "Screenshot of Sleepless Sheep",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on vendatta77's itch.io page. We link to the original instead of copying it.",
@@ -227,7 +227,7 @@
 ---
 ## What we played
 
-You command Sergeant Bleh's sheep herd by drumming four notes on the beat—MARCH (J K J K), LAUNCH (J K L L) to fire sheep from a wooden catapult, and GUARD (L K J J)—then waiting four beats while the herd responds. We watched the opening pixel cutscene where goddess Kaymuse sends Sergeant Bleh off from her throne, completed the Stage 1 MARCH practice, advanced up to the red-eyed nightmare foe, chained MARCH and LAUNCH commands to trigger streak 2 and REM bonus 1, and checked the P-key pause menu (Resume, How to play, Full screen, Restart stage, Exit to title).
+You command Sergeant Bleh's sheep herd by drumming four notes on the beat—MARCH (J K J K), LAUNCH (J K L L) to fire sheep from a wooden catapult, and GUARD (L K J J) to shield the herd—then waiting four beats while the herd responds. We watched the opening pixel cutscene where goddess Kaymuse sends Sergeant Bleh off from her throne, completed the Stage 1 MARCH practice, advanced up to the red-eyed nightmare foe, chained MARCH and LAUNCH commands to trigger streak 2 and REM bonus 1, and checked the P-key pause menu (Resume, How to play, Full screen, Restart stage, Exit to title).
 
 ## What stood out & little snags
 
@@ -235,4 +235,4 @@ The starry moonlit pixel art, nightcapped sheep, and wooden sheep catapult are i
 
 ## On phones & credits
 
-Tapping Start on a 390-pixel touch screen enters the opening cleanly and the game includes touch pads meant for landscape play, though itch.io shrinks the 960x540 frame into a small portrait strip where cutscene prompts still show keyboard keys—partially playable without rotating or going fullscreen. Made by vendatta77 for Ultimate AI-Powered Game Jam #7 with code, pixel art (via klad.studio), and synthesized lullaby audio built with Claude; see player notes in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157).
+Tapping Start on a 390-pixel touch screen enters the opening cleanly and the game includes touch pads meant for landscape play, though itch.io shrinks the 960x540 frame into a small portrait strip where cutscene prompts still show keyboard keys—partially playable without rotating or going fullscreen. Made by vendatta77 for Ultimate AI-Powered Game Jam #7, with code, pixel art (via klad.studio), and synthesized lullaby audio built with Claude as an AI assistant; see player notes in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357157).
