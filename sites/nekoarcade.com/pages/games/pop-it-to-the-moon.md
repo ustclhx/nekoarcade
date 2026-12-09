@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Pop it to the Moon!: One-Button Popcorn Game Made with Claude",
-  "description": "Pop it to the Moon! is a free browser incremental game made with Claude where one button heats the pan, catches popcorn, and picks upgrades. Includes our play notes and ratings.",
+  "title": "Pop it to the Moon!: One-Button Popcorn Game by Claude",
+  "description": "Pop it to the Moon! is a free browser incremental game made with Claude: one button heats the pan, catches popcorn and picks upgrades. Play notes and ratings.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -220,9 +220,10 @@
         "href": "/games/we-are-car-carriers",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-09"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played

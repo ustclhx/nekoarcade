@@ -8,12 +8,12 @@
   },
   "detail": {
     "title": {
-      "en": "Nandemo Cannon: Physics Furniture-Stacking Cannon Game Made with ChatGPT & Codex",
+      "en": "Nandemo Cannon: Furniture-Stacking Physics Cannon Game",
       "ja": "なんでもキャノン｜家電も家具も撃ち込む物理積み上げゲーム - Neko Arcade",
       "zh": "なんでもキャノン：万物大炮物理叠罗汉游戏 - Neko Arcade"
     },
     "description": {
-      "en": "Nandemo Cannon is a free Japanese browser physics game made with ChatGPT, Codex, and Godot. Launch 15 household items into the target zone to stack a high score. Includes our play notes and ratings.",
+      "en": "Nandemo Cannon is a free Japanese physics game made with ChatGPT, Codex and Godot. Launch 15 household items into the target zone to stack a high score.",
       "ja": "なんでもキャノンはChatGPT・Codex・Godotで作られた無料のブラウザ物理ゲーム。15個の家具や家電を大砲で枠内に積んで得点を競います。試遊メモと評価つき。",
       "zh": "なんでもキャノン 是用 ChatGPT、Codex 和 Godot 做的免费网页物理大炮叠罗汉游戏：连射 15 件家居杂物堆高分。附试玩记录和评分。"
     },
