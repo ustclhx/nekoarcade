@@ -136,6 +136,20 @@
         "blurb": "谷ののろし台を守るタワーディフェンスで、雪マップの増設が遅れて8ウェーブ目に火が消えてしまいました。"
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/ja/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夢カセットの洗浄・ICE除去・巡回への賄賂をさばき3夜を乗り切るサイバーパンク経営シムで、第1夜は残り53秒で売上$762/$500とノルマを大きく突破しました。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -262,6 +276,20 @@
         "blurb": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。"
       },
       {
+        "no": "105",
+        "title": "By the way.",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-by-the-way.9f370ce939.png",
+        "href": "/ja/games/by-the-way",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "16×16ドットの小さな画面に説明なしのワンボタンミニゲーム10本を詰めた短編集で、3レーンと落下物ステージを越えて難所の蛇口と鍋の面まで進めました。"
+      },
+      {
         "no": "91",
         "title": "Sketching Fish",
         "author": "hf-doodle-studio",
@@ -288,6 +316,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex / Claude",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/ja/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "鉱脈から元素を掘りコンベアと反応炉で分子を合成する化学工場パズルで、第1・2面をクリアし第3面で最初のH2O（水）納品まで進めました。"
       },
       {
         "no": "19",
@@ -330,48 +372,6 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "畑の豆や薬草でモンスターを育てるRPG、7日目にワンダLv12まで上げたのに2面ボスのハーピュラに返り討ちでした。"
-      },
-      {
-        "no": "43",
-        "title": "NEON PINBALL",
-        "author": "hide",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "",
-        "href": "/ja/games/neon-pinball-hide",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "GitHub Pages",
-        "blurb": "スマホ向きのネオンピンボールで、一度レーン詰まりがあったものの再開後は378,630点のCommanderまで到達。"
-      },
-      {
-        "no": "50",
-        "title": "PRISM TOWER ─ 光の防衛戦",
-        "author": "やまむー",
-        "model": "Claude / Claude Code",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-prism-tower-yamamu.255e28d82d.png",
-        "href": "/ja/games/prism-tower-yamamu",
-        "external": false,
-        "platform": "yamamu-youtube.jp",
-        "ext": "yamamu-youtube.jp",
-        "blurb": "14基の塔で5波ボスを倒して9波の回復役にやられましたが、弱点合わせの配置は楽しく、塔の強化だけ見つけられず。"
-      },
-      {
-        "no": "65",
-        "title": "タマゴラボ ～ふしぎ生物研究所～",
-        "author": "Akinori Adachi / Norio Studio",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-tamagolabo.4fb59a7db7.svg",
-        "href": "/ja/games/tamagolabo",
-        "external": false,
-        "platform": "tamagolabo.vercel.app",
-        "ext": "tamagolabo.vercel.app",
-        "blurb": "森のタマゴをふ化器に入れ、進化させたケモノコと火属性のカニを探索へ送り出してきた、スマホで遊びやすい放置研究所。"
       }
     ]
   },

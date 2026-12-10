@@ -1,0 +1,238 @@
+---
+{
+  "title": "Neuro-Market｜サイバーパンク夢露店シム - Neko Arcade",
+  "description": "Neuro-MarketはClaude CodeとChatGPTで制作された無料のサイバーパンク経営ブラウザゲーム。夢カセットを洗浄して売り、取締りの熱度を100未満に抑えます。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Neuro-Market ─ サイバーパンク夢カセット露店シム",
+    "lead": "雨の下層デッキで夢カセットを装填し、洗浄やICE除去をこなしながら熱度100未満で3分×3夜のノルマ達成を狙う経営シミュレーションです。",
+    "cover_alt": "Neuro-Marketのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのMallenさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "neuro-market",
+      "no": "108",
+      "title": "Neuro-Market",
+      "author": "Mallen",
+      "author_url": "https://mallen.itch.io/",
+      "url": "https://mallen.itch.io/neuro-market",
+      "platform": "itch.io",
+      "model": "Claude / ChatGPT",
+      "model_src": "https://mallen.itch.io/neuro-market",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-10",
+      "is_played": true,
+      "score": "4.2",
+      "scores": {
+        "fun": 5,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 5
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        }
+      ],
+      "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5371582"
+    },
+    "related": [
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/ja/games/ritsu-first-mix",
+        "external": false
+      },
+      {
+        "no": "95",
+        "title": "Pop it to the Moon!",
+        "model": "Claude",
+        "score": "4.0",
+        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
+        "href": "/ja/games/pop-it-to-the-moon",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+1夜3分・全3夜のシフトで、1〜3（在庫は4〜9）から夢カセットを選び、Qのクイック洗浄（2秒で純度+15）やWのディープ洗浄（6秒で純度+30・ICE除去・安定度100）を経てEで販売し、熱度100未満を保つ経営ゲームです。端末起動と仲介人の説明を経て第1夜（ノルマ$500）へ入り、最初の客にREMのFallingを売って1.5倍ボーナス込み$75、こだわりの客にはConcertを純度68→83へ洗浄して$60を獲得。その後も港湾労働者・企業社員・夜勤看護師へFlight（$93）、Lost love（$78）、Open ocean（$91）を深洗浄で次々販売しました。4人満員の行列で熱度が64まで上がった場面ではBキーの$50賄賂で58へ下げ（次回は$75に上昇）、残り0分53秒の時点で売上$762/$500と余裕でノルマを超え、Flight指名（+25%）のストリートキッドを迎えています。
+
+## よかった点と引っかかった点
+
+端末ログと人物ポートレート、夢ごとの個別アートがサイバーパンクの空気感をしっかり作り、初回ヒント表示中は時計が止まる親切設計と数字キー＋Q/W/E/B/Dの軽快な操作感が抜群です。エラーもありません。細かい点では、チュートリアルのヒント枠が下のassist欄に少し重なること、在庫6枠を超えた余りカセットが素早いログ通知だけで破棄されること、右下の操作案内がitch.ioの全画面アイコンに接近する点が気になりました。
+
+## スマホと作者
+
+390ピクセル幅のスマホでもGodot画面は起動しタップ操作も効きますが、情報量の多い1280×720端末が縦画面で大きく縮小されるため文字もボタンもかなり小さく部分対応にとどまります。作者は Mallen（Ultimate AI-Powered Game Jam #7 参加作）、コード・テスト・台詞に Claude Code（Claude Opus 5.5／Claude Fable 5.2）、アートに ChatGPT（GPT Image）、音響に Stable Audio Open 1.0、音声に Kokoro-82M を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5371582)で読めます。

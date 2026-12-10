@@ -173,6 +173,20 @@
         "blurb": "谷ののろし台を守るタワーディフェンスで、雪マップの増設が遅れて8ウェーブ目に火が消えてしまいました。"
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/ja/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夢カセットの洗浄・ICE除去・巡回への賄賂をさばき3夜を乗り切るサイバーパンク経営シムで、第1夜は残り53秒で売上$762/$500とノルマを大きく突破しました。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -299,6 +313,20 @@
         "blurb": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。"
       },
       {
+        "no": "105",
+        "title": "By the way.",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-by-the-way.9f370ce939.png",
+        "href": "/ja/games/by-the-way",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "16×16ドットの小さな画面に説明なしのワンボタンミニゲーム10本を詰めた短編集で、3レーンと落下物ステージを越えて難所の蛇口と鍋の面まで進めました。"
+      },
+      {
         "no": "91",
         "title": "Sketching Fish",
         "author": "hf-doodle-studio",
@@ -325,6 +353,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex / Claude",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/ja/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "鉱脈から元素を掘りコンベアと反応炉で分子を合成する化学工場パズルで、第1・2面をクリアし第3面で最初のH2O（水）納品まで進めました。"
       },
       {
         "no": "19",
@@ -719,6 +761,34 @@
         "blurb": "赤い劇場の幕に映る3つの影をドラッグで変形させると、自分で作った時計塔やミカンがそのまま後の夢世界の足場や景色になる幻想的な探索ゲームです。"
       },
       {
+        "no": "107",
+        "title": "Coat on the Door",
+        "author": "CocolitoCollective",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-coat-on-the-door.97060af5bf.png",
+        "href": "/ja/games/coat-on-the-door",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "霧に沈んだ3時の寝室で手回し懐中電灯の光を当てて巨大な影を元の服へ戻す一人称ホラーで、3時21分にコートを1体戻したあと残る4体に囲まれました。"
+      },
+      {
+        "no": "110",
+        "title": "The Director Never Sleeps",
+        "author": "Beeblebuzz",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
+        "href": "/ja/games/the-director-never-sleeps",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "3本のスポットライトに追われながらXキーで現実と夢の舞台を切り替える劇場パズルアクションで、第1幕と全体マップを探索しましたが、鍵2本の手がかり探しは迷いやすい作りでした。"
+      },
+      {
         "no": "11",
         "title": "Claude Code Quest",
         "author": "吉川 聡史 / COMIXAI",
@@ -801,6 +871,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "221回タスクをこなして16.59仮想ドルまで増やしたものの、ログやスマホ操作が快適なぶん、同じ連打が続きます。"
+      },
+      {
+        "no": "109",
+        "title": "SKYBIRD",
+        "author": "JAPAN_NINJA",
+        "model": "Gemini",
+        "score": "2.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-skybird.400ea5a404.png",
+        "href": "/ja/games/skybird",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "可愛い黄色いひよこで流れる雲を登りリトライ時もコインを持ち越せる縦スクロールアクションで、2/50Fまで登り560コインを貯めましたが、無音と硬めの操作感は素朴でした。"
       },
       {
         "no": "99",
@@ -1588,18 +1672,18 @@
       }
     ],
     "sign": {
-      "count": "104本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night",
+      "count": "110本",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "Change Calibur Dream"
+        "title": "The Director Never Sleeps"
       },
       {
         "label": "新着",
-        "title": "Splice the Night"
+        "title": "SKYBIRD"
       },
       {
         "label": "最高評価",
@@ -1636,20 +1720,20 @@
       },
       {
         "rank": "4TH",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "model_px": true,
+        "score": "4.2",
+        "href": "/ja/games/neuro-market",
+        "external": false
+      },
+      {
+        "rank": "5TH",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "model": "Claude Code",
         "model_px": true,
         "score": "4.2",
         "href": "/ja/games/due-shift",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "RITSU: FIRST MIX",
-        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/ja/games/ritsu-first-mix",
         "external": false
       }
     ],

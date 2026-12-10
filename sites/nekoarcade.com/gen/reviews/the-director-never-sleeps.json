@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-10",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Theatre puzzle-platformer where three spotlights track every step and X swaps between waking and dream stages; we explored Play One and its full map, though finding the two keys takes wandering.",
+    "ja": "3本のスポットライトに追われながらXキーで現実と夢の舞台を切り替える劇場パズルアクションで、第1幕と全体マップを探索しましたが、鍵2本の手がかり探しは迷いやすい作りでした。",
+    "zh": "在三道追光灯注视下按 X 切换现实舞台与梦境寻路找钥匙的剧场横版解谜平台；我们探索了第一幕和大地图，但前期找两把钥匙容易兜圈。"
+  },
+  "detail": {
+    "title": {
+      "en": "The Director Never Sleeps: Theatre Dream Platformer (Claude)",
+      "ja": "The Director Never Sleeps｜夢と現実の劇場アクション - Neko Arcade",
+      "zh": "The Director Never Sleeps：剧场梦境切换平台游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "The Director Never Sleeps is a free Claude Code browser platformer where you switch between an empty stage and three play dreams under tracking spotlights.",
+      "ja": "The Director Never SleepsはClaude Code製の無料ブラウザパズルアクション。無人の劇場で現実と夢を行き来し3つの演目から脱出を目指します。試遊メモと評価つき。",
+      "zh": "The Director Never Sleeps 是用 Claude Code 做的免费剧场平台解谜网页游戏：在追光灯下按 X 切换现实与梦境寻找出路。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "The Director Never Sleeps",
+      "ja": "The Director Never Sleeps ─ 追光灯の劇場パズルアクション",
+      "zh": "The Director Never Sleeps（不眠导演）"
+    },
+    "lead": {
+      "en": "Trapped alone on a dark stage under three tracking spotlights, you press X to fall asleep and reshape walls, floors, and cast members across three plays.",
+      "ja": "無人の暗い劇場で3本のスポットライトに追われながら、Xキーで眠りに落ちて壁や床、役者ごと舞台を作り替えて脱出路を探す作品です。",
+      "zh": "被困在空无一人的黑暗剧场里，三道追光灯紧盯每一步，唯有按 X 入睡切换梦境重塑墙壁与演员阵容，才能走出三部剧目。"
+    },
+    "body": {
+      "en": "## What we played\n\nAcross three plays (the Fairy Tale, the Shipwreck, and the Grand Ball), you switch between the empty Real World and Dream stages with X while searching for keys and exits, with over 100 collectibles, ten costumes, Easy mode, speedrun ghosts, and bed saves. We entered Play One: The Fairy Tale in the warm sepia Real World, walked right to read a stage sign with Z, then pressed X to drop into the lavender-blue Dream (where health shifted from two gold hearts to three red hearts). We explored castle backdrops, top-hatted silhouette cast members, and suspended upper platforms while working through the bottom-bar Warm-up 1/3 jump prompt, and opened the full theatre map with C (showing player pin, keys, exit, and beds), keeping key progress at 0/2.\n\n## What stood out & little snags\n\nThe three crisscrossing spotlights converging on the actor give the theatre an unmistakable look, switching worlds changes geometry, palette, and cast simultaneously, and both minimap and full map stay crisp with zero errors. Early direction is sparse, making it easy to loop around multi-tier platforms before finding who knows where the two keys are; pressing C again failed to close the full map (requiring Esc), and pressing X near overlapping tiles would not always switch back immediately.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the 640×360 canvas does not scale down, clipping about 250 pixels off the right side, and keyboard/gamepad controls have no on-screen touch buttons, making it unplayable on phones. Made by Beeblebuzz for Ultimate AI-Powered Game Jam #7 using Claude and Claude Code for everything; see player reactions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379423).",
+      "ja": "## 遊んでみて\n\n「The Fairy Tale」「The Shipwreck」「The Grand Ball」の3演目を舞台に、Xキーで現実と夢を切り替えながら鍵と出口を探す2Dパズルアクションです（100個超の収集要素、衣装10種、イージーモード、ベッドセーブ対応）。第1幕『PLAY ONE: The Fairy Tale』をセピア色の現実舞台（THE REAL WORLD）から始め、右の看板をZで読んだあとXで青紫色の夢（THE DREAM、体力は金ハート2つから赤ハート3つへ変化）へ移行。城の書き割りやシルクハットの役者シルエット、上層の吊り足場を探索しつつ下部の「Warm-up 1/3」連続ジャンプ案内を試し、Cキーで全体マップと凡例（現在地・鍵・出口・ベッド）も確認しました（鍵は0/2のまま）。\n\n## よかった点と引っかかった点\n\n俳優を追って交差する3本のスポットライト演出が際立っており、現実と夢の切り替えで地形・色調・背景の役者が一変する見せ方も見事です。ミニマップと全体マップが見やすく動作も安定しています。ただ序盤の導線が薄く、鍵の手がかりを見つける前に多層舞台をぐるぐる迷いやすい点や、Cキーで開いた全体マップが再度Cを押しても閉じずEscが必要だった点、地形が重なる場所ではXですぐ現実へ戻れない点は気になりました。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは640×360の画面が縮小されず右端約250ピクセルがはみ出し、キーボードまたはゲームパッド専用で仮想ボタンもないため遊べません（非対応）。作者は Beeblebuzz（Ultimate AI-Powered Game Jam #7 参加作）、制作全般に Claude と Claude Code を使用。プレイヤーの感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379423)で読めます。",
+      "zh": "## 我们玩下来\n\n全作包含童话剧、沉船剧与盛大舞会三部剧目，按 X 在现实舞台与梦境之间切换寻找钥匙与出口，并附带逾百件收集品、10 套服装、简单模式、速通幽灵与床铺存档。我们进入第一幕《PLAY ONE: The Fairy Tale》，先在棕褐暖色的现实舞台（THE REAL WORLD）走到右侧按 Z 读牌，再按 X 入睡切到紫蓝色梦境（THE DREAM，血量从 2 颗金心变为 3 颗红心）。随后左右探索到城堡布景、戴高帽的舞台演员剪影与上层悬空通道，对照底栏「Warm-up 1/3」落地连跳提示反复试跳，并按 C 查看了完整剧场大地图与图例（标出主角红针、钥匙金点、出口绿三角与存档床粉块），钥匙进度停在 0/2。\n\n## 亮点和小毛病\n\n三道追光灯随主角交汇的舞台画面极有辨识度，现实与梦境切换时地形、色彩和背景演员同步变化，小地图与大地图清晰且全程顺滑无报错。但前期目标指引偏弱，没找到钥匙线索前容易在多层舞台里兜圈；按 C 打开大地图后再按 C 关不掉、必须按 Esc 退出，在地形重叠处按 X 也无法立刻切回现实。\n\n## 手机和作者\n\n390 像素宽触屏上，640×360 画布未随屏宽缩放导致右侧约 250 像素被裁掉，且全程依赖键盘或手柄、没有屏幕虚拟按键，手机无法游玩。作者 Beeblebuzz（Ultimate AI-Powered Game Jam #7 参赛作），全流程使用 Claude 与 Claude Code 制作；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379423)。"
+    }
+  }
+}

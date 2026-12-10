@@ -406,5 +406,29 @@
   "butsuzou-race-yamamu": {
     "src": "/_a/cover-butsuzou-race-yamamu.a69240fb34.webp",
     "from": "https://yamamu-youtube.jp/ai-games/assets/thumb/butsuzou-race.webp"
+  },
+  "by-the-way": {
+    "src": "/_a/cover-by-the-way.9f370ce939.png",
+    "from": "https://img.itch.zone/aW1nLzMzNDU1ODUwLnBuZw==/original/4wmfYF.png"
+  },
+  "chemipath": {
+    "src": "/_a/cover-chemipath.f9519db402.gif",
+    "from": "https://img.itch.zone/aW1nLzMxNTMwNTMxLmdpZg==/original/d6CXez.gif"
+  },
+  "coat-on-the-door": {
+    "src": "/_a/cover-coat-on-the-door.97060af5bf.png",
+    "from": "https://img.itch.zone/aW1nLzMyMzQ3NzQzLnBuZw==/original/urx9AF.png"
+  },
+  "neuro-market": {
+    "src": "/_a/cover-neuro-market.898d1d3b9c.png",
+    "from": "https://img.itch.zone/aW1nLzMyMzE2NzIzLnBuZw==/original/5wed1n.png"
+  },
+  "skybird": {
+    "src": "/_a/cover-skybird.400ea5a404.png",
+    "from": "https://img.itch.zone/aW1nLzMyMjE4MzkzLnBuZw==/original/sFEIun.png"
+  },
+  "the-director-never-sleeps": {
+    "src": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
+    "from": "https://img.itch.zone/aW1nLzMyMzcwNTEwLmpwZw==/original/gcwqBu.jpg"
   }
 }

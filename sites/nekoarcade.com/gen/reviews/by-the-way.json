@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-10",
+  "group": [],
+  "blurb": {
+    "en": "Ten no-tutorial one-button minigames packed into a 16×16 pixel frame; we cleared the three-track slider and falling-item pot before stalling at the tricky faucet-and-pot stage.",
+    "ja": "16×16ドットの小さな画面に説明なしのワンボタンミニゲーム10本を詰めた短編集で、3レーンと落下物ステージを越えて難所の蛇口と鍋の面まで進めました。",
+    "zh": "把十款无教程单键迷你游戏塞进 16×16 极简像素画框的创意合集；我们连过三轨滑块与落物进锅两关后，卡在了规则颇难摸透的水龙头避水关。"
+  },
+  "detail": {
+    "title": {
+      "en": "By the way.: Ten 16×16 One-Button Minigames in Browser",
+      "ja": "By the way.｜16×16極小ワンボタンミニゲーム集 - Neko Arcade",
+      "zh": "By the way.：16×16 极简单键迷你游戏合集 - Neko Arcade"
+    },
+    "description": {
+      "en": "By the way. is a free browser collection by SukimaStock (made with ChatGPT) packing ten no-tutorial one-button minigames onto a 16×16 pixel screen.",
+      "ja": "By the way.はSukimaStockがChatGPTで制作した無料ブラウザゲーム。16×16ドットの画面に説明なしのワンボタンミニゲーム10本を収録。試遊メモと評価つき。",
+      "zh": "By the way. 是 SukimaStock 用 ChatGPT 做的免费网页小游戏合集：在 16×16 像素框里靠单键摸索十款迷你游戏。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "By the way.",
+      "ja": "By the way. ─ 16×16ドットのワンボタン短編集",
+      "zh": "By the way.（16×16 极简单键合集）"
+    },
+    "lead": {
+      "en": "Starting from a single pixel flyer on a street, press, hold, and release one button to figure out ten wordless 16×16 minigames linking three tiny stories.",
+      "ja": "道端の1ドットのチラシから始まり、押す・長押し・離すのワンボタンだけで説明なしに10本の16×16ミニゲームを読み解く小品集です。",
+      "zh": "从街头单像素传单开始，全程只用按下、长按与松手一个按键，在零文字说明下逐一摸索串联三段小故事的十款 16×16 迷你游戏。"
+    },
+    "body": {
+      "en": "## What we played\n\nEvery minigame fits inside a 16×16 pixel square controlled only by pressing, holding, and releasing mouse, touch, Space, or Enter, with zero written rules. Clicking into the title screen opened with the single-pixel flyer, then zoomed smoothly into a three-rail slider timing stage and an overhead item-drop pot stage, both of which we cleared. From there we reached the faucet-and-pot stage, where a blue-gray water stream drops on the right while a brown pot slides across the sink; we tried short taps and 1-to-5-second holds to keep the pot clear of the stream, echoing player comments that this stage is the toughest puzzle to read.\n\n## What stood out & little snags\n\nPacking recognizable objects and zoom transitions into a muted 16×16 green-gray grid feels remarkably expressive, and the early stages click intuitively with one button and zero crashes. The strict no-instructions rule spikes sharply at the faucet stage—when you miss, there is little clear feedback on what went wrong, and there is no stage selector to jump back to earlier minigames.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, tapping starts the pixel-scatter transition cleanly and one-button controls fit touch well, but the 640×360 itch.io embed does not scale down to 390 pixels, clipping the right edge of the square frame along with the sound and fullscreen icons (partially playable). Made by SukimaStock for Solo AI Beginners Jam - Feedback & Learn using ChatGPT for code, pixel art, and animation plus ElevenLabs for some sound effects; read player reactions in the [comments](https://itch.io/jam/solo-ai-beginners-jam-feedback-learn/rate/5542714).",
+      "ja": "## 遊んでみて\n\nマウス・タッチ・Space／Enterの押す・長押し・離すだけで、説明文ゼロのまま16×16ドットの画面に収まる10本のミニゲームと3つの小さな物語を辿る作品です。タイトルから入ると1ドットのチラシ画面に続き、3本の縦レーンで位置を合わせる面と、上から落ちてくる物を下の器へ入れる面をクリア。続く蛇口と鍋の面では右上から水が流れ落ちる中を茶色い鍋が左右に動き、短いタップから1〜5秒の長押しまで試して避け方を探りましたが、コメント欄の感想どおりここでルールをつかむのに手こずりました。\n\n## よかった点と引っかかった点\n\n灰緑の16×16ドットだけで状況が伝わる表現力と滑らかなズーム遷移が心地よく、序盤はワンボタンで試すうちに自然と理解でき動作も安定しています。一方で、ヒントを完全に省いているぶん蛇口ステージで急に難度が跳ね上がり、失敗しても原因が掴みにくい点や、クリア済みのミニゲームを選び直せない点は惜しく感じました。\n\n## スマホと作者\n\n390ピクセル幅のスマホでもタップでタイトルのドット拡散遷移が反応し、ワンボタン操作自体は相性が良いものの、640×360の枠が縮小されず中央フレームの右端と音量・全画面アイコンが切れるため部分対応です。作者は SukimaStock（Solo AI Beginners Jam - Feedback & Learn 参加作）、コード・ドット絵・アニメに ChatGPT、効果音の一部に ElevenLabs を使用。感想は[コメント欄](https://itch.io/jam/solo-ai-beginners-jam-feedback-learn/rate/5542714)で読めます。",
+      "zh": "## 我们玩下来\n\n全部十款迷你游戏都塞进一块 16×16 像素方框，全程只靠鼠标、触屏或空格/回车键的按下、长按与松手操作，刻意不给任何文字教程，串联起三段小故事。点开标题后以单像素传单开场，我们顺着缩放转场先后打通了三轨滑块定位关与上方落物进锅关，接着推进到水龙头与移动陶锅一关——蓝灰水柱不断从右上方垂落、陶锅在槽道间来回滑动，我们反复尝试点按与 1～5 秒长按来控锅避水，实测确实如评论区所说最容易卡在这一关。\n\n## 亮点和小毛病\n\n仅凭灰绿极简 16×16 像素就能画出传神场景与丝滑缩放转场，前几关一试即懂，全程运行稳定无报错。不过彻底零提示让水龙头关的门槛骤升，失败后缺少直观规则反馈容易原地反复试错，而且不能回选已经玩过的小游戏。\n\n## 手机和作者\n\n390 像素宽触屏上点按能顺利触发开场像素散点过渡、纯单键本身很适合手机，但 640×360 嵌入框未随 390 屏宽缩放，中央像素画框右侧及音量、全屏图标会被裁出屏幕，需要横屏或缩放才看得全，算部分可玩。作者 SukimaStock（Solo AI Beginners Jam - Feedback & Learn 参赛作），用 ChatGPT 完成代码、像素图与动画，并用 ElevenLabs 制作部分音效；玩家反馈可看[评论区](https://itch.io/jam/solo-ai-beginners-jam-feedback-learn/rate/5542714)。"
+    }
+  }
+}

@@ -136,6 +136,20 @@
         "blurb": "一款守山谷烽火台的塔防，我们在雪地地图补塔太晚，眼看着火在第八波熄灭了。"
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/zh/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在下层甲板经营黑市梦境摊位、清洗卡带除 ICE 并压住巡逻热度的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -262,6 +276,20 @@
         "blurb": "把冰箱、洗衣机、椅子和泰迪熊统统塞进大炮往框里叠的物理计分游戏，我们打完 15 发稳稳叠出 2080 分。"
       },
       {
+        "no": "105",
+        "title": "By the way.",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-by-the-way.9f370ce939.png",
+        "href": "/zh/games/by-the-way",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把十款无教程单键迷你游戏塞进 16×16 极简像素画框的创意合集；我们连过三轨滑块与落物进锅两关后，卡在了规则颇难摸透的水龙头避水关。"
+      },
+      {
         "no": "91",
         "title": "Sketching Fish",
         "author": "hf-doodle-studio",
@@ -288,6 +316,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex / Claude",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/zh/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "采矿脉、拖传送带并串联反应炉合成分子的化工厂自动化解谜；我们打通第 1、2 关并在第 3 关用两级反应炉合成送出了首份 H₂O。"
       },
       {
         "no": "19",
@@ -330,48 +372,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "种豆子和药草养怪的 RPG，第 7 天把ワンダ练到 12 级，还是在第二张图输给了ハーピュラ。"
-      },
-      {
-        "no": "43",
-        "title": "NEON PINBALL",
-        "author": "hide",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "",
-        "href": "/zh/games/neon-pinball-hide",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "在 GitHub Pages",
-        "blurb": "手机挺顺手的霓虹弹珠台：我们打到 378,630 分升 Commander，只是此前两球卡过发球道。"
-      },
-      {
-        "no": "50",
-        "title": "PRISM TOWER ─ 光の防衛戦",
-        "author": "やまむー",
-        "model": "Claude / Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-prism-tower-yamamu.255e28d82d.png",
-        "href": "/zh/games/prism-tower-yamamu",
-        "external": false,
-        "platform": "yamamu-youtube.jp",
-        "ext": "在 yamamu-youtube.jp",
-        "blurb": "我们靠14座配色塔打过了第5波首领，第9波被治疗怪冲垮，布阵挺上头，就是一直没找到怎么升级塔。"
-      },
-      {
-        "no": "65",
-        "title": "タマゴラボ ～ふしぎ生物研究所～",
-        "author": "Akinori Adachi / Norio Studio",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-tamagolabo.4fb59a7db7.svg",
-        "href": "/zh/games/tamagolabo",
-        "external": false,
-        "platform": "tamagolabo.vercel.app",
-        "ext": "在 tamagolabo.vercel.app",
-        "blurb": "这款手机上很顺手的放置研究所，我们塞进一颗森林蛋，还派进化后的生物和火属性螃蟹组队去探险了。"
       }
     ]
   },

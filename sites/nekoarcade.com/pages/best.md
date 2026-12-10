@@ -136,6 +136,20 @@
         "blurb": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight."
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cyberpunk dream-cartridge stall sim where you wash, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -262,6 +276,20 @@
         "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
       },
       {
+        "no": "105",
+        "title": "By the way.",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-by-the-way.9f370ce939.png",
+        "href": "/games/by-the-way",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Ten no-tutorial one-button minigames packed into a 16×16 pixel frame; we cleared the three-track slider and falling-item pot before stalling at the tricky faucet-and-pot stage."
+      },
+      {
         "no": "91",
         "title": "Sketching Fish",
         "author": "hf-doodle-studio",
@@ -288,6 +316,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex / Claude",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3."
       },
       {
         "no": "19",
@@ -330,48 +372,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Farm beans and herbs to raise monsters—we levelled Wanda to 12 by day seven and still got walled by Harpyura."
-      },
-      {
-        "no": "43",
-        "title": "NEON PINBALL",
-        "author": "hide",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "",
-        "href": "/games/neon-pinball-hide",
-        "external": false,
-        "platform": "GitHub Pages",
-        "ext": "on GitHub Pages",
-        "blurb": "We hit 378,630 points and Commander rank on this mobile-ready neon pinball table, after restarting past two balls stuck in the launch lane."
-      },
-      {
-        "no": "50",
-        "title": "PRISM TOWER ─ 光の防衛戦",
-        "author": "やまむー",
-        "model": "Claude / Claude Code",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-prism-tower-yamamu.255e28d82d.png",
-        "href": "/games/prism-tower-yamamu",
-        "external": false,
-        "platform": "yamamu-youtube.jp",
-        "ext": "on yamamu-youtube.jp",
-        "blurb": "Our 14 colour-matched towers beat the wave 5 boss before wave 9 healers swarmed us; fun planning, though we never found tower upgrades."
-      },
-      {
-        "no": "65",
-        "title": "タマゴラボ ～ふしぎ生物研究所～",
-        "author": "Akinori Adachi / Norio Studio",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-tamagolabo.4fb59a7db7.svg",
-        "href": "/games/tamagolabo",
-        "external": false,
-        "platform": "tamagolabo.vercel.app",
-        "ext": "on tamagolabo.vercel.app",
-        "blurb": "We popped a forest egg into the incubator and sent an evolved creature out with a fire crab in this phone-friendly idle lab."
       }
     ]
   },
