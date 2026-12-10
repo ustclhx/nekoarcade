@@ -1,7 +1,7 @@
 ---
 {
-  "title": "ChemiPath: Chemical Factory Automation Puzzle (Codex/Claude)",
-  "description": "ChemiPath is a free browser factory puzzle by readmaster (built with Codex and Claude Opus) where you mine elements and synthesize molecules across 10 stages.",
+  "title": "ChemiPath: Chemical Factory Automation Puzzle (Codex)",
+  "description": "ChemiPath is a free browser factory puzzle by readmaster (mostly Codex, possibly some Opus) where you mine elements and synthesize molecules across 10 stages.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -235,4 +235,4 @@ Dragging to set conveyor and extractor direction feels smooth once learned, watc
 
 ## On phones & credits
 
-On a 390-pixel touch screen, the grid adapts cleanly to fill 390×844 while keeping our Stage 3 factory, and all five bottom tool buttons (including Remove) respond to taps, though the top-right gear slightly overlaps the delivery card and panning/zooming wide layouts favors mouse and keyboard (partially playable). Made by readmaster for Ultimate AI-Powered Game Jam #6 using Codex for most of the project alongside some Claude Opus; see player notes in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5257565).
+On a 390-pixel touch screen, the grid adapts cleanly to fill 390×844 while keeping our Stage 3 factory, and all five bottom buttons (four build tools and Remove) respond to taps, though the top-right gear slightly overlaps the delivery card and panning/zooming wide layouts favors mouse and keyboard (partially playable). Made by readmaster for Ultimate AI-Powered Game Jam #6 using mostly Codex, with some parts possibly using Opus; see player notes in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5257565).

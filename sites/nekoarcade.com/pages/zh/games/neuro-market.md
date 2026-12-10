@@ -1,7 +1,7 @@
 ---
 {
   "title": "Neuro-Market：赛博朋克黑市梦境摊位经营 - Neko Arcade",
-  "description": "Neuro-Market 是用 Claude Code 与 ChatGPT 做的免费赛博朋克经营网页游戏：清洗梦境卡带、压低热度熬过三个夜班。附试玩记录和评分。",
+  "description": "Neuro-Market 是用 Claude Code 与 ChatGPT 做的免费 Redot 赛博朋克经营网页游戏：清洗梦境卡带、压低热度熬过三个夜班。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Neuro-Market（神经黑市）",
-    "lead": "在雨夜下层甲板装入梦境卡带，快洗或深洗清除企业 ICE，赶在巡逻热度破百前撑过三个三分钟夜班。",
+    "lead": "在雨夜下层甲板装入梦境卡带，快洗提纯、深洗清除企业 ICE，赶在巡逻热度破百前撑过三个三分钟夜班。",
     "cover_alt": "Neuro-Market 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Mallen 的 itch.io 页面玩，本站不搬运，只放链接。",
@@ -227,7 +227,7 @@
 ---
 ## 我们玩下来
 
-全作共三个三分钟夜班，按 1～3（或库存 4～9）装入梦境卡带，用 Q 快洗（2 秒提 15 纯净度）或 W 深洗（6 秒提 30 纯净度、清除 ICE 并把稳定度拉满到 100）后按 E 售出，同时靠贿赂（B）或烧毁诱饵（D）把热度压在 100 以下。我们从终端启动与中间人简报进入第 1 夜（目标 $500），先卖给新手顾客 REM 阶段的 Falling 赚得首笔 $75（1.5 倍加成），再快洗 Concert 把纯净度从 68 升到 83 卖给挑剔顾客得 $60，接着连续为码头工人、公司职员与夜班护士深洗售出 Flight（$93）、Lost love（$78）和 Open ocean（$91）。4 人满队把热度推到 64 时，我们按 B 花 $50 贿赂压回 58（后续贿赂涨到 $75）；打到还剩 0:53 时营收已超额达到 $762/$500，并迎来点名求购 Flight（+25%）的街头少年。
+全作共三个三分钟夜班，按 1～3（或库存 4～9）装入梦境卡带，用 Q 快洗（2 秒提 15 纯净度）或 W 深洗（6 秒提 30 纯净度、清除 ICE 并把稳定度拉满到 100）后按 E 售出，同时靠贿赂（B）或烧毁诱饵（D）把热度压在 100 以下。我们从终端启动与中间人简报进入第 1 夜（目标 $500），先卖给新手顾客 REM 阶段的 Falling 赚得首笔 $75（1.5 倍加成），再快洗 Concert 把纯净度从 68 升到 83 卖给挑剔顾客得 $60，接着连续为码头工人、公司职员与夜班护士深洗售出 Flight、Lost love 和 Open ocean。4 人满队把热度推到 64 时，我们按 B 花 $50 贿赂压回 58（后续贿赂涨到 $75）；打到还剩 0:53 时营收已超额达到 $762/$500，并迎来点名求购 Flight（+25%）的街头少年。
 
 ## 亮点和小毛病
 
@@ -235,4 +235,4 @@
 
 ## 手机和作者
 
-390 像素宽触屏上 Godot 画面能正常载入并支持点按，但 1280×720 信息密集的终端在竖屏下缩得很小，字号和按钮偏小不便阅读，算部分可玩。作者 Mallen（Ultimate AI-Powered Game Jam #7 参赛作），由 Claude Code（Claude Opus 5.5 与 Claude Fable 5.2）负责代码、测试与对白，ChatGPT（GPT Image）画图，Stable Audio Open 1.0 做音频，Kokoro-82M 配音；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5371582)。
+390 像素宽触屏上 Redot 画面能正常载入并支持点按，但 1280×720 信息密集的终端在竖屏下缩得很小，字号和按钮偏小不便阅读，算部分可玩。作者 Mallen（Ultimate AI-Powered Game Jam #7 参赛作），由 Claude Code（Claude Opus 5.5 与 Claude Fable 5.2）负责代码、测试与对白，ChatGPT（GPT Image）画图，Stable Audio Open 1.0 做音频，Kokoro-82M 配音；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5371582)。

@@ -1,7 +1,7 @@
 ---
 {
   "title": "The Director Never Sleeps｜夢と現実の劇場アクション - Neko Arcade",
-  "description": "The Director Never SleepsはClaude Code製の無料ブラウザパズルアクション。無人の劇場で現実と夢を行き来し3つの演目から脱出を目指します。試遊メモと評価つき。",
+  "description": "The Director Never SleepsはClaude Code製の無料ブラウザパズルアクション。スポットライトの下で現実と夢を行き来し3つの演目から脱出を目指します。試遊メモと評価つき。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "The Director Never Sleeps ─ 追光灯の劇場パズルアクション",
-    "lead": "無人の暗い劇場で3本のスポットライトに追われながら、Xキーで眠りに落ちて壁や床、役者ごと舞台を作り替えて脱出路を探す作品です。",
+    "lead": "無人の暗い劇場で3本のスポットライトに追われながら、Xキーで眠りに落ちて壁や床、役者ごと舞台を作り替え、3つの演目からの脱出を目指す作品です。",
     "cover_alt": "The Director Never Sleepsのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのBeeblebuzzさんのページで遊べます。コピーせずそのままリンクしています。",
@@ -227,7 +227,7 @@
 ---
 ## 遊んでみて
 
-「The Fairy Tale」「The Shipwreck」「The Grand Ball」の3演目を舞台に、Xキーで現実と夢を切り替えながら鍵と出口を探す2Dパズルアクションです（100個超の収集要素、衣装10種、イージーモード、ベッドセーブ対応）。第1幕『PLAY ONE: The Fairy Tale』をセピア色の現実舞台（THE REAL WORLD）から始め、右の看板をZで読んだあとXで青紫色の夢（THE DREAM、体力は金ハート2つから赤ハート3つへ変化）へ移行。城の書き割りやシルクハットの役者シルエット、上層の吊り足場を探索しつつ下部の「Warm-up 1/3」連続ジャンプ案内を試し、Cキーで全体マップと凡例（現在地・鍵・出口・ベッド）も確認しました（鍵は0/2のまま）。
+「The Fairy Tale」「The Shipwreck」「The Grand Ball」の3演目を舞台に、Xキーで現実と夢を切り替えながら鍵と出口を探す2Dパズルアクションです（100個超の収集要素、衣装10種、イージーモード、スピードランゴースト、ベッドセーブ対応）。第1幕『PLAY ONE: The Fairy Tale』をセピア色の現実舞台（THE REAL WORLD）から始め、右の看板をZで読んだあとXで青紫色の夢（THE DREAM、体力は金ハート2つから赤ハート3つへ変化）へ移行。城の書き割りやシルクハットの役者シルエット、上層の吊り足場を探索しつつ下部の「Warm-up 1/3」連続ジャンプ案内を試し、Cキーで全体マップと凡例（現在地・鍵・出口・ベッド）も確認しました（鍵は0/2のまま）。
 
 ## よかった点と引っかかった点
 

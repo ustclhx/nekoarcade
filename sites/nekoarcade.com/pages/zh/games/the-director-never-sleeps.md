@@ -1,7 +1,7 @@
 ---
 {
   "title": "The Director Never Sleeps：剧场梦境切换平台游戏 - Neko Arcade",
-  "description": "The Director Never Sleeps 是用 Claude Code 做的免费剧场平台解谜网页游戏：在追光灯下按 X 切换现实与梦境寻找出路。附试玩记录和评分。",
+  "description": "The Director Never Sleeps 是用 Claude Code 做的免费剧场平台解谜网页游戏：在追光灯下按 X 切换现实与梦境，走出三部剧目。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "The Director Never Sleeps（不眠导演）",
-    "lead": "被困在空无一人的黑暗剧场里，三道追光灯紧盯每一步，唯有按 X 入睡切换梦境重塑墙壁与演员阵容，才能走出三部剧目。",
+    "lead": "被困在空无一人的黑暗剧场里，三道追光灯紧盯每一步，唯有按 X 入睡切换梦境重塑墙壁、地板与演员阵容，才能走出三部剧目。",
     "cover_alt": "The Director Never Sleeps 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Beeblebuzz 的 itch.io 页面玩，本站不搬运，只放链接。",

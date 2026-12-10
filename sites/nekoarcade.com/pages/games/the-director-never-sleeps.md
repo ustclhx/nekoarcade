@@ -231,7 +231,7 @@ Across three plays (the Fairy Tale, the Shipwreck, and the Grand Ball), you swit
 
 ## What stood out & little snags
 
-The three crisscrossing spotlights converging on the actor give the theatre an unmistakable look, switching worlds changes geometry, palette, and cast simultaneously, and both minimap and full map stay crisp with zero errors. Early direction is sparse, making it easy to loop around multi-tier platforms before finding who knows where the two keys are; pressing C again failed to close the full map (requiring Esc), and pressing X near overlapping tiles would not always switch back immediately.
+The three crisscrossing spotlights converging on the actor give the theatre an unmistakable look, switching worlds changes geometry, palette, and cast simultaneously, and both minimap and full map stay crisp with zero errors. Early direction is sparse, making it easy to loop around multi-tier platforms before finding where the two keys are; pressing C again failed to close the full map (requiring Esc), and pressing X near overlapping tiles would not always switch back immediately.
 
 ## On phones & credits
 

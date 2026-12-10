@@ -133,7 +133,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cyberpunk dream-cartridge stall sim where you wash, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
+        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
       },
       {
         "no": "107",
@@ -147,7 +147,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "First-person foggy-bedroom horror where a wind-up torch shrinks looming coats back into clothes; we put one coat back at 3:21 before four remaining shapes ended the run."
+        "blurb": "First-person foggy-bedroom horror where a wind-up torch shrinks looming coats back into clothes; by 3:21 we had put one coat back before four remaining shapes ended the run."
       },
       {
         "no": "106",

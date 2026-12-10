@@ -227,7 +227,7 @@
 ---
 ## What we played
 
-Every minigame fits inside a 16×16 pixel square controlled only by pressing, holding, and releasing mouse, touch, Space, or Enter, with zero written rules. Clicking into the title screen opened with the single-pixel flyer, then zoomed smoothly into a three-rail slider timing stage and an overhead item-drop pot stage, both of which we cleared. From there we reached the faucet-and-pot stage, where a blue-gray water stream drops on the right while a brown pot slides across the sink; we tried short taps and 1-to-5-second holds to keep the pot clear of the stream, echoing player comments that this stage is the toughest puzzle to read.
+All ten minigames fit inside a 16×16 pixel square linking three tiny stories, controlled only by pressing, holding, and releasing mouse, touch, Space, or Enter, with zero written rules. Clicking into the title screen opened with the single-pixel flyer, then zoomed smoothly into a three-rail slider timing stage and an overhead item-drop pot stage, both of which we cleared. From there we reached the faucet-and-pot stage, where a blue-gray water stream drops on the right while a brown pot slides across the sink; we tried short taps and 1-to-5-second holds to keep the pot clear of the stream, and got stuck right there—echoing player comments that this stage is the toughest puzzle to read.
 
 ## What stood out & little snags
 

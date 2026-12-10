@@ -1,7 +1,7 @@
 ---
 {
   "title": "SKYBIRD：小鸟踩云纵版跳跃网页游戏 - Neko Arcade",
-  "description": "SKYBIRD 是 JAPAN_NINJA 用 TinCLE 与 Gemini 做的免费纵版跳跃网页游戏：操控小鸟踩云攀升并攒金币买强化。附试玩记录和评分。",
+  "description": "SKYBIRD 是 JAPAN_NINJA 用 TinCLE 与 Gemini 做的免费纵版跳跃网页游戏：操控小鸟踩云闯三关并攒金币买强化。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "SKYBIRD（天空小鸟）",
-    "lead": "操控圆滚滚的黄色小鸟借左右穿屏捷径在飘动云层间向上攀爬，跨局攒金币买强化，挑战三座天空关卡（50F、100F、125F）。",
+    "lead": "借左右穿屏捷径在飘动云层间向上攀爬，跨局攒金币买强化，挑战三座天空关卡（50F、100F、125F）。",
     "cover_alt": "SKYBIRD 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 JAPAN_NINJA 的 itch.io 页面玩，本站不搬运，只放链接。",

@@ -1,7 +1,7 @@
 ---
 {
   "title": "Neuro-Market: Cyberpunk Dream Stall Sim Made with Claude",
-  "description": "Neuro-Market is a free Godot browser sim built with Claude Code and ChatGPT where you clean and sell dream cartridges while keeping corporate Heat below 100.",
+  "description": "Neuro-Market is a free Redot browser sim built with Claude Code and ChatGPT where you clean and sell dream cartridges while keeping corporate Heat below 100.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Neuro-Market",
-    "lead": "Load harvested dream cartridges, quick-wash or deep-scrub corporate ICE, and keep Heat under 100 across three three-minute shifts on the rainy lower deck.",
+    "lead": "Load harvested dream cartridges, quick-wash for purity or deep-scrub corporate ICE, and keep Heat under 100 across three three-minute shifts on the rainy lower deck.",
     "cover_alt": "Screenshot of Neuro-Market",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Mallen's itch.io page. We link to the original instead of copying it.",
@@ -227,7 +227,7 @@
 ---
 ## What we played
 
-You run a lower-deck dream stall across three three-minute nights, picking cartridges (1–3 or 4–9 from stock), quick-washing with Q (+15 Purity in 2 s) or deep-scrubbing with W (+30 Purity, ICE gone, Stability 100 in 6 s), and selling with E while keeping Heat below 100 via bribes (B) or decoys (D). From the terminal boot and fixer briefing into Night 1 ($500 quota), we sold a clean REM Falling cartridge for $75 (1.5x REM bonus) to the New customer, quick-washed Concert from Purity 68 to 83 for the Picky customer ($60), then deep-scrubbed Flight ($93), Lost love ($78), and Open ocean ($91) for the Dock worker, Corp salaryman, and Night-shift nurse. When a full four-person queue pushed Heat to 64, a $50 bribe with B dropped it back to 58 (raising the next bribe to $75), and with 0:53 left we stood at $762/$500 as the Street kid arrived asking for Flight (+25%).
+You run a lower-deck dream stall across three three-minute nights, picking cartridges (1–3 or 4–9 from stock), quick-washing with Q (+15 Purity in 2 s) or deep-scrubbing with W (+30 Purity, ICE gone, Stability 100 in 6 s), and selling with E while keeping Heat below 100 via bribes (B) or decoys (D). From the terminal boot and fixer briefing into Night 1 ($500 quota), we sold a clean REM Falling cartridge for $75 (1.5x REM bonus) to the New customer, quick-washed Concert from Purity 68 to 83 for the Picky customer ($60), then deep-scrubbed Flight, Lost love, and Open ocean for the Dock worker, Corp salaryman, and Night-shift nurse. When a full four-person queue pushed Heat to 64, a $50 bribe with B dropped it back to 58 (raising the next bribe to $75), and with 0:53 left we stood at $762/$500 as the Street kid arrived asking for Flight (+25%).
 
 ## What stood out & little snags
 
@@ -235,4 +235,4 @@ The terminal log, client portraits, per-dream cartridge artwork, and automatic t
 
 ## On phones & credits
 
-On a 390-pixel touch screen, the Godot terminal loads and responds to taps, but the dense 1280×720 multi-panel layout shrinks drastically in portrait, leaving text and buttons tiny (partially playable). Made by Mallen for Ultimate AI-Powered Game Jam #7 with Claude Code (Claude Opus 5.5 and Claude Fable 5.2) for code, tests, and dialogue, ChatGPT (GPT Image) for art, Stable Audio Open 1.0 for music/SFX, and Kokoro-82M for client voices; see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5371582).
+On a 390-pixel touch screen, the Redot terminal loads and responds to taps, but the dense 1280×720 multi-panel layout shrinks drastically in portrait, leaving text and buttons tiny (partially playable). Made by Mallen for Ultimate AI-Powered Game Jam #7 with Claude Code (Claude Opus 5.5 and Claude Fable 5.2) for code, tests, and dialogue, ChatGPT (GPT Image) for art, Stable Audio Open 1.0 for music/SFX, and Kokoro-82M for client voices; see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5371582).

@@ -1,7 +1,7 @@
 ---
 {
   "title": "ChemiPath：化学工厂分子合成解谜游戏 - Neko Arcade",
-  "description": "ChemiPath 是 readmaster 用 Codex 与 Claude Opus 做的免费化工厂解谜网页游戏：十关逐步解锁元素与配方合成分子。附试玩记录和评分。",
+  "description": "ChemiPath 是 readmaster 主要用 Codex、部分可能用过 Opus 做的免费化工厂解谜网页游戏：十关逐步解锁元素与配方合成分子。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -235,4 +235,4 @@
 
 ## 手机和作者
 
-390 像素宽触屏上画布能自适应铺满 390×844 并保留第 3 关进度，底部五枚工具键与删除键都可点按，只是右上角齿轮图标轻度压住任务框右上角，竖屏视野偏窄且移屏缩放依赖键鼠，算部分可玩。作者 readmaster（Ultimate AI-Powered Game Jam #6 参赛作），绝大部分由 Codex 构建、部分环节用过 Claude Opus；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5257565)。
+390 像素宽触屏上画布能自适应铺满 390×844 并保留第 3 关进度，底部五枚按键（四项建造工具与删除键）都可点按，只是右上角齿轮图标轻度压住任务框右上角，竖屏视野偏窄且移屏缩放依赖键鼠，算部分可玩。作者 readmaster（Ultimate AI-Powered Game Jam #6 参赛作），主要用 Codex 制作，部分可能用过 Opus；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5257565)。

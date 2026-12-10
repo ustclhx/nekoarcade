@@ -1,7 +1,7 @@
 ---
 {
   "title": "SKYBIRD: Cloud-Climbing Browser Jump Game Made with Gemini",
-  "description": "SKYBIRD is a free browser jump action game by JAPAN_NINJA made with TinCLE and Gemini where a yellow chick climbs drifting clouds across three stages.",
+  "description": "SKYBIRD is a free browser jump game by JAPAN_NINJA (TinCLE, Gemini) where a chick climbs drifting clouds across three stages with coin upgrades.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "SKYBIRD",
-    "lead": "Leap across horizontally drifting clouds with screen-edge wrapping and persistent coins across three sky stages (50F, 100F, and 125F).",
+    "lead": "Leap across horizontally drifting clouds with screen-edge wrapping, bank persistent coins for upgrades, and climb three sky stages (50F, 100F, and 125F).",
     "cover_alt": "Screenshot of SKYBIRD",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on JAPAN_NINJA's itch.io page. We link to the original instead of copying it.",

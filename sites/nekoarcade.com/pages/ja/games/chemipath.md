@@ -1,7 +1,7 @@
 ---
 {
   "title": "ChemiPath｜分子合成の化学工場パズル - Neko Arcade",
-  "description": "ChemiPathはreadmasterがCodexとClaude Opusで制作した無料の化学工場パズル。全10面で鉱脈から元素を運び分子を合成します。試遊メモと評価つき。",
+  "description": "ChemiPathはreadmasterが主にCodex（一部はOpusの可能性）で制作した無料の化学工場パズル。全10面で鉱脈から元素を運び分子を合成します。試遊メモと評価つき。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -235,4 +235,4 @@
 
 ## スマホと作者
 
-390ピクセル幅のスマホでは390×844の全画面に収まり第3面の進捗も保持され、下部5つのツールボタンもタップできましたが、右上の歯車アイコンが依頼枠の角に少し重なり、画面移動や拡大縮小はマウス・キーボード向けで部分対応です。作者は readmaster（Ultimate AI-Powered Game Jam #6 参加作）、大部分を Codex で構築し一部に Claude Opus も併用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5257565)で読めます。
+390ピクセル幅のスマホでは390×844の全画面に収まり第3面の進捗も保持され、下部5つのボタン（4つの設置ツールと削除ボタン）もタップできましたが、右上の歯車アイコンが依頼枠の角に少し重なり、画面移動や拡大縮小はマウス・キーボード向けで部分対応です。作者は readmaster（Ultimate AI-Powered Game Jam #6 参加作）、主に Codex で制作し一部に Opus を使った可能性があるとのこと。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5257565)で読めます。
