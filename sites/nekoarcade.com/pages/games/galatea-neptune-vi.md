@@ -220,9 +220,10 @@
         "href": "/games/pop-it-to-the-moon",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-10"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## Out on the ice
