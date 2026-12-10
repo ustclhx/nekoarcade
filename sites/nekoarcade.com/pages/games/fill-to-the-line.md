@@ -220,9 +220,10 @@
         "href": "/games/heir-guitar",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-10"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played

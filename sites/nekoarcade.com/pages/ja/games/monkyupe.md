@@ -220,10 +220,11 @@
         "href": "/ja/games/pop-it-to-the-moon",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-10"
   },
   "game_id": "g_0q4g3v715l6n4v",
-  "noindex": true
+  "noindex": false
 }
 ---
 ## どんなゲーム？
