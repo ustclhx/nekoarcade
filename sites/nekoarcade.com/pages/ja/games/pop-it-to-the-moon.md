@@ -194,6 +194,15 @@
         "external": false
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/ja/games/neuro-market",
+        "external": false
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "model": "Claude Code",
@@ -209,15 +218,6 @@
         "score": "4.0",
         "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
         "href": "/ja/games/ritsu-first-mix",
-        "external": false
-      },
-      {
-        "no": "24",
-        "title": "HEIR GUITAR",
-        "model": "Claude / Gemini",
-        "score": "4.0",
-        "cover": "/_a/cover-heir-guitar.e02a8557fd.png",
-        "href": "/ja/games/heir-guitar",
         "external": false
       }
     ],

@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-10",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "First-person foggy-bedroom horror where a wind-up torch shrinks looming coats back into clothes; by 3:21 we had put one coat back before four remaining shapes ended the run.",
+    "ja": "霧に沈んだ3時の寝室で手回し懐中電灯の光を当てて巨大な影を元の服へ戻す一人称ホラーで、3時21分時点でコートを1体戻せていましたが残る4体に囲まれました。",
+    "zh": "在凌晨三点被迷雾放大的卧室里用手摇手电把高大黑影照回日常衣物的第一人称恐怖小品；到 3:21 时我们已把一件大衣缩回原样，随后被其余四个黑影围住。"
+  },
+  "detail": {
+    "title": {
+      "en": "Coat on the Door: 3 AM Torch Horror Game Made with Claude",
+      "ja": "Coat on the Door｜懐中電灯の3時寝室ホラー - Neko Arcade",
+      "zh": "Coat on the Door：手摇手电筒卧室恐怖游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Coat on the Door is a free browser horror game made with Claude where a wind-up torch shrinks looming bedroom shapes back into clothes until 7 AM.",
+      "ja": "Coat on the DoorはClaudeで作られた無料のブラウザホラー。午前3時の霧の寝室で手回し懐中電灯を当て、巨大な影を元の服へ戻します。試遊メモと評価つき。",
+      "zh": "Coat on the Door 是用 Claude 做的免费网页恐怖游戏：凌晨三点在迷雾卧室里用手摇手电把高大黑影照回衣物。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Coat on the Door",
+      "ja": "Coat on the Door ─ 午前3時の懐中電灯ホラー",
+      "zh": "Coat on the Door（门上的大衣）"
+    },
+    "lead": {
+      "en": "Wake at 3 AM in a fog-stretched bedroom with only a wind-up torch, pulsing light at looming figures until they shrink back into a coat on the carpet.",
+      "ja": "午前3時に霧で巨大化した寝室で目覚め、手回し懐中電灯の光だけで迫る影をただのコートへ縮めて朝7時を目指す短編ホラーです。",
+      "zh": "凌晨三点在被迷雾拉大的卧室醒来，只凭一支手摇手电筒向逼近的黑影打光，让噩梦缩回地毯上的普通外套并撑到七点。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou play an eight-year-old waking at 3 AM in a fog-filled bedroom where household clutter towers ten meters tall, pulsing a wind-up torch (click or Space) to shrink shapes back into clothes, winding with R when battery drops, and holding out until the 7 AM alarm (about five to six minutes a night, with a school-play stage arriving at six). From Start the night, our first try ended at 3:12 before we spotted the approaching shapes (0 put back, 4 still in the fog, 0 of 4 hours held). Hitting Play again, we met the towering reflective-striped coat head-on at 3:02, pulsed it down into a flat jacket on the carpet, wound the torch back to nine bars with R, and held three of four nerve stars at 3:21 before the remaining four shapes closed in (1 put back, 4 still in the fog).\n\n## What stood out & little snags\n\nThe all-code pixel bedroom, looming silhouettes in thick mist, and the visual payoff of shrinking a nightmare into an ordinary coat hit hard, while the bottom bar keeps the alarm clock, ten battery pips, and four nerve stars clear at a glance. Without pointer lock, turning the camera feels sluggish and awkward while moving with WASD, getting caught once shapes close in is unforgiving, and the summary card gives little visual context for labels like Put back. No crashes or errors occurred.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the scaled 960×610 title screen loads, but mouse-look aiming plus WASD and R keys have no on-screen touch controls, making it unplayable on phones. Made by CocolitoCollective for Ultimate AI-Powered Game Jam #7 using only Claude and Claude Code for code, art, UI, and sound; read player impressions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5376261).",
+      "ja": "## 遊んでみて\n\n午前3時の霧に包まれた寝室で、手回し懐中電灯のパルス光（クリックまたはSpace）を当てて巨大な影を元の服へ縮め、Rキーで充電しながら朝7時の目覚ましまで耐える5〜6分の一人称ホラーです（6時には学芸会の舞台も現れます）。Start the nightから始めた1回目は影の位置をつかみきれず3時12分で正気スター4つを失い終了（Put back 0、Still in the fog 4、Hours held 0 of 4）。Play againで再挑戦した2回目は3時02分に反射帯つきの巨大なコートと正面対峙して光の連打で床の上着へ戻し、Rキーで電池を9目盛りまで巻き直して3時21分時点でスター3つを残しましたが、残る4体に囲まれて敗北しました（Put back 1、Still in the fog 4）。\n\n## よかった点と引っかかった点\n\nすべてコードで描かれたピクセル寝室と霧の向こうの巨大な影、光を当てて日常の服へ縮む対比が印象的で、下部バーの時計・10段階の電池・4つの星も一目で分かります。再挑戦もスムーズでエラーやフリーズはありません。一方で、ポインターロックなしのマウス視点移動はやや遅くWASD移動との同時操作がぎこちないほか、接近時の判定が厳しめで、結果画面のPut backなどの項目も初見では少し分かりにくいです。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは縮小された960×610のタイトル画面は表示されますが、マウス視点とWASD・Rキー前提で仮想ボタンが一切なく遊べません（非対応）。作者は CocolitoCollective（Ultimate AI-Powered Game Jam #7 参加作）、コード・アート・UI・音声まですべて Claude と Claude Code のみで制作。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5376261)でも読めます。",
+      "zh": "## 我们玩下来\n\n扮演凌晨三点醒来的八岁小孩，在被迷雾拉大的卧室里点击或按空格脉冲打光，把高大黑影缩回日常衣物，电量见底时按 R 摇动充电并撑到七点闹铃（单局约五到六分钟，六点还会升起校园话剧舞台）。点 Start the night 开局后，第一局在 3:12 没来得及定位黑影便掉光四颗镇定星醒回卧室（Put back 0、Still in the fog 4、Hours held 0 of 4）；点 Play again 重开后，我们在 3:02 正面迎上带反光条的巨型大衣，连续打光将其缩成铺在地毯上的普通外套，按 R 把手电摇满九格，3:21 时还留有三颗镇定星，最终被雾中其余四个黑影围住落败（Put back 1、Still in the fog 4）。\n\n## 亮点和小毛病\n\n全代码画出的像素卧室、雾中巨物压迫感与打光缩回原物的反差很有抓力，底栏闹钟、十格电量和四颗镇定星一目了然，重开顺手且全程无报错卡死。不过未锁定指针时鼠标转身偏慢、移动同时调视角不够顺手，黑影贴近后判定较严，结算卡上的 Put back 等文字项也缺少直观图示说明。\n\n## 手机和作者\n\n390 像素宽触屏上虽能加载缩小后的 960×610 标题页，但全程依赖鼠标转向与 WASD/R 键、无任何触屏虚拟按键，手机无法游玩。作者 CocolitoCollective（Ultimate AI-Powered Game Jam #7 参赛作），全程只使用 Claude 与 Claude Code 完成代码、美术、界面与音效；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5376261)。"
+    }
+  }
+}

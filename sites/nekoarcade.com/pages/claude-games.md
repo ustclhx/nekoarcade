@@ -150,6 +150,20 @@
         "blurb": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight."
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -638,6 +652,34 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Top-down pixel mecha roguelite shooter built with Claude in about three hours; we sortied onto a ruined highway with a shotgun wingman, then switched to pilot that mech ourselves on an offshore sea arena."
+      },
+      {
+        "no": "107",
+        "title": "Coat on the Door",
+        "author": "CocolitoCollective",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-coat-on-the-door.97060af5bf.png",
+        "href": "/games/coat-on-the-door",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "First-person foggy-bedroom horror where a wind-up torch shrinks looming coats back into clothes; by 3:21 we had put one coat back before four remaining shapes ended the run."
+      },
+      {
+        "no": "110",
+        "title": "The Director Never Sleeps",
+        "author": "Beeblebuzz",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
+        "href": "/games/the-director-never-sleeps",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Theatre puzzle-platformer where three spotlights track every step and X swaps between waking and dream stages; we explored Play One and its full map, though finding the two keys takes wandering."
       },
       {
         "no": "11",

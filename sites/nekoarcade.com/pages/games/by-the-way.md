@@ -1,0 +1,238 @@
+---
+{
+  "title": "By the way.: Ten 16×16 One-Button Minigames in Browser",
+  "description": "By the way. is a free browser collection by SukimaStock (made with ChatGPT) packing ten no-tutorial one-button minigames onto a 16×16 pixel screen.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "By the way.",
+    "lead": "Starting from a single pixel flyer on a street, press, hold, and release one button to figure out ten wordless 16×16 minigames linking three tiny stories.",
+    "cover_alt": "Screenshot of By the way.",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on SukimaStock's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "by-the-way",
+      "no": "105",
+      "title": "By the way.",
+      "author": "SukimaStock",
+      "author_url": "https://sukimastock.itch.io/",
+      "url": "https://sukimastock.itch.io/by-the-way",
+      "platform": "itch.io",
+      "model": "ChatGPT",
+      "model_src": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn/rate/5542714",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-10",
+      "is_played": true,
+      "score": "3.8",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 3,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-by-the-way.9f370ce939.png",
+      "community": "5 / 5 on itch.io (1 ratings)",
+      "community_src": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn/rate/5542714"
+    },
+    "related": [
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/games/ritsu-first-mix",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+All ten minigames fit inside a 16×16 pixel square linking three tiny stories, controlled only by pressing, holding, and releasing mouse, touch, Space, or Enter, with zero written rules. Clicking into the title screen opened with the single-pixel flyer, then zoomed smoothly into a three-rail slider timing stage and an overhead item-drop pot stage, both of which we cleared. From there we reached the faucet-and-pot stage, where a blue-gray water stream drops on the right while a brown pot slides across the sink; we tried short taps and 1-to-5-second holds to keep the pot clear of the stream, and got stuck right there—echoing player comments that this stage is the toughest puzzle to read.
+
+## What stood out & little snags
+
+Packing recognizable objects and zoom transitions into a muted 16×16 green-gray grid feels remarkably expressive, and the early stages click intuitively with one button and zero crashes. The strict no-instructions rule spikes sharply at the faucet stage—when you miss, there is little clear feedback on what went wrong, and there is no stage selector to jump back to earlier minigames.
+
+## On phones & credits
+
+On a 390-pixel touch screen, tapping starts the pixel-scatter transition cleanly and one-button controls fit touch well, but the 640×360 itch.io embed does not scale down to 390 pixels, clipping the right edge of the square frame along with the sound and fullscreen icons (partially playable). Made by SukimaStock for Solo AI Beginners Jam - Feedback & Learn using ChatGPT for code, pixel art, and animation plus ElevenLabs for some sound effects; read player reactions in the [comments](https://itch.io/jam/solo-ai-beginners-jam-feedback-learn/rate/5542714).

@@ -173,6 +173,20 @@
         "blurb": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight."
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -299,6 +313,20 @@
         "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
       },
       {
+        "no": "105",
+        "title": "By the way.",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-by-the-way.9f370ce939.png",
+        "href": "/games/by-the-way",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Ten no-tutorial one-button minigames packed into a 16×16 pixel frame; we cleared the three-track slider and falling-item pot before stalling at the tricky faucet-and-pot stage."
+      },
+      {
         "no": "91",
         "title": "Sketching Fish",
         "author": "hf-doodle-studio",
@@ -325,6 +353,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3."
       },
       {
         "no": "19",
@@ -719,6 +761,34 @@
         "blurb": "Drag three shadows projected on a red theater curtain to reshape them, then explore a surreal dream where your sculpted clock tower and giant orange become the world itself."
       },
       {
+        "no": "107",
+        "title": "Coat on the Door",
+        "author": "CocolitoCollective",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-coat-on-the-door.97060af5bf.png",
+        "href": "/games/coat-on-the-door",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "First-person foggy-bedroom horror where a wind-up torch shrinks looming coats back into clothes; by 3:21 we had put one coat back before four remaining shapes ended the run."
+      },
+      {
+        "no": "110",
+        "title": "The Director Never Sleeps",
+        "author": "Beeblebuzz",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
+        "href": "/games/the-director-never-sleeps",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Theatre puzzle-platformer where three spotlights track every step and X swaps between waking and dream stages; we explored Play One and its full map, though finding the two keys takes wandering."
+      },
+      {
         "no": "11",
         "title": "Claude Code Quest",
         "author": "吉川 聡史 / COMIXAI",
@@ -801,6 +871,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "We clicked 221 tasks to turn under $1 into $16.59 virtual cash; the income log and phone taps work smoothly, just super repetitive."
+      },
+      {
+        "no": "109",
+        "title": "SKYBIRD",
+        "author": "JAPAN_NINJA",
+        "model": "Gemini",
+        "score": "2.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-skybird.400ea5a404.png",
+        "href": "/games/skybird",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Vertical cloud-jumping action game with a cute yellow chick and saved coins across retries; we reached 2/50F and banked 560 coins, though total silence and stiff jumps feel bare."
       },
       {
         "no": "99",
@@ -1588,18 +1672,18 @@
       }
     ],
     "sign": {
-      "count": "104 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night",
+      "count": "110 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "Change Calibur Dream"
+        "title": "The Director Never Sleeps"
       },
       {
         "label": "New",
-        "title": "Splice the Night"
+        "title": "SKYBIRD"
       },
       {
         "label": "Top rated",
@@ -1636,20 +1720,20 @@
       },
       {
         "rank": "4TH",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "model_px": true,
+        "score": "4.2",
+        "href": "/games/neuro-market",
+        "external": false
+      },
+      {
+        "rank": "5TH",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "model": "Claude Code",
         "model_px": true,
         "score": "4.2",
         "href": "/games/due-shift",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "RITSU: FIRST MIX",
-        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
-        "model_px": true,
-        "score": "4.0",
-        "href": "/games/ritsu-first-mix",
         "external": false
       }
     ],

@@ -150,6 +150,20 @@
         "blurb": "一款守山谷烽火台的塔防，我们在雪地地图补塔太晚，眼看着火在第八波熄灭了。"
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/zh/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -638,6 +652,34 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
+      },
+      {
+        "no": "107",
+        "title": "Coat on the Door",
+        "author": "CocolitoCollective",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-coat-on-the-door.97060af5bf.png",
+        "href": "/zh/games/coat-on-the-door",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在凌晨三点被迷雾放大的卧室里用手摇手电把高大黑影照回日常衣物的第一人称恐怖小品；到 3:21 时我们已把一件大衣缩回原样，随后被其余四个黑影围住。"
+      },
+      {
+        "no": "110",
+        "title": "The Director Never Sleeps",
+        "author": "Beeblebuzz",
+        "model": "Claude",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
+        "href": "/zh/games/the-director-never-sleeps",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在三道追光灯注视下按 X 切换现实舞台与梦境寻路找钥匙的剧场横版解谜平台；我们探索了第一幕和大地图，但前期找两把钥匙容易兜圈。"
       },
       {
         "no": "11",
