@@ -290,20 +290,6 @@
         "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
       },
       {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex / Claude",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3."
-      },
-      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",

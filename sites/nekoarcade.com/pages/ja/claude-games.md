@@ -290,20 +290,6 @@
         "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
       },
       {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex / Claude",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/ja/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "鉱脈から元素を掘りコンベアと反応炉で分子を合成する化学工場パズルで、第1・2面をクリアし第3面で最初のH2O（水）納品まで進めました。"
-      },
-      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",

@@ -184,7 +184,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "在 itch.io",
-        "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE 并压住巡逻热度的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
+        "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
       },
       {
         "no": "17",
@@ -358,7 +358,7 @@
         "no": "106",
         "title": "ChemiPath",
         "author": "readmaster",
-        "model": "Codex / Claude",
+        "model": "Codex",
         "score": "3.8",
         "basis": "我们玩过并打了分",
         "cover": "/_a/cover-chemipath.f9519db402.gif",

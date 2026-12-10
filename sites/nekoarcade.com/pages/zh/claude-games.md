@@ -161,7 +161,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "在 itch.io",
-        "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE 并压住巡逻热度的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
+        "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
       },
       {
         "no": "17",
@@ -288,20 +288,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
-      },
-      {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex / Claude",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/zh/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "采矿脉、拖传送带并串联反应炉合成分子的化工厂自动化解谜；我们打通第 1、2 关并在第 3 关用两级反应炉合成送出了首份 H₂O。"
       },
       {
         "no": "19",

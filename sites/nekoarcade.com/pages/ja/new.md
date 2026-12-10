@@ -153,7 +153,7 @@
         "no": "106",
         "title": "ChemiPath",
         "author": "readmaster",
-        "model": "Codex / Claude",
+        "model": "Codex",
         "score": "3.8",
         "basis": "プレイして評価済み",
         "cover": "/_a/cover-chemipath.f9519db402.gif",

@@ -103,7 +103,7 @@
       "author_url": "https://readmaster.itch.io/",
       "url": "https://readmaster.itch.io/chemipath",
       "platform": "itch.io",
-      "model": "Codex / Claude",
+      "model": "Codex",
       "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5257565",
       "mobile_text": "Playable, with rough spots",
       "played": "2026-12-10",

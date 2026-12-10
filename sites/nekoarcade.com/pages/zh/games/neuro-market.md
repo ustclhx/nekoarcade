@@ -1,7 +1,7 @@
 ---
 {
   "title": "Neuro-Market：赛博朋克黑市梦境摊位经营 - Neko Arcade",
-  "description": "Neuro-Market 是用 Claude Code 与 ChatGPT 做的免费 Redot 赛博朋克经营网页游戏：清洗梦境卡带、压低热度熬过三个夜班。附试玩记录和评分。",
+  "description": "Neuro-Market 是用 Claude Code 与 ChatGPT 做的免费 Redot 赛博朋克经营网页游戏：清洗梦境卡带、把热度压在 100 以下熬过三个夜班。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
