@@ -131,6 +131,20 @@
     "tab": "all",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -565,6 +579,20 @@
         "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1."
       },
       {
+        "no": "113",
+        "title": "I’m a White Wagtail",
+        "author": "readmaster",
+        "model": "Codex",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-im-a-white-wagtail.901dfbf01e.gif",
+        "href": "/games/im-a-white-wagtail",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Gentle 3D bird-flight sandbox along a pastel riverbank where you charge and release Space to flap; we finished the Grey Wagtail tutorial, climbed to 40 m, and unlocked the numbered ring course."
+      },
+      {
         "no": "16",
         "title": "ドットアンドボックス",
         "author": "hide",
@@ -803,6 +831,34 @@
         "blurb": "Fight monsters in a mock terminal: we won chapter five with /init, though chapter two told us to type ls then rejected it."
       },
       {
+        "no": "111",
+        "title": "Counting Sheep of SPLORR!!",
+        "author": "The Grumpy GameDev",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-counting-sheep-of-splorr.17a071bb17.png",
+        "href": "/games/counting-sheep-of-splorr",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Pixel incremental that blends sheep-counting with Connect Four and cribbage scoring; we tossed 10 card-sheep over the fence, reached 2 points and 2 Zzz, and inspected the 6-item nightstand shop."
+      },
+      {
+        "no": "115",
+        "title": "Little Dreamer",
+        "author": "Atlas",
+        "model": "Claude Opus 5.5",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-little-dreamer.3795a32bc4.png",
+        "href": "/games/little-dreamer",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Toy-sized 3D bedroom sandbox where you shrink onto your quilt after rolling over in bed; we drove the wooden jeep up the rainbow ramp and flopped into the bean bag for our first of 21 stars."
+      },
+      {
         "no": "70",
         "title": "うかぶ？しずむ？",
         "author": "hide",
@@ -857,6 +913,34 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "A quiet 1973 Kawasaki lawn-mowing sim with Murakami-style narration; we wandered the sunlit yard from 7:00 to 7:30 am beneath power lines and a distant Ferris wheel."
+      },
+      {
+        "no": "112",
+        "title": "DREAM FLORA",
+        "author": "tenten1217",
+        "model": "Claude",
+        "score": "3.0",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+        "href": "/games/dream-flora",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Ten-stage bacterial evolution roguelike where you pick one of three traits per generation; across four full runs we hit over 154 million population and unlocked both CRAB and QUEEN BEE."
+      },
+      {
+        "no": "116",
+        "title": "ORACLE_ISLE",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Muse",
+        "score": "3.0",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-oracle-isle.34ba25a7ba.png",
+        "href": "/games/oracle-isle",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Pre-rendered Myst-like twilight island puzzle where you scout ruins and pick supply-costing survey lanes with an Oracle; we cleared the Shrine of the Shallows for 1/6 cores and tested the Double-Ring lock."
       },
       {
         "no": "46",
@@ -1672,27 +1756,36 @@
       }
     ],
     "sign": {
-      "count": "110 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps",
+      "count": "116 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "The Director Never Sleeps"
+        "title": "ORACLE_ISLE"
       },
       {
         "label": "New",
-        "title": "SKYBIRD"
+        "title": "Little Dreamer"
       },
       {
         "label": "Top rated",
-        "title": "Fill to the Line"
+        "title": "Jack-o’-Lantern Drop"
       }
     ],
     "board": [
       {
         "rank": "1ST",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "rank": "2ND",
         "title": "Fill to the Line",
         "model": "Claude Code",
         "model_px": true,
@@ -1701,7 +1794,7 @@
         "external": false
       },
       {
-        "rank": "2ND",
+        "rank": "3RD",
         "title": "Splice the Night",
         "model": "Claude Code",
         "model_px": true,
@@ -1710,7 +1803,7 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "4TH",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
         "model_px": true,
@@ -1719,21 +1812,12 @@
         "external": false
       },
       {
-        "rank": "4TH",
+        "rank": "5TH",
         "title": "Neuro-Market",
         "model": "Claude / ChatGPT",
         "model_px": true,
         "score": "4.2",
         "href": "/games/neuro-market",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Due Shift: 30 Days Between Swipe and Pay",
-        "model": "Claude Code",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/games/due-shift",
         "external": false
       }
     ],

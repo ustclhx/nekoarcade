@@ -94,6 +94,20 @@
     "tab": "best",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -358,20 +372,6 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "一時マイナスから55歳で家とゲーム内1.9億円まで巻き返し、中年期の選択が熱い反面、毎年行事は少し単調でした。"
-      },
-      {
-        "no": "40",
-        "title": "モンキュペ",
-        "author": "itamoko",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-monkyupe.138c1406a3.png",
-        "href": "/ja/games/monkyupe",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "畑の豆や薬草でモンスターを育てるRPG、7日目にワンダLv12まで上げたのに2面ボスのハーピュラに返り討ちでした。"
       }
     ]
   },

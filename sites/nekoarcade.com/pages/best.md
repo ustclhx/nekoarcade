@@ -94,6 +94,20 @@
     "tab": "best",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -358,20 +372,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "We went from in the red to 190M in-game yen and a house by 55; midlife gets rich, even if yearly events repeat."
-      },
-      {
-        "no": "40",
-        "title": "モンキュペ",
-        "author": "itamoko",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-monkyupe.138c1406a3.png",
-        "href": "/games/monkyupe",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Farm beans and herbs to raise monsters—we levelled Wanda to 12 by day seven and still got walled by Harpyura."
       }
     ]
   },

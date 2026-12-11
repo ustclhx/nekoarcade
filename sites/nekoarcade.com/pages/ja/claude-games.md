@@ -108,6 +108,20 @@
     "tab": "claude",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -696,6 +710,34 @@
         "blurb": "疑似ターミナルで戦うRPGで、第5章を /init で突破できた反面、第2章で勧められた ls が通らず苦笑い。"
       },
       {
+        "no": "111",
+        "title": "Counting Sheep of SPLORR!!",
+        "author": "The Grumpy GameDev",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-counting-sheep-of-splorr.17a071bb17.png",
+        "href": "/ja/games/counting-sheep-of-splorr",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "羊数えに四目並べとクリベッジ得点を掛け合わせたピクセル放置ゲームで、10匹を柵の向こうへ投げて2点・2 Zzzまで進め6項目のナイトスタンド店を確認しました。"
+      },
+      {
+        "no": "115",
+        "title": "Little Dreamer",
+        "author": "Atlas",
+        "model": "Claude Opus 5.5",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-little-dreamer.3795a32bc4.png",
+        "href": "/ja/games/little-dreamer",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "寝返りして眠りにつくとおもちゃサイズになって自室を探検する3Dサンドボックスで、木製ジープで虹のスロープを走りビーズクッションに飛び込んで21個中1個目の星を取りました。"
+      },
+      {
         "no": "70",
         "title": "うかぶ？しずむ？",
         "author": "hide",
@@ -736,6 +778,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "1973年夏の川崎・多摩区を歩く一人称シム。電線と遠くの観覧車を眺めながら、朝7時から7時30分まで庭を巡りました。"
+      },
+      {
+        "no": "112",
+        "title": "DREAM FLORA",
+        "author": "tenten1217",
+        "model": "Claude",
+        "score": "3.0",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+        "href": "/ja/games/dream-flora",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "毎世代3択の進化カードで10世代を生き抜く細菌進化ローグライクで、4回の完走で最大1.54億個体まで増やしCRABとQUEEN BEEの2形態を解放しました。"
       },
       {
         "no": "46",

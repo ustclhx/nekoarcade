@@ -131,6 +131,20 @@
     "tab": "all",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/zh/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -565,6 +579,20 @@
         "blurb": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
       },
       {
+        "no": "113",
+        "title": "I’m a White Wagtail",
+        "author": "readmaster",
+        "model": "Codex",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-im-a-white-wagtail.901dfbf01e.gif",
+        "href": "/zh/games/im-a-white-wagtail",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "化身白鹡鸰在淡雅 3D 河岸按住空格蓄力拍翅起飞的治愈系探索游戏，我们打完灰鹡鸰全套飞行教学、飞上 40 米高空并解锁了编号光环路线。"
+      },
+      {
         "no": "16",
         "title": "ドットアンドボックス",
         "author": "hide",
@@ -803,6 +831,34 @@
         "blurb": "在模拟终端敲命令打怪：第五章靠 /init 过了关，可第二章它自己让输 ls 却又不认。"
       },
       {
+        "no": "111",
+        "title": "Counting Sheep of SPLORR!!",
+        "author": "The Grumpy GameDev",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-counting-sheep-of-splorr.17a071bb17.png",
+        "href": "/zh/games/counting-sheep-of-splorr",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把数羊助眠和四子棋落子、克里比奇计分糅在一起的像素增量游戏，我们抛过 10 只扑克小羊拿到 2 分和 2 Zzz，并进了床头柜商店查看 6 项升级。"
+      },
+      {
+        "no": "115",
+        "title": "Little Dreamer",
+        "author": "Atlas",
+        "model": "Claude Opus 5.5",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-little-dreamer.3795a32bc4.png",
+        "href": "/zh/games/little-dreamer",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "翻身入睡后缩小成玩具大小探索自家卧室的 3D 沙盒，我们开着木头吉普车冲上彩虹斜坡，并扑进豆袋椅拿下了 21 颗星里的第 1 颗。"
+      },
+      {
         "no": "70",
         "title": "うかぶ？しずむ？",
         "author": "hide",
@@ -857,6 +913,34 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "1973 年夏天川崎多摩区的第一人称割草生活模拟，我们在电线杆和远处的摩天轮下从早七点溜达到七点半。"
+      },
+      {
+        "no": "112",
+        "title": "DREAM FLORA",
+        "author": "tenten1217",
+        "model": "Claude",
+        "score": "3.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+        "href": "/zh/games/dream-flora",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "每回合三选一演化机能、带单细胞细菌闯过 10 个世代的轻度肉鸽进化游戏，我们打完 4 局最高飙到 1.54 亿种群并解锁了 CRAB 和 QUEEN BEE 结局。"
+      },
+      {
+        "no": "116",
+        "title": "ORACLE_ISLE",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Muse",
+        "score": "3.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-oracle-isle.34ba25a7ba.png",
+        "href": "/zh/games/oracle-isle",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在黄昏孤岛实地勘察遗迹、靠占卜机权衡资材体制并解开机关的《Myst》风探索解谜，我们攻克「浅瀬の祠」拿到 1/6 核心并试了「二重環の遺跡」机关。"
       },
       {
         "no": "46",
@@ -1672,27 +1756,36 @@
       }
     ],
     "sign": {
-      "count": "110 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps",
+      "count": "116 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "The Director Never Sleeps"
+        "title": "ORACLE_ISLE"
       },
       {
         "label": "新收录",
-        "title": "SKYBIRD"
+        "title": "Little Dreamer"
       },
       {
         "label": "评分最高",
-        "title": "Fill to the Line"
+        "title": "Jack-o’-Lantern Drop"
       }
     ],
     "board": [
       {
         "rank": "1ST",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/zh/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "rank": "2ND",
         "title": "Fill to the Line",
         "model": "Claude Code",
         "model_px": true,
@@ -1701,7 +1794,7 @@
         "external": false
       },
       {
-        "rank": "2ND",
+        "rank": "3RD",
         "title": "Splice the Night",
         "model": "Claude Code",
         "model_px": true,
@@ -1710,7 +1803,7 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "4TH",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
         "model_px": true,
@@ -1719,21 +1812,12 @@
         "external": false
       },
       {
-        "rank": "4TH",
+        "rank": "5TH",
         "title": "Neuro-Market",
         "model": "Claude / ChatGPT",
         "model_px": true,
         "score": "4.2",
         "href": "/zh/games/neuro-market",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Due Shift: 30 Days Between Swipe and Pay",
-        "model": "Claude Code",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/zh/games/due-shift",
         "external": false
       }
     ],

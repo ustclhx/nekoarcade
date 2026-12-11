@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-11",
+  "group": [],
+  "blurb": {
+    "en": "Gentle 3D bird-flight sandbox along a pastel riverbank where you charge and release Space to flap; we finished the Grey Wagtail tutorial, climbed to 40 m, and unlocked the numbered ring course.",
+    "ja": "淡い色合いの3D河原をハクセキレイになってSpace溜め羽ばたきで飛ぶ探索ゲームで、キセキレイのチュートリアルを完走し高度40mまで上昇して番号リング挑戦を解放しました。",
+    "zh": "化身白鹡鸰在淡雅 3D 河岸按住空格蓄力拍翅起飞的治愈系探索游戏，我们打完灰鹡鸰全套飞行教学、飞上 40 米高空并解锁了编号光环路线。"
+  },
+  "detail": {
+    "title": {
+      "en": "I’m a White Wagtail: Cozy 3D Bird Flight Game (Codex)",
+      "ja": "I’m a White Wagtail｜白セキレイの3D飛行探索 - Neko Arcade",
+      "zh": "I’m a White Wagtail：白鹡鸰 3D 飞行探索 - Neko Arcade"
+    },
+    "description": {
+      "en": "I’m a White Wagtail is a free cozy 3D browser flight game by readmaster (Websim/Codex) with no game-overs or timers. Includes our play notes and ratings.",
+      "ja": "I’m a White WagtailはreadmasterがWebsim（Codex）で制作した無料の3D飛行探索ゲーム。ゲームオーバーなしで河原をのんびり飛べます。試遊メモと評価つき。",
+      "zh": "I’m a White Wagtail 是 readmaster 用 Websim/Codex 做的免费 3D 小鸟飞行网页游戏，无倒计时和失败惩罚。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "I’m a White Wagtail",
+      "ja": "I’m a White Wagtail ─ ハクセキレイの3D飛行探索",
+      "zh": "I’m a White Wagtail（我是一只白鹡鸰）"
+    },
+    "lead": {
+      "en": "Walk, dash, and charge-and-release your wings along a calm low-poly riverbank as a guide wagtail walks you through flight basics and opens a ring course overhead.",
+      "ja": "穏やかなローポリ河原で歩いたりダッシュしたり、Spaceの溜め羽ばたきで空へ舞い上がり、案内役のセキレイから飛び方を学び終えると、上空の番号リング挑戦が解放される癒やし系3D探索ゲームです。",
+      "zh": "在柔和低多边形的 3D 河岸上漫步、冲刺并用蓄力拍翅飞上蓝天，跟着领飞鹡鸰学完起降技巧后解锁高空编号光环挑战。"
+    },
+    "body": {
+      "en": "## What we played\n\nThere are no health bars, timers, or game-overs: you explore scenic stages as a white wagtail using WASD/Arrows to walk, Shift+Up to dash, and a 0.1–0.6 s charge-and-release Space flap to bound upward. Starting at Riverbank, we completed every step of Grey Wagtail's tutorial—turning on the ground, dashing, short flaps and midair wingbeats, full-meter charges climbing to 40 m altitude, pressing S to descend faster, dragging the mouse and scrolling the wheel to move the camera, and toggling AUTO ON follow-camera. Finishing the tutorial spawned the numbered rings above the river (with an orange guide arrow pointing toward Ring 1), and we also checked the Settings modal (BGM/SFX toggles and volume sliders, language selector, turning sensitivity, control hints, and text size).\n\n## What stood out & little snags\n\nThe soft pastel riverbank visuals, the bird's shadow drifting over the water below, and the rhythmic bounding wingbeats feel soothing, while the step-by-step tutorial runs smoothly with zero errors. Releasing Space drops you fairly fast without a dedicated glide feel, Grey Wagtail's speech bubble is large enough to obscure part of the horizon mid-flight, and the right-edge orange ring pointer overlaps the bottom-right Settings gear icon.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the 3D scene fills the 390×844 viewport and reacts to taps, but only keyboard hints appear at the bottom with no virtual walk or flap buttons, and the speech bubble overlaps the right charge meter while the orange arrow sits over the buttons, making it unplayable on phones. Made by Japanese developer readmaster for Ultimate AI-Powered Game Jam #7 using Websim (Codex) for coding, 3D mechanics, and UI with free external audio; read more impressions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5367866).",
+      "ja": "## 遊んでみて\n\n体力や時間制限、ゲームオーバーはなく、WASD／矢印で歩行・Shift＋上でダッシュ・Space長押し（0.1〜0.6秒）で溜めて離す羽ばたきで河原などのステージを巡る3D飛行ゲームです。河原（Riverbank）から始めて案内役のGrey Wagtailのチュートリアルを最後まで消化し、地上旋回、ダッシュ、短め溜めの離陸と空中追い羽ばたき、右ゲージ満タン溜めでの高度40m上昇、Sキーの急降下、左ドラッグとホイールでのカメラ操作、右下のAUTO ON自動追従カメラまで確認しました。チュートリアル完了で川の上空に番号リングと1番リングへ向かうオレンジ矢印が出現し、設定画面（BGM・SEオンオフと音量、言語、旋回感度、操作ヒント、文字サイズ）もチェックしています。\n\n## よかった点と引っかかった点\n\n淡く穏やかな河原の3D表現と水面に落ちる鳥の影、溜めて跳ね上がる独特の羽ばたきリズムが心地よく、段階的なチュートリアルも分かりやすくエラーなく動作しました。一方で、Spaceを離したあとの降下がやや速く滑空感に乏しい点や、飛行中の吹き出しが大きく前方視界を一部ふさぐ点、さらに右端のリング案内矢印が右下の設定歯車アイコンに重なる点が気になります。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは390×844の全画面に収まりタップ反応もあるものの、下部はキーボード操作案内のみで移動・羽ばたきの仮想ボタンが出ず、吹き出しが右の溜めゲージに、案内矢印がボタンに重なるため遊べません（非対応）。作者は日本開発者の readmaster（Ultimate AI-Powered Game Jam #7 参加作）、Websim（Codex）でコード・3D挙動・UIを制作し音声はフリー素材を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5367866)で読めます。",
+      "zh": "## 我们玩下来\n\n没有血条、倒计时和失败惩罚，操控白鹡鸰靠 WASD/方向键行走、Shift+上键冲刺，以及按住空格蓄力（0.1～0.6 秒）松手拍翅的波状起飞在 3D 场景里漫游。我们从河岸（Riverbank）起手，跟着灰鹡鸰（Grey Wagtail）完整打通了全部飞行教学：地面转向、冲刺、短蓄力起飞与空中二次拍翅、拉满右侧能量条满格蓄力爬升至 40 米高空、按 S 键加速俯冲、鼠标左键拖动转镜头与滚轮缩放，以及切换右下角 AUTO ON 自动跟镜；教学完成后河岸上空刷出编号光环挑战（右侧出现指向 1 号橙色光环的箭头），我们也打开设置面板查看了 BGM/SFX 开关与音量滑条、语言选择、转向灵敏度、操作提示与字号等选项。\n\n## 亮点和小毛病\n\n淡雅柔和的低多边形河岸美术与高空俯瞰小鸟投影很治愈，蓄力拍翅的起飞节奏独特，教学拆步清晰且全程流畅无报错。毛病是空中松开空格后下坠偏快、缺少平滑滑翔手感，灰鹡鸰对话气泡在飞行时面积偏大偶尔挡住前方视线，右侧指向光环的橙色箭头还会压到右下角设置齿轮图标。\n\n## 手机和作者\n\n390 像素宽触屏上 3D 画面能铺满 390×844 竖屏且触碰有反馈，但底部仍只显示键鼠提示、没有虚拟移动与拍翅按键，且气泡压住右侧蓄力条、方向箭头叠在按钮上，手机无法游玩。作者为日本开发者 readmaster（Ultimate AI-Powered Game Jam #7 参赛作），使用 Websim（Codex）完成代码、3D 机制与界面，音效采用免费外部素材；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5367866)。"
+    }
+  }
+}

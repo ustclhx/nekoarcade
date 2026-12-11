@@ -1,0 +1,238 @@
+---
+{
+  "title": "I’m a White Wagtail: Cozy 3D Bird Flight Game (Codex)",
+  "description": "I’m a White Wagtail is a free cozy 3D browser flight game by readmaster (Websim/Codex) with no game-overs or timers. Includes our play notes and ratings.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "I’m a White Wagtail",
+    "lead": "Walk, dash, and charge-and-release your wings along a calm low-poly riverbank as a guide wagtail walks you through flight basics and opens a ring course overhead.",
+    "cover_alt": "Screenshot of I’m a White Wagtail",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on readmaster's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "im-a-white-wagtail",
+      "no": "113",
+      "title": "I’m a White Wagtail",
+      "author": "readmaster",
+      "author_url": "https://readmaster.itch.io/",
+      "url": "https://readmaster.itch.io/im-a-white-wagtail",
+      "platform": "itch.io",
+      "model": "Codex",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5367866",
+      "mobile_text": "Best on a computer",
+      "played": "2026-12-11",
+      "is_played": true,
+      "score": "3.6",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-im-a-white-wagtail.901dfbf01e.gif",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5367866"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+There are no health bars, timers, or game-overs: you explore scenic stages as a white wagtail using WASD/Arrows to walk, Shift+Up to dash, and a 0.1–0.6 s charge-and-release Space flap to bound upward. Starting at Riverbank, we completed every step of Grey Wagtail's tutorial—turning on the ground, dashing, short flaps and midair wingbeats, full-meter charges climbing to 40 m altitude, pressing S to descend faster, dragging the mouse and scrolling the wheel to move the camera, and toggling AUTO ON follow-camera. Finishing the tutorial spawned the numbered rings above the river (with an orange guide arrow pointing toward Ring 1), and we also checked the Settings modal (BGM/SFX toggles and volume sliders, language selector, turning sensitivity, control hints, and text size).
+
+## What stood out & little snags
+
+The soft pastel riverbank visuals, the bird's shadow drifting over the water below, and the rhythmic bounding wingbeats feel soothing, while the step-by-step tutorial runs smoothly with zero errors. Releasing Space drops you fairly fast without a dedicated glide feel, Grey Wagtail's speech bubble is large enough to obscure part of the horizon mid-flight, and the right-edge orange ring pointer overlaps the bottom-right Settings gear icon.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the 3D scene fills the 390×844 viewport and reacts to taps, but only keyboard hints appear at the bottom with no virtual walk or flap buttons, and the speech bubble overlaps the right charge meter while the orange arrow sits over the buttons, making it unplayable on phones. Made by Japanese developer readmaster for Ultimate AI-Powered Game Jam #7 using Websim (Codex) for coding, 3D mechanics, and UI with free external audio; read more impressions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5367866).

@@ -1,0 +1,238 @@
+---
+{
+  "title": "ORACLE_ISLE: Myst-Like Ruin Survey Puzzle (ChatGPT / Muse)",
+  "description": "ORACLE_ISLE is a free JA/EN Myst-like browser puzzle by Kacchyan (ChatGPT/Muse): scout six ruins, consult RouteNet, and collect cores. Play notes inside.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "ORACLE_ISLE",
+    "lead": "Scout six twilight ruins, consult priestess Sera's learning Oracle terminal to pick a supply lane, and unlock island mechanisms to power the central tower.",
+    "cover_alt": "Screenshot of ORACLE_ISLE",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on Kacchyan's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "oracle-isle",
+      "no": "116",
+      "title": "ORACLE_ISLE",
+      "author": "Kacchyan",
+      "author_url": "https://garakutaya.itch.io/",
+      "url": "https://garakutaya.itch.io/oracle-isle",
+      "platform": "itch.io",
+      "model": "ChatGPT / Muse",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5268958",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-11",
+      "is_played": true,
+      "score": "3.0",
+      "scores": {
+        "fun": 3,
+        "polish": 3,
+        "mobile": 3,
+        "ai_use": 3
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-oracle-isle.34ba25a7ba.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5268958"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+Built in TinCLE with Japanese and English support, you click through pre-rendered island scenes to scout six ruins in three stages, consult the Oracle terminal (RouteNet), and commit supplies across four lanes (STANDARD 6, COMPLEX 12, HIGH 20, ESCALATE 30). After priestess Sera's pier briefing, we took the crossroads west to the Shrine of the Shallows, finished all three scouting steps (scale 80, 2 structures, no magic circuits), asked Sera for advice (STANDARD, cost 6), and ran a successful survey—earning our first core (1/6), dropping supplies to 94, and bumping Oracle learning to 1, all logged in the Investigation Journal alongside the five remaining ruins. Heading east through the Mossy Gate to the Double-Ring Ruins, we adjusted the outer and inner rings in the mechanism dialog; with the rings still unaligned, the terminal displayed unknown metrics and cautiously suggested ESCALATE (30), and attempting COMPLEX (12) popped up a prompt telling us to align the sleeping rings first.
+
+## What stood out & little snags
+
+The quiet twilight-island mood hits that retro 90s click-adventure note, pairing scouting with supply-lane risk/reward and physical locks adds strategy, and the Journal tracks progress automatically with zero crashes. There is no island overview map so navigation hotspots take hover-hunting, some pre-rendered geometry looks sparse, and in the Oracle terminal the yellow status line sits right against the top of the advice button.
+
+## On phones & credits
+
+On a 390-pixel touch screen, TinCLE scales the widescreen view cleanly into the center without cropping and taps work, though Japanese text and the four lane buttons become cramped inside the narrow strip (partially playable). Made by Japanese developer Kacchyan for Ultimate AI-Powered Game Jam #6 using ChatGPT and Muse for images, sound, and code; check other player notes in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5268958).

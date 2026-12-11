@@ -1,0 +1,238 @@
+---
+{
+  "title": "Little Dreamer: Toy-Sized 3D Bedroom Game Made with Claude",
+  "description": "Little Dreamer is a free Godot 3D browser game made with Claude Opus 5.5 where you shrink to toy size in your bedroom and collect 21 stars. Play notes included.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "Little Dreamer",
+    "lead": "Roll over in bed until the bedroom shifts around you, shrink onto your own quilt, and turn toys, ramps, and a bean bag into a 21-star 3D playground.",
+    "cover_alt": "Screenshot of Little Dreamer",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on Atlas's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "little-dreamer",
+      "no": "115",
+      "title": "Little Dreamer",
+      "author": "Atlas",
+      "author_url": "https://atlas-house.itch.io/",
+      "url": "https://atlas-house.itch.io/little-dreamer",
+      "platform": "itch.io",
+      "model": "Claude Opus 5.5",
+      "model_src": "https://atlas-house.itch.io/little-dreamer",
+      "mobile_text": "Best on a computer",
+      "played": "2026-12-11",
+      "is_played": true,
+      "score": "3.4",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 1,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 1,
+          "segs": [
+            "f",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-little-dreamer.3795a32bc4.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357682"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+Made in Godot 4.7, Level 1 drops you into a child's bedroom at lights-out with 21 stars to earn simply by playing with toys—no failure states or scares. We worked through the bed intro (turning over with A/D and holding Space to close our eyes as the 9:30 alarm glowed, ceiling stars lit up, the toy dinosaur hopped into a drawer, and the plush lion crept closer until E sit up appeared). Once toy-sized on the patchwork quilt, we hopped down to the floorboards and braided rug, spotted the brick-rocket prompt, hopped into the wooden jeep to drive onto the rainbow ramp (W/S drive, A/D steer, Space honk, E hop out), climbed the oversized bean bag to trigger a confetti-bursting FLOMP! for our first star (1/21), and wandered past the Ferris wheel (E ride the Ferris wheel), TV remote, and VHS shelf.
+
+## What stood out & little snags
+
+The starry 3D lighting, miniature scale, and tiny props—from labeled VHS spines to the bean bag’s texture and confetti burst—feel charming, while the single-line E prompt at the bottom keeps interactions clear with zero crashes. Initial Godot web loading takes over twenty seconds, the lying-in-bed sequence feels long and easy to stall on when waiting for the right turn-over direction, and the third-person camera occasionally clips behind nearby props like the Ferris wheel frame.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the 1290×720 desktop frame shrinks into the top strip, taps do not move the character, and there are no virtual controls for WASD, mouse look, Space, or E, making it unplayable on phones. Made by Atlas for Ultimate AI-Powered Game Jam #7 using Claude Opus 5.5 and Claude Code for Godot development, directed Blender 3D models, and coded audio; see more player reactions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5357682).

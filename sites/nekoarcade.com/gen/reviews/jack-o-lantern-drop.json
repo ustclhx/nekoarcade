@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-11",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin.",
+    "ja": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。",
+    "zh": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
+  },
+  "detail": {
+    "title": {
+      "en": "Jack-o’-Lantern Drop: Pumpkin Merge Puzzle (Claude Code)",
+      "ja": "Jack-o’-Lantern Drop｜カボチャ＆ルタバガ合成 - Neko Arcade",
+      "zh": "Jack-o’-Lantern Drop：南瓜杂交合成解谜 - Neko Arcade"
+    },
+    "description": {
+      "en": "Jack-o’-Lantern Drop is a free physics merge puzzle made with Claude Code by nekodaman: crossbreed turnips and cabbages, grow pumpkins, and light lanterns.",
+      "ja": "Jack-o’-Lantern DropはnekodamanがClaude Codeのみで制作した無料物理合成パズル。カボチャとルタバガの2系統を育ててランタンを灯します。試遊メモと評価つき。",
+      "zh": "Jack-o’-Lantern Drop 是 nekodaman 仅用 Claude Code 做的免费物理合成解谜游戏：双线培养南瓜与芜菁甘蓝点亮杰克灯笼。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Jack-o’-Lantern Drop",
+      "ja": "Jack-o’-Lantern Drop ─ カボチャとルタバガの物理合成パズル",
+      "zh": "Jack-o’-Lantern Drop（杰克灯笼下落合成）"
+    },
+    "lead": {
+      "en": "Drop squat, bottom-heavy pumpkins alongside turnips and cabbages that crossbreed into rutabagas, trying to touch a Rutabaga Lantern to a Giant Pumpkin.",
+      "ja": "低重心で転がりにくいカボチャと、カブ×キャベツの交配で育つルタバガを同じ木箱で合成し、巨大カボチャへ灯を移す物理パズルです。",
+      "zh": "在月夜木框里一边合成低重心摇晃的南瓜，一边让芜菁与卷心菜杂交养出芜菁甘蓝灯笼，力争把火光传给巨型南瓜。"
+    },
+    "body": {
+      "en": "## What we played\n\nInspired by the history of carving early jack-o'-lanterns from rutabagas, this physics drop-and-merge puzzle runs two tracks inside one moonlit wooden patch: matching pumpkins climb from Seed to Giant Pumpkin, while Turnip × Cabbage crossbreeds into a Rutabaga (identical turnips or cabbages bounce apart) that grows into a Rutabaga Lantern. Switching to the built-in Japanese UI on the title menu and playing a full run to overflow, we triggered chain bounces like 2-chain (×1.5), crossbred and grew a smiling Carved Rutabaga (tier 5), and climbed the pumpkin track through Kabocha and white Ghost Pumpkin all the way to the orange Carving Pumpkin (tier 6, one step shy of Giant Pumpkin). Our harvest wrapped up at 481 points (new best, 0 lanterns lit) with a Japanese trivia card on Scottish \"neeps\" and Burns Night plus image-save and X-share buttons.\n\n## What stood out & little snags\n\nAll-code moonlight shading, crisp rounded veggies, and the custom bottom-heavy rigid-body physics—where pumpkins wobble and settle stem-up instead of rolling away—feel remarkably polished inside a single ~400 KB HTML file, with a permanent two-track chart at the bottom and zero crashes. Late in a run, large pieces from both tracks quickly crowd the narrow box and block matching veggies from touching, and newcomers have to remember that turnips and cabbages only merge across species.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the game natively supports drag-to-aim and release-to-drop touch controls, but itch.io's fixed 480×800 embed clips roughly 90 pixels off the right edge unless you pan horizontally, making it partially playable. Directed by Japanese creator nekodaman for Ultimate AI-Powered Game Jam #5 using Claude Code only for the custom physics engine, code-drawn art, Web Audio Celtic soundtrack, EN/JA text, and tests; see player impressions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136827).",
+      "ja": "## 遊んでみて\n\nジャック・オ・ランタンの原型がルタバガだった逸話をもとに、同じ木箱の中で2系統を育てる物理合成パズルです。同種カボチャは種から巨大カボチャへ進化し、カブとキャベツは異種同士が触れるとルタバガに交配（同種同士は弾かれます）してランタンへ育ちます。タイトル画面で日本語UIへ切り替えて「あそぶ」から溢れるまで通しプレイし、「2連鎖！（連鎖 ×1.5）」などの連続合成を出しながら、ルタバガ系統は笑顔を彫った第5段階、カボチャ系統は緑のカボチャ・白いゴーストを経て第6段階の「ランタンかぼちゃ」（巨大カボチャの1歩手前）まで合成。最終結果は「収穫おわり」で481点（ベスト更新・灯したランタン0）、スコットランドの「ニープス」とバーンズ・ナイトのまめちしきや画像保存・Xシェアボタンまで確認しました。\n\n## よかった点と引っかかった点\n\n約400KBの単一HTMLとは思えない月夜の光影と丸みのある野菜描写に加え、低重心で無闇に転がらずヘタを上にして揺れ落ち着く独自物理の手触りが抜群。下部の常設2系統進化図も一目で分かり、エラーやフリーズはありませんでした。終盤は2系統の大きな野菜が底に並んで同種同士の接触を塞ぎやすく、初見ではカブとキャベツが異種交配のみというルールを意識する必要があります。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは「ドラッグで狙って離して落とす」タッチ操作にネイティブ対応するものの、itch.ioの埋め込み枠が480×800固定のため右端が約90ピクセル切れ、横スクロールが必要になる部分対応です。作者は日本クリエイターの nekodaman（Ultimate AI-Powered Game Jam #5 参加作）、独自物理・コード描画・Web Audioのケルト風BGM・日英テキスト・テストまですべて Claude Code のみで制作。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136827)で読めます。",
+      "zh": "## 我们玩下来\n\n取材自「杰克灯笼最早用芜菁甘蓝雕刻」的典故，在同一座月夜木框里并行两条物理下落合成路线：同类南瓜从种子一路升到巨型南瓜，而芜菁与卷心菜只有异类相碰才会杂交出芜菁甘蓝（同类只会弹开），养大雕成芜菁灯笼后再碰巨型南瓜即可点灯。我们在标题页切到内置日本語界面点「あそぶ」完整打到溢出结算，触发了「2連鎖！（連鎖 ×1.5）」等连锁弹跳，亲手把芜菁杂交线养到第 5 阶段的笑脸雕刻芜菁，南瓜线经绿栗子南瓜、白幽灵南瓜一直合到第 6 阶段的橙色「ランタンかぼちゃ」（离巨型南瓜仅一步之遥）。最终在「収穫おわり」拿到 481 分（ベスト更新、灯したランタン 0），并看到了介绍苏格兰「ニープス」与バーンズ・ナイト的日文豆知识卡片及保存图片、X 分享按钮。\n\n## 亮点和小毛病\n\n仅约 400KB 的单文件 HTML 里做出了精致的月夜光影和圆润蔬菜质感，自研低重心刚体物理让南瓜落地摇晃并尽量柄朝上停稳、手感极佳，底部常驻双路线进化图一目了然，全程流畅无报错。毛病是后期两条线的大体积蔬菜占满底部后空间很挤、容易互相卡位阻挡同类相碰，初次上手也要留意芜菁和卷心菜只有异类才能杂交。\n\n## 手机和作者\n\n390 像素宽触屏上游戏原生支持拖拽瞄准与松手投放，但 itch.io 嵌入框固定按 480×800 渲染导致右侧约 90 像素被裁出屏幕，需横向挪动才能看全右侧文字和按钮，属于部分可玩。作者为日本创作者 nekodaman（Ultimate AI-Powered Game Jam #5 参赛作），由作者把控方向并仅使用 Claude Code 完成自研物理、代码绘图、Web Audio 凯尔特配乐、英日文案与自动化测试；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136827)。"
+    }
+  }
+}
