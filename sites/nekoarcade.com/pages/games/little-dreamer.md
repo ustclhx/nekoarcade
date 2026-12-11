@@ -231,7 +231,7 @@ Made in Godot 4.7, Level 1 drops you into a child's bedroom at lights-out with 2
 
 ## What stood out & little snags
 
-The starry 3D lighting, miniature scale, and tiny props—from labeled VHS spines to the corded bean bag and confetti burst—feel charming, while the single-line E prompt at the bottom keeps interactions clear with zero crashes. Initial Godot web loading takes over twenty seconds, the lying-in-bed sequence feels long and easy to stall on when waiting for the right turn-over direction, and the third-person camera occasionally clips behind nearby props like the Ferris wheel frame.
+The starry 3D lighting, miniature scale, and tiny props—from labeled VHS spines to the bean bag’s texture and confetti burst—feel charming, while the single-line E prompt at the bottom keeps interactions clear with zero crashes. Initial Godot web loading takes over twenty seconds, the lying-in-bed sequence feels long and easy to stall on when waiting for the right turn-over direction, and the third-person camera occasionally clips behind nearby props like the Ferris wheel frame.
 
 ## On phones & credits
 

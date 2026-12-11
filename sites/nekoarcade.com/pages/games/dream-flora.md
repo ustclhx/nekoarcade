@@ -1,7 +1,7 @@
 ---
 {
   "title": "DREAM FLORA: 10-Stage Evolution Roguelike Made with Claude",
-  "description": "DREAM FLORA is a free single-file browser evolution roguelike made with Claude where a bacterium evolves over 10 stages into 20+ creatures. Play notes included.",
+  "description": "DREAM FLORA is a free single-file browser evolution roguelike made with Claude: a bacterium evolves over 10 stages into one of 20+ forms. Play notes included.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "DREAM FLORA",
-    "lead": "Pick one of three biological functions across ten generations to beat disasters, cross Population 300, and discover whether your bacterium becomes a Crab or a Queen Bee.",
+    "lead": "Pick one of three biological functions across ten generations to beat disasters, finish Stage 10 with a population of at least 300, and discover whether your bacterium becomes a Crab or a Queen Bee.",
     "cover_alt": "Screenshot of DREAM FLORA",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on tenten1217's itch.io page. We link to the original instead of copying it.",
@@ -227,7 +227,7 @@
 ---
 ## What we played
 
-Starting from a single cell (Population 1), you pick one of three functions each generation—balancing Predation, Defense, Adaptation, and Reproduction while triggering combos—to survive environmental events and reach Population 300 by Stage 10. We completed four full 10-stage runs: Run 1 focused on combos and Adaptation to clear with 37,153 population and score 30 (Crabification + Living Fossil, evolving into CRAB); Run 2 tested the Mutate reroll at Stage 2 and reached 4,637,967 population and score 30 (Symbiotic Network + Crabification, still CRAB); Run 3 switched to the built-in Japanese UI and triggered three combos for 19,764,541 population and score 33; and Run 4 avoided Shell and Move back in English to trigger Explosive Growth, soaring to 154,886,533 population and unlocking QUEEN BEE.
+Starting from a single cell (Population 1), you pick one of three functions each generation—balancing Predation, Defense, Adaptation, and Reproduction while triggering combos—to survive environmental events and finish Stage 10 with a population of at least 300. We completed four full 10-stage runs: Run 1 focused on combos and Adaptation to clear with 37,153 population and score 30 (Crabification + Living Fossil, evolving into CRAB); Run 2 tested the Mutate reroll and reached 4,637,967 population and score 30 (Symbiotic Network + Crabification, still CRAB); Run 3 switched to the built-in Japanese UI and triggered three combos for 19,764,541 population and score 33; and Run 4 avoided Shell and Move back in English to trigger Explosive Growth, soaring to 154,886,533 population and unlocking QUEEN BEE.
 
 ## What stood out & little snags
 

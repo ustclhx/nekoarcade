@@ -36,7 +36,7 @@
 | played | true = 按计时规矩试玩过（有 played_at / played_end / play_minutes / scores / play_notes）；false = 只收集了简介和评论（scores 必须是 null，不写编辑分） |
 | intro_notes | 作者简介的中文要点 3～5 条（我们自己的概括，不复制原文） |
 | intro_url | 作者简介出处 |
-| community | { rating, rating_count, comments_count, notes（玩家普遍好评 / 差评的中文概括，带依据条数）, quote（可选，最多一句短原话）, quote_url, sources（看过的评论页） } |
+| community | { rating, rating_count, comments_count（按人数：同一个人发几条算 1，不算作者本人、广告，也不算到处留一句画面描述的账号，如 Foundry Bell；notes 里的人数同样算）, notes（玩家普遍好评 / 差评的中文概括，带依据条数）, quote（可选，最多一句短原话）, quote_url, sources（看过的评论页） } |
 
 ## 能否嵌入（12-04 改定）
 
