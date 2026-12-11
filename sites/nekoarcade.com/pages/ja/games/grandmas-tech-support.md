@@ -220,10 +220,11 @@
         "href": "/ja/games/ritsu-first-mix",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-11"
   },
   "game_id": "g_285m6b3t675u0i",
-  "noindex": true
+  "noindex": false
 }
 ---
 ## 遊んでみて

@@ -220,9 +220,10 @@
         "href": "/games/pop-it-to-the-moon",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-11"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played
