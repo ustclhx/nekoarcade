@@ -108,6 +108,20 @@
     "tab": "claude",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/zh/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -696,6 +710,34 @@
         "blurb": "在模拟终端敲命令打怪：第五章靠 /init 过了关，可第二章它自己让输 ls 却又不认。"
       },
       {
+        "no": "111",
+        "title": "Counting Sheep of SPLORR!!",
+        "author": "The Grumpy GameDev",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-counting-sheep-of-splorr.17a071bb17.png",
+        "href": "/zh/games/counting-sheep-of-splorr",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把数羊助眠和四子棋落子、克里比奇计分糅在一起的像素增量游戏，我们抛过 10 只扑克小羊拿到 2 分和 2 Zzz，并进了床头柜商店查看 6 项升级。"
+      },
+      {
+        "no": "115",
+        "title": "Little Dreamer",
+        "author": "Atlas",
+        "model": "Claude Opus 5.5",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-little-dreamer.3795a32bc4.png",
+        "href": "/zh/games/little-dreamer",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "翻身入睡后缩小成玩具大小探索自家卧室的 3D 沙盒，我们开着木头吉普车冲上彩虹斜坡，并扑进豆袋椅拿下了 21 颗星里的第 1 颗。"
+      },
+      {
         "no": "70",
         "title": "うかぶ？しずむ？",
         "author": "hide",
@@ -736,6 +778,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "1973 年夏天川崎多摩区的第一人称割草生活模拟，我们在电线杆和远处的摩天轮下从早七点溜达到七点半。"
+      },
+      {
+        "no": "112",
+        "title": "DREAM FLORA",
+        "author": "tenten1217",
+        "model": "Claude",
+        "score": "3.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+        "href": "/zh/games/dream-flora",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "每回合三选一演化机能、带单细胞细菌闯过 10 个世代的轻度肉鸽进化游戏，我们打完 4 局最高飙到 1.54 亿种群并解锁了 CRAB 和 QUEEN BEE 结局。"
       },
       {
         "no": "46",

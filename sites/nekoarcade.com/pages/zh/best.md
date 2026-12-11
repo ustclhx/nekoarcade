@@ -94,6 +94,20 @@
     "tab": "best",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/zh/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -358,20 +372,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "我们一度负资产，55岁买房攒到1.9亿虚拟日元，中年选择越玩越有味，就是每年固定活动会重复。"
-      },
-      {
-        "no": "40",
-        "title": "モンキュペ",
-        "author": "itamoko",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-monkyupe.138c1406a3.png",
-        "href": "/zh/games/monkyupe",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "种豆子和药草养怪的 RPG，第 7 天把ワンダ练到 12 级，还是在第二张图输给了ハーピュラ。"
       }
     ]
   },

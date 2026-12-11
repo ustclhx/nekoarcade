@@ -1,0 +1,238 @@
+---
+{
+  "title": "Jack-o’-Lantern Drop｜カボチャ＆ルタバガ合成 - Neko Arcade",
+  "description": "Jack-o’-Lantern DropはnekodamanがClaude Codeのみで制作した無料物理合成パズル。カボチャとルタバガの2系統を育ててランタンを灯します。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Jack-o’-Lantern Drop ─ カボチャとルタバガの物理合成パズル",
+    "lead": "低重心で転がりにくいカボチャと、カブ×キャベツの交配で育つルタバガを同じ木箱で合成し、巨大カボチャへ灯を移す物理パズルです。",
+    "cover_alt": "Jack-o’-Lantern Dropのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのnekodamanさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "jack-o-lantern-drop",
+      "no": "114",
+      "title": "Jack-o’-Lantern Drop",
+      "author": "nekodaman",
+      "author_url": "https://nekodaman.itch.io/",
+      "url": "https://nekodaman.itch.io/jack-o-lantern-drop",
+      "platform": "itch.io",
+      "model": "Claude Code",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136827",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-11",
+      "is_played": true,
+      "score": "4.6",
+      "scores": {
+        "fun": 5,
+        "polish": 5,
+        "mobile": 3,
+        "ai_use": 5
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        }
+      ],
+      "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136827"
+    },
+    "related": [
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/ja/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      },
+      {
+        "no": "102",
+        "title": "RITSU: FIRST MIX",
+        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
+        "score": "4.0",
+        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
+        "href": "/ja/games/ritsu-first-mix",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+ジャック・オ・ランタンの原型がルタバガだった逸話をもとに、同じ木箱の中で2系統を育てる物理合成パズルです。同種カボチャは種から巨大カボチャへ進化し、カブとキャベツは異種同士が触れるとルタバガに交配（同種同士は弾かれます）してランタンへ育ちます。タイトル画面で日本語UIへ切り替えて「あそぶ」から溢れるまで通しプレイし、「2連鎖！（連鎖 ×1.5）」などの連続合成を出しながら、ルタバガ系統は笑顔を彫った第5段階、カボチャ系統は緑のカボチャ・白いゴーストを経て第6段階の「ランタンかぼちゃ」（巨大カボチャの1歩手前）まで合成。最終結果は「収穫おわり」で481点（ベスト更新・灯したランタン0）、スコットランドの「ニープス」とバーンズ・ナイトのまめちしきや画像保存・Xシェアボタンまで確認しました。
+
+## よかった点と引っかかった点
+
+約400KBの単一HTMLとは思えない月夜の光影と丸みのある野菜描写に加え、低重心で無闇に転がらずヘタを上にして揺れ落ち着く独自物理の手触りが抜群。下部の常設2系統進化図も一目で分かり、エラーやフリーズはありませんでした。終盤は2系統の大きな野菜が底に並んで同種同士の接触を塞ぎやすく、初見ではカブとキャベツが異種交配のみというルールを意識する必要があります。
+
+## スマホと作者
+
+390ピクセル幅のスマホでは「ドラッグで狙って離して落とす」タッチ操作にネイティブ対応するものの、itch.ioの埋め込み枠が480×800固定のため右端が約90ピクセル切れ、横スクロールが必要になる部分対応です。作者は日本クリエイターの nekodaman（Ultimate AI-Powered Game Jam #5 参加作）、独自物理・コード描画・Web Audioのケルト風BGM・日英テキスト・テストまですべて Claude Code のみで制作。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136827)で読めます。

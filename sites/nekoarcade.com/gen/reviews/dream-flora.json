@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-11",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Ten-stage bacterial evolution roguelike where you pick one of three traits per generation; across four full runs we hit over 154 million population and unlocked both CRAB and QUEEN BEE.",
+    "ja": "毎世代3択の進化カードで10世代を生き抜く細菌進化ローグライクで、4回の完走で最大1.54億個体まで増やしCRABとQUEEN BEEの2形態を解放しました。",
+    "zh": "每回合三选一演化机能、带单细胞细菌闯过 10 个世代的轻度肉鸽进化游戏，我们打完 4 局最高飙到 1.54 亿种群并解锁了 CRAB 和 QUEEN BEE 结局。"
+  },
+  "detail": {
+    "title": {
+      "en": "DREAM FLORA: 10-Stage Evolution Roguelike Made with Claude",
+      "ja": "DREAM FLORA｜10世代の細菌進化ローグライク - Neko Arcade",
+      "zh": "DREAM FLORA：十世代细菌进化肉鸽游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "DREAM FLORA is a free single-file browser evolution roguelike made with Claude where a bacterium evolves over 10 stages into 20+ creatures. Play notes included.",
+      "ja": "DREAM FLORAはClaudeで作られた無料の単一ファイル進化ローグライク。細菌を10世代育てて300個体以上と20種以上の最終形態を目指します。試遊メモと評価つき。",
+      "zh": "DREAM FLORA 是用 Claude 做的免费单文件网页进化肉鸽游戏：引导细菌闯过十世代冲击 300 种群并解锁二十多种结局生物。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "DREAM FLORA",
+      "ja": "DREAM FLORA ─ 10世代の細菌進化ローグライク",
+      "zh": "DREAM FLORA（梦境菌群）"
+    },
+    "lead": {
+      "en": "Pick one of three biological functions across ten generations to beat disasters, cross Population 300, and discover whether your bacterium becomes a Crab or a Queen Bee.",
+      "ja": "10世代にわたり毎ターン3枚の進化カードを選んで災害をしのぎ、個体数300以上と多様な最終生物を目指す細菌進化ゲームです。",
+      "zh": "在十个世代里每回合三选一演化机能、硬扛环境灾害并冲击 300 种群目标，看看这颗小细菌最终会进化成螃蟹还是蜂后。"
+    },
+    "body": {
+      "en": "## What we played\n\nStarting from a single cell (Population 1), you pick one of three functions each generation—balancing Predation, Defense, Adaptation, and Reproduction while triggering combos—to survive environmental events and reach Population 300 by Stage 10. We completed four full 10-stage runs: Run 1 focused on combos and Adaptation to clear with 37,153 population and score 30 (Crabification + Living Fossil, evolving into CRAB); Run 2 tested the Mutate reroll at Stage 2 and reached 4,637,967 population and score 30 (Symbiotic Network + Crabification, still CRAB); Run 3 switched to the built-in Japanese UI and triggered three combos for 19,764,541 population and score 33; and Run 4 avoided Shell and Move back in English to trigger Explosive Growth, soaring to 154,886,533 population and unlocking QUEEN BEE.\n\n## What stood out & little snags\n\nThe pastel lab-notebook visuals, live CSS/SVG body parts sprouting as you evolve, instant English/Japanese switching, and the post-run \"Why You Survived\" MVP replay (which recalculates population without each pick) are neat touches with zero errors. The core click-and-pick loop feels thin, snowballing combos push population into the millions so the 300 goal loses tension late-game, the 960×640 itch.io embed clips the three choice cards below the fold (with the jam badge slightly overlapping the top-right bar), and the History table exposes unrounded multi-digit decimals.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the tap-only buttons work fine, but the fixed 960×640 desktop frame scales down small and requires inner scrolling, making it partially playable. Made by tenten1217 for Ultimate AI-Powered Game Jam #7 using Claude (LLM) to generate the single HTML/CSS/JS file and CSS/SVG visuals from the author's prompts and design specs; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865).",
+      "ja": "## 遊んでみて\n\n単細胞（個体数1）から始まり、10世代のあいだ毎ターン3枚の進化機能を選んで捕食・防御・適応・繁殖を伸ばし、環境イベントを耐えてステージ10終了時に個体数300以上を目指す進化ローグライクです。試遊では10世代を4回完走しました。1回目はコンボと適応寄りで個体数37,153・スコア30（CrabificationとLiving Fossil発現、CRABに進化）、2回目はステージ2でMutateの再抽選も試して4,637,967・スコア30（Symbiotic NetworkとCrabification、再びCRAB）、3回目は右上の日本語UIへ切り替えて3コンボを発動し19,764,541・スコア33に到達。4回目は英語に戻しShellとMoveを避けた構成でExplosive Growthを発動し、個体数154,886,533でQUEEN BEEを解放しました。\n\n## よかった点と引っかかった点\n\n淡い実験ノート風のデザイン、選ぶたびに背びれや鞭毛が生えていくCSS/SVGの見た目変化、日英の即時切替、そして各選択を抜いて再計算する「Why You Survived」MVP分析がユニークでエラーもありません。ただ、3択をクリックするだけの進行はやや単調で、繁殖とコンボが重なると個体数が数百万へ跳ね上がり目標300の緊張感が薄れます。itch.ioの960×640枠では下部の選択肢カードが切れて枠内スクロールが必要になり、右上のジャム表示がゲージに軽く被るほか、履歴表に長い生小数がそのまま出てしまいます。\n\n## スマホと作者\n\n390ピクセル幅のスマホではタップ操作自体は通るものの、960×640のデスクトップ枠ごと小さく縮小されて枠内スクロールも必要なため部分対応にとどまります。作者は tenten1217（Ultimate AI-Powered Game Jam #7 参加作）、作者の設計とプロンプトから Claude（LLM）で単一HTML/CSS/JSファイルとCSS/SVGグラフィックを生成。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865)で読めます。",
+      "zh": "## 我们玩下来\n\n从一颗单细胞细菌（种群 1）出发，在 10 个世代里每回合三选一演化机能、平衡捕食/防御/适应/繁殖并凑连携，扛过环境灾害并在第 10 阶段结束时达到 300 种群。我们完整打完了 4 局 10 世代：第 1 局走连携与适应路线，以 37,153 种群、总分 30 通关（触发 Crabification 与 Living Fossil，进化成 CRAB）；第 2 局在第 2 阶段测试了 Mutate 重抽卡片，拿到 4,637,967 种群、总分 30（触发 Symbiotic Network 与 Crabification，仍是 CRAB）；第 3 局切到内置日本語界面并凑齐 3 组连携，种群冲到 19,764,541、总分 33；第 4 局切回英文并刻意避开 Shell/Move 路线，触发 Explosive Growth 连携后以 154,886,533 种群解锁了 QUEEN BEE 结局。\n\n## 亮点和小毛病\n\n清新的实验室手账视觉、每选机能实时长出背刺或鞭毛的 CSS/SVG 外形变化、英日双语秒切，以及逐个剔除选择重算影响的「Why You Survived」MVP 复盘都很有巧思，全程无报错。不过纯点选三选一的玩法偏单薄，繁殖和连携叠起来后种群动辄飙到数百万，让 300 的目标后半段缺少压力；在 itch.io 的 960×640 嵌入框里底部三张选项卡会被裁到折叠线以下需要框内滚动，右上角比赛横幅会轻度压住进度条，结算历史表也直接露出了多位数原始小数。\n\n## 手机和作者\n\n390 像素宽触屏上纯点击式按钮可以触控游玩，但 960×640 桌面框整体缩得很小且需要框内滚动，只能算部分可玩。作者 tenten1217（Ultimate AI-Powered Game Jam #7 参赛作），由作者制定设计与提示词、用 Claude（LLM）生成单文件 HTML/CSS/JS 与 CSS/SVG 画面；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865)。"
+    }
+  }
+}

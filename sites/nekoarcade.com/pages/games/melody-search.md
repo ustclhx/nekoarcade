@@ -167,6 +167,15 @@
     },
     "related": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "model": "Claude Code",
@@ -209,15 +218,6 @@
         "score": "4.2",
         "cover": "/_a/cover-due-shift.460d7a813f.png",
         "href": "/games/due-shift",
-        "external": false
-      },
-      {
-        "no": "102",
-        "title": "RITSU: FIRST MIX",
-        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
-        "score": "4.0",
-        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
-        "href": "/games/ritsu-first-mix",
         "external": false
       }
     ]

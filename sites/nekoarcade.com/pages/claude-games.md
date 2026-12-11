@@ -108,6 +108,20 @@
     "tab": "claude",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -696,6 +710,34 @@
         "blurb": "Fight monsters in a mock terminal: we won chapter five with /init, though chapter two told us to type ls then rejected it."
       },
       {
+        "no": "111",
+        "title": "Counting Sheep of SPLORR!!",
+        "author": "The Grumpy GameDev",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-counting-sheep-of-splorr.17a071bb17.png",
+        "href": "/games/counting-sheep-of-splorr",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Pixel incremental that blends sheep-counting with Connect Four and cribbage scoring; we tossed 10 card-sheep over the fence, reached 2 points and 2 Zzz, and inspected the 6-item nightstand shop."
+      },
+      {
+        "no": "115",
+        "title": "Little Dreamer",
+        "author": "Atlas",
+        "model": "Claude Opus 5.5",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-little-dreamer.3795a32bc4.png",
+        "href": "/games/little-dreamer",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Toy-sized 3D bedroom sandbox where you shrink onto your quilt after rolling over in bed; we drove the wooden jeep up the rainbow ramp and flopped into the bean bag for our first of 21 stars."
+      },
+      {
         "no": "70",
         "title": "うかぶ？しずむ？",
         "author": "hide",
@@ -736,6 +778,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "A quiet 1973 Kawasaki lawn-mowing sim with Murakami-style narration; we wandered the sunlit yard from 7:00 to 7:30 am beneath power lines and a distant Ferris wheel."
+      },
+      {
+        "no": "112",
+        "title": "DREAM FLORA",
+        "author": "tenten1217",
+        "model": "Claude",
+        "score": "3.0",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+        "href": "/games/dream-flora",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Ten-stage bacterial evolution roguelike where you pick one of three traits per generation; across four full runs we hit over 154 million population and unlocked both CRAB and QUEEN BEE."
       },
       {
         "no": "46",

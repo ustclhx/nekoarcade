@@ -1,0 +1,238 @@
+---
+{
+  "title": "DREAM FLORA｜10世代の細菌進化ローグライク - Neko Arcade",
+  "description": "DREAM FLORAはClaudeで作られた無料の単一ファイル進化ローグライク。細菌を10世代育てて300個体以上と20種以上の最終形態を目指します。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "DREAM FLORA ─ 10世代の細菌進化ローグライク",
+    "lead": "10世代にわたり毎ターン3枚の進化カードを選んで災害をしのぎ、個体数300以上と多様な最終生物を目指す細菌進化ゲームです。",
+    "cover_alt": "DREAM FLORAのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのtenten1217さんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "dream-flora",
+      "no": "112",
+      "title": "DREAM FLORA",
+      "author": "tenten1217",
+      "author_url": "https://tenten1217.itch.io/",
+      "url": "https://tenten1217.itch.io/dream-flora",
+      "platform": "itch.io",
+      "model": "Claude",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-11",
+      "is_played": true,
+      "score": "3.0",
+      "scores": {
+        "fun": 3,
+        "polish": 3,
+        "mobile": 3,
+        "ai_use": 3
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/ja/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+単細胞（個体数1）から始まり、10世代のあいだ毎ターン3枚の進化機能を選んで捕食・防御・適応・繁殖を伸ばし、環境イベントを耐えてステージ10終了時に個体数300以上を目指す進化ローグライクです。試遊では10世代を4回完走しました。1回目はコンボと適応寄りで個体数37,153・スコア30（CrabificationとLiving Fossil発現、CRABに進化）、2回目はステージ2でMutateの再抽選も試して4,637,967・スコア30（Symbiotic NetworkとCrabification、再びCRAB）、3回目は右上の日本語UIへ切り替えて3コンボを発動し19,764,541・スコア33に到達。4回目は英語に戻しShellとMoveを避けた構成でExplosive Growthを発動し、個体数154,886,533でQUEEN BEEを解放しました。
+
+## よかった点と引っかかった点
+
+淡い実験ノート風のデザイン、選ぶたびに背びれや鞭毛が生えていくCSS/SVGの見た目変化、日英の即時切替、そして各選択を抜いて再計算する「Why You Survived」MVP分析がユニークでエラーもありません。ただ、3択をクリックするだけの進行はやや単調で、繁殖とコンボが重なると個体数が数百万へ跳ね上がり目標300の緊張感が薄れます。itch.ioの960×640枠では下部の選択肢カードが切れて枠内スクロールが必要になり、右上のジャム表示がゲージに軽く被るほか、履歴表に長い生小数がそのまま出てしまいます。
+
+## スマホと作者
+
+390ピクセル幅のスマホではタップ操作自体は通るものの、960×640のデスクトップ枠ごと小さく縮小されて枠内スクロールも必要なため部分対応にとどまります。作者は tenten1217（Ultimate AI-Powered Game Jam #7 参加作）、作者の設計とプロンプトから Claude（LLM）で単一HTML/CSS/JSファイルとCSS/SVGグラフィックを生成。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865)で読めます。

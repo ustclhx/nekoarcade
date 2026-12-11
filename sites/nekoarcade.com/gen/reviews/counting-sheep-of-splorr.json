@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-11",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Pixel incremental that blends sheep-counting with Connect Four and cribbage scoring; we tossed 10 card-sheep over the fence, reached 2 points and 2 Zzz, and inspected the 6-item nightstand shop.",
+    "ja": "羊数えに四目並べとクリベッジ得点を掛け合わせたピクセル放置ゲームで、10匹を柵の向こうへ投げて2点・2 Zzzまで進め6項目のナイトスタンド店を確認しました。",
+    "zh": "把数羊助眠和四子棋落子、克里比奇计分糅在一起的像素增量游戏，我们抛过 10 只扑克小羊拿到 2 分和 2 Zzz，并进了床头柜商店查看 6 项升级。"
+  },
+  "detail": {
+    "title": {
+      "en": "Counting Sheep of SPLORR!!: Card Sheep Incremental (Claude)",
+      "ja": "Counting Sheep of SPLORR!!｜カード羊数え放置 - Neko Arcade",
+      "zh": "Counting Sheep of SPLORR!!：扑克数羊增量游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Counting Sheep of SPLORR!! is a free pixel browser game made with Claude Code that mixes sheep counting, Connect Four, and cribbage scoring. Play notes inside.",
+      "ja": "Counting Sheep of SPLORR!!はClaude Codeで作られた無料のピクセルゲーム。トランプ柄の羊を四目並べの柵へ投げクリベッジで得点します。試遊メモと評価つき。",
+      "zh": "Counting Sheep of SPLORR!! 是用 Claude Code 做的免费像素网页游戏：抱扑克小羊抛进四子棋羊圈按克里比奇计分。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Counting Sheep of SPLORR!!",
+      "ja": "Counting Sheep of SPLORR!! ─ カード羊の四目並べ放置",
+      "zh": "Counting Sheep of SPLORR!!（斯普洛尔数羊）"
+    },
+    "lead": {
+      "en": "Scoop up playing-card sheep across a midnight pasture, toss them into a seven-column Connect Four fold to score cribbage hands, and spend Zzz at the nightstand.",
+      "ja": "夜の牧場でトランプ柄の羊を抱えて7列の四目並べ柵へ投げ入れ、クリベッジ役でZzzを稼いで強化していくピクセル放置ゲームです。",
+      "zh": "在深夜牧场抱起背着扑克点数的小羊抛进七列四子棋羊圈凑克里比奇牌型，攒 Zzz 去床头柜买升级，一路向一百万只羊进发。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou play an insomniac trying to count one million playing-card sheep (rank on the side, suit in wool color) by scooping up to three at a time, walking under the seven-column Connect Four fold, and pressing Space to toss them over so four-of-a-suit lines and cribbage hands advance a 121-hole peg board across deeper sleep stages. After carrying our first armful (9♦, 7♥, 9♣) and learning that movement is one grid step per key press directly under a pen, we ran repeated sweeps—stacking up to 7 sheep across the fold at once, reaching 10 counted (999,990 left), COUNT 20, 2 points, and 2 Zzz, while watching idle sheep in the fold doze off and drift away unscored. We also walked into the bottom-right nightstand to open THE NIGHTSTAND shop and inspect its six upgrades (Bigger armful 30 Zzz, Greener grass 40 Zzz, Sheepdog 60 Zzz, Count by 150 Zzz, Dog speed, and Clear a pen 15 Zzz).\n\n## What stood out & little snags\n\nCombining card-ranked sheep, the K♣ moon cut card, and a 121-hole cribbage board is inventive, the pixel sprites and bottom IN ARMS readout stay clean, and local browser saving runs without errors. Walking requires individual key taps rather than smooth holding, there is no in-game tutorial explaining cribbage scoring, sheep in the fold drift away without a visible countdown, and early Zzz income feels slow next to the 30 Zzz first upgrade.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the layout adapts cleanly to fill 390×844 portrait with an automatic on-screen D-pad plus OK and Back buttons; text is small and there is extra blank space at the top, but the full loop is playable. Designed by The Grumpy GameDev for Ultimate AI-Powered Game Jam #7, with code, tests, pixel sprites (via the Anvil MCP tool), and synthesized blips made by Claude Code (Claude Opus); read more player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359042).",
+      "ja": "## 遊んでみて\n\n眠れない主人公が100万匹のトランプ柄の羊（側面に数字、毛色でスートを表示）を3匹まで抱え、7列の四目並べ柵の下からSpaceで投げ込んで同色4連やクリベッジ役を揃え、121穴ボードを進めていくピクセル放置ゲームです。最初に9♦・7♥・9♣の3匹を抱えて1キー1マスの移動と柵の真下に立つ判定をつかんだあと、何度も牧場と柵を往復して一時は柵内に7匹を積み上げ、カウント10匹（残り999,990）、COUNT 20、POINTS 2、ZZZ 2まで到達。柵に長く置いた羊が居眠りして無得点のまま浮かび上がる様子も確認しました。右下のナイトスタンドに入ってTHE NIGHTSTANDショップも開き、6種の強化（Bigger armful 30 Zzz、Greener grass 40 Zzz、Sheepdog 60 Zzz、Count by 150 Zzz、Dog speed、Clear a pen 15 Zzz）をチェックしています。\n\n## よかった点と引っかかった点\n\nトランプ羊・月のカットカードK♣・121穴ボードの組み合わせがユニークで、ピクセル絵と下部の所持表示も見やすく自動セーブも安定してエラーはありません。一方、移動は押しっぱなしでなく1マスずつ押す必要があり、ゲーム内にクリベッジ得点のチュートリアルがなく、柵の羊が眠って消えるまでの残り時間も見えません。序盤はZzzが貯まりにくく最初の強化30 Zzzまで少し遠く感じます。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは390×844縦画面に自動対応し、下部に十字キーとOK・Backの仮想ボタンが表示されます。文字は小さめで上部の余白も広めですが、ひと通りそのまま遊べます（対応）。デザインは The Grumpy GameDev（Ultimate AI-Powered Game Jam #7 参加作）、コード・テスト・ピクセル絵（MCPツール Anvil 経由）・効果音は Claude Code（Claude Opus）で制作。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359042)で読めます。",
+      "zh": "## 我们玩下来\n\n操纵失眠主角在夜牧场抱起背着扑克点数的小羊（一次最多 3 只），走到 7 列四子棋羊圈下方按空格抛进去凑同花色四连与克里比奇计分，靠 121 孔计分板推进睡眠阶段并一路数向一百万只羊。我们先抱满 3 只羊（9♦、7♥、9♣）摸清了逐格点按移动和必须正对羊圈下方投掷的判定，随后多轮抓羊投栏，一度在羊圈里同时堆出 7 只羊，推到已数 10 只（剩余 999,990）、COUNT 20、得分 POINTS 2、ZZZ 2，并亲眼看到久未凑成连线的羊会打瞌睡飘走不计分。之后还走进右下角床头柜打开了 THE NIGHTSTAND 商店，查看了 6 项升级（Bigger armful 30 Zzz、Greener grass 40 Zzz、Sheepdog 60 Zzz、Count by 150 Zzz、Dog speed 与 Clear a pen 15 Zzz）。\n\n## 亮点和小毛病\n\n扑克小羊、月亮切牌 K♣ 与 121 孔计分板的创意结合很别致，像素画风和底部手持栏清晰直观，本地自动存档稳定且全程无报错。毛病是移动只能逐格点按不能长按连走，游戏内没有克里比奇计分教学，羊圈里小羊何时打瞌睡飘走也缺少倒计时提示，初期单只收益偏慢、攒到 30 Zzz 起步升级耗时较长。\n\n## 手机和作者\n\n390 像素宽触屏上画布能自适应铺满 390×844 竖屏，并在底部自动给出完整的方向十字键与 OK / Back 虚拟按键，文字略小、顶部留白偏多，但整局都能正常游玩。作者 The Grumpy GameDev（Ultimate AI-Powered Game Jam #7 参赛作）负责构思与设计，代码、测试、像素素材（通过 Anvil MCP 工具）与合成音效由 Claude Code（Claude Opus）完成；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5359042)。"
+    }
+  }
+}

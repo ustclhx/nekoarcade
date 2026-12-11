@@ -1,0 +1,238 @@
+---
+{
+  "title": "DREAM FLORA: 10-Stage Evolution Roguelike Made with Claude",
+  "description": "DREAM FLORA is a free single-file browser evolution roguelike made with Claude where a bacterium evolves over 10 stages into 20+ creatures. Play notes included.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "DREAM FLORA",
+    "lead": "Pick one of three biological functions across ten generations to beat disasters, cross Population 300, and discover whether your bacterium becomes a Crab or a Queen Bee.",
+    "cover_alt": "Screenshot of DREAM FLORA",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on tenten1217's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "dream-flora",
+      "no": "112",
+      "title": "DREAM FLORA",
+      "author": "tenten1217",
+      "author_url": "https://tenten1217.itch.io/",
+      "url": "https://tenten1217.itch.io/dream-flora",
+      "platform": "itch.io",
+      "model": "Claude",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-11",
+      "is_played": true,
+      "score": "3.0",
+      "scores": {
+        "fun": 3,
+        "polish": 3,
+        "mobile": 3,
+        "ai_use": 3
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+Starting from a single cell (Population 1), you pick one of three functions each generation—balancing Predation, Defense, Adaptation, and Reproduction while triggering combos—to survive environmental events and reach Population 300 by Stage 10. We completed four full 10-stage runs: Run 1 focused on combos and Adaptation to clear with 37,153 population and score 30 (Crabification + Living Fossil, evolving into CRAB); Run 2 tested the Mutate reroll at Stage 2 and reached 4,637,967 population and score 30 (Symbiotic Network + Crabification, still CRAB); Run 3 switched to the built-in Japanese UI and triggered three combos for 19,764,541 population and score 33; and Run 4 avoided Shell and Move back in English to trigger Explosive Growth, soaring to 154,886,533 population and unlocking QUEEN BEE.
+
+## What stood out & little snags
+
+The pastel lab-notebook visuals, live CSS/SVG body parts sprouting as you evolve, instant English/Japanese switching, and the post-run "Why You Survived" MVP replay (which recalculates population without each pick) are neat touches with zero errors. The core click-and-pick loop feels thin, snowballing combos push population into the millions so the 300 goal loses tension late-game, the 960×640 itch.io embed clips the three choice cards below the fold (with the jam badge slightly overlapping the top-right bar), and the History table exposes unrounded multi-digit decimals.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the tap-only buttons work fine, but the fixed 960×640 desktop frame scales down small and requires inner scrolling, making it partially playable. Made by tenten1217 for Ultimate AI-Powered Game Jam #7 using Claude (LLM) to generate the single HTML/CSS/JS file and CSS/SVG visuals from the author's prompts and design specs; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865).

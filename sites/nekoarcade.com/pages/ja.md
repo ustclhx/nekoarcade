@@ -131,6 +131,20 @@
     "tab": "all",
     "cards": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -565,6 +579,20 @@
         "blurb": "4拍子の子守唄に合わせて行進・カタパルト発射・ガードを羊部隊へ指示するリズムゲームで、ステージ1でstreak 2とREM bonus 1を発動しました。"
       },
       {
+        "no": "113",
+        "title": "I’m a White Wagtail",
+        "author": "readmaster",
+        "model": "Codex",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-im-a-white-wagtail.901dfbf01e.gif",
+        "href": "/ja/games/im-a-white-wagtail",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "淡い色合いの3D河原をハクセキレイになってSpace溜め羽ばたきで飛ぶ探索ゲームで、キセキレイのチュートリアルを完走し高度40mまで上昇して番号リング挑戦を解放しました。"
+      },
+      {
         "no": "16",
         "title": "ドットアンドボックス",
         "author": "hide",
@@ -803,6 +831,34 @@
         "blurb": "疑似ターミナルで戦うRPGで、第5章を /init で突破できた反面、第2章で勧められた ls が通らず苦笑い。"
       },
       {
+        "no": "111",
+        "title": "Counting Sheep of SPLORR!!",
+        "author": "The Grumpy GameDev",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-counting-sheep-of-splorr.17a071bb17.png",
+        "href": "/ja/games/counting-sheep-of-splorr",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "羊数えに四目並べとクリベッジ得点を掛け合わせたピクセル放置ゲームで、10匹を柵の向こうへ投げて2点・2 Zzzまで進め6項目のナイトスタンド店を確認しました。"
+      },
+      {
+        "no": "115",
+        "title": "Little Dreamer",
+        "author": "Atlas",
+        "model": "Claude Opus 5.5",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-little-dreamer.3795a32bc4.png",
+        "href": "/ja/games/little-dreamer",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "寝返りして眠りにつくとおもちゃサイズになって自室を探検する3Dサンドボックスで、木製ジープで虹のスロープを走りビーズクッションに飛び込んで21個中1個目の星を取りました。"
+      },
+      {
         "no": "70",
         "title": "うかぶ？しずむ？",
         "author": "hide",
@@ -857,6 +913,34 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "1973年夏の川崎・多摩区を歩く一人称シム。電線と遠くの観覧車を眺めながら、朝7時から7時30分まで庭を巡りました。"
+      },
+      {
+        "no": "112",
+        "title": "DREAM FLORA",
+        "author": "tenten1217",
+        "model": "Claude",
+        "score": "3.0",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dream-flora.f27715dd1e.png",
+        "href": "/ja/games/dream-flora",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "毎世代3択の進化カードで10世代を生き抜く細菌進化ローグライクで、4回の完走で最大1.54億個体まで増やしCRABとQUEEN BEEの2形態を解放しました。"
+      },
+      {
+        "no": "116",
+        "title": "ORACLE_ISLE",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Muse",
+        "score": "3.0",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-oracle-isle.34ba25a7ba.png",
+        "href": "/ja/games/oracle-isle",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夕暮れの島で遺跡を現地調査しオラクルの助言と資材を見極めて挑むMyst風アドベンチャーで、浅瀬の祠を攻略してコア1/6を獲得し二重環の機構まで試しました。"
       },
       {
         "no": "46",
@@ -1672,27 +1756,36 @@
       }
     ],
     "sign": {
-      "count": "110本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps",
+      "count": "116本",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "The Director Never Sleeps"
+        "title": "ORACLE_ISLE"
       },
       {
         "label": "新着",
-        "title": "SKYBIRD"
+        "title": "Little Dreamer"
       },
       {
         "label": "最高評価",
-        "title": "Fill to the Line"
+        "title": "Jack-o’-Lantern Drop"
       }
     ],
     "board": [
       {
         "rank": "1ST",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "rank": "2ND",
         "title": "Fill to the Line",
         "model": "Claude Code",
         "model_px": true,
@@ -1701,7 +1794,7 @@
         "external": false
       },
       {
-        "rank": "2ND",
+        "rank": "3RD",
         "title": "Splice the Night",
         "model": "Claude Code",
         "model_px": true,
@@ -1710,7 +1803,7 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "4TH",
         "title": "Cinderwatch",
         "model": "Claude Fable 5.2",
         "model_px": true,
@@ -1719,21 +1812,12 @@
         "external": false
       },
       {
-        "rank": "4TH",
+        "rank": "5TH",
         "title": "Neuro-Market",
         "model": "Claude / ChatGPT",
         "model_px": true,
         "score": "4.2",
         "href": "/ja/games/neuro-market",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Due Shift: 30 Days Between Swipe and Pay",
-        "model": "Claude Code",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/ja/games/due-shift",
         "external": false
       }
     ],

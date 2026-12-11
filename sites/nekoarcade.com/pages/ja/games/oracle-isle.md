@@ -1,0 +1,238 @@
+---
+{
+  "title": "ORACLE_ISLE｜Myst風の遺跡調査アドベンチャー - Neko Arcade",
+  "description": "ORACLE_ISLEはKacchyanがChatGPTとMuseで制作した日英対応のMyst風探索パズル。6遺跡を調べオラクルの助言でコアを集めます。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "ORACLE_ISLE ─ オラクル島の調査録",
+    "lead": "巫女セラの記録映像と学習する占い端末オラクルを頼りに6つの遺跡を調査し、仕掛けを解いて中央塔を目指すMyst風アドベンチャーです。",
+    "cover_alt": "ORACLE_ISLEのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのKacchyanさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "oracle-isle",
+      "no": "116",
+      "title": "ORACLE_ISLE",
+      "author": "Kacchyan",
+      "author_url": "https://garakutaya.itch.io/",
+      "url": "https://garakutaya.itch.io/oracle-isle",
+      "platform": "itch.io",
+      "model": "ChatGPT / Muse",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5268958",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-11",
+      "is_played": true,
+      "score": "3.0",
+      "scores": {
+        "fun": 3,
+        "polish": 3,
+        "mobile": 3,
+        "ai_use": 3
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-oracle-isle.34ba25a7ba.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5268958"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/ja/games/cinderwatch",
+        "external": false
+      },
+      {
+        "no": "108",
+        "title": "Neuro-Market",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/ja/games/neuro-market",
+        "external": false
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+TinCLE製・日英対応のプリレンダー探索アドベンチャーで、6遺跡を3段階で現地調査し「オラクル端末（RouteNet）」の助言をもとに4種の体制（STANDARD 6／COMPLEX 12／HIGH 20／ESCALATE 30）を選んでコアを集めます。桟橋で巫女セラの案内を聞いたあと分岐路から西の「浅瀬の祠」へ入り、3段階の現地調査（規模80・遺構数2・魔導回路なし）を済ませてセラの助言（STANDARD・コスト6）どおり調査を実行。1つ目のコア（1/6・資材94・学習1件）を獲得し、「調査手帳」に残る5遺跡と記録が残るのも確認しました。さらに「苔の門」経由で東の「二重環の遺跡」へ進み、「二重環の機構」で外環・内環の操作をテスト。環が揃っていない状態では端末の項目が「？？」となりセラは慎重にESCALATE（30）を推奨、COMPLEX（12）実行時には「環が眠っていて調査できない。まず環を合わせよう」と表示されました。
+
+## よかった点と引っかかった点
+
+夕暮れの孤島をクリックで歩く90年代アドベンチャー風の静かな空気感があり、現地調査→占いの助言→資材配分と仕掛け解除を組み合わせた流れに戦略性があり、手帳の自動記録も安定してエラーはありません。一方、全体マップがなく移動先ホットスポットをホバーで探す場面がある点、一部のプリレンダー造形が簡素な点、オラクル端末の黄色メッセージが「セラに助言を聞く」ボタン直上に詰まって表示される点は惜しいところです。
+
+## スマホと作者
+
+390ピクセル幅のスマホでは横長画面が切れずに中央へ縮小されタップ操作も通りますが、狭い帯の中で日本語文字と4つの体制ボタンがかなり小さくなるため部分対応です。作者は日本開発者の Kacchyan（Ultimate AI-Powered Game Jam #6 参加作）、画像・音声・コードに ChatGPT と Muse を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5268958)で読めます。

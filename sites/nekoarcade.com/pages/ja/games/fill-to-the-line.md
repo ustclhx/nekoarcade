@@ -167,6 +167,15 @@
     },
     "related": [
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
         "no": "104",
         "title": "Splice the Night",
         "model": "Claude Code",
@@ -209,15 +218,6 @@
         "score": "4.0",
         "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
         "href": "/ja/games/ritsu-first-mix",
-        "external": false
-      },
-      {
-        "no": "95",
-        "title": "Pop it to the Moon!",
-        "model": "Claude",
-        "score": "4.0",
-        "cover": "/_a/cover-pop-it-to-the-moon.a4efea1eec.png",
-        "href": "/ja/games/pop-it-to-the-moon",
         "external": false
       }
     ],
