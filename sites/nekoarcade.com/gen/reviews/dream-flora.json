@@ -15,7 +15,7 @@
       "zh": "DREAM FLORA：十世代细菌进化肉鸽游戏 - Neko Arcade"
     },
     "description": {
-      "en": "DREAM FLORA is a free single-file browser evolution roguelike made with Claude: a bacterium evolves over 10 stages into one of 20+ forms. Play notes included.",
+      "en": "DREAM FLORA is a free Claude-made browser roguelike: end stage 10 with a population of 300+ and evolve into one of 20+ creatures. Play notes and scores inside.",
       "ja": "DREAM FLORAはClaudeで作られた無料の単一ファイル進化ローグライク。細菌を10世代育てて個体数300以上を目指し、20種以上の最終形態のどれか1つに進化します。試遊メモと評価つき。",
       "zh": "DREAM FLORA 是用 Claude 做的免费单文件网页进化肉鸽游戏：引导细菌闯过十世代、最后种群至少 300，进化成二十多种结局生物中的一种。附试玩记录和评分。"
     },
@@ -25,9 +25,9 @@
       "zh": "DREAM FLORA（梦境菌群）"
     },
     "lead": {
-      "en": "Pick one of three biological functions across ten generations to beat disasters, finish Stage 10 with a population of at least 300, and discover whether your bacterium becomes a Crab or a Queen Bee.",
-      "ja": "10世代にわたり毎世代3択で進化カードを1枚選んで災害をしのぎ、ステージ10終了時に個体数300以上を目指す細菌進化ゲームです。最後はカニになるか女王蜂になるか。",
-      "zh": "在十个世代里每回合三选一演化机能、硬扛环境灾害，第 10 阶段结束时种群至少要有 300，看看这颗小细菌最终会进化成螃蟹还是蜂后。"
+      "en": "Pick one of three biological functions across ten generations to beat disasters, finish Stage 10 with a population of at least 300, and see which creature your bacterium becomes, such as a Crab or a Queen Bee.",
+      "ja": "10世代にわたり毎世代3択で進化カードを1枚選んで災害をしのぎ、ステージ10終了時に個体数300以上を目指す細菌進化ゲームです。最後はカニや女王蜂など、どの生物になるかが決まります。",
+      "zh": "在十个世代里每回合三选一演化机能、硬扛环境灾害，第 10 阶段结束时种群至少要有 300，看看这颗小细菌最终会进化成哪种生物，比如螃蟹或蜂后。"
     },
     "body": {
       "en": "## What we played\n\nStarting from a single cell (Population 1), you pick one of three functions each generation—balancing Predation, Defense, Adaptation, and Reproduction while triggering combos—to survive environmental events and finish Stage 10 with a population of at least 300. We completed four full 10-stage runs: Run 1 focused on combos and Adaptation to clear with 37,153 population and score 30 (Crabification + Living Fossil, evolving into CRAB); Run 2 tested the Mutate reroll and reached 4,637,967 population and score 30 (Symbiotic Network + Crabification, still CRAB); Run 3 switched to the built-in Japanese UI and triggered three combos for 19,764,541 population and score 33; and Run 4 avoided Shell and Move back in English to trigger Explosive Growth, soaring to 154,886,533 population and unlocking QUEEN BEE.\n\n## What stood out & little snags\n\nThe pastel lab-notebook visuals, live CSS/SVG body parts sprouting as you evolve, instant English/Japanese switching, and the post-run \"Why You Survived\" MVP replay (which recalculates population without each pick) are neat touches with zero errors. The core click-and-pick loop feels thin, snowballing combos push population into the millions so the 300 goal loses tension late-game, the 960×640 itch.io embed clips the three choice cards below the fold (with the jam badge slightly overlapping the top-right bar), and the History table exposes unrounded multi-digit decimals.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the tap-only buttons work fine, but the fixed 960×640 desktop frame scales down small and requires inner scrolling, making it partially playable. Made by tenten1217 for Ultimate AI-Powered Game Jam #7 using Claude (LLM) to generate the single HTML/CSS/JS file and CSS/SVG visuals from the author's prompts and design specs; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5380865).",

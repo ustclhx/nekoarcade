@@ -1,7 +1,7 @@
 ---
 {
   "title": "DREAM FLORA: 10-Stage Evolution Roguelike Made with Claude",
-  "description": "DREAM FLORA is a free single-file browser evolution roguelike made with Claude: a bacterium evolves over 10 stages into one of 20+ forms. Play notes included.",
+  "description": "DREAM FLORA is a free Claude-made browser roguelike: end stage 10 with a population of 300+ and evolve into one of 20+ creatures. Play notes and scores inside.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "DREAM FLORA",
-    "lead": "Pick one of three biological functions across ten generations to beat disasters, finish Stage 10 with a population of at least 300, and discover whether your bacterium becomes a Crab or a Queen Bee.",
+    "lead": "Pick one of three biological functions across ten generations to beat disasters, finish Stage 10 with a population of at least 300, and see which creature your bacterium becomes, such as a Crab or a Queen Bee.",
     "cover_alt": "Screenshot of DREAM FLORA",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on tenten1217's itch.io page. We link to the original instead of copying it.",
