@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-12",
+  "group": [],
+  "blurb": {
+    "en": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters.",
+    "ja": "玄関に訪れる仮装の子供8人と37種の異変を回覧板で見分ける『8番出口』風ハロウィンパズルで、日本語UIで6人連続正解し子供3人へお菓子を配り異変3種を図鑑登録しました。",
+    "zh": "万圣夜门前《8号出口》式找异变解谜游戏，对照回覧板分辨 8 位装扮孩子与 37 种异变；我们在日语界面 6 判 6 中，成功给 3 位真孩子发糖并识破 3 个异变记入图鉴。"
+  },
+  "detail": {
+    "title": {
+      "en": "TRICK OR RUTABAGA: Halloween Anomaly Puzzle (ChatGPT)",
+      "ja": "TRICK OR RUTABAGA｜ハロウィン玄関の異変探し - Neko Arcade",
+      "zh": "TRICK OR RUTABAGA：万圣夜门前找异变 - Neko Arcade"
+    },
+    "description": {
+      "en": "TRICK OR RUTABAGA is a free four-language browser puzzle by こぐわらのAIゲーム開発部: check 8 kids against the guide, spot 37 anomalies, and drag treats.",
+      "ja": "TRICK OR RUTABAGAはこぐわらのAIゲーム開発部による無料4言語対応パズル。8人の子供と37種の異変を回覧板で見分けます。試遊メモと評価つき。",
+      "zh": "TRICK OR RUTABAGA 是こぐわらのAIゲーム開発部做的免费四语找异变游戏：对照回覧板辨认 8 位孩子与 37 种异变。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "TRICK OR RUTABAGA",
+      "ja": "TRICK OR RUTABAGA ─ ハロウィン玄関の異変探しパズル",
+      "zh": "TRICK OR RUTABAGA（不给糖就捣蛋：芜菁夜）"
+    },
+    "lead": {
+      "en": "Answer the Halloween doorbell, cross-check each visitor against your neighborhood clipboard guide, drag candy into real kids' buckets, and turn away 37 strange impostors.",
+      "ja": "ハロウィンの玄関で扉を開け、町内会の回覧板と訪問者を見比べて本物の子供にはお菓子をバケツへ運び、37種の奇妙な異変はお断りするパズルです。",
+      "zh": "在万圣夜打开家门，把访客与町内会回覧板里的 8 位孩子逐一核对，给真孩子拖糖进桶、拒掉 37 种奇怪异变，连发 8 颗糖即可通关。"
+    },
+    "body": {
+      "en": "## What we played\n\nWhen the doorbell rings on Halloween night, you open the door and compare the visitor against the eight costumed kids listed in the neighborhood guide (\"ハロウィン回覧板\"): drag a treat into a normal child's bucket or click refuse if anything looks off. Delivering treats to all 8 real children clears the night, while a single mistake resets your candy counter back to 8. Switching to Japanese in Normal mode, we watched the four-page prologue, completed the guided three-step first-visitor tutorial, and went 6-for-6 without a slip: we dragged treats to real kids Lily (little witch), Milo (mummy), and Finn (moon wizard) to reach 3/8 delivered (5 candies left) while rejecting three anomalies—a skeleton with a giant green tentacled eyeball head, a spider-legged jack-o'-lantern, and a sideways giant pumpkin mask. Reloading the title screen confirmed our progress saved automatically to \"異変図鑑 3 / 37\" and \"子供たちの紹介 · 3 / 8\".\n\n## What stood out & little snags\n\nThe warm doorstep art, adorable costumed kids, four-page prologue, multi-language support (Japanese, English, Chinese, Spanish), flippable clipboard guide, and persistent encyclopedia/profile archives feel thoughtfully crafted with zero bugs. Some anomalies (like giant eyeballs or spider legs) stand out immediately with huge contrast, and dragging candy into the bucket requires aiming cleanly over the visitor area with no one-click give option.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the 16:9 widescreen game scales into a centered strip with large black bars above and below; buttons respond to taps, but the Japanese clipboard text and fine spotting details shrink quite small in portrait, making it partially playable. Made by Japanese creator こぐわらのAIゲーム開発部 for Ultimate AI-Powered Game Jam #5 using ChatGPT, Stable Diffusion, Suno, ElevenLabs, ACE-Step 1.5, and RVC across images, BGM, SE, code, design, and voices; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5133325).",
+      "ja": "## 遊んでみて\n\nハロウィンの夜にチャイムが鳴ったら扉を開け、右側の「ハロウィン回覧板」に載った8人の子供と訪問者を見比べて、正常な子ならお菓子をカボチャバケツへドラッグし、おかしな訪問者はお断りする『8番出口』風パズルです。8人全員へ配り終えればクリア、1度でも外すと残りお菓子が8個へ戻ります。試遊では日本語UIの「通常」モードを選び、4ページの序章と最初のお客さん向け3段階チュートリアルを経て6人連続で誤答なし。本物の「リリィ（小さな魔女）」「ミロ（ミイラ）」「フィン（月の魔法使い）」へお菓子を渡して「配った数 3 / 8（残りお菓子 5 個）」まで進め、その間に現れた3種の異変（紫触手と緑目玉頭のガイコツ、クモ脚カボチャ怪、巨大な横向きカボチャ面）をすべて見抜いて断りました。タイトルへ戻ると「異変図鑑 3 / 37」「子供たちの紹介 · 3 / 8」が自動保存されていることも確認しています。\n\n## よかった点と引っかかった点\n\n温かな玄関の美術と可愛い子供たちの立ち絵、4ページの序章、日・英・中・西の4言語切替、いつでもめくれる回覧板と自動保存される図鑑の作り込みが高く、不具合もありませんでした。ただ目玉頭やクモ脚のように一目で分かる異変との落差が大きく、お菓子渡しはドラッグで訪問者エリアへ合わせる必要がありワンクリック渡しがない点は少し手間を感じます。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは16:9横画面が上下に大きな黒帯を挟んで中央に縮小表示され、ボタンは押せるものの縦向きだと回覧板の日本語文字や細かい違和感が見えづらく部分対応です。作者は日本の こぐわらのAIゲーム開発部（Ultimate AI-Powered Game Jam #5 参加作）、画像・BGM・SE・コード・設計・ボイスに ChatGPT・Stable Diffusion・Suno・ElevenLabs・ACE-Step 1.5・RVC を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5133325)で読めます。",
+      "zh": "## 我们玩下来\n\n万圣夜门铃响起后打开家门，把访客外貌与右侧「ハロウィン回覧板」里的 8 位装扮孩子逐一核对：正常孩子就把糖果拖进南瓜桶，不对劲的就点拒绝；连续给 8 位真孩子发糖即通关，判错一次剩余糖果就会重置回 8 颗。试玩中我们切到日本語界面进入「通常」模式，看过 4 页序章并跟着首客 3 步教学上手，连续精准判断了 6 位访客（零失误）：先给真孩子「リリィ（小さな魔女）」「ミロ（ミイラ）」「フィン（月の魔法使い）」拖入糖果推到「配った数 3 / 8（残りお菓子 5 個）」，同时识破并拒掉了 3 个异变访客（紫色触手绿眼珠骷髅、蜘蛛腿南瓜怪、巨大歪头南瓜面罩）。刷新回标题页确认进度已自动记入「異変図鑑 3 / 37」与「子供たちの紹介 · 3 / 8」。\n\n## 亮点和小毛病\n\n暖色调门廊美术、可爱的孩子立绘、4 页序章、日/英/中/西四语切换、随时可翻页核对的回覧板以及自动存档的异变图鉴和孩子档案完成度都很高，全程无报错。不过部分异变（如巨眼骷髅和蜘蛛腿）反差极大一眼就能看穿，而且发糖必须拖拽对准访客区域才会触发，没有一键给糖选项。\n\n## 手机和作者\n\n390 像素宽触屏上 16:9 横屏画面按宽度等比缩在屏幕正中一条（上下大片黑边），按钮可以点按，但竖屏下回覧板日文字和找茬细节偏小，属于部分可玩。作者为日本创作者 こぐわらのAIゲーム開発部（Ultimate AI-Powered Game Jam #5 参赛作），图像、配乐、音效、代码、设计与语音使用了 ChatGPT、Stable Diffusion、Suno、ElevenLabs、ACE-Step 1.5 与 RVC；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5133325)。"
+    }
+  }
+}

@@ -1,0 +1,238 @@
+---
+{
+  "title": "TRICK OR RUTABAGA: Halloween Anomaly Puzzle (ChatGPT)",
+  "description": "TRICK OR RUTABAGA is a free four-language browser puzzle by こぐわらのAIゲーム開発部: check 8 kids against the guide, spot 37 anomalies, and drag treats.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "TRICK OR RUTABAGA",
+    "lead": "Answer the Halloween doorbell, cross-check each visitor against your neighborhood clipboard guide, drag candy into real kids' buckets, and turn away 37 strange impostors.",
+    "cover_alt": "Screenshot of TRICK OR RUTABAGA",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on こぐわらのAIゲーム開発部's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "trick-or-rutabaga",
+      "no": "122",
+      "title": "TRICK OR RUTABAGA",
+      "author": "こぐわらのAIゲーム開発部",
+      "author_url": "https://koguwara.itch.io/",
+      "url": "https://koguwara.itch.io/trick-or-rutabaga",
+      "platform": "itch.io",
+      "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5133325",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-12",
+      "is_played": true,
+      "score": "4.6",
+      "scores": {
+        "fun": 5,
+        "polish": 5,
+        "mobile": 3,
+        "ai_use": 5
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        }
+      ],
+      "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5133325"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/games/pumpoko",
+        "external": false
+      },
+      {
+        "no": "09",
+        "title": "Cinderwatch",
+        "model": "Claude Fable 5.2",
+        "score": "4.2",
+        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
+        "href": "/games/cinderwatch",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+When the doorbell rings on Halloween night, you open the door and compare the visitor against the eight costumed kids listed in the neighborhood guide ("ハロウィン回覧板"): drag a treat into a normal child's bucket or click refuse if anything looks off. Delivering treats to all 8 real children clears the night, while a single mistake resets your candy counter back to 8. Switching to Japanese in Normal mode, we watched the four-page prologue, completed the guided three-step first-visitor tutorial, and went 6-for-6 without a slip: we dragged treats to real kids Lily (little witch), Milo (mummy), and Finn (moon wizard) to reach 3/8 delivered (5 candies left) while rejecting three anomalies—a skeleton with a giant green tentacled eyeball head, a spider-legged jack-o'-lantern, and a sideways giant pumpkin mask. Reloading the title screen confirmed our progress saved automatically to "異変図鑑 3 / 37" and "子供たちの紹介 · 3 / 8".
+
+## What stood out & little snags
+
+The warm doorstep art, adorable costumed kids, four-page prologue, multi-language support (Japanese, English, Chinese, Spanish), flippable clipboard guide, and persistent encyclopedia/profile archives feel thoughtfully crafted with zero bugs. Some anomalies (like giant eyeballs or spider legs) stand out immediately with huge contrast, and dragging candy into the bucket requires aiming cleanly over the visitor area with no one-click give option.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the 16:9 widescreen game scales into a centered strip with large black bars above and below; buttons respond to taps, but the Japanese clipboard text and fine spotting details shrink quite small in portrait, making it partially playable. Made by Japanese creator こぐわらのAIゲーム開発部 for Ultimate AI-Powered Game Jam #5 using ChatGPT, Stable Diffusion, Suno, ElevenLabs, ACE-Step 1.5, and RVC across images, BGM, SE, code, design, and voices; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5133325).

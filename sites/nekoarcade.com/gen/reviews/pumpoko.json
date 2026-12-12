@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-12",
+  "group": [],
+  "blurb": {
+    "en": "Minimalist two-direction physics platformer where a pumpkin slice zooms straight into a rolling hillside world; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait.",
+    "ja": "かぼちゃ断面からシームレスに丘陵ステージへ潜り込み左右操作だけで転がる極簡物理アクションで、種を弾いて発芽させたかぼちゃで起伏を越え断崖ジャンプ台から飛び出しました。",
+    "zh": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽并无缝拉近进瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
+  },
+  "detail": {
+    "title": {
+      "en": "PUMPOKO: Minimalist Pumpkin Physics Game (ChatGPT)",
+      "ja": "PUMPOKO｜かぼちゃ転がし物理アクション - Neko Arcade",
+      "zh": "PUMPOKO：极简南瓜滚坡物理闯关 - Neko Arcade"
+    },
+    "description": {
+      "en": "PUMPOKO is a free portrait browser physics game by SukimaStock using ChatGPT: no jump button, five stages, pumpkin-to-rutabaga swaps, and mobile-ready controls.",
+      "ja": "PUMPOKOはSukimaStockがChatGPTで制作した縦画面の無料物理アクション。ジャンプボタンなし、左右操作だけで全5面を進みます。試遊メモと評価つき。",
+      "zh": "PUMPOKO 是 SukimaStock 用 ChatGPT 做的免费竖屏物理闯关游戏：无跳跃键、五道关卡、南瓜与芜菁甘蓝接力且原生适配手机。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "PUMPOKO",
+      "ja": "PUMPOKO ─ かぼちゃとルタバガの極簡物理旅",
+      "zh": "PUMPOKO（滚滚南瓜物理旅）"
+    },
+    "lead": {
+      "en": "Pop the seeds on a cut pumpkin, watch the camera dive seamlessly into its green rind as a rolling hillside, and rock back and forth across five jump-free physics stages.",
+      "ja": "カットかぼちゃの種を弾いて始めるとそのまま緑の皮が丘の地形へと繋がり、ジャンプボタンなしの左右操作だけで全5面を転がり進む極簡物理アクションです。",
+      "zh": "轻点标题画面的南瓜切面震出瓜籽，镜头便无缝潜入化作山坡的绿瓜皮里，不设跳跃键、只靠左右借势闯过 5 个物理关卡。"
+    },
+    "body": {
+      "en": "## What we played\n\nThere is no jump button across PUMPOKO's five stages—only Left/Right (or A/D, or touching either half of the screen) to roll across the surface as a pumpkin and bounce underground as a rutabaga after bumping your partner. We started by tapping the interactive pumpkin slice on the title screen (and pressing Space) to bounce its fibrous seeds loose, then hit Enter to trigger a seamless camera zoom that turned the pumpkin's green rind and orange flesh straight into rolling hills where the seeds sprouted into our pumpkin. Rolling rightward across undulating slopes, we rocked back and forth to build momentum up a steep cliff ramp and launched cleanly into midair with zero glitches.\n\n## What stood out & little snags\n\nTurning the title pumpkin directly into Stage 1's terrain via a smooth zoom transition is a standout touch, the warm cream-and-ochre flat vector look feels soothing, and there is a handy mute icon in the corner. Because the title screen displays zero text instructions, first-timers can easily keep poking the seeds without realizing Enter starts the run, and the pumpkin's heavy rolling momentum takes some rocking back and forth on steep slopes.\n\n## On phones & credits\n\nBuilt natively as a 390×740 portrait canvas, PUMPOKO fits a 390-pixel phone screen edge to edge with zero clipping, and both tapping the pumpkin and left/right touch movement work naturally—fully playable on mobile. Made by Japanese creator SukimaStock for Ultimate AI-Powered Game Jam #5 using ChatGPT for coding, physics, level design, debugging, testing, and visual/audio tuning; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136928).",
+      "ja": "## 遊んでみて\n\nジャンプボタンを使わず左右操作（矢印キー／A・D、または画面の左右タッチ）だけで全5面を進み、地上はかぼちゃで転がり地下はルタバガで弾みながら相棒へバトンタッチする物理アクションです。試遊ではまずタイトル画面のカットかぼちゃをクリックやスペースキーで揺らして繊維つきの種を弾き出し、Enterでカメラがシームレスにズームインする演出を確認。かぼちゃの緑の皮とオレンジの果肉がそのまま起伏ある丘へ変わり、種から育ったかぼちゃで右へ転がり進みました。途中の急斜面では左右に揺れて勢いをつけ、断崖のジャンプ台から宙へ飛び出すところまでエラーや引っかかりなく遊んでいます。\n\n## よかった点と引っかかった点\n\nタイトルのかぼちゃ断面がそのまま第1面の地形へ繋がるカメラワークが秀逸で、クリーム基調のフラットな絵柄も心地よく、右上にミュートボタンを備えています。ただタイトル画面に操作ガイド文字がないため、初見では種で遊び続けてEnter開始に気づきにくい点と、かぼちゃの転がりがやや重めで急坂は前後に勢いをつける試行錯誤が要る点が少し気になりました。\n\n## スマホと作者\n\nもともと390×740の縦画面で作られているため390ピクセル幅のスマホに端まで綺麗に収まり、かぼちゃへのタップや画面左右のタッチ移動も自然に反応する完全対応です。作者は日本クリエイターの SukimaStock（Ultimate AI-Powered Game Jam #5 参加作）、コード・物理・レベルデザイン・デバッグ・テスト・見た目と音の調整に ChatGPT を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136928)で読めます。",
+      "zh": "## 我们玩下来\n\n全作 5 个关卡不设跳跃键，只靠左右方向（方向键/AD 或触屏左右半屏）配合惯性在地面扮演南瓜滚动、撞上搭档后交棒给地底的芜菁甘蓝弹跳穿行。试玩中我们先在标题页逗弄可互动的南瓜切面（点画布或按空格都能把带瓜瓤细丝的瓜籽一颗颗震出来），再按回车触发无缝拉近镜头，整个绿瓜皮与橙色果肉直接化作起伏山坡、瓜籽发芽长成小南瓜。接着我们用左右方向键一路向右滚过多道丘陵，反复左右摇摆蓄力冲上一处陡崖跳台并腾空跃出，全程流畅无报错。\n\n## 亮点和小毛病\n\n标题页的南瓜切面直接化作第一关地形的无缝拉镜非常有创意，米色基调的圆润矢量画风极简治愈，右上角还配有静音按钮。不过标题画面没有任何文字引导，初次打开很容易一直戳瓜籽而不知道按回车就能开局，而且南瓜滚动惯性偏沉，遇到陡坡需要来回借势试错。\n\n## 手机和作者\n\n游戏原生就是 390×740 竖屏画幅，390 像素宽手机打开刚好贴边无裁切，触屏点按南瓜与左右半屏移动都很顺手，属于完全可玩。作者为日本创作者 SukimaStock（Ultimate AI-Powered Game Jam #5 参赛作），编程、物理、关卡设计、调试测试及画面音效微调使用 ChatGPT；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136928)。"
+    }
+  }
+}

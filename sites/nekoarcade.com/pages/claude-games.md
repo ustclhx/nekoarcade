@@ -122,6 +122,20 @@
         "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode."
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -458,6 +472,20 @@
         "blurb": "Control theater trapdoors, folding screens, and stage lifts instead of the sleepwalking lead actor; we cleared Act I Scenes 1–3 with all 3/3 dreams."
       },
       {
+        "no": "118",
+        "title": "DreamOfDeadMan",
+        "author": "SatyrikaErga",
+        "model": "Claude Code / PixelLab / Kokoro / ACE-Step",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-dreamofdeadman.9513099bd7.png",
+        "href": "/games/dreamofdeadman",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Isometric pixel-art gothic story where a dead vampire hunter's hat fights you over every decision; we finished a full run accepting the vampiress's offer and watched the title screen change."
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -668,6 +696,20 @@
         "blurb": "Top-down pixel mecha roguelite shooter built with Claude in about three hours; we sortied onto a ruined highway with a shotgun wingman, then switched to pilot that mech ourselves on an offshore sea arena."
       },
       {
+        "no": "120",
+        "title": "Lucidity",
+        "author": "Toas-Tuh",
+        "model": "Claude / ChatGPT",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
+        "href": "/games/lucidity",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "First-person 3D dream-portal platformer with six see-through stone arches in a grassy hub; we crossed seamlessly into The Candy Sky and The Giant's Library to test cloud pads and checkpoints."
+      },
+      {
         "no": "107",
         "title": "Coat on the Door",
         "author": "CocolitoCollective",
@@ -736,6 +778,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Toy-sized 3D bedroom sandbox where you shrink onto your quilt after rolling over in bed; we drove the wooden jeep up the rainbow ramp and flopped into the bean bag for our first of 21 stars."
+      },
+      {
+        "no": "117",
+        "title": "Dream Guardian",
+        "author": "z20k",
+        "model": "Claude / FLUX.2 / SDXL",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-dream-guardian.8c49320df0.png",
+        "href": "/games/dream-guardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cozy top-down action defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; Stage 1's Sleep bar drains fast on WASD."
       },
       {
         "no": "70",

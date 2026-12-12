@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-12",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode.",
+    "ja": "全30体の暴走ロボから毎回8体と連戦する横スクロール3Dボスラッシュで、日本語UIのNORMALでKOU-01とRIPPERに挑み各2回の見切りを決め練習モードへ登録しました。",
+    "zh": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
+  },
+  "detail": {
+    "title": {
+      "en": "HUMANOID ZERO: 3D Boss-Rush Action (Codex & Claude Code)",
+      "ja": "HUMANOID ZERO｜30体ボス連戦3Dアクション - Neko Arcade",
+      "zh": "HUMANOID ZERO：30 台 Boss 3D 连战动作 - Neko Arcade"
+    },
+    "description": {
+      "en": "HUMANOID ZERO is a free 3D boss-rush browser action game by nekodaman using Codex and Claude Code: 30 bosses, dash i-frames, and Practice mode.",
+      "ja": "HUMANOID ZEROはnekodamanがCodexとClaude Codeで制作した無料3Dボス連戦アクション。30体のボス、無敵ダッシュと見切り、練習モード搭載。試遊メモと評価つき。",
+      "zh": "HUMANOID ZERO 是 nekodaman 用 Codex 和 Claude Code 做的免费 3D Boss 连战网页动作游戏：30 台 Boss、无敌冲刺见切与练习模式。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "HUMANOID ZERO",
+      "ja": "HUMANOID ZERO ─ 30体の暴走機と戦う3Dボスラッシュ",
+      "zh": "HUMANOID ZERO（人形零号）"
+    },
+    "lead": {
+      "en": "Wield a single beam blade as rescue unit R-0 against an 8-boss randomized gauntlet drawn from 30 war machines, relying on 0.2-second invulnerable dashes and exposed-core counters.",
+      "ja": "救援機R-0が光刃1本で全30体からランダム選出される8連戦に挑み、約0.2秒の無敵ダッシュ「見切り」と過熱時の弱点露出を狙う本格3Dボスラッシュです。",
+      "zh": "操控只带一把光刃的救援机体 R-0，在 30 台工业兵器中迎战每局随机抽取的 8 台 Boss，靠约 0.2 秒无敌冲刺「見切り」与过热露核反击纯拼操作。"
+    },
+    "body": {
+      "en": "## What we played\n\nWhen rogue AI OPTIMA turns 30 industrial humanoids into weapons, rescue unit R-0 fights an 8-boss randomized Gauntlet across Normal, Hard, and Impossible difficulties with no upgrades or grinding—just jumps, slashes, and a 0.2-second invulnerable dash that triggers Just Dodge (\"見切り\") and double-damage core punishes. Switching to the built-in Japanese UI (\"ヒューマノイド・ゼロ\") on Normal, we launched Gauntlet mode and faced first boss KOU-01 Assembler (\"KOU-01 アセンブラー\"), retrying directly via \"このボスから再挑戦\" to trigger 2 Just Dodges and reading tailored defeat hints (\"プレスの後は胸が開く — 弱点を狙え\" and jumping away from red landing marks). We then verified KOU-01 unlocked at 1/30 in Practice mode (\"練習モード\") and started a second Gauntlet run against another boss, RIPPER, landing 2 more Just Dodges and unlocking it for practice too.\n\n## What stood out & little snags\n\nThe 3D hangar lighting, towering boss models, crisp dash/Just Dodge feedback, instant single-boss retries, and per-boss tips plus practice unlocks give it standout polish for a browser AI game with zero crashes. Even on Normal, bosses hit hard enough to chew through R-0's 8 health cells quickly before you learn contact patterns, and keyboard dodging feels tighter than the recommended gamepad.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the UI fills the 390×844 portrait screen cleanly and lets you tap straight into Gauntlet battles, displaying notices recommending a gamepad and landscape orientation; the narrow portrait field of view makes boss dodging tight, so it is partially playable. Directed by Japanese creator nekodaman for Ultimate AI-Powered Game Jam #4 using Codex and Claude Code for programming, debugging, automated testing, 3D modeling, and BGM/SE; see player opinions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5063925).",
+      "ja": "## 遊んでみて\n\n暴走AI「OPTIMA」に兵器化された全30体の工業用ヒューマノイドに対し、光刃1本の救援機R-0でランダム8体連戦に挑む横スクロール3Dボスラッシュです。強化要素はなく、NORMAL・HARD・IMPOSSIBLEの3難度でジャンプ・斬撃・約0.2秒の無敵ダッシュ（紙一重回避で「見切り」発動）と過熱時の弱点2倍ダメージを駆使します。試遊では日本語UI（「ヒューマノイド・ゼロ」）へ切り替えてNORMALの連戦モードへ入り、1体目の「KOU-01 アセンブラー」と対決。「このボスから再挑戦」も使いながら「見切り」を2回決め、敗北画面に「練習モードに追加: KOU-01」と専用ヒント（「プレスの後は胸が開く — 弱点を狙え」「跳び上がったら、落ちてくる場所の赤い印から離れる」）が出るのを確認しました。その後、練習モードで1/30が解放されたことを確かめ、2周目の連戦では別ボス「RIPPER」とも戦って再び2回の「見切り」と練習登録まで進めています。\n\n## よかった点と引っかかった点\n\n3D格納庫のライティングと巨大ボスの造形はブラウザAIゲームの中でも頭抜けた完成度で、無敵ダッシュや見切りの手触りが小気味よく、負けても即練習解禁と攻略ヒントが出る設計が親切でエラーも皆無でした。一方でNORMALでもボスの圧が強く、動きを見切る前は接触ダメージで8マスの体力がすぐ削られやすく、キーボード操作の回避は推奨のゲームパッドよりややシビアです。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは390×844の縦画面いっぱいにUIが収まりタップで連戦へ入れますが、「ゲームパッド推奨」「横向きにすると遊びやすくなります」の案内通り縦画面では横視野が狭いため部分対応です。作者は日本クリエイターの nekodaman（Ultimate AI-Powered Game Jam #4 参加作）、ディレクション以外の実装・デバッグ・自動テスト・3Dモデリング・BGM/SEに Codex と Claude Code を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5063925)で読めます。",
+      "zh": "## 我们玩下来\n\n失控 AI「OPTIMA」将 30 台工业人形机改造成兵器，玩家操控只带一把光刃的救援机体 R-0，在 NORMAL、HARD、IMPOSSIBLE 三档难度下挑战每局随机抽取 8 台的连战模式；全程无刷级强化，纯靠跳跃、斩击与约 0.2 秒无敌帧的冲刺闪避（擦弹触发「見切り」）并趁 Boss 过热露核打出双倍伤害。试玩中我们先切到内置日本語界面（「ヒューマノイド・ゼロ」），在 NORMAL 难度开启「連戦モード」迎战首台 Boss「KOU-01 アセンブラー」，通过「このボスから再挑戦」再战并打出 2 次「見切り」，战败界面不仅提示「練習モードに追加: KOU-01」，还会给出针对招式的攻略提示（「プレスの後は胸が開く — 弱点を狙え」及躲开红印落点）。随后我们打开「練習モード」确认 1/30 图鉴已解锁，再开第二轮随机连战遭遇另一台 Boss「RIPPER」，再次打出 2 次「見切り」并解锁练习。\n\n## 亮点和小毛病\n\n3D 机库光影与巨型 Boss 建模质感在网页 AI 游戏里非常出众，冲刺无敌与见切反馈干脆，战败即解锁单挑练习并附带针对性破招提示，全程流畅无报错。不过即使在 NORMAL 难度下 Boss 压迫感也很强，摸清招式前容易连吃接触伤害导致 8 格血很快见底，纯键盘闪避也确实不如作者推荐的手柄顺手。\n\n## 手机和作者\n\n390 像素宽触屏上画面铺满 390×844 竖屏且菜单和连战均可触屏进入，界面会提示「ゲームパッド推奨」与「横向きにすると遊びやすくなります」，竖屏横向视野较窄，属于部分可玩。作者为日本创作者 nekodaman（Ultimate AI-Powered Game Jam #4 参赛作），除方向把控外，编程、调试、自动化测试、3D 建模与配乐音效均使用 Codex 与 Claude Code 完成；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5063925)。"
+    }
+  }
+}

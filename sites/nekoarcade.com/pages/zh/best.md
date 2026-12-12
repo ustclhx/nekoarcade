@@ -108,6 +108,34 @@
         "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/zh/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/zh/games/trick-or-rutabaga",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "万圣夜门前《8号出口》式找异变解谜游戏，对照回覧板分辨 8 位装扮孩子与 37 种异变；我们在日语界面 6 判 6 中，成功给 3 位真孩子发糖并识破 3 个异变记入图鉴。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -134,6 +162,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "扮演梦境事务所夜班职员，把排队来客与地点拼成三格梦境胶片；第 1 晚我们把恐惧压得过低，结果主角跳过最后排练、讲到第 3 页忘词。"
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/zh/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽并无缝拉近进瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
       },
       {
         "no": "09",
@@ -330,48 +372,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
-      },
-      {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/zh/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "采矿脉、拖传送带并串联反应炉合成分子的化工厂自动化解谜；我们打通第 1、2 关并在第 3 关用两级反应炉合成送出了首份 H₂O。"
-      },
-      {
-        "no": "19",
-        "title": "Grandma's Tech Support",
-        "author": "Kawalight Studio",
-        "model": "Claude (Claude Code)",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-grandmas-tech-support.94ec147666.png",
-        "href": "/zh/games/grandmas-tech-support",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "六张帮奶奶修电脑的工单，她的话总和屏幕对不上：我们只失误一次全解，鼠标漂移挺考验人。"
-      },
-      {
-        "no": "30",
-        "title": "人生ビルダー",
-        "author": "lapu35",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-jinsei-builder.7352802beb.png",
-        "href": "/zh/games/jinsei-builder",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "我们一度负资产，55岁买房攒到1.9亿虚拟日元，中年选择越玩越有味，就是每年固定活动会重复。"
       }
     ]
   },

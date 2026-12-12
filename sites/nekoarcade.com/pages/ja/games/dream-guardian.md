@@ -1,0 +1,238 @@
+---
+{
+  "title": "Dream Guardian｜テディベア騎士の悪夢防衛 - Neko Arcade",
+  "description": "Dream GuardianはClaudeで作られた無料のGodotアクション。テディベア騎士をWASDとスペースで操り、悪夢だけ追い払って子どもの眠りを守ります。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Dream Guardian ─ テディベア騎士の悪夢防衛アクション",
+    "lead": "青い円形ラグの上で剣と盾を手にしたテディベア騎士を操り、迫る悪夢「Shade」だけを斬り払って良い夢の「Sheep」を子どもへ届ける見下ろしアクションです。",
+    "cover_alt": "Dream Guardianのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのz20kさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "dream-guardian",
+      "no": "117",
+      "title": "Dream Guardian",
+      "author": "z20k",
+      "author_url": "https://z20k.itch.io/",
+      "url": "https://z20k.itch.io/dream-guardian",
+      "platform": "itch.io",
+      "model": "Claude / FLUX.2 / SDXL",
+      "model_src": "https://z20k.itch.io/dream-guardian",
+      "mobile_text": "パソコン向き",
+      "played": "2026-12-12",
+      "is_played": true,
+      "score": "3.4",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 1,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 1,
+          "segs": [
+            "f",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-dream-guardian.8c49320df0.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379221"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/ja/games/pumpoko",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+青い円形ラグの中央で眠る子どもを守るため、WASDで移動・スペースキーで剣を振り、迫る悪夢「Shade」を追い払いつつ良い夢の「Sheep」は斬らずに通して20ポイントの睡眠ゲージ（Sleep）を夜明けまで保つ見下ろしアクションです。試遊では第1面「STAGE 1 - DRIFTING OFF」を繰り返し挑戦し、Dreams（Sheep）とNightmares（Shade）を2列で示す開始前カードや上部のSleep／Dreams／Shards／Stardust表示を確認しながら、ベッドの周囲を回って斬撃で迎撃しました。試遊中の最良記録は良い夢を1/2届けたところで睡眠ゲージが尽き、「The child woke up!」精算（Nightmares banished 0/4・Dreams delivered 1/2・Popped 0 - Eaten 0）となりました。
+
+## よかった点と引っかかった点
+
+Blender手製モデルに生成テクスチャを貼ったテディベア騎士と絵本調の寝室アート、ClaudeがMIDI化した『月光』BGMの雰囲気がとても温かく、開始前カードのおかげでルールが直感的に分かりエラーも出ませんでした。ただ第1面から影がベッドに触れると睡眠ゲージの減りが速くシビアで、移動はWASDのみ（矢印キー非対応）、キャンバス未フォーカス時にスペースを押すとitch.io外枠がスクロールしてしまい、タイトル右端もitch.ioの右上ボタンに少し隠れます。
+
+## スマホと作者
+
+390ピクセル幅のスマホでは960×540枠が上部に縮小表示され、WASDやスペースに相当するタッチボタンもないため非対応です。作者は z20k（Ultimate AI-Powered Game Jam #7 参加作）、設計・コード・文章・MIDI編曲に Claude（Anthropic）、画像素材に FLUX.2 klein と Stable Diffusion XL を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379221)で読めます。

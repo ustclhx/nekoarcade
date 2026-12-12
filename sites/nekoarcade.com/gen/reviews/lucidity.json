@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-12",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "First-person 3D dream-portal platformer with six see-through stone arches in a grassy hub; we crossed seamlessly into The Candy Sky and The Giant's Library to test cloud pads and checkpoints.",
+    "ja": "草原の祭壇を囲む6つの透過アーチから夢世界へシームレスに入れる一人称3Dアスレチックで、キャンディの空と巨人の図書館へ渡り雲の足場やチェックポイントを試しました。",
+    "zh": "从青草祭坛穿过六座无缝透明石拱门进入六个梦境的第一人称 3D 跳台游戏，我们无缝走入糖果天空与巨人图书馆，实测了浮空云台、弹跳垫和存档点。"
+  },
+  "detail": {
+    "title": {
+      "en": "Lucidity: 3D Dream-Portal Platformer Made with Claude",
+      "ja": "Lucidity｜6つの夢アーチを巡る3D跳躍ゲーム - Neko Arcade",
+      "zh": "Lucidity：六座梦境传送门 3D 跳台游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Lucidity is a free browser 3D parkour game made with Claude: walk through six seamless portals to gather six crystals and wake up. Play notes inside.",
+      "ja": "LucidityはClaudeで作られた無料の3Dブラウザ跳躍ゲーム。6つの透過アーチをくぐり各夢世界のクリスタルを集めて目覚めを目指します。試遊メモと評価つき。",
+      "zh": "Lucidity 是用 Claude 做的免费 3D 网页跳台游戏：穿过六座无缝透明石拱门收集六颗梦境水晶醒来。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Lucidity",
+      "ja": "Lucidity ─ 6つの夢アーチを巡る3Dアスレチック",
+      "zh": "Lucidity（清醒梦跳台）"
+    },
+    "lead": {
+      "en": "Step through six see-through stone arches around a quiet grassy altar—no loading screens—to reach six themed parkour worlds and bring every crystal home.",
+      "ja": "静かな草原の祭壇を囲む6つの透過アーチをロードなしでくぐり抜け、6つの夢世界のアスレチックからクリスタルを持ち帰る一人称3Dゲームです。",
+      "zh": "从静谧青草祭坛周围的六座透明石拱门直接走入六个不同主题的浮空梦境，无需读条，找回全部六颗水晶即可醒来。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou wake in a quiet grassy hub around an empty altar ringed by six see-through stone arches leading to six themed parkour dreams: The Candy Sky, The Pool Rooms, The Falling Stars, The Giant's Library, The Endless Dunes, and The Moon Garden. During our session we explored the hub meadow (showing \"the green\" and \"0 of 6 crystals rest on the altar\"), toggled the swaying grass with G, and walked straight through the pink stone arch into The Candy Sky. There we sprinted and jumped onto purple and pink floating clouds, tried the blue bounce pad, and tested pressing R to snap back to checkpoints; afterward we returned to the meadow and stepped through another arch into The Giant's Library to see its towering bookshelves and floating giant book steps.\n\n## What stood out & little snags\n\nWalking through see-through portals with zero loading screens looks striking, The Candy Sky's rainbow and beacon beam clearly mark the crystal ahead, and the swaying grass and calm music create a tranquil mood with smooth performance and no errors. The six crystal progress diamonds at the top look faint against bright clouds, and because the game depends heavily on mouse pointer lock, losing window focus immediately pulls back the blurred overlay.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the 3D scene fills the 390×844 viewport and tapping enters the meadow, but there are no virtual joysticks or jump buttons, making movement and platforming unplayable. Made by Toas-Tuh for Ultimate AI-Powered Game Jam #7 using Claude for the game and sounds and ChatGPT for the logo; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366453).",
+      "ja": "## 遊んでみて\n\n静かな草原の祭壇を囲む6つの透過アーチから、6つのテーマ別アスレチック（キャンディの空・プールルーム・流れ星の夜・巨人の図書館・果てなき砂丘・月の庭園）へ行き来し、各世界の奥にあるクリスタルを祭壇へ戻して目覚める一人称3Dゲームです。試遊では中枢の草原（HUDに「the green」「0 of 6 crystals rest on the altar」と表示）を見渡してGキーの草表示切替を試し、ピンクの石アーチをくぐってロードなしで「the candy sky」へ移動しました。紫とピンクの浮遊雲へダッシュ跳躍して青いジャンプ台やRキーのチェックポイント復帰を確認したあと、草原へ戻って反対側のアーチから「the giant's library」にも入り、高い本棚と宙に浮かぶ巨大な本の階段を確かめています。\n\n## よかった点と引っかかった点\n\n向こう側が見えるポータルをロードなしで歩ける演出が印象的で、キャンディの空の虹と光の柱が目的地を分かりやすく示してくれます。揺れる草と穏やかなBGMの雰囲気も心地よく、動作は滑らかでエラーはありませんでした。一方で上部の6つのクリスタル進捗ダイヤは明るい雲背景だと薄くて見づらく、マウスのポインターロックに強く依存しているため、ウィンドウのフォーカスが外れるとすぐぼかしオーバーレイに戻ってしまいます。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは3D画面が390×844の縦画面いっぱいに表示されタップで草原へ入れますが、仮想スティックやジャンプボタンがなく移動も跳躍もできないため非対応です。作者は Toas-Tuh（Ultimate AI-Powered Game Jam #7 参加作）、ゲーム本体とサウンドに Claude、ロゴデザインに ChatGPT を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366453)で読めます。",
+      "zh": "## 我们玩下来\n\n从静谧青草中枢祭坛出发，穿过环绕祭坛的六座透明石拱门进入六个主题梦境（糖果天空、泳池房间、流星夜空、巨人图书馆、无尽沙丘、月亮花园），把每条路线尽头的水晶带回祭坛即可醒来。试玩中我们先在中枢草地（HUD 显示 the green 与 0 of 6 crystals rest on the altar）环顾四周并测试了 G 键开关草地，随后穿过粉色石拱门无缝步入 the candy sky。在糖果天空里我们冲刺跳上紫色和粉色浮空云台、试踩蓝色弹跳垫，并测试了 R 键回到存档点；之后回到草地绕行并走进另一侧拱门进入 the giant's library，见到了高耸书架与浮空巨书阶梯。\n\n## 亮点和小毛病\n\n无需读条的透明传送门视觉效果很惊艳，糖果天空的彩虹和垂直光柱把终点指引得很直观，摇曳的草地配上极简配乐氛围静谧，全程流畅无报错。不过顶部 6 颗水晶进度菱形在亮色云雾背景里偏淡不够显眼，而且游戏强依赖鼠标指针锁定，窗口一旦失焦就会弹回模糊遮罩。\n\n## 手机和作者\n\n390 像素宽触屏上 3D 画面能铺满 390×844 竖屏，点按也能进入草地，但没有虚拟摇杆或跳跃按钮，无法移动与跳台，属于不可玩。作者 Toas-Tuh（Ultimate AI-Powered Game Jam #7 参赛作），用 Claude 制作游戏与音效、ChatGPT 设计徽标；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366453)。"
+    }
+  }
+}

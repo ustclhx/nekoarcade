@@ -122,6 +122,20 @@
         "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "全30体の暴走ロボから毎回8体と連戦する横スクロール3Dボスラッシュで、日本語UIのNORMALでKOU-01とRIPPERに挑み各2回の見切りを決め練習モードへ登録しました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -458,6 +472,20 @@
         "blurb": "夢遊病の主演俳優ではなく舞台の仕掛けを操作してベッドへ導くパズル。第1幕の1〜3面をすべて夢3/3でクリアしました。"
       },
       {
+        "no": "118",
+        "title": "DreamOfDeadMan",
+        "author": "SatyrikaErga",
+        "model": "Claude Code / PixelLab / Kokoro / ACE-Step",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dreamofdeadman.9513099bd7.png",
+        "href": "/ja/games/dreamofdeadman",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "死んだ吸血鬼ハンターの帽子と毎回選択の綱引きをする等角ピクセルのゴシック物語で、女吸血鬼の誘いを受けるルートを1周クリアするとタイトル画面の立ち絵まで変化しました。"
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -668,6 +696,20 @@
         "blurb": "Claudeで約3時間のうちに組み上げられた見下ろし型ドット絵メカローグライト。1回目はショットガン僚機を連れて廃道へ、2回目はその機体に乗り換えて沖合ステージへ出撃しました。"
       },
       {
+        "no": "120",
+        "title": "Lucidity",
+        "author": "Toas-Tuh",
+        "model": "Claude / ChatGPT",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
+        "href": "/ja/games/lucidity",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "草原の祭壇を囲む6つの透過アーチから夢世界へシームレスに入れる一人称3Dアスレチックで、キャンディの空と巨人の図書館へ渡り雲の足場やチェックポイントを試しました。"
+      },
+      {
         "no": "107",
         "title": "Coat on the Door",
         "author": "CocolitoCollective",
@@ -736,6 +778,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "寝返りして眠りにつくとおもちゃサイズになって自室を探検する3Dサンドボックスで、木製ジープで虹のスロープを走りビーズクッションに飛び込んで21個中1個目の星を取りました。"
+      },
+      {
+        "no": "117",
+        "title": "Dream Guardian",
+        "author": "z20k",
+        "model": "Claude / FLUX.2 / SDXL",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dream-guardian.8c49320df0.png",
+        "href": "/ja/games/dream-guardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "剣と盾を持ったテディベア騎士が眠る子どもを悪夢の影から守りつつ良い夢の羊だけを通す見下ろしアクションで、第1面はWASD移動とスペース斬りで挑みました。"
       },
       {
         "no": "70",

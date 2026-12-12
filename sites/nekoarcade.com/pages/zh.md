@@ -145,6 +145,34 @@
         "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/zh/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/zh/games/trick-or-rutabaga",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "万圣夜门前《8号出口》式找异变解谜游戏，对照回覧板分辨 8 位装扮孩子与 37 种异变；我们在日语界面 6 判 6 中，成功给 3 位真孩子发糖并识破 3 个异变记入图鉴。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -171,6 +199,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "扮演梦境事务所夜班职员，把排队来客与地点拼成三格梦境胶片；第 1 晚我们把恐惧压得过低，结果主角跳过最后排练、讲到第 3 页忘词。"
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/zh/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽并无缝拉近进瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
       },
       {
         "no": "09",
@@ -537,6 +579,20 @@
         "blurb": "不操控梦游主演、改点舞台活板门、屏风和升降台护送他回床的剧场像素解谜，我们以 3/3 满梦境连过第 1 幕前 3 关。"
       },
       {
+        "no": "118",
+        "title": "DreamOfDeadMan",
+        "author": "SatyrikaErga",
+        "model": "Claude Code / PixelLab / Kokoro / ACE-Step",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dreamofdeadman.9513099bd7.png",
+        "href": "/zh/games/dreamofdeadman",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "等距像素风哥特叙事选择游戏，戴上死去吸血鬼猎人的帽子后每次抉择都要与它拔河；我们打通接受女吸血鬼邀约的结局，退回主菜单时连标题画面的立绘都随之改变。"
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -775,6 +831,20 @@
         "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
       },
       {
+        "no": "120",
+        "title": "Lucidity",
+        "author": "Toas-Tuh",
+        "model": "Claude / ChatGPT",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
+        "href": "/zh/games/lucidity",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "从青草祭坛穿过六座无缝透明石拱门进入六个梦境的第一人称 3D 跳台游戏，我们无缝走入糖果天空与巨人图书馆，实测了浮空云台、弹跳垫和存档点。"
+      },
+      {
         "no": "100",
         "title": "Dreamstravaganza - 夢想天外",
         "author": "SukimaStock",
@@ -857,6 +927,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "翻身入睡后缩小成玩具大小探索自家卧室的 3D 沙盒，我们开着木头吉普车冲上彩虹斜坡，并扑进豆袋椅拿下了 21 颗星里的第 1 颗。"
+      },
+      {
+        "no": "117",
+        "title": "Dream Guardian",
+        "author": "z20k",
+        "model": "Claude / FLUX.2 / SDXL",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dream-guardian.8c49320df0.png",
+        "href": "/zh/games/dream-guardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "俯视角动作守护游戏，操控手持剑盾的泰迪熊骑士守在熟睡孩子床边挥剑驱逐暗影噩梦、同时放行美梦小羊；第 1 关画面治愈但睡眠值掉得很快。"
       },
       {
         "no": "70",
@@ -1756,18 +1840,18 @@
       }
     ],
     "sign": {
-      "count": "116 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle",
+      "count": "122 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "ORACLE_ISLE"
+        "title": "TRICK OR RUTABAGA"
       },
       {
         "label": "新收录",
-        "title": "Little Dreamer"
+        "title": "PUMPOKO"
       },
       {
         "label": "评分最高",
@@ -1786,6 +1870,24 @@
       },
       {
         "rank": "2ND",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/zh/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "rank": "3RD",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/zh/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "rank": "4TH",
         "title": "Fill to the Line",
         "model": "Claude Code",
         "model_px": true,
@@ -1794,30 +1896,12 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "5TH",
         "title": "Splice the Night",
         "model": "Claude Code",
         "model_px": true,
         "score": "4.2",
         "href": "/zh/games/splice-the-night",
-        "external": false
-      },
-      {
-        "rank": "4TH",
-        "title": "Cinderwatch",
-        "model": "Claude Fable 5.2",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/zh/games/cinderwatch",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Neuro-Market",
-        "model": "Claude / ChatGPT",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/zh/games/neuro-market",
         "external": false
       }
     ],

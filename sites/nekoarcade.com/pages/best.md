@@ -108,6 +108,34 @@
         "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode."
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/games/trick-or-rutabaga",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters."
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -134,6 +162,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three."
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Minimalist two-direction physics platformer where a pumpkin slice zooms straight into a rolling hillside world; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
       },
       {
         "no": "09",
@@ -330,48 +372,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
-      },
-      {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3."
-      },
-      {
-        "no": "19",
-        "title": "Grandma's Tech Support",
-        "author": "Kawalight Studio",
-        "model": "Claude (Claude Code)",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-grandmas-tech-support.94ec147666.png",
-        "href": "/games/grandmas-tech-support",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Six tickets where Grandma's words keep clashing with her screen: we solved all six with one slip, and mouse drift gets tricky."
-      },
-      {
-        "no": "30",
-        "title": "人生ビルダー",
-        "author": "lapu35",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-jinsei-builder.7352802beb.png",
-        "href": "/games/jinsei-builder",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "We went from in the red to 190M in-game yen and a house by 55; midlife gets rich, even if yearly events repeat."
       }
     ]
   },

@@ -454,5 +454,29 @@
   "oracle-isle": {
     "src": "/_a/cover-oracle-isle.34ba25a7ba.png",
     "from": "https://img.itch.zone/aW1nLzMxNjA3MzU5LnBuZw==/original/tyEUJu.png"
+  },
+  "dream-guardian": {
+    "src": "/_a/cover-dream-guardian.8c49320df0.png",
+    "from": "https://img.itch.zone/aW1nLzMyMzY5MDg0LnBuZw==/original/YDKOOK.png"
+  },
+  "dreamofdeadman": {
+    "src": "/_a/cover-dreamofdeadman.9513099bd7.png",
+    "from": "https://img.itch.zone/aW1nLzMyMzc5ODUwLnBuZw==/original/4Ilnjj.png"
+  },
+  "humanoid-zero": {
+    "src": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+    "from": "https://img.itch.zone/aW1nLzMwMzE1ODI4LnBuZw==/original/4gdkWl.png"
+  },
+  "lucidity": {
+    "src": "/_a/cover-lucidity.2ed2146cb4.png",
+    "from": "https://img.itch.zone/aW1nLzMyMjg2MzYwLnBuZw==/original/N3i89k.png"
+  },
+  "pumpoko": {
+    "src": "/_a/cover-pumpoko.bdb49fe07a.png",
+    "from": "https://img.itch.zone/aW1nLzMwNzUwNzQyLnBuZw==/original/h5CfD6.png"
+  },
+  "trick-or-rutabaga": {
+    "src": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+    "from": "https://img.itch.zone/aW1nLzMwNzMxNzIzLnBuZw==/original/88H6kG.png"
   }
 }
