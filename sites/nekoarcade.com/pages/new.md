@@ -119,7 +119,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Minimalist two-direction physics platformer where a pumpkin slice zooms straight into a rolling hillside world; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
+        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
       },
       {
         "no": "120",
@@ -175,7 +175,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cozy top-down action defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; Stage 1's Sleep bar drains fast on WASD."
+        "blurb": "Cozy top-down defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; in Stage 1 the Sleep bar drains fast once Shades reach the bed."
       },
       {
         "no": "116",

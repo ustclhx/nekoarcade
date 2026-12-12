@@ -791,7 +791,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cozy top-down action defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; Stage 1's Sleep bar drains fast on WASD."
+        "blurb": "Cozy top-down defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; in Stage 1 the Sleep bar drains fast once Shades reach the bed."
       },
       {
         "no": "70",

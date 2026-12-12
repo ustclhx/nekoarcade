@@ -4,9 +4,9 @@
     "claude"
   ],
   "blurb": {
-    "en": "Cozy top-down action defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; Stage 1's Sleep bar drains fast on WASD.",
-    "ja": "剣と盾を持ったテディベア騎士が眠る子どもを悪夢の影から守りつつ良い夢の羊だけを通す見下ろしアクションで、第1面はWASD移動とスペース斬りで挑みました。",
-    "zh": "俯视角动作守护游戏，操控手持剑盾的泰迪熊骑士守在熟睡孩子床边挥剑驱逐暗影噩梦、同时放行美梦小羊；第 1 关画面治愈但睡眠值掉得很快。"
+    "en": "Cozy top-down defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; in Stage 1 the Sleep bar drains fast once Shades reach the bed.",
+    "ja": "剣と盾を持ったテディベア騎士が眠る子どもを悪夢の影から守りつつ良い夢の羊だけを通す見下ろしアクションで、第1面は影がベッドに近づくと睡眠ゲージの減りが速いです。",
+    "zh": "俯视角动作守护游戏，操控手持剑盾的泰迪熊骑士守在熟睡孩子床边挥剑驱逐暗影噩梦、同时放行美梦小羊；第 1 关暗影靠近床边后睡眠值掉得很快。"
   },
   "detail": {
     "title": {

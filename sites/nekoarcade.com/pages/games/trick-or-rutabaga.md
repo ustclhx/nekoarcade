@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "TRICK OR RUTABAGA",
-    "lead": "Answer the Halloween doorbell, cross-check each visitor against your neighborhood clipboard guide, drag candy into real kids' buckets, and turn away 37 strange impostors.",
+    "lead": "Answer the Halloween doorbell, check each visitor against the 8 kids in your neighborhood guide, drag candy to real kids, and turn away any of the 37 anomalies you spot to clear all 8.",
     "cover_alt": "Screenshot of TRICK OR RUTABAGA",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on こぐわらのAIゲーム開発部's itch.io page. We link to the original instead of copying it.",

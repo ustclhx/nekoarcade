@@ -175,7 +175,7 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Minimalist two-direction physics platformer where a pumpkin slice zooms straight into a rolling hillside world; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
+        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
       },
       {
         "no": "09",
