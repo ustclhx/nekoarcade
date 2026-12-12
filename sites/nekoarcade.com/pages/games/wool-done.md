@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Wool done!: Cozy Counting-Sheep Sleep Game Made with Claude & Gemini",
-  "description": "Wool done! (a counting sheep game) is a free browser incremental built with Claude and Gemini drafts cleaned by hand in Aseprite. Breed sheep, fend off bad thoughts, and unlock 54 sleep facts. Includes our play notes and ratings.",
+  "title": "Wool done!: Counting-Sheep Sleep Game (Claude & Gemini)",
+  "description": "Wool done! is a free counting-sheep browser game made with Claude and hand-cleaned Gemini art: breed sheep, unlock 54 sleep facts. Includes play notes.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -220,9 +220,10 @@
         "href": "/games/due-shift",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-12"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played

@@ -220,9 +220,10 @@
         "href": "/games/ritsu-first-mix",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-12"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played

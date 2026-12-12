@@ -10,12 +10,12 @@
   },
   "detail": {
     "title": {
-      "en": "Wool done!: Cozy Counting-Sheep Sleep Game Made with Claude & Gemini",
+      "en": "Wool done!: Counting-Sheep Sleep Game (Claude & Gemini)",
       "ja": "Wool done!｜睡眠段階を巡る羊数えドット絵ゲーム - Neko Arcade",
       "zh": "Wool done!：睡眠阶段像素风数羊增量游戏 - Neko Arcade"
     },
     "description": {
-      "en": "Wool done! (a counting sheep game) is a free browser incremental built with Claude and Gemini drafts cleaned by hand in Aseprite. Breed sheep, fend off bad thoughts, and unlock 54 sleep facts. Includes our play notes and ratings.",
+      "en": "Wool done! is a free counting-sheep browser game made with Claude and hand-cleaned Gemini art: breed sheep, unlock 54 sleep facts. Includes play notes.",
       "ja": "Wool done! (a counting sheep game)はClaudeのコードとGemini原案＋手描きドット絵で制作された無料ブラウザゲーム。羊を育て悪い考えを追い払い、54の睡眠豆知識を集めます。試遊メモと評価つき。",
       "zh": "Wool done! (a counting sheep game) 是用 Claude 写代码、Gemini 出草图再手修像素的免费网页数羊增量游戏。附试玩记录和评分。"
     },
