@@ -108,6 +108,34 @@
         "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "全30体の暴走ロボから毎回8体と連戦する横スクロール3Dボスラッシュで、日本語UIのNORMALでKOU-01とRIPPERに挑み各2回の見切りを決め練習モードへ登録しました。"
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "玄関に訪れる仮装の子供8人と37種の異変を回覧板で見分ける『8番出口』風ハロウィンパズルで、日本語UIで6人連続正解し子供3人へお菓子を配り異変3種を図鑑登録しました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -134,6 +162,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "夢の管理局の夜勤窓口で来客と場所を3コマのフィルムに繋ぐパズルで、第1夜は恐怖を下げすぎた結果、ミラが最終リハーサルを飛ばしてスライド3枚目で言葉を忘れてしまいました。"
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/ja/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ジャンプボタンなしの左右操作だけで進む極簡物理アクションで、種を弾いたあとEnterで丘陵ステージへ潜り込み、起伏を越えて断崖ジャンプ台から飛び出しました。"
       },
       {
         "no": "09",
@@ -330,48 +372,6 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "実際の睡眠段階に沿って羊を育てて数えるドット絵インクリメンタル。毛刈りや邪魔猫Bigio退治を経て、深睡眠で柵を跳ぶ羊を数えました。"
-      },
-      {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/ja/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "鉱脈から元素を掘りコンベアと反応炉で分子を合成する化学工場パズルで、第1・2面をクリアし第3面で最初のH2O（水）納品まで進めました。"
-      },
-      {
-        "no": "19",
-        "title": "Grandma's Tech Support",
-        "author": "Kawalight Studio",
-        "model": "Claude (Claude Code)",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-grandmas-tech-support.94ec147666.png",
-        "href": "/ja/games/grandmas-tech-support",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "おばあちゃんの説明と画面がわざと噛み合わない6件の修理パズルで、1ミス全クリしたあと補助オフのマウスずれに苦戦。"
-      },
-      {
-        "no": "30",
-        "title": "人生ビルダー",
-        "author": "lapu35",
-        "model": "Claude Code",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-jinsei-builder.7352802beb.png",
-        "href": "/ja/games/jinsei-builder",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "一時マイナスから55歳で家とゲーム内1.9億円まで巻き返し、中年期の選択が熱い反面、毎年行事は少し単調でした。"
       }
     ]
   },

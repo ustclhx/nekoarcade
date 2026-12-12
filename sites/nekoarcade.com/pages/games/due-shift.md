@@ -176,6 +176,24 @@
         "external": false
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "model": "Claude Code",
@@ -194,30 +212,12 @@
         "external": false
       },
       {
-        "no": "09",
-        "title": "Cinderwatch",
-        "model": "Claude Fable 5.2",
+        "no": "121",
+        "title": "PUMPOKO",
+        "model": "ChatGPT",
         "score": "4.2",
-        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
-        "href": "/games/cinderwatch",
-        "external": false
-      },
-      {
-        "no": "108",
-        "title": "Neuro-Market",
-        "model": "Claude / ChatGPT",
-        "score": "4.2",
-        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
-        "href": "/games/neuro-market",
-        "external": false
-      },
-      {
-        "no": "102",
-        "title": "RITSU: FIRST MIX",
-        "model": "ChatGPT / Stable Diffusion / ElevenLabs",
-        "score": "4.0",
-        "cover": "/_a/cover-ritsu-first-mix.7570fe5d7a.png",
-        "href": "/games/ritsu-first-mix",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/games/pumpoko",
         "external": false
       }
     ],

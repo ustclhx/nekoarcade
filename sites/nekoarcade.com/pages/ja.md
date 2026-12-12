@@ -145,6 +145,34 @@
         "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "全30体の暴走ロボから毎回8体と連戦する横スクロール3Dボスラッシュで、日本語UIのNORMALでKOU-01とRIPPERに挑み各2回の見切りを決め練習モードへ登録しました。"
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "玄関に訪れる仮装の子供8人と37種の異変を回覧板で見分ける『8番出口』風ハロウィンパズルで、日本語UIで6人連続正解し子供3人へお菓子を配り異変3種を図鑑登録しました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -171,6 +199,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "夢の管理局の夜勤窓口で来客と場所を3コマのフィルムに繋ぐパズルで、第1夜は恐怖を下げすぎた結果、ミラが最終リハーサルを飛ばしてスライド3枚目で言葉を忘れてしまいました。"
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/ja/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ジャンプボタンなしの左右操作だけで進む極簡物理アクションで、種を弾いたあとEnterで丘陵ステージへ潜り込み、起伏を越えて断崖ジャンプ台から飛び出しました。"
       },
       {
         "no": "09",
@@ -537,6 +579,20 @@
         "blurb": "夢遊病の主演俳優ではなく舞台の仕掛けを操作してベッドへ導くパズル。第1幕の1〜3面をすべて夢3/3でクリアしました。"
       },
       {
+        "no": "118",
+        "title": "DreamOfDeadMan",
+        "author": "SatyrikaErga",
+        "model": "Claude Code / PixelLab / Kokoro / ACE-Step",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dreamofdeadman.9513099bd7.png",
+        "href": "/ja/games/dreamofdeadman",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "死んだ吸血鬼ハンターの帽子と毎回選択の綱引きをする等角ピクセルのゴシック物語で、女吸血鬼の誘いを受けるルートを1周クリアするとタイトル画面の立ち絵まで変化しました。"
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -775,6 +831,20 @@
         "blurb": "Claudeで約3時間のうちに組み上げられた見下ろし型ドット絵メカローグライト。1回目はショットガン僚機を連れて廃道へ、2回目はその機体に乗り換えて沖合ステージへ出撃しました。"
       },
       {
+        "no": "120",
+        "title": "Lucidity",
+        "author": "Toas-Tuh",
+        "model": "Claude / ChatGPT",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
+        "href": "/ja/games/lucidity",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "草原の祭壇を囲む6つの透過アーチから夢世界へシームレスに入れる一人称3Dアスレチックで、キャンディの空と巨人の図書館へ渡り雲の足場やチェックポイントを試しました。"
+      },
+      {
         "no": "100",
         "title": "Dreamstravaganza - 夢想天外",
         "author": "SukimaStock",
@@ -857,6 +927,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "寝返りして眠りにつくとおもちゃサイズになって自室を探検する3Dサンドボックスで、木製ジープで虹のスロープを走りビーズクッションに飛び込んで21個中1個目の星を取りました。"
+      },
+      {
+        "no": "117",
+        "title": "Dream Guardian",
+        "author": "z20k",
+        "model": "Claude / FLUX.2 / SDXL",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dream-guardian.8c49320df0.png",
+        "href": "/ja/games/dream-guardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "剣と盾を持ったテディベア騎士が眠る子どもを悪夢の影から守りつつ良い夢の羊だけを通す見下ろしアクションで、第1面は影がベッドに近づくと睡眠ゲージの減りが速いです。"
       },
       {
         "no": "70",
@@ -1756,18 +1840,18 @@
       }
     ],
     "sign": {
-      "count": "116本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle",
+      "count": "122本",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "ORACLE_ISLE"
+        "title": "TRICK OR RUTABAGA"
       },
       {
         "label": "新着",
-        "title": "Little Dreamer"
+        "title": "PUMPOKO"
       },
       {
         "label": "最高評価",
@@ -1786,6 +1870,24 @@
       },
       {
         "rank": "2ND",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/ja/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "rank": "3RD",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "rank": "4TH",
         "title": "Fill to the Line",
         "model": "Claude Code",
         "model_px": true,
@@ -1794,30 +1896,12 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "5TH",
         "title": "Splice the Night",
         "model": "Claude Code",
         "model_px": true,
         "score": "4.2",
         "href": "/ja/games/splice-the-night",
-        "external": false
-      },
-      {
-        "rank": "4TH",
-        "title": "Cinderwatch",
-        "model": "Claude Fable 5.2",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/ja/games/cinderwatch",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Neuro-Market",
-        "model": "Claude / ChatGPT",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/ja/games/neuro-market",
         "external": false
       }
     ],

@@ -122,6 +122,20 @@
         "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/zh/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -458,6 +472,20 @@
         "blurb": "不操控梦游主演、改点舞台活板门、屏风和升降台护送他回床的剧场像素解谜，我们以 3/3 满梦境连过第 1 幕前 3 关。"
       },
       {
+        "no": "118",
+        "title": "DreamOfDeadMan",
+        "author": "SatyrikaErga",
+        "model": "Claude Code / PixelLab / Kokoro / ACE-Step",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dreamofdeadman.9513099bd7.png",
+        "href": "/zh/games/dreamofdeadman",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "等距像素风哥特叙事选择游戏，戴上死去吸血鬼猎人的帽子后每次抉择都要与它拔河；我们打通接受女吸血鬼邀约的结局，退回主菜单时连标题画面的立绘都随之改变。"
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -668,6 +696,20 @@
         "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
       },
       {
+        "no": "120",
+        "title": "Lucidity",
+        "author": "Toas-Tuh",
+        "model": "Claude / ChatGPT",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
+        "href": "/zh/games/lucidity",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "从青草祭坛穿过六座无缝透明石拱门进入六个梦境的第一人称 3D 跳台游戏，我们无缝走入糖果天空与巨人图书馆，实测了浮空云台、弹跳垫和存档点。"
+      },
+      {
         "no": "107",
         "title": "Coat on the Door",
         "author": "CocolitoCollective",
@@ -736,6 +778,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "翻身入睡后缩小成玩具大小探索自家卧室的 3D 沙盒，我们开着木头吉普车冲上彩虹斜坡，并扑进豆袋椅拿下了 21 颗星里的第 1 颗。"
+      },
+      {
+        "no": "117",
+        "title": "Dream Guardian",
+        "author": "z20k",
+        "model": "Claude / FLUX.2 / SDXL",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dream-guardian.8c49320df0.png",
+        "href": "/zh/games/dream-guardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "俯视角动作守护游戏，操控手持剑盾的泰迪熊骑士守在熟睡孩子床边挥剑驱逐暗影噩梦、同时放行美梦小羊；第 1 关暗影靠近床边后睡眠值掉得很快。"
       },
       {
         "no": "70",

@@ -1,0 +1,238 @@
+---
+{
+  "title": "Lucidity｜6つの夢アーチを巡る3D跳躍ゲーム - Neko Arcade",
+  "description": "LucidityはClaudeで作られた無料の3Dブラウザ跳躍ゲーム。6つの透過アーチをくぐり各夢世界のクリスタルを集めて目覚めを目指します。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Lucidity ─ 6つの夢アーチを巡る3Dアスレチック",
+    "lead": "静かな草原の祭壇を囲む6つの透過アーチをロードなしでくぐり抜け、6つの夢世界のアスレチックからクリスタルを持ち帰る一人称3Dゲームです。",
+    "cover_alt": "Lucidityのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのToas-Tuhさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "lucidity",
+      "no": "120",
+      "title": "Lucidity",
+      "author": "Toas-Tuh",
+      "author_url": "https://nottrashgamesfr.itch.io/",
+      "url": "https://nottrashgamesfr.itch.io/lucidity",
+      "platform": "itch.io",
+      "model": "Claude / ChatGPT",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366453",
+      "mobile_text": "パソコン向き",
+      "played": "2026-12-12",
+      "is_played": true,
+      "score": "3.4",
+      "scores": {
+        "fun": 4,
+        "polish": 4,
+        "mobile": 1,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 1,
+          "segs": [
+            "f",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-lucidity.2ed2146cb4.png",
+      "community": "itch.ioで 5 / 5（2件）",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366453"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/ja/games/fill-to-the-line",
+        "external": false
+      },
+      {
+        "no": "104",
+        "title": "Splice the Night",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-splice-the-night.f369e0dc4f.png",
+        "href": "/ja/games/splice-the-night",
+        "external": false
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/ja/games/pumpoko",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+静かな草原の祭壇を囲む6つの透過アーチから、6つのテーマ別アスレチック（キャンディの空・プールルーム・流れ星の夜・巨人の図書館・果てなき砂丘・月の庭園）へ行き来し、各世界の奥にあるクリスタルを祭壇へ戻して目覚める一人称3Dゲームです。試遊では中枢の草原（HUDに「the green」「0 of 6 crystals rest on the altar」と表示）を見渡してGキーの草表示切替を試し、ピンクの石アーチをくぐってロードなしで「the candy sky」へ移動しました。紫とピンクの浮遊雲へダッシュ跳躍して青いジャンプ台やRキーのチェックポイント復帰を確認したあと、草原へ戻って反対側のアーチから「the giant's library」にも入り、高い本棚と宙に浮かぶ巨大な本の階段を確かめています。
+
+## よかった点と引っかかった点
+
+向こう側が見えるポータルをロードなしで歩ける演出が印象的で、キャンディの空の虹と光の柱が目的地を分かりやすく示してくれます。揺れる草と穏やかなBGMの雰囲気も心地よく、動作は滑らかでエラーはありませんでした。一方で上部の6つのクリスタル進捗ダイヤは明るい雲背景だと薄くて見づらく、マウスのポインターロックに強く依存しているため、ウィンドウのフォーカスが外れるとすぐぼかしオーバーレイに戻ってしまいます。
+
+## スマホと作者
+
+390ピクセル幅のスマホでは3D画面が390×844の縦画面いっぱいに表示されタップで草原へ入れますが、仮想スティックやジャンプボタンがなく移動も跳躍もできないため非対応です。作者は Toas-Tuh（Ultimate AI-Powered Game Jam #7 参加作）、ゲーム本体とサウンドに Claude、ロゴデザインに ChatGPT を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5366453)で読めます。

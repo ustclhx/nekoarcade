@@ -145,6 +145,34 @@
         "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode."
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "author": "こぐわらのAIゲーム開発部",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/games/trick-or-rutabaga",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters."
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -171,6 +199,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three."
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
       },
       {
         "no": "09",
@@ -537,6 +579,20 @@
         "blurb": "Control theater trapdoors, folding screens, and stage lifts instead of the sleepwalking lead actor; we cleared Act I Scenes 1–3 with all 3/3 dreams."
       },
       {
+        "no": "118",
+        "title": "DreamOfDeadMan",
+        "author": "SatyrikaErga",
+        "model": "Claude Code / PixelLab / Kokoro / ACE-Step",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-dreamofdeadman.9513099bd7.png",
+        "href": "/games/dreamofdeadman",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Isometric pixel-art gothic story where a dead vampire hunter's hat fights you over every decision; we finished a full run accepting the vampiress's offer and watched the title screen change."
+      },
+      {
         "no": "92",
         "title": "Zero Charge",
         "author": "Focaccai",
@@ -775,6 +831,20 @@
         "blurb": "Top-down pixel mecha roguelite shooter built with Claude in about three hours; we sortied onto a ruined highway with a shotgun wingman, then switched to pilot that mech ourselves on an offshore sea arena."
       },
       {
+        "no": "120",
+        "title": "Lucidity",
+        "author": "Toas-Tuh",
+        "model": "Claude / ChatGPT",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
+        "href": "/games/lucidity",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "First-person 3D dream-portal platformer with six see-through stone arches in a grassy hub; we crossed seamlessly into The Candy Sky and The Giant's Library to test cloud pads and checkpoints."
+      },
+      {
         "no": "100",
         "title": "Dreamstravaganza - 夢想天外",
         "author": "SukimaStock",
@@ -857,6 +927,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Toy-sized 3D bedroom sandbox where you shrink onto your quilt after rolling over in bed; we drove the wooden jeep up the rainbow ramp and flopped into the bean bag for our first of 21 stars."
+      },
+      {
+        "no": "117",
+        "title": "Dream Guardian",
+        "author": "z20k",
+        "model": "Claude / FLUX.2 / SDXL",
+        "score": "3.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-dream-guardian.8c49320df0.png",
+        "href": "/games/dream-guardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cozy top-down defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; in Stage 1 the Sleep bar drains fast once Shades reach the bed."
       },
       {
         "no": "70",
@@ -1756,18 +1840,18 @@
       }
     ],
     "sign": {
-      "count": "116 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle",
+      "count": "122 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "ORACLE_ISLE"
+        "title": "TRICK OR RUTABAGA"
       },
       {
         "label": "New",
-        "title": "Little Dreamer"
+        "title": "PUMPOKO"
       },
       {
         "label": "Top rated",
@@ -1786,6 +1870,24 @@
       },
       {
         "rank": "2ND",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "rank": "3RD",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "model_px": true,
+        "score": "4.6",
+        "href": "/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "rank": "4TH",
         "title": "Fill to the Line",
         "model": "Claude Code",
         "model_px": true,
@@ -1794,30 +1896,12 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "5TH",
         "title": "Splice the Night",
         "model": "Claude Code",
         "model_px": true,
         "score": "4.2",
         "href": "/games/splice-the-night",
-        "external": false
-      },
-      {
-        "rank": "4TH",
-        "title": "Cinderwatch",
-        "model": "Claude Fable 5.2",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/games/cinderwatch",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Neuro-Market",
-        "model": "Claude / ChatGPT",
-        "model_px": true,
-        "score": "4.2",
-        "href": "/games/neuro-market",
         "external": false
       }
     ],

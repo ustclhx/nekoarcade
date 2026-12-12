@@ -126,6 +126,24 @@
         "external": false
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "model": "Claude Code",
@@ -144,30 +162,12 @@
         "external": false
       },
       {
-        "no": "09",
-        "title": "Cinderwatch",
-        "model": "Claude Fable 5.2",
+        "no": "121",
+        "title": "PUMPOKO",
+        "model": "ChatGPT",
         "score": "4.2",
-        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
-        "href": "/ja/games/cinderwatch",
-        "external": false
-      },
-      {
-        "no": "108",
-        "title": "Neuro-Market",
-        "model": "Claude / ChatGPT",
-        "score": "4.2",
-        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
-        "href": "/ja/games/neuro-market",
-        "external": false
-      },
-      {
-        "no": "17",
-        "title": "Due Shift: 30 Days Between Swipe and Pay",
-        "model": "Claude Code",
-        "score": "4.2",
-        "cover": "/_a/cover-due-shift.460d7a813f.png",
-        "href": "/ja/games/due-shift",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/ja/games/pumpoko",
         "external": false
       }
     ]

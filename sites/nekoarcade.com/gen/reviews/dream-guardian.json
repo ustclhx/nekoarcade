@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-12",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Cozy top-down defender where a teddy bear knight guards a sleeping child by slashing shadow nightmares while letting dream sheep through; in Stage 1 the Sleep bar drains fast once Shades reach the bed.",
+    "ja": "剣と盾を持ったテディベア騎士が眠る子どもを悪夢の影から守りつつ良い夢の羊だけを通す見下ろしアクションで、第1面は影がベッドに近づくと睡眠ゲージの減りが速いです。",
+    "zh": "俯视角动作守护游戏，操控手持剑盾的泰迪熊骑士守在熟睡孩子床边挥剑驱逐暗影噩梦、同时放行美梦小羊；第 1 关暗影靠近床边后睡眠值掉得很快。"
+  },
+  "detail": {
+    "title": {
+      "en": "Dream Guardian: Teddy Bear Defender Made with Claude",
+      "ja": "Dream Guardian｜テディベア騎士の悪夢防衛 - Neko Arcade",
+      "zh": "Dream Guardian：泰迪熊骑士守护梦境 - Neko Arcade"
+    },
+    "description": {
+      "en": "Dream Guardian is a free Godot browser game made with Claude: move with WASD and swing with Space to banish nightmares without hitting good dreams.",
+      "ja": "Dream GuardianはClaudeで作られた無料のGodotアクション。テディベア騎士をWASDとスペースで操り、悪夢だけ追い払って子どもの眠りを守ります。試遊メモと評価つき。",
+      "zh": "Dream Guardian 是用 Claude 做的免费 Godot 网页动作守护游戏：用 WASD 和空格操控泰迪熊骑士驱逐噩梦、放行美梦。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Dream Guardian",
+      "ja": "Dream Guardian ─ テディベア騎士の悪夢防衛アクション",
+      "zh": "Dream Guardian（梦境守护熊）"
+    },
+    "lead": {
+      "en": "Patrol the blue bedroom rug as a sword-and-shield teddy bear knight, slashing creeping Shades while letting fluffy Sheep dreams reach the sleeping child.",
+      "ja": "青い円形ラグの上で剣と盾を手にしたテディベア騎士を操り、迫る悪夢「Shade」だけを斬り払って良い夢の「Sheep」を子どもへ届ける見下ろしアクションです。",
+      "zh": "化身手持剑盾的泰迪熊骑士在圆形蓝地毯上巡逻，挥剑击退靠近小床的暗影噩梦，同时小心放行飘向熟睡孩子的美梦小羊。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou guard a sleeping child in the center of a round blue rug using WASD to move and Space to swing your sword: banish incoming nightmares like Shades while avoiding hitting good dreams like Sheep so the child's 20-point Sleep bar lasts until dawn. Across repeated attempts on Stage 1 (\"STAGE 1 - DRIFTING OFF\"), we read the pre-stage card separating Dreams (Sheep) and Nightmares (Shade), patrolled around the bed slashing Shades, and checked the Sleep, Dreams, Shards, and Stardust HUD. Our best Stage 1 attempt delivered 1/2 Dreams before Shades drained the Sleep bar and triggered the \"The child woke up!\" summary (Nightmares banished 0/4, Dreams delivered 1/2, Popped 0 - Eaten 0).\n\n## What stood out & little snags\n\nThe hand-built Blender teddy knight with generated textures, storybook bedroom art, and Claude-transcribed Moonlight Sonata soundtrack feel warm and immediately readable, with zero errors or crashes. However, Stage 1's Sleep bar drains fast once Shades reach the bed, movement only accepts WASD (no arrow keys), pressing Space without clicking the canvas first scrolls the itch.io page, and itch.io's top-right buttons partially cover the \"Dream Guardian\" title.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the 960×540 embed scales down at the top and has no on-screen touch controls for WASD or Space, making it unplayable on phones. Directed by z20k for Ultimate AI-Powered Game Jam #7 using Claude (Anthropic) for design, code, copy, and MIDI transcription alongside FLUX.2 klein and Stable Diffusion XL for edited art assets; see player reactions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379221).",
+      "ja": "## 遊んでみて\n\n青い円形ラグの中央で眠る子どもを守るため、WASDで移動・スペースキーで剣を振り、迫る悪夢「Shade」を追い払いつつ良い夢の「Sheep」は斬らずに通して20ポイントの睡眠ゲージ（Sleep）を夜明けまで保つ見下ろしアクションです。試遊では第1面「STAGE 1 - DRIFTING OFF」を繰り返し挑戦し、Dreams（Sheep）とNightmares（Shade）を2列で示す開始前カードや上部のSleep／Dreams／Shards／Stardust表示を確認しながら、ベッドの周囲を回って斬撃で迎撃しました。試遊中の最良記録は良い夢を1/2届けたところで睡眠ゲージが尽き、「The child woke up!」精算（Nightmares banished 0/4・Dreams delivered 1/2・Popped 0 - Eaten 0）となりました。\n\n## よかった点と引っかかった点\n\nBlender手製モデルに生成テクスチャを貼ったテディベア騎士と絵本調の寝室アート、ClaudeがMIDI化した『月光』BGMの雰囲気がとても温かく、開始前カードのおかげでルールが直感的に分かりエラーも出ませんでした。ただ第1面から影がベッドに触れると睡眠ゲージの減りが速くシビアで、移動はWASDのみ（矢印キー非対応）、キャンバス未フォーカス時にスペースを押すとitch.io外枠がスクロールしてしまい、タイトル右端もitch.ioの右上ボタンに少し隠れます。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは960×540枠が上部に縮小表示され、WASDやスペースに相当するタッチボタンもないため非対応です。作者は z20k（Ultimate AI-Powered Game Jam #7 参加作）、設計・コード・文章・MIDI編曲に Claude（Anthropic）、画像素材に FLUX.2 klein と Stable Diffusion XL を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379221)で読めます。",
+      "zh": "## 我们玩下来\n\n在圆形蓝地毯中央守着熟睡的孩子，用 WASD 移动、空格挥剑驱逐暗影噩梦（Shade），同时放行飘向孩子的美梦小羊（Sheep），护住 20 点睡眠值（Sleep）撑到黎明。试玩中我们反复挑战第 1 关「STAGE 1 - DRIFTING OFF」，看过把 Dreams（Sheep）与 Nightmares（Shade）分列清楚的关前卡片，绕着小床挥剑拦截暗影，并查看了顶部 Sleep / Dreams / Shards / Stardust 状态栏。多次尝试里我们最好放行了 1/2 个美梦，随后暗影耗尽睡眠值弹出「The child woke up!」结算（Nightmares banished 0/4、Dreams delivered 1/2、Popped 0 - Eaten 0）。\n\n## 亮点和小毛病\n\nBlender 手工建模加生成贴图的泰迪熊骑士、绘本风卧室画面，以及 Claude 编曲的《月光奏鸣曲》MIDI 配乐既可爱又温馨，关前提示卡几乎零门槛上手，运行稳定无报错。不过第 1 关暗影靠床后睡眠值掉得很快、容错偏紧，移动只支持 WASD 不支持方向键，没点中画布时按空格会直接滚动 itch.io 外页，标题页右侧的 Dream Guardian 字样也会被 itch.io 悬浮按钮挡住一部分。\n\n## 手机和作者\n\n390 像素宽触屏上 960×540 画面整体缩在顶部，全程依赖键盘 WASD 与空格且没有触屏按键，属于不可玩。作者 z20k（Ultimate AI-Powered Game Jam #7 参赛作），设计、代码、文案与配乐 MIDI 转写使用 Claude（Anthropic），精灵与图标素材使用 FLUX.2 klein 与 Stable Diffusion XL；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-7/rate/5379221)。"
+    }
+  }
+}
