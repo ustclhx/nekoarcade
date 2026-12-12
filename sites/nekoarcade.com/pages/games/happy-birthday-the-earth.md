@@ -1,7 +1,7 @@
 ---
 {
-  "title": "HAPPY BIRTHDAY THE EARTH!!!: Geological History Clicker Made with KIRO & Gemini",
-  "description": "HAPPY BIRTHDAY THE EARTH!!! is a free browser clicker made by ryokucha-yunomi with KIRO and Gemini where you blow out birthday candles from the Hadean eon to today. Includes our play notes and ratings.",
+  "title": "HAPPY BIRTHDAY THE EARTH!!!: Geological History Clicker",
+  "description": "HAPPY BIRTHDAY THE EARTH!!! is a free browser clicker (KIRO & Gemini): blow out birthday candles from the Hadean eon to today. Includes play notes & ratings.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -220,9 +220,10 @@
         "href": "/games/due-shift",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-12"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played
