@@ -235,4 +235,4 @@
 
 ## 手机和作者
 
-390 像素宽触屏上，游戏本体自带清晰的大按钮 390×844 竖版排版，不过在 itch.io 页面默认的 1280×800 嵌入框里会被缩成偏小的横条，需点右下角全屏才好用，属于部分可玩。作者为日本创作者 Neko-Hado Project（Ultimate AI-Powered Game Jam #4 参赛作），图像、音效与代码使用 Bing、Claude Code 与 ChatGPT；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328)。
+390 像素宽触屏上，游戏本体自带清晰的大按钮 390×844 竖版排版，不过在 itch.io 页面默认的 1280×800 嵌入框里会被缩成偏小的横条，需点右下角全屏才好用，属于部分可玩。作者 Neko-Hado Project（Ultimate AI-Powered Game Jam #4 参赛作），图像、音效与代码使用 Bing、Claude Code 与 ChatGPT；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328)。

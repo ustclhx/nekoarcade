@@ -1,6 +1,6 @@
 ---
 {
-  "title": "trick or logic!: Nonogram Meets Minesweeper - Neko Arcade",
+  "title": "trick or logic!: Nonogram Meets Minesweeper",
   "description": "trick or logic! is a free Japanese/English browser puzzle by readmaster combining Nonogram clues with Minesweeper pumpkin traps. Play notes and scores inside.",
   "kind": "page",
   "status": "ready",
@@ -235,4 +235,4 @@ Blending Nonograms and Minesweeper clicks together naturally, the candy reveal a
 
 ## On phones & credits
 
-On a 390-pixel touch screen, the 700×800 iframe overflows off the right edge—clipping the right half of the title and Start Game button—and right-click flagging is awkward on touch, making it partially playable. Made by Japanese creator readmaster for Ultimate AI-Powered Game Jam #5 using Codex (WebSim) and Gemini-Flash for images, SFX, and code (with royalty-free BGM by alaki paca); see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271).
+On a 390-pixel touch screen, the 700×800 iframe overflows off the right edge—clipping the right half of the title and Start Game button—and right-click flagging is awkward on touch, making it partially playable. Made by readmaster for Ultimate AI-Powered Game Jam #5 using Codex (WebSim) and Gemini-Flash for images, SFX, and code (with royalty-free BGM by alaki paca); see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271).

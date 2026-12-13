@@ -235,4 +235,4 @@
 
 ## スマホと作者
 
-390ピクセル幅のスマホではitch.ioページだと960×600枠が上部に縮小表示され、直接縦画面で開くとUIは縦向きに再配置されるものの3D盤の左右端が画面縁にかなり近づくため部分対応です。作者は日本の haruka_apps（Ultimate AI-Powered Game Jam #4 参加作）、コードと3D盤設計・キャラクター美術・全432セリフのボイス・シナリオに Claude・ChatGPT・ElevenLabs eleven_v3 を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5067641)で読めます。
+390ピクセル幅のスマホではitch.ioページだと960×600枠が上部に縮小表示され、直接縦画面で開くとUIは縦向きに再配置されるものの3D盤の左右端が画面縁にかなり近づくため部分対応です。作者は haruka_apps（Ultimate AI-Powered Game Jam #4 参加作）、コードと3D盤設計・キャラクター美術・全432セリフのボイス・シナリオに Claude・ChatGPT・ElevenLabs eleven_v3 を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5067641)で読めます。

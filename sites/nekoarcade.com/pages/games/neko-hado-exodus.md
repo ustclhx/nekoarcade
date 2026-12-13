@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Neko-Hado Exodus",
-    "lead": "Build a 15-card cat deck across a 10-floor branching run where one active Nyanko, two bench slots, rising Wave Points, and one action per turn keep every match tactical.",
+    "lead": "Climb a 10-floor branching run with one active Nyanko, two bench slots, rising Wave Points, and one action per turn, switching between English and Japanese anytime on the title screen.",
     "cover_alt": "Screenshot of Neko-Hado Exodus",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Neko-Hado Project's itch.io page. We link to the original instead of copying it.",
@@ -235,4 +235,4 @@ Recent updates added glowing playable-card highlights, pre-play preview popups, 
 
 ## On phones & credits
 
-On a 390-pixel touch screen, the game itself renders a crisp dedicated 390×844 portrait layout with large touch buttons, though itch.io's default 1280×800 page frame shrinks it into a small horizontal strip until you tap full screen, making it partially playable. Made by Japanese creator Neko-Hado Project for Ultimate AI-Powered Game Jam #4 using Bing, Claude Code, and ChatGPT for images, sound, and code; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328).
+On a 390-pixel touch screen, the game itself renders a crisp dedicated 390×844 portrait layout with large touch buttons, though itch.io's default 1280×800 page frame shrinks it into a small horizontal strip until you tap full screen, making it partially playable. Made by Neko-Hado Project for Ultimate AI-Powered Game Jam #4 using Bing, Claude Code, and ChatGPT for images, sound, and code; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328).

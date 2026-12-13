@@ -235,4 +235,4 @@
 
 ## スマホと作者
 
-390ピクセル幅のスマホでは700×800枠が右端から大きくはみ出してタイトルやStart Gameボタンの右側が切れ、タッチでの右クリック旗立ても扱いにくいため部分対応です。作者は日本の readmaster（Ultimate AI-Powered Game Jam #5 参加作）、画像・SE・コードに Codex（WebSim）と Gemini-Flash を使用（BGMはフリー楽曲『カボチャの化け物襲来』）。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271)で読めます。
+390ピクセル幅のスマホでは700×800枠が右端から大きくはみ出してタイトルやStart Gameボタンの右側が切れ、タッチでの右クリック旗立ても扱いにくいため部分対応です。作者は readmaster（Ultimate AI-Powered Game Jam #5 参加作）、画像・SE・コードに Codex（WebSim）と Gemini-Flash を使用（BGMは alaki paca 作曲のフリー楽曲『カボチャの化け物襲来』）。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271)で読めます。

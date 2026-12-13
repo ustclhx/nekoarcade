@@ -90,7 +90,7 @@
     },
     "tab": "",
     "h1": "Neko-Hado Exodus（猫波動エクソダス）",
-    "lead": "前衛ネコ1匹とベンチ2匹、毎ターン伸びるWPと「1ターン1行動」の制約で戦うサイバーパンク猫カードローグライク。タイトル画面から日本語と英語をいつでも切り替えられます。",
+    "lead": "前衛ネコ1匹とベンチ2匹、毎ターン伸びるWPと「1ターン1行動」の制約で10階層の分岐マップに挑むサイバーパンク猫カードローグライク。タイトル画面から日本語と英語をいつでも切り替えられます。",
     "cover_alt": "Neko-Hado Exodusのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのNeko-Hado Projectさんのページで遊べます。コピーせずそのままリンクしています。",
@@ -235,4 +235,4 @@
 
 ## スマホと作者
 
-390ピクセル幅のスマホではゲーム本体自体はボタンの大きい見やすい390×844縦画面レイアウトに対応しますが、itch.ioページの標準1280×800枠では横長に小さく縮小され右下から全画面化が必要なため部分対応です。作者は日本の Neko-Hado Project（Ultimate AI-Powered Game Jam #4 参加作）、画像・サウンド・コードに Bing・Claude Code・ChatGPT を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328)で読めます。
+390ピクセル幅のスマホではゲーム本体自体はボタンの大きい見やすい390×844縦画面レイアウトに対応しますが、itch.ioページの標準1280×800枠では横長に小さく縮小され右下から全画面化が必要なため部分対応です。作者は Neko-Hado Project（Ultimate AI-Powered Game Jam #4 参加作）、画像・サウンド・コードに Bing・Claude Code・ChatGPT を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328)で読めます。

@@ -1,7 +1,7 @@
 ---
 {
   "title": "trick or logic!：数织加扫雷万圣节解谜 - Neko Arcade",
-  "description": "trick or logic! 是日本作者 readmaster 做的免费日英解谜：结合数织外框数字和扫雷格内数字避开南瓜陷阱。附试玩记录和评分。",
+  "description": "trick or logic! 是 readmaster 做的免费日英解谜：结合数织外框数字和扫雷格内数字避开南瓜陷阱。附试玩记录和评分。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -235,4 +235,4 @@
 
 ## 手机和作者
 
-390 像素宽触屏上，700×800 嵌入框向右溢出屏幕，标题和 Start Game 按钮右侧被截断，触屏下右键插旗也不太顺手，属于部分可玩。作者为日本创作者 readmaster（Ultimate AI-Powered Game Jam #5 参赛作），图像、音效与代码使用 Codex（WebSim）与 Gemini-Flash（配乐采用免费曲目《カボチャの化け物襲来》）；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271)。
+390 像素宽触屏上，700×800 嵌入框向右溢出屏幕，标题和 Start Game 按钮右侧被截断，触屏下右键插旗也不太顺手，属于部分可玩。作者 readmaster（Ultimate AI-Powered Game Jam #5 参赛作），图像、音效与代码使用 Codex（WebSim）与 Gemini-Flash（配乐采用 alaki paca 创作的免费曲目《カボチャの化け物襲来》）；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271)。

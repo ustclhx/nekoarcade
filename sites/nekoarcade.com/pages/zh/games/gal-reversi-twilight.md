@@ -235,4 +235,4 @@
 
 ## 手机和作者
 
-390 像素宽触屏上，itch.io 嵌入页把 960×600 画面等比缩在顶部；直开竖屏时界面按钮会自适应重排，但 3D 棋盘左右边列较贴近屏幕边缘，属于部分可玩。作者为日本创作者 haruka_apps（Ultimate AI-Powered Game Jam #4 参赛作），代码与 3D 棋盘架构、立绘美术、全 432 句语音与剧情使用 Claude、ChatGPT 与 ElevenLabs eleven_v3；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5067641)。
+390 像素宽触屏上，itch.io 嵌入页把 960×600 画面等比缩在顶部；直开竖屏时界面按钮会自适应重排，但 3D 棋盘左右边列较贴近屏幕边缘，属于部分可玩。作者 haruka_apps（Ultimate AI-Powered Game Jam #4 参赛作），代码与 3D 棋盘架构、立绘美术、全 432 句语音与剧情使用 Claude、ChatGPT 与 ElevenLabs eleven_v3；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5067641)。
