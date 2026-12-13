@@ -265,11 +265,11 @@
   "page:/zh/new": "41e48dffcffa6c85",
   "page:/zh/privacy": "dbe55ff11ad41cab",
   "page:/zh/terms": "643a33c3f346a2cd",
-  "site": "38ab1622dd8163e0",
+  "site": "616ef956f2811608",
   "theme:detail.html": "4b08042b74f8b4cd",
   "theme:directory.html": "f530dad8f5f0988e",
   "theme:game.html": "443f8a609da1dd78",
-  "theme:layout.html": "6c3e34d7c3cf5517",
+  "theme:layout.html": "cb21f80603588f5d",
   "theme:legal.html": "7101540923da3d54",
   "theme:page.html": "09f8cdbafdf79e48",
   "theme:partials/card.html": "196d80968ddc3a09",
@@ -284,5 +284,5 @@
   "theme:partials/scores.html": "e41a64686c2e56f0",
   "theme:partials/social.html": "b869d678f248ea3f",
   "theme:script.js": "2c356957c65738f5",
-  "theme:style.css": "8f3bc712ba4296f3"
+  "theme:style.css": "c63e2ec9b11e37a6"
 }
