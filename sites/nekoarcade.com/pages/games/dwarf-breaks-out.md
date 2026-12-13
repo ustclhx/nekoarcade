@@ -1,0 +1,238 @@
+---
+{
+  "title": "Dwarf Breaks Out: Roguelite Brick-Breaker (Claude)",
+  "description": "Dwarf Breaks Out is a free browser roguelite brick-breaker made with Claude and Nanogram: bounce pickaxes, draft boons and relics, and battle 13 bosses.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "Dwarf Breaks Out",
+    "lead": "Throw your pickaxe like a ball, catch it on your dwarf's overhead shield, and draft crew picks, boons, and relics across four subterranean acts toward daylight.",
+    "cover_alt": "Screenshot of Dwarf Breaks Out",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on yukajii's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "dwarf-breaks-out",
+      "no": "123",
+      "title": "Dwarf Breaks Out",
+      "author": "yukajii",
+      "author_url": "https://yukajii.itch.io/",
+      "url": "https://yukajii.itch.io/dwarf-breaks-out",
+      "platform": "itch.io",
+      "model": "Claude / Nanogram",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5132801",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-13",
+      "is_played": true,
+      "score": "4.6",
+      "scores": {
+        "fun": 5,
+        "polish": 5,
+        "mobile": 3,
+        "ai_use": 5
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        }
+      ],
+      "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5132801"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/games/neko-hado-exodus",
+        "external": false
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/games/wardian",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+You steer your dwarf left and right with the mouse to bounce pickaxes into rock layers, click to throw, lose a heart whenever a pick hits the floor, and press E or right-click to unleash your charged Grudge super. Playing all-rounder Brann (5 hearts, Cave-In Grudge) in Act 1 ("THE DIRT MINE", 20 to daylight), we smashed open the first chest to complete the "BREAKING GROUND" milestone (10 ore), drafted the Hunter Pick crew pick from a three-way boon screen, racked up a 16×2 chain, assembled 4 crew picks, and picked up the "BOMB SATCHEL" relic (double bomb-block blast range). We pushed all the way to the Act 1 boss "STONE GOLEM" (16 to daylight), broke through its brick barrier past its half-health enrage, and chipped it down to a sliver of HP at 1,680 score, 60 gold, and 3/5 hearts remaining.
+
+## What stood out & little snags
+
+The hand-painted cavern art, widescreen desktop side panels, instant interactive tutorial, hoverable boon tooltips, and chaotic volley of crew picks feel snappy and addictive with zero errors. Once multiple crew picks and drops fill the shaft, the lower playfield gets busy enough that catching your main pick is easy to miss, and itch.io's default 912×512 embed clips horizontally on narrow screens.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the game itself switches cleanly into a dedicated 390×844 portrait layout with "DRAG MOVES · TAP THROWS" touch controls when played full screen, but inside itch.io's default 912-wide page embed the shaft overflows off the right edge, making it partially playable. Made by yukajii for Ultimate AI-Powered Game Jam #6 using Nanogram and Claude across code, text, art, and music (with CC0 music by Abstraction and SFX by Kenney); read player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5132801).

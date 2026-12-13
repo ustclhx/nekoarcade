@@ -1,0 +1,238 @@
+---
+{
+  "title": "Wardian: Worlds Under Glass — 3D Terrarium (Claude)",
+  "description": "Wardian: Worlds Under Glass is a free 3D terrarium idle game made with Claude Code and Codex: wake 17 worlds under glass, gather life, and invite fairies.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "Wardian: Worlds Under Glass",
+    "lead": "Touch and hold miniature habitats sealed inside 17 glass vessels to bring code-built 3D worlds to life, gather life from glowing spirits, and invite fairy keepers.",
+    "cover_alt": "Screenshot of Wardian: Worlds Under Glass",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on Atlas's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "wardian",
+      "no": "128",
+      "title": "Wardian: Worlds Under Glass",
+      "author": "Atlas",
+      "author_url": "https://atlas-house.itch.io/",
+      "url": "https://atlas-house.itch.io/wardian",
+      "platform": "itch.io",
+      "model": "Claude Code / OpenAI Codex / Suno",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5200393",
+      "mobile_text": "Plays well with touch",
+      "played": "2026-12-13",
+      "is_played": true,
+      "score": "4.4",
+      "scores": {
+        "fun": 4,
+        "polish": 5,
+        "mobile": 4,
+        "ai_use": 5
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        }
+      ],
+      "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+      "community": "5 / 5 on itch.io (1 ratings)",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5200393"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/games/dwarf-breaks-out",
+        "external": false
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/games/neko-hado-exodus",
+        "external": false
+      },
+      {
+        "no": "101",
+        "title": "Fill to the Line",
+        "model": "Claude Code",
+        "score": "4.2",
+        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
+        "href": "/games/fill-to-the-line",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+From a snowy study lined with 17 sleeping glass vessels, you open a vessel and click or hold glowing nodes to restore water, moss, and boughs while rotating the 3D terrarium with drag or arrow keys, gathering life from ripe spirits to invite fairy keepers. We entered the first vessel, "The Verdant Cathedral," and logged 406 touches to reach 57% restoration with 71 life saved. We grew both "Release the spring" and "Wake the mossy banks" into full Living habitats, unlocked the water garden, canopy, and hollow nodes, spent 24 life to summon a rain fairy fluttering around the glass (with the next sun fairy listed at 80 life), and logged two entries in the Visitors journal: the kingfisher (seen) and the luna moth (befriended).
+
+## What stood out & little snags
+
+Every 3D world, dithered Gothic brass frame, owl, stream, and fluttering fairy is built and shaded in code without image generators, paired with clean accessible node labels and automatic saving with zero errors. Early progress moves slowly and requires lots of holding or clicking to gather life, and the upgrade and fairy rules are understated until you check "How it works" or experiment.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the game fills the full 390×844 portrait viewport with working touch tending and drag rotation, though the wide study cabinet shrinks into a dim center band with tiny top and bottom icons—overall playable. Made by Atlas (Kay Kovalčík / Atlas House) for Ultimate AI-Powered Game Jam #6 using Claude Code (Claude Opus 5.5) for the full game, OpenAI Codex for the base game, and Suno for music; see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5200393).

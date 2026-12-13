@@ -136,6 +136,48 @@
         "blurb": "全30体の暴走ロボから毎回8体と連戦する横スクロール3Dボスラッシュで、日本語UIのNORMALでKOU-01とRIPPERに挑み各2回の見切りを決め練習モードへ登録しました。"
       },
       {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "author": "yukajii",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/ja/games/dwarf-breaks-out",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ドワーフの盾でツルハシを弾き返して4幕の鉱山を掘り進むローグライト・ブロック崩しで、Brannで16連撃×2や4本の仲間ツルハシを揃え第1幕ボス「STONE GOLEM」を残りわずかまで追い詰めました。"
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "author": "Neko-Hado Project",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/ja/games/neko-hado-exodus",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "前衛1匹＋ベンチ2匹で戦う日英切替対応のサイバーパンク猫ローグライクカードゲームで、チュートリアル戦をHP16対0で制しブースター戦1階ではATK12まで強化して16ターン目まで戦いました。"
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "author": "Atlas",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/ja/games/wardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "コード描画の立体ミニチュア世界をガラス瓶の中で蘇らせる癒やし系放置クリッカーで、406回のタッチで『The Verdant Cathedral』を57%まで修復し雨の妖精を招きオオミズアオと仲良くなりました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -190,6 +232,34 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "夢カセットをクイック洗浄で純度アップ・ディープ洗浄でICE除去しつつ巡回へ賄賂をさばく3夜のサイバーパンク経営シムで、第1夜は残り53秒で売上$762/$500とノルマを大きく突破しました。"
+      },
+      {
+        "no": "124",
+        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
+        "author": "haruka_apps",
+        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
+        "href": "/ja/games/gal-reversi-twilight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "アニメ調ギャルと対局できワンタップでホラー切替も備えたThree.js製3Dリバーシで、中盤33対20までリードしながら角を奪われ日向ナツメに16対48で逆転負けする歯ごたえを味わいました。"
+      },
+      {
+        "no": "126",
+        "title": "Pumpkin by Midnight",
+        "author": "pixel-pineapple",
+        "model": "Claude Code / Nano Banana 2",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
+        "href": "/ja/games/pumpkin-by-midnight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ゲームエンジンなしの純HTML5で作られたワンボタンのシンデレラ風ハロウィンランナーで、第1夜を23時43分・星火109個まで走り抜け23時15分のカボチャ変身やカブおばあさんの妨害を体験しました。"
       },
       {
         "no": "17",

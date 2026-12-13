@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-13",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1.",
+    "ja": "前衛1匹＋ベンチ2匹で戦う日英切替対応のサイバーパンク猫ローグライクカードゲームで、チュートリアル戦をHP16対0で制しブースター戦1階ではATK12まで強化して16ターン目まで戦いました。",
+    "zh": "日英双语赛博朋克猫咪肉鸽构筑卡牌对战游戏，1 上场 2 替补配五属性相克；我们以 16 比 0 HP 赢下教学战，并在正式ブースター战第 1 阶把主力猫叠到 ATK 12 激战至第 16 回合。"
+  },
+  "detail": {
+    "title": {
+      "en": "Neko-Hado Exodus: Cyberpunk Cat Card Roguelike (Claude)",
+      "ja": "Neko-Hado Exodus｜猫のローグライクカード - Neko Arcade",
+      "zh": "Neko-Hado Exodus：赛博猫咪肉鸽卡牌 - Neko Arcade"
+    },
+    "description": {
+      "en": "Neko-Hado Exodus is a free bilingual browser cat card roguelike made with Claude Code: climb 10 branching floors with 98 cards and five-type matchups.",
+      "ja": "Neko-Hado ExodusはClaude Code等で作られた無料の日英対応猫カードローグライク。98種のカードと5属性相性で10階層に挑みます。試遊メモと評価つき。",
+      "zh": "Neko-Hado Exodus 是用 Claude Code 等做的免费日英猫咪肉鸽卡牌网页游戏：98 张卡牌、五属性相克闯 10 层路线。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Neko-Hado Exodus",
+      "ja": "Neko-Hado Exodus（猫波動エクソダス）",
+      "zh": "Neko-Hado Exodus（猫波动出埃及记）"
+    },
+    "lead": {
+      "en": "Climb a 10-floor branching run with one active Nyanko, two bench slots, rising Wave Points, and one action per turn, switching between English and Japanese anytime on the title screen.",
+      "ja": "前衛ネコ1匹とベンチ2匹、毎ターン伸びるWPと「1ターン1行動」の制約で10階層の分岐マップに挑むサイバーパンク猫カードローグライク。タイトル画面から日本語と英語をいつでも切り替えられます。",
+      "zh": "带上 1 名上场猫与 2 名替补席闯荡 10 层分支路线，靠每回合增长的波动点与「每回合一次行动」取舍展开策略对决，标题页可随时切换日英界面。"
+    },
+    "body": {
+      "en": "## What we played\n\nEach battle puts one active Nyanko in front with two on the bench, using a five-type matchup chart, growing Wave Points (WP), and a strict rule of one action per turn (attack, skill, or swap). Switching to Japanese on the title screen, we first completed the full Tutorial Battle—summoning Duel Robo, Tiger Cat, and Pyro Mouse alongside Wave cards like Wild Power, Wave Iron Ball, and Grand Showdown, finishing the CPU off with a D12 roll of 10 from Pyro Mouse for a 16/20 to 0/20 HP win. Next we entered a Booster Run (\"巡礼の路 ★☆☆\", 10 branching floors), picked the Beast deck (\"獣王の霊天使\") out of four options, kept our opening hand against Floor 1's \"迷い猫の群れ,\" buffed \"こんとんのじゅうおう\" to 12 ATK with Crystal Gear and Wave cards, and pushed to Turn 16 at 16/20 HP versus the enemy's 8/20 HP (71 entries logged in the battle log).\n\n## What stood out & little snags\n\nRecent updates added glowing playable-card highlights, pre-play preview popups, an Auto-End Turn toggle, and bottom hint text; the learn-by-playing tutorial and clean action log make the rules easy to pick up with zero errors. Audio starts muted by default (toggleable top-right), and every card requires confirming \"場に出す\" inside its preview popup, which adds extra taps when chaining cheap cards.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the game itself renders a crisp dedicated 390×844 portrait layout with large touch buttons, though itch.io's default 1280×800 page frame shrinks it into a small horizontal strip until you tap full screen, making it partially playable. Made by Neko-Hado Project for Ultimate AI-Powered Game Jam #4 using Bing, Claude Code, and ChatGPT for images, sound, and code; see player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328).",
+      "ja": "## 遊んでみて\n\n前衛ネコ1匹とベンチ2匹、5属性相性と毎ターン増えるWP（波動ポイント）、そして「攻撃・スキル・交代は1ターンに1回だけ」というルールで戦うローグライクカードバトルです。試遊ではタイトル画面で日本語へ切り替え、まずチュートリアル戦を完走。決闘ロボ、もうこのとらねこ、パイロマウスを展開しつつ野性の力・波動鉄球・大決戦などの波動カードを使い、最後はパイロマウスのD12ロールで出たATK10で押し切りHP16/20対0/20で勝利しました。続いて本番の「ブースター戦（巡礼の路 ★☆☆、全10階層の分岐マップ）」に入り、4デッキから「獣王の霊天使」を選択。1階の「迷い猫の群れ」では初期手札をキープして戦い、「こんとんのじゅうおう」を結晶装備「待ったなし」と波動カードでATK12まで強化し、16ターン目に自分HP16/20・相手HP8/20（行動ログ71件）まで追い詰めています。\n\n## よかった点と引っかかった点\n\n出せるカードのハイライトや確認ポップアップ、自動終了トグル、下部ヒント表示まで丁寧に整えられており、実践形式のチュートリアルと見やすい行動ログのおかげで迷わず遊べ、エラーもありませんでした。BGMと効果音は初期オフで右上から手動オンにする必要があり、カードを出すたび確認画面の「場に出す」を押す仕様は低コストカードを連打する場面でやや手数が増えます。\n\n## スマホと作者\n\n390ピクセル幅のスマホではゲーム本体自体はボタンの大きい見やすい390×844縦画面レイアウトに対応しますが、itch.ioページの標準1280×800枠では横長に小さく縮小され右下から全画面化が必要なため部分対応です。作者は Neko-Hado Project（Ultimate AI-Powered Game Jam #4 参加作）、画像・サウンド・コードに Bing・Claude Code・ChatGPT を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328)で読めます。",
+      "zh": "## 我们玩下来\n\n战斗采用 1 名上场猫加 2 名替补席、五属性克制表与每回合递增的波动点（WP），每回合只能在攻击、技能或换位里选做一项，标题页随时可切日英界面。试玩我们切到日本語界面先完整打通教学战（チュートリアル戦），先后派出決闘ロボ、もうこのとらねこ、パイロマウス并配合野性の力、波動鉄球、大決戦等波动卡，最后靠パイロマウス掷出 D12 点数 10 一击斩杀，以 HP 16/20 对 0/20 获胜。接着进入正式「ブースター戦（巡礼の路 ★☆☆，10 层分支路线）」，从 4 套牌组里选了「獣王の霊天使」挑战第 1 阶「迷い猫の群れ」，留起手牌多轮对攻，用结晶装备「待ったなし」和波动卡把「こんとんのじゅうおう」叠到 ATK 12，激战至第 16 回合将对手压到 HP 8/20（我方 HP 16/20，右侧行动日志完整记下 71 条操作）。\n\n## 亮点和小毛病\n\n新版已经补齐可出牌高亮、出牌前预览确认、自动结束回合开关和底部操作提示，边打边教的教程和清晰的战斗日志让新手也能很快上手，全程无报错。小毛病是背景音乐与音效默认关闭、要手动点右上角开启，而且每打一张卡都得点确认面板里的「場に出す」，连出多张低费牌时步骤稍多。\n\n## 手机和作者\n\n390 像素宽触屏上，游戏本体自带清晰的大按钮 390×844 竖版排版，不过在 itch.io 页面默认的 1280×800 嵌入框里会被缩成偏小的横条，需点右下角全屏才好用，属于部分可玩。作者 Neko-Hado Project（Ultimate AI-Powered Game Jam #4 参赛作），图像、音效与代码使用 Bing、Claude Code 与 ChatGPT；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-4/rate/5023328)。"
+    }
+  }
+}

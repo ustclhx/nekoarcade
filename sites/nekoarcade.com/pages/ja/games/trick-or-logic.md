@@ -1,0 +1,238 @@
+---
+{
+  "title": "trick or logic!｜お絵かきロジック×地雷推理 - Neko Arcade",
+  "description": "trick or logic!はreadmaster制作の無料日英対応パズル。外枠のロジック数字とマス内の地雷数字を組み合わせてカボチャ罠を避けます。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "trick or logic! ─ ノノグラム×マインスイーパー",
+    "lead": "外枠のノノグラム数字から安全なハロウィンお菓子の形を推理し、開けたマスの数字で周囲のイタズラかぼちゃに旗を立てていくハイブリッド論理パズルです。",
+    "cover_alt": "trick or logic!のゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのreadmasterさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "trick-or-logic",
+      "no": "127",
+      "title": "trick or logic!",
+      "author": "readmaster",
+      "author_url": "https://readmaster.itch.io/",
+      "url": "https://readmaster.itch.io/trick-or-logic",
+      "platform": "itch.io",
+      "model": "Codex (WebSim) / Gemini-Flash",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-13",
+      "is_played": true,
+      "score": "4.0",
+      "scores": {
+        "fun": 5,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
+      "community": "itch.ioで 3 / 5（1件）",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/ja/games/dwarf-breaks-out",
+        "external": false
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/ja/games/neko-hado-exodus",
+        "external": false
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/ja/games/wardian",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+外枠の行列数字でお菓子の形を推理して安全に開け、開いたマスの数字から周囲8マスのイタズラかぼちゃを見抜いて旗を立てるハイブリッドパズルです。ライフは3つ（👻）、EASY／NORMAL難易度と日本語・英語の切替に対応します。試遊ではNORMALで4ステージを連続クリアして第5ステージへ到達しました。3×3のSTAGE 00 PRACTICE（0670点・00:55）、5×5のSTAGE 01 PRACTICE 2（2017点・01:29、かぼちゃ4個を無傷で完答）、5×5のSTAGE 02 棒付きキャンディ（1690点・00:43、終盤の二択で1ライフ減りつつクリア）、5×5のSTAGE 03 ジンジャーブレッド（1380点・00:43、かぼちゃ8個を完全推理で無傷クリア）を突破し、かぼちゃ11個の6×6盤STAGE 04でもグミを7マス開いています。
+
+## よかった点と引っかかった点
+
+お絵かきロジックとマインスイーパーの噛み合わせが気持ちよく、お菓子が弾ける演出やドラッグ連続オープン・旗／?切替などのUI調整も丁寧でエラーは出ませんでした。一方でSTAGE 02の下角のように終盤どうしても運任せの二択が残る盤面があり、itch.io側の700×800枠も狭い画面では横にはみ出します。
+
+## スマホと作者
+
+390ピクセル幅のスマホでは700×800枠が右端から大きくはみ出してタイトルやStart Gameボタンの右側が切れ、タッチでの右クリック旗立ても扱いにくいため部分対応です。作者は readmaster（Ultimate AI-Powered Game Jam #5 参加作）、画像・SE・コードに Codex（WebSim）と Gemini-Flash を使用（BGMは alaki paca 作曲のフリー楽曲『カボチャの化け物襲来』）。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271)で読めます。

@@ -173,6 +173,48 @@
         "blurb": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters."
       },
       {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "author": "yukajii",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/games/dwarf-breaks-out",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Roguelite brick-breaker where your dwarf catches flying pickaxes on a shield to dig through four acts; playing Brann, we hit a 16×2 chain, built a four-pick crew, and chipped the Act 1 Stone Golem boss down to a sliver."
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "author": "Neko-Hado Project",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/games/neko-hado-exodus",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1."
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "author": "Atlas",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/games/wardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Quiet 3D glass-terrarium clicker where every miniature world is shaded in code; across 406 touches we restored The Verdant Cathedral to 57%, summoned a rain fairy, and befriended a luna moth."
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -243,6 +285,34 @@
         "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
       },
       {
+        "no": "124",
+        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
+        "author": "haruka_apps",
+        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
+        "href": "/games/gal-reversi-twilight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "3D Three.js Reversi with anime gyaru partners and a one-tap Horror switch; we tested the candlelit Horror menu, used Luna's skill to lead 33–20 midgame, and still lost 16–48 after Natsume swept the corners."
+      },
+      {
+        "no": "126",
+        "title": "Pumpkin by Midnight",
+        "author": "pixel-pineapple",
+        "model": "Claude Code / Nano Banana 2",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
+        "href": "/games/pumpkin-by-midnight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "One-button Cinderella Halloween runner built in pure HTML5 without an engine; we dashed to 23:43 on Night 1 with 109 sparks, rolling as a plain pumpkin at 23:15 and dodging Granny Rutabaga."
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -269,6 +339,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Music-making auto-chess that won Ultimate AI-Powered Game Jam #7: every unit you place layers live audio tracks, and our 3-unit squad with two EDM units led Round 1 across all three early phases."
+      },
+      {
+        "no": "127",
+        "title": "trick or logic!",
+        "author": "readmaster",
+        "model": "Codex (WebSim) / Gemini-Flash",
+        "score": "4.0",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
+        "href": "/games/trick-or-logic",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Halloween logic puzzle fusing Nonograms with Minesweeper across 3 lives and bilingual UI; on Normal we cleared Stages 00 through 03—including spotless sweeps of Stages 01 and 03—and opened Stage 04's 6×6 grid."
       },
       {
         "no": "95",
@@ -1840,18 +1924,18 @@
       }
     ],
     "sign": {
-      "count": "122 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga",
+      "count": "128 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "TRICK OR RUTABAGA"
+        "title": "Wardian: Worlds Under Glass"
       },
       {
         "label": "New",
-        "title": "PUMPOKO"
+        "title": "trick or logic!"
       },
       {
         "label": "Top rated",
@@ -1888,20 +1972,20 @@
       },
       {
         "rank": "4TH",
-        "title": "Fill to the Line",
-        "model": "Claude Code",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
         "model_px": true,
-        "score": "4.2",
-        "href": "/games/fill-to-the-line",
+        "score": "4.6",
+        "href": "/games/dwarf-breaks-out",
         "external": false
       },
       {
         "rank": "5TH",
-        "title": "Splice the Night",
-        "model": "Claude Code",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
         "model_px": true,
-        "score": "4.2",
-        "href": "/games/splice-the-night",
+        "score": "4.6",
+        "href": "/games/neko-hado-exodus",
         "external": false
       }
     ],

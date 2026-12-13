@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-13",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Roguelite brick-breaker where your dwarf catches flying pickaxes on a shield to dig through four acts; playing Brann, we hit a 16×2 chain, built a four-pick crew, and chipped the Act 1 Stone Golem boss down to a sliver.",
+    "ja": "ドワーフの盾でツルハシを弾き返して4幕の鉱山を掘り進むローグライト・ブロック崩しで、Brannで16連撃×2や4本の仲間ツルハシを揃え第1幕ボス「STONE GOLEM」を残りわずかまで追い詰めました。",
+    "zh": "结合打砖块与肉鸽爬塔的挖矿动作游戏；我们用矮人 BRANN 打出 16×2 连击、凑齐 4 把伴飞镐并拿到炸弹背包遗物，一路打到第 1 幕头目「STONE GOLEM」并将其削至残血。"
+  },
+  "detail": {
+    "title": {
+      "en": "Dwarf Breaks Out: Roguelite Brick-Breaker (Claude)",
+      "ja": "Dwarf Breaks Out｜ドワーフのローグライト崩し - Neko Arcade",
+      "zh": "Dwarf Breaks Out：矮人肉鸽打砖块 - Neko Arcade"
+    },
+    "description": {
+      "en": "Dwarf Breaks Out is a free browser roguelite brick-breaker made with Claude and Nanogram: bounce pickaxes, draft boons and relics, and battle 13 bosses.",
+      "ja": "Dwarf Breaks OutはClaudeとNanogram製の無料ローグライト・ブロック崩し。盾でツルハシを弾き祝福や遺物を集めて13体のボスに挑みます。試遊メモと評価つき。",
+      "zh": "Dwarf Breaks Out 是用 Claude 和 Nanogram 做的免费肉鸽打砖块网页游戏：盾弹镐子、叠祝福遗物战 13 位头目。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Dwarf Breaks Out",
+      "ja": "Dwarf Breaks Out ─ 矮人ローグライト・ブロック崩し",
+      "zh": "Dwarf Breaks Out（矮人突围打砖块）"
+    },
+    "lead": {
+      "en": "Throw your pickaxe like a ball, catch it on your dwarf's overhead shield, and draft crew picks, boons, and relics across four subterranean acts toward daylight.",
+      "ja": "ツルハシをボールのように投げ頭上の盾で弾き返しながら、仲間ツルハシや祝福・遺物を組み合わせて全4幕の地下鉱山から地上を目指すローグライト・ブロック崩しです。",
+      "zh": "把矮人镐子当弹球掷出、举盾反弹接住，在四幕地下矿洞里一路叠伴飞镐、祝福与遗物，砸穿岩层重返日光。"
+    },
+    "body": {
+      "en": "## What we played\n\nYou steer your dwarf left and right with the mouse to bounce pickaxes into rock layers, click to throw, lose a heart whenever a pick hits the floor, and press E or right-click to unleash your charged Grudge super. Playing all-rounder Brann (5 hearts, Cave-In Grudge) in Act 1 (\"THE DIRT MINE\", 20 to daylight), we smashed open the first chest to complete the \"BREAKING GROUND\" milestone (10 ore), drafted the Hunter Pick crew pick from a three-way boon screen, racked up a 16×2 chain, assembled 4 crew picks, and picked up the \"BOMB SATCHEL\" relic (double bomb-block blast range). We pushed all the way to the Act 1 boss \"STONE GOLEM\" (16 to daylight), broke through its brick barrier past its half-health enrage, and chipped it down to a sliver of HP at 1,680 score, 60 gold, and 3/5 hearts remaining.\n\n## What stood out & little snags\n\nThe hand-painted cavern art, widescreen desktop side panels, instant interactive tutorial, hoverable boon tooltips, and chaotic volley of crew picks feel snappy and addictive with zero errors. Once multiple crew picks and drops fill the shaft, the lower playfield gets busy enough that catching your main pick is easy to miss, and itch.io's default 912×512 embed clips horizontally on narrow screens.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the game itself switches cleanly into a dedicated 390×844 portrait layout with \"DRAG MOVES · TAP THROWS\" touch controls when played full screen, but inside itch.io's default 912-wide page embed the shaft overflows off the right edge, making it partially playable. Made by yukajii for Ultimate AI-Powered Game Jam #6 using Nanogram and Claude across code, text, art, and music (with CC0 music by Abstraction and SFX by Kenney); read player thoughts in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5132801).",
+      "ja": "## 遊んでみて\n\nマウス左右移動でドワーフの盾を操り、クリックで投げたツルハシを岩層へ弾き返しながら掘り進むローグライト・ブロック崩しです。床へ落とすとハートが1つ減り、ゲージ満タンでEキーか右クリックの必殺技「Grudge」を放てます。試遊では万能型ドワーフ「BRANN」（ハート5・必殺CAVE-IN）で第1幕「THE DIRT MINE」（20 TO DAYLIGHT）へ挑み、最初の宝箱から「BREAKING GROUND」（報酬10鉱石）を達成して3択祝福から仲間ツルハシ「HUNTER PICK」を獲得。16×2のチェインを決めて仲間ツルハシを4本揃え、宝箱部屋で爆弾ブロックの範囲を2倍にする遺物「BOMB SATCHEL」を拾い、第1幕ボス「STONE GOLEM」（16 TO DAYLIGHT）まで到達しました。ボスの岩壁を崩してHP半減後の怒り状態も突破し、残りHPわずかまで削ってスコア1680・ゴールド60・残りハート3/5まで進めています。\n\n## よかった点と引っかかった点\n\n手描き調の鉱山アートとデスクトップ左右の情報パネル、すぐ遊べる導入チュートリアル、ホバーで読める祝福説明、複数ツルハシが飛び交う連撃の気持ちよさが抜群で不具合もありませんでした。ただ仲間ツルハシや落下物が増えると盾まわりが賑やかすぎて本命の受け損ねが起きやすく、itch.io標準の912×512埋め込み枠は狭い画面だと横にはみ出します。\n\n## スマホと作者\n\n390ピクセル幅のスマホではゲーム本体自体は390×844の縦画面専用UIと「DRAG MOVES · TAP THROWS」操作に切り替わり全画面なら快適ですが、itch.ioの標準埋め込み枠だと912幅のまま右へ切れてしまうため部分対応です。作者は yukajii（Ultimate AI-Powered Game Jam #6 参加作）、コード・文章・アート・音楽全般に Nanogram と Claude を使用（BGMはAbstraction、SEはKenneyのCC0素材も併用）。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5132801)で読めます。",
+      "zh": "## 我们玩下来\n\n鼠标左右移动控制矮人举盾接住反弹的镐子、点击掷出镐子砸穿矿层，漏接落地掉一颗心，怒气槽蓄满后按 E 或右键释放必杀技（Grudge）。试玩我们选用全能型矮人 BRANN（5 颗心、必杀 CAVE-IN）从第 1 幕「THE DIRT MINE」（20 TO DAYLIGHT）开爬，首层敲开宝箱完成「BREAKING GROUND」（奖励 10 矿石）并在三选一祝福里拿了伴飞镐 HUNTER PICK，随后打出 16×2 连击、集齐 4 把伴飞镐并在宝箱房拿到遗物「BOMB SATCHEL」（炸弹砖爆炸范围翻倍）。接着我们一路打进第 1 幕头目「STONE GOLEM」（16 TO DAYLIGHT），击穿石像鬼的砖墙防线把它打入半血狂暴并削到残血，记录 1680 分、60 金币、剩 3/5 心。\n\n## 亮点和小毛病\n\n手绘矿洞与桌面双侧栏状态面板质感扎实，开局自带直接可玩的互动教学和悬停祝福说明，多把伴飞镐齐射与连击反馈非常上头，全程无报错。不过伴飞镐与掉落物变多后盾牌下方信息密集、容易顾此失彼漏接，而且 itch.io 页面默认的 912×512 嵌入框在窄屏会被横向裁切。\n\n## 手机和作者\n\n390 像素宽触屏上，游戏本体自带 390×844 原生竖屏布局和「DRAG MOVES · TAP THROWS」触屏操作（切全屏体验完整），但在 itch.io 默认页面里嵌入框会按 912 宽溢出右侧导致画面被裁，属于部分可玩。作者 yukajii（Ultimate AI-Powered Game Jam #6 参赛作），代码、文本、美术与音乐使用 Nanogram 与 Claude（另用 Abstraction 和 Kenney 的 CC0 音画素材）；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5132801)。"
+    }
+  }
+}
