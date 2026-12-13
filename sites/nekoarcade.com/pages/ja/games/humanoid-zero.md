@@ -220,9 +220,10 @@
         "href": "/ja/games/cinderwatch",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-13"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## 遊んでみて

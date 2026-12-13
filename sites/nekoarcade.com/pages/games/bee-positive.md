@@ -220,9 +220,10 @@
         "href": "/games/pumpoko",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-13"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played

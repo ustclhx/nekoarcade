@@ -1,7 +1,7 @@
 ---
 {
   "title": "Sleepwalk Stage: Pixel Theater Puzzle Game Made with Claude",
-  "description": "Sleepwalk Stage is a free browser puzzle game made with Claude where you toggle theater trapdoors, screens, and lifts to guide a sleepwalking actor to bed. Includes our play notes and ratings.",
+  "description": "Sleepwalk Stage is a free browser puzzle game made with Claude. Use trapdoors, screens, and stage lifts to guide a sleepwalking actor to bed.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -220,9 +220,10 @@
         "href": "/games/pumpoko",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-13"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## What we played
