@@ -47,7 +47,9 @@ for (const [path, first] of Object.entries(firstPages)) {
       const { cards, pagination: nav, h1, lead, canonical } = meta.content as Directory;
       const label = prefix === '/ja' ? `${i + 1}ページ目` : prefix === '/zh' ? `第 ${i + 1} 页` : `Page ${i + 1}`;
       const suffix = i ? ` – ${label}` : '';
-      assert.equal(meta.title, first.title + suffix, url);
+      const brand = prefix ? ' - Neko Arcade' : ' | Neko Arcade';
+      const expectedTitle = i ? first.title.slice(0, -brand.length) + suffix + brand : first.title;
+      assert.equal(meta.title, expectedTitle, `${url} 翻页时页码应放在站名分隔符之前，第一页保留原标题`);
       assert.equal(meta.description, first.description + suffix, url);
       assert.equal(h1, first.h1, url);
       assert.equal(lead, first.lead, url);

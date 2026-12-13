@@ -171,9 +171,10 @@ for (const l of LANGS) {
     for (let n = 1; n <= count; n++) {
       const nav = pagination(path, l, n, count);
       const suffix = n === 1 ? '' : ` – ${pageLabel(l, n)}`;
+      const title = String(meta.title).replace(/ [|-] Neko Arcade$/, `${suffix}$&`);
       const cards = list.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE).map((e) => card(e, l));
       write(nav.pages[n - 1].href, {
-        ...meta, title: `${meta.title}${suffix}`, description: `${meta.description}${suffix}`,
+        ...meta, title, description: `${meta.description}${suffix}`,
         content: { ...content, cards, pagination: nav },
       }, body);
     }
