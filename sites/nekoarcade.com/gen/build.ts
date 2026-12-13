@@ -87,7 +87,9 @@ const released = new Set(batches.flatMap((b) => b.ids));
 // 放开收录那天就是这页的内容更新日期（站点地图 lastmod），增长官按放开日统计收录周期（saas总管 12-07）。中文版不收录，不改。
 const releasedOn = new Map(batches.flatMap((b) => b.ids.map((id) => [id, b.date] as const)));
 const releaseDateOf = (path: string) => (path.startsWith('/zh/') ? undefined : releasedOn.get(/\/games\/([^/]+)$/.exec(path)?.[1] ?? ''));
-const noindexOf = (path: string) => path === '/zh' || path.startsWith('/zh/') || (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!));
+// 页码页用引擎的 noindex：链接可跟随，不进站点地图和 IndexNow。默认规范链接就是当前页。
+const noindexOf = (path: string) => path === '/zh' || path.startsWith('/zh/') || /\/page\/\d+$/.test(path) ||
+  (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!));
 const write = (path: string, meta: Record<string, unknown>, body: string) => {
   meta = { ...meta, noindex: noindexOf(path) };
   const day = releaseDateOf(path);
@@ -96,13 +98,32 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
   mkdirSync(dirname(f), { recursive: true });
   writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
 };
-const uiFor = (l: Lang) => ({ ...ui[l], prefix: PREFIX[l], home: PREFIX[l] || '/' });
+const uiFor = (l: Lang) => {
+  // 翻页文案只写进有分页的列表。
+  const { pagination, page_number, previous, next, previous_label, next_label, ...common } = ui[l];
+  return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
+};
+
+const PAGE_SIZE = 48;
+const pageLabel = (l: Lang, n: number) => ui[l].page_number.replace('{n}', String(n));
+function pagination(path: string, l: Lang, current: number, count: number) {
+  const url = (n: number) => n === 1 ? path : `${path === '/' ? '' : path}/page/${n}`;
+  const t = ui[l];
+  return {
+    label: t.pagination,
+    previous: current > 1 ? { href: url(current - 1), text: t.previous, label: t.previous_label ?? t.previous } : undefined,
+    pages: Array.from({ length: count }, (_, i) => ({
+      href: url(i + 1), number: i + 1, label: pageLabel(l, i + 1), current: i + 1 === current,
+    })),
+    next: current < count ? { href: url(current + 1), text: t.next, label: t.next_label ?? t.next } : undefined,
+  };
+}
 
 // 手写页面：gen/src/<lang>/<path>.md（目录页的标题、描述、H1、导语、正文、FAQ 也写在这里，卡片由这里补）
 const srcDir = join(here, 'src');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const LIST: Record<string, (l: Lang) => Entry[]> = {
-  '': () => [...entries].sort(byScore),
+  '': () => [...entries].sort((a, b) => Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)),
   '/claude-games': () => entries.filter((e) => e.r.group?.includes('claude')).sort(byScore),
   '/new': () => [...entries].sort(byNew),
   '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
@@ -116,10 +137,9 @@ for (const l of LANGS) {
     const path = `${PREFIX[l]}${local}` || '/';
     const { meta, body } = parsePage(readFileSync(f, 'utf8'));
     const content = { ...((meta.content as Record<string, unknown>) ?? {}), ui: uiFor(l) } as Record<string, unknown>;
-    if (local in LIST) {
-      const list = LIST[local](l);
+    const list = LIST[local]?.(l);
+    if (list) {
       content.tab = TAB[local];
-      content.cards = list.map((e) => card(e, l));
       if (local === '') {
         // 首页招牌、消息条、记分牌：数量、随机玩、最新收录、只排玩过并打分的前五名（手机上只显示前三）
         const inside = entries.filter((e) => e.r.detail).map((e) => href(e, l));
@@ -140,9 +160,23 @@ for (const l of LANGS) {
       }
     }
     // 普通页和法务页的 H1 读 content.h1（不能用带站名后缀的 title）
-    if (!(local in LIST) && !content.h1) throw new Error(`${path} 缺 content.h1：页面大标题不能用带「- Neko Arcade」后缀的 title`);
+    if (!list && !content.h1) throw new Error(`${path} 缺 content.h1：页面大标题不能用带「- Neko Arcade」后缀的 title`);
     if (String(content.h1 ?? '').includes('Neko Arcade')) throw new Error(`${path} 的 H1 带了站名`);
-    write(path, { ...meta, content }, body);
+    if (!list || local === '/best' || list.length <= PAGE_SIZE) {
+      if (list) content.cards = list.map((e) => card(e, l));
+      write(path, { ...meta, content }, body);
+      continue;
+    }
+    const count = Math.ceil(list.length / PAGE_SIZE);
+    for (let n = 1; n <= count; n++) {
+      const nav = pagination(path, l, n, count);
+      const suffix = n === 1 ? '' : ` – ${pageLabel(l, n)}`;
+      const cards = list.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE).map((e) => card(e, l));
+      write(nav.pages[n - 1].href, {
+        ...meta, title: `${meta.title}${suffix}`, description: `${meta.description}${suffix}`,
+        content: { ...content, cards, pagination: nav },
+      }, body);
+    }
   }
   // 详情页
   for (const e of entries) {

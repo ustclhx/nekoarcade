@@ -1,0 +1,74 @@
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { test } from 'node:test';
+import { pageFile, pagePath, parsePage } from '../../gefeisites-sites/scripts/lib/layout.ts';
+
+const root = join(import.meta.dirname, '..');
+const site = join(root, 'sites/nekoarcade.com');
+const pages = join(site, 'pages');
+const read = (file: string) => readFileSync(file, 'utf8');
+// 分页前 main 的九个列表页。改标题或首屏文字时需要明确更新对应的预期。
+const firstPages = JSON.parse(read(join(import.meta.dirname, 'fixtures/directory-first-pages.json'))) as
+  Record<string, { title: string; description: string; h1: string; lead?: string }>;
+const batches = JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[];
+const released = batches.flatMap((b) => b.ids);
+const urls = new Map<string, string>();
+for (const lang of ['en', 'ja']) {
+  for (const line of read(join(root, 'catalog', `catalog-${lang}.jsonl`)).split('\n').filter(Boolean)) {
+    const { id, url } = JSON.parse(line);
+    urls.set(id, url);
+  }
+}
+const reviews = join(site, 'gen/reviews');
+const games = readdirSync(reviews).filter((f) => f.endsWith('.json')).map((file) => {
+  const review = JSON.parse(read(join(reviews, file)));
+  return { id: file.slice(0, -5), detail: !!review.detail, claude: review.group?.includes('claude') };
+});
+
+interface Directory {
+  h1: string; lead?: string; canonical?: string;
+  cards: { href: string }[];
+  pagination?: { previous?: { href: string }; next?: { href: string }; pages: { href: string; current: boolean }[] };
+}
+
+const expectedPaths: string[] = [];
+for (const [path, first] of Object.entries(firstPages)) {
+  const prefix = path.match(/^\/(ja|zh)\b/)?.[0] ?? '';
+  const expected = games.filter((g) => !path.endsWith('/claude-games') || g.claude)
+    .map((g) => g.detail ? `${prefix}/games/${g.id}` : urls.get(g.id));
+  const paths = Array.from({ length: Math.ceil(expected.length / 48) }, (_, i) => i ? `${path === '/' ? '' : path}/page/${i + 1}` : path);
+  expectedPaths.push(...paths.slice(1));
+
+  test(`${path} 保留第一页，按原网址翻页，卡片不丢不重`, () => {
+    const hrefs: string[] = [];
+    for (const [i, url] of paths.entries()) {
+      const { meta } = parsePage(read(join(pages, pageFile(url))));
+      const { cards, pagination: nav, h1, lead, canonical } = meta.content as Directory;
+      const label = prefix === '/ja' ? `${i + 1}ページ目` : prefix === '/zh' ? `第 ${i + 1} 页` : `Page ${i + 1}`;
+      const suffix = i ? ` – ${label}` : '';
+      assert.equal(meta.title, first.title + suffix, url);
+      assert.equal(meta.description, first.description + suffix, url);
+      assert.equal(h1, first.h1, url);
+      assert.equal(lead, first.lead, url);
+      assert.equal(canonical, undefined, `${url} 应使用引擎默认的自指规范链接`);
+      assert.equal(meta.noindex, i > 0 || prefix === '/zh', `${url} 的收录设置不对，页码页必须排除在站点地图和 IndexNow 之外`);
+      assert.equal(cards.length, Math.min(48, expected.length - i * 48), url);
+      hrefs.push(...cards.map((c) => c.href));
+      assert.deepEqual(nav?.pages.map((p) => p.href), paths, url);
+      assert.deepEqual(nav?.pages.filter((p) => p.current).map((p) => p.href), [url], url);
+      assert.equal(nav?.previous?.href, paths[i - 1], url);
+      assert.equal(nav?.next?.href, paths[i + 1], url);
+    }
+    if (path === (prefix || '/')) {
+      const priority = released.map((id) => `${prefix}/games/${id}`);
+      assert.deepEqual(hrefs.slice(0, priority.length).sort(), priority.sort(), '首页必须先列出全部已放开的详情页，48 款以内都要留在第一页');
+    }
+    assert.deepEqual(hrefs.sort(), expected.sort(), `${path} 各页卡片应与收录表和短评一一对应`);
+  });
+}
+
+test('只生成需要的页码页，不另建第一页，也不给推荐列表分页', () => {
+  const actual = readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md')).map(pagePath);
+  assert.deepEqual(actual.filter((p) => p.includes('/page/')).sort(), expectedPaths.sort());
+});
