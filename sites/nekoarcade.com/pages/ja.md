@@ -173,6 +173,48 @@
         "blurb": "玄関に訪れる仮装の子供8人と37種の異変を回覧板で見分ける『8番出口』風ハロウィンパズルで、日本語UIで6人連続正解し子供3人へお菓子を配り異変3種を図鑑登録しました。"
       },
       {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "author": "yukajii",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/ja/games/dwarf-breaks-out",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ドワーフの盾でツルハシを弾き返して4幕の鉱山を掘り進むローグライト・ブロック崩しで、Brannで16連撃×2や4本の仲間ツルハシを揃え第1幕ボス「STONE GOLEM」を残りわずかまで追い詰めました。"
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "author": "Neko-Hado Project",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/ja/games/neko-hado-exodus",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "前衛1匹＋ベンチ2匹で戦う日英切替対応のサイバーパンク猫ローグライクカードゲームで、チュートリアル戦をHP16対0で制しブースター戦1階ではATK12まで強化して16ターン目まで戦いました。"
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "author": "Atlas",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/ja/games/wardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "コード描画の立体ミニチュア世界をガラス瓶の中で蘇らせる癒やし系放置クリッカーで、406回のタッチで『The Verdant Cathedral』を57%まで修復し雨の妖精を招きオオミズアオと仲良くなりました。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -243,6 +285,34 @@
         "blurb": "夢カセットをクイック洗浄で純度アップ・ディープ洗浄でICE除去しつつ巡回へ賄賂をさばく3夜のサイバーパンク経営シムで、第1夜は残り53秒で売上$762/$500とノルマを大きく突破しました。"
       },
       {
+        "no": "124",
+        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
+        "author": "haruka_apps",
+        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
+        "href": "/ja/games/gal-reversi-twilight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "アニメ調ギャルと対局できワンタップでホラー切替も備えたThree.js製3Dリバーシで、中盤33対20までリードしながら角を奪われ日向ナツメに16対48で逆転負けする歯ごたえを味わいました。"
+      },
+      {
+        "no": "126",
+        "title": "Pumpkin by Midnight",
+        "author": "pixel-pineapple",
+        "model": "Claude Code / Nano Banana 2",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
+        "href": "/ja/games/pumpkin-by-midnight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ゲームエンジンなしの純HTML5で作られたワンボタンのシンデレラ風ハロウィンランナーで、第1夜を23時43分・星火109個まで走り抜け23時15分のカボチャ変身やカブおばあさんの妨害を体験しました。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -269,6 +339,20 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "Ultimate AI-Powered Game Jam #7 優勝作の音楽×オートチェスで、ユニットを置くたび生音が重なり、EDMユニット2体を含む3体編成で第1回戦の序盤3フェーズを優勢に進めました。"
+      },
+      {
+        "no": "127",
+        "title": "trick or logic!",
+        "author": "readmaster",
+        "model": "Codex (WebSim) / Gemini-Flash",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
+        "href": "/ja/games/trick-or-logic",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "お絵かきロジックとマインスイーパーを融合させた日英対応ハロウィンパズルで、NORMAL難易度でSTAGE 00〜03を連続クリア（01と03は無傷）し6×6のSTAGE 04まで進めました。"
       },
       {
         "no": "95",
@@ -1840,18 +1924,18 @@
       }
     ],
     "sign": {
-      "count": "122本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga",
+      "count": "128本",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "TRICK OR RUTABAGA"
+        "title": "Wardian: Worlds Under Glass"
       },
       {
         "label": "新着",
-        "title": "PUMPOKO"
+        "title": "trick or logic!"
       },
       {
         "label": "最高評価",
@@ -1888,20 +1972,20 @@
       },
       {
         "rank": "4TH",
-        "title": "Fill to the Line",
-        "model": "Claude Code",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
         "model_px": true,
-        "score": "4.2",
-        "href": "/ja/games/fill-to-the-line",
+        "score": "4.6",
+        "href": "/ja/games/dwarf-breaks-out",
         "external": false
       },
       {
         "rank": "5TH",
-        "title": "Splice the Night",
-        "model": "Claude Code",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
         "model_px": true,
-        "score": "4.2",
-        "href": "/ja/games/splice-the-night",
+        "score": "4.6",
+        "href": "/ja/games/neko-hado-exodus",
         "external": false
       }
     ],

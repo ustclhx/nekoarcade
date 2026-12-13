@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-13",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "One-button Cinderella Halloween runner built in pure HTML5 without an engine; we dashed to 23:43 on Night 1 with 109 sparks, rolling as a plain pumpkin at 23:15 and dodging Granny Rutabaga.",
+    "ja": "ゲームエンジンなしの純HTML5で作られたワンボタンのシンデレラ風ハロウィンランナーで、第1夜を23時43分・星火109個まで走り抜け23時15分のカボチャ変身やカブおばあさんの妨害を体験しました。",
+    "zh": "无引擎纯 HTML5 打造的单键灰姑娘万圣节冲刺跑酷，我们在第 1 夜一路跑到 23:43 并收集 109 颗星火，亲历 23:15 变回普通南瓜和大头菜奶奶骑扫帚阻拦。"
+  },
+  "detail": {
+    "title": {
+      "en": "Pumpkin by Midnight: Fairytale Runner Made with Claude",
+      "ja": "Pumpkin by Midnight｜シンデレラ風ランナー - Neko Arcade",
+      "zh": "Pumpkin by Midnight：单键童话南瓜跑酷 - Neko Arcade"
+    },
+    "description": {
+      "en": "Pumpkin by Midnight is a free one-button browser runner made with Claude Code: leap obstacles before midnight as your carriage flickers into a pumpkin.",
+      "ja": "Pumpkin by MidnightはClaude Code製の無料ワンボタンブラウザゲーム。真夜中までに魔法のカボチャ馬車で王宮を目指します。試遊メモと評価つき。",
+      "zh": "Pumpkin by Midnight 是用 Claude Code 做的免费单键网页跑酷：赶在午夜前驾南瓜马车闯关，每刻钟变回普通南瓜。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Pumpkin by Midnight",
+      "ja": "Pumpkin by Midnight ─ 真夜中のカボチャ馬車ランナー",
+      "zh": "Pumpkin by Midnight（午夜南瓜车）"
+    },
+    "lead": {
+      "en": "Race an enchanted pumpkin carriage toward the castle before twelve with one button, rolling as a plain pumpkin every quarter hour until you grab three purple sparks.",
+      "ja": "ワンボタンで魔法のカボチャ馬車を操り、12時の鐘までに王宮を目指す横スクロールランナー。15分ごとに普通のカボチャへ戻るので、紫の星火を3つ集めて馬車へ戻します。",
+      "zh": "单键操控魔法南瓜马车赶在午夜钟响前冲向王宫，每过一刻钟马车都会变回普通南瓜滚行，吃满 3 颗紫色星火才能恢复马车形态。"
+    },
+    "body": {
+      "en": "## What we played\n\nBuilt in pure HTML5 without a game engine, this one-button runner lets you hold Space or click to jump higher and tap again in midair to double jump. Your enchanted pumpkin carriage has to reach the castle before midnight across three Nights plus an Endless mode unlocked after clearing Night 3, with English, Japanese, and Polish interface options. We launched v0.3.3 into Night 1 (\"Pumpkin fields\"), watched Granny Rutabaga's opening taunt, and dashed from 23:00 past pumpkin patches, glowing garland speed bridges, and river docks up to 23:43—past the halfway mark with 109 sparks and up to 2 mice collected. At 23:15 the spell flickered into a plain rolling pumpkin that smashed wooden barriers until we gathered three purple sparks to restore the carriage, and by 23:35 Granny Rutabaga swooped overhead on her broom.\n\n## What stood out & little snags\n\nThe cohesive storybook Halloween art, tiny mouse coachman, glowing garland rails, and forgiving river-rescue recovery feel remarkably polished for an engine-free HTML5 jam entry, and v0.3.3's red outlines around hay bales make obstacles much easier to read with zero errors. On the downside, level-select clicks inside the default itch.io embedded frame occasionally missed focus until opened full screen, and Endless mode stays locked until you clear all three Nights.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, itch.io scales the 960×540 landscape frame across the top (about 390×219); the large buttons and one-tap jump work cleanly, though the portrait strip feels small, making it partially playable. Made by pixel-pineapple for Ultimate AI-Powered Game Jam #5 using Claude Code for all code and Nano Banana 2 (Google AI Studio) for all art, with AI-assisted texts and OpenGameArt music; see player reactions in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5105147).",
+      "ja": "## 遊んでみて\n\nゲームエンジンを使わず純HTML5で組まれたワンボタン横スクロールランナーで、スペースキーかクリックの長押しで大ジャンプ、空中再押しで二段ジャンプができます。全3夜とクリア後に解放されるエンドレスモードを備え、英語・日本語・ポーランド語の切替に対応します。試遊ではv0.3.3のタイトルから第1夜「Pumpkin fields」へ入り、カブおばあさん（Granny Rutabaga）の開幕セリフを見て23時00分からスタート。カボチャ畑や加速できるランタン飾り橋、川辺の木道を駆け抜け、23時43分・中間地点超えまで進んで星火109個と最大2匹のネズミを集めました。23時15分には普通のカボチャへ戻って木障を砕きながら紫の星火3個で馬車へ復帰し、23時35分からはほうきに乗ったカブおばあさんの妨害も体験しています。\n\n## よかった点と引っかかった点\n\n純HTML5とは思えない統一感ある絵本調ハロウィン美術、ネズミの御者や飾り橋の演出、川へ落ちても戻してくれる親切設計がとても好印象で、v0.3.3で干し草などの障害物に赤い輪郭線が入ったことで視認性も大きく改善されエラーもありませんでした。一方でitch.ioの標準埋め込み枠ではステージ選択のクリック焦点がやや鈍い場面があり（全画面や直接表示では快適）、エンドレスモードは第3夜まで終えないと遊べません。\n\n## スマホと作者\n\n390ピクセル幅のスマホではitch.ioの960×540横画面が上部へ約390×219で縮小表示され、大きなボタンとワンタップ操作は効くものの縦画面では小さく見え、部分対応です。作者は pixel-pineapple（Ultimate AI-Powered Game Jam #5 参加作）、全コードに Claude Code、全アートに Nano Banana 2（Google AI Studio）、テキストと一部SEにAIを使用し、音楽はOpenGameArt楽曲を採用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5105147)で読めます。",
+      "zh": "## 我们玩下来\n\n这是一款无游戏引擎、纯 HTML5 编写的单键横版冲刺跑酷，按住空格或点击可跳得更高，空中再按还能二段跳；共有 3 个夜晚关卡与通关后解锁的无尽模式，并支持英、日、波兰三种界面语言。试玩从 v0.3.3 标题页进入第 1 夜「Pumpkin fields」，看过大头菜奶奶（Granny Rutabaga）的开场宣言后从 23:00 出发，一路跑过南瓜田、灯笼彩旗加速桥和河面木栈道，推进到 23:43 且进度过半，累计拿到 109 颗星火与最多 2 只小老鼠。期间我们在 23:15 经历了马车变回普通南瓜撞碎木障并收齐 3 颗紫色星火复原，也在 23:35 后迎来了骑扫帚现身阻拦的大头菜奶奶。\n\n## 亮点和小毛病\n\n纯 HTML5 却有着高度统一的手绘童话美术，小老鼠车夫与彩旗滑轨细节讨喜，单键跳跃手感顺滑且掉河后会自动救回；v0.3.3 给干草堆等障碍补上红色描边后辨识度清晰不少，全程无报错。小毛病是在 itch.io 默认嵌入小窗里选关点击偶发焦点不灵敏（全屏或直开流畅），而且无尽模式必须打通全部 3 夜后才会解锁。\n\n## 手机和作者\n\n390 像素宽触屏上，itch.io 会把 960×540 横屏画面等比缩在顶部（约 390×219），大按钮和单键触屏跳跃都可以正常触发，但竖屏下画面偏扁小，属于部分可玩。作者 pixel-pineapple（Ultimate AI-Powered Game Jam #5 参赛作），全部代码用 Claude Code、全部美术用 Nano Banana 2（Google AI Studio），文案和部分音效借助 AI，配乐采用 OpenGameArt 曲目；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5105147)。"
+    }
+  }
+}

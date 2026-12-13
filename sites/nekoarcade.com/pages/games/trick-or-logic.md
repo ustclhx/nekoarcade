@@ -1,0 +1,238 @@
+---
+{
+  "title": "trick or logic!: Nonogram Meets Minesweeper - Neko Arcade",
+  "description": "trick or logic! is a free Japanese/English browser puzzle by readmaster combining Nonogram clues with Minesweeper pumpkin traps. Play notes and scores inside.",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "Skip to games",
+      "tagline": "Games made with AI",
+      "lang_label": "Language",
+      "nav_label": "Browse",
+      "tab_all": "All games",
+      "tab_claude": "Claude games",
+      "tab_new": "New",
+      "tab_best": "Best",
+      "score_title": "Our score out of 5",
+      "on_site": "on {p}",
+      "faq_h2": "Questions",
+      "how_link": "How we pick and rate games",
+      "contact_link": "Submit or remove a game",
+      "privacy_link": "Privacy",
+      "terms_link": "Terms",
+      "copyright_link": "Copyright",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "Legal",
+      "foot_note": "AI-made browser games. Games belong to their authors—we link to where they published them.",
+      "updated": "Last updated",
+      "model_unknown": "Not stated",
+      "f_author": "Made by",
+      "f_model": "AI used",
+      "f_source": "author's note",
+      "f_where": "Published on",
+      "f_mobile": "On phones",
+      "f_played": "We played it",
+      "mobile_yes": "Plays well with touch",
+      "mobile_partial": "Playable, with rough spots",
+      "mobile_no": "Best on a computer",
+      "editor_score": "our score",
+      "s_fun": "Fun",
+      "s_polish": "Polish",
+      "s_mobile": "Phone",
+      "s_ai": "AI use",
+      "rate_h": "Your rating",
+      "rate_none": "Rate it to see what other players think.",
+      "rate_avg": "Players: {avg} / 5 ({n} votes)",
+      "rate_thanks": "Saved here—we'll send it once you're back online.",
+      "rate_fail": "Couldn't save your rating. Try again?",
+      "share": "Share",
+      "play_on": "Play on {p}",
+      "cover_alt": "Screenshot of {t}",
+      "link_note": "Plays on {a}'s {p} page. We link to the original instead of copying it.",
+      "related_h": "More games",
+      "comments_h2": "Comments",
+      "c_name": "Name (optional)",
+      "c_text": "Comment",
+      "c_send": "Post",
+      "c_cancel": "Cancel",
+      "c_empty": "No comments yet.",
+      "c_owner": "Owner",
+      "c_reply": "Reply",
+      "basis_played": "Played and scored by us",
+      "basis_collected": "From author & players",
+      "basis_collected_short": "not scored yet",
+      "not_played_yet": "Not yet",
+      "community_rating": "{r} / 5 on {p} ({n} ratings)",
+      "f_community": "Player rating",
+      "no_score_h": "Haven't played this yet",
+      "no_score_note": "Info here comes from the author and players. We don't score games until we've played them.",
+      "play": "Play",
+      "loading": "Loading…",
+      "fullscreen": "Full screen",
+      "exit_fs": "Exit full screen",
+      "original": "Original page",
+      "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "credit_by": "Game by",
+      "takedown": "Request removal",
+      "count_games": "{n} games",
+      "random_game": "Play a random game",
+      "high_scores": "Top rated",
+      "see_all": "See all",
+      "tick_new": "New",
+      "tick_top": "Top rated",
+      "empty_list": "No games here yet.",
+      "load_fail": "The game didn't load. Check your connection.",
+      "retry": "Try again",
+      "prefix": "",
+      "home": "/"
+    },
+    "tab": "",
+    "h1": "trick or logic!",
+    "lead": "Read outer Nonogram numbers to uncover safe Halloween treats, then use the Minesweeper digits inside each tile to flag hidden pumpkins without losing your three lives.",
+    "cover_alt": "Screenshot of trick or logic!",
+    "play_label": "Play on itch.io",
+    "embed_note": "Plays on readmaster's itch.io page. We link to the original instead of copying it.",
+    "takedown": "/contact",
+    "g": {
+      "id": "trick-or-logic",
+      "no": "127",
+      "title": "trick or logic!",
+      "author": "readmaster",
+      "author_url": "https://readmaster.itch.io/",
+      "url": "https://readmaster.itch.io/trick-or-logic",
+      "platform": "itch.io",
+      "model": "Codex (WebSim) / Gemini-Flash",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271",
+      "mobile_text": "Playable, with rough spots",
+      "played": "2026-12-13",
+      "is_played": true,
+      "score": "4.0",
+      "scores": {
+        "fun": 5,
+        "polish": 4,
+        "mobile": 2,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "Fun",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "Phone",
+          "value": 2,
+          "segs": [
+            "f",
+            "f",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AI use",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
+      "community": "3 / 5 on itch.io (1 ratings)",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/games/dwarf-breaks-out",
+        "external": false
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/games/neko-hado-exodus",
+        "external": false
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/games/wardian",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## What we played
+
+Each puzzle combines Nonogram row-and-column counts for safe candy tiles with Minesweeper neighbor counts for hidden trick pumpkins, giving you three ghost lives and EASY/NORMAL modes plus Japanese and English settings. Playing on NORMAL, we cleared four stages in a row and reached the fifth: Stage 00 PRACTICE (3×3, 0670 score, 00:55), a zero-damage sweep of Stage 01 PRACTICE 2 (5×5, 2017 score, 01:29, flagging all 4 pumpkins cleanly), Stage 02 lollipop (5×5, 1690 score, 00:43, losing one life to a bottom-corner 50/50 guess before clearing), and a zero-damage pure-deduction sweep of Stage 03 gingerbread man (5×5, 1380 score, 00:43, flagging all 8 pumpkins). From there we entered Stage 04's 6×6 grid (11 pumpkins) and uncovered 7 green gumdrop tiles.
+
+## What stood out & little snags
+
+Blending Nonograms and Minesweeper clicks together naturally, the candy reveal animations and post-jam UX upgrades (drag-opening tiles and right-click flag/? cycling) feel crisp and thoughtfully tuned with zero errors. A few boards still end in a pure 50/50 guess (like the bottom corners of Stage 02), and itch.io's 700×800 embed overflows on narrow screens.
+
+## On phones & credits
+
+On a 390-pixel touch screen, the 700×800 iframe overflows off the right edge—clipping the right half of the title and Start Game button—and right-click flagging is awkward on touch, making it partially playable. Made by Japanese creator readmaster for Ultimate AI-Powered Game Jam #5 using Codex (WebSim) and Gemini-Flash for images, SFX, and code (with royalty-free BGM by alaki paca); see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271).

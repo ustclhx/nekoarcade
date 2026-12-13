@@ -173,6 +173,48 @@
         "blurb": "万圣夜门前《8号出口》式找异变解谜游戏，对照回覧板分辨 8 位装扮孩子与 37 种异变；我们在日语界面 6 判 6 中，成功给 3 位真孩子发糖并识破 3 个异变记入图鉴。"
       },
       {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "author": "yukajii",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/zh/games/dwarf-breaks-out",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "结合打砖块与肉鸽爬塔的挖矿动作游戏；我们用矮人 BRANN 打出 16×2 连击、凑齐 4 把伴飞镐并拿到炸弹背包遗物，一路打到第 1 幕头目「STONE GOLEM」并将其削至残血。"
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "author": "Neko-Hado Project",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/zh/games/neko-hado-exodus",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "日英双语赛博朋克猫咪肉鸽构筑卡牌对战游戏，1 上场 2 替补配五属性相克；我们以 16 比 0 HP 赢下教学战，并在正式ブースター战第 1 阶把主力猫叠到 ATK 12 激战至第 16 回合。"
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "author": "Atlas",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/zh/games/wardian",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "纯代码着色的 3D 玻璃生态瓶微缩世界点击放置游戏；我们点按 406 次将「The Verdant Cathedral」修复到 57%，花 24 生命值召来雨精灵并结识了长尾水青蛾。"
+      },
+      {
         "no": "101",
         "title": "Fill to the Line",
         "author": "plainrecordlabs",
@@ -243,6 +285,34 @@
         "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
       },
       {
+        "no": "124",
+        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
+        "author": "haruka_apps",
+        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
+        "href": "/zh/games/gal-reversi-twilight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "能一键切换普通与烛火恐怖模式的 Three.js 3D 辣妹黑白棋；我们携搭档星咲ルナ中盘一度 33 比 20 领先，却因角旁失手被日向ナツメ抢角以 16 比 48 大翻盘，棋力相当扎实。"
+      },
+      {
+        "no": "126",
+        "title": "Pumpkin by Midnight",
+        "author": "pixel-pineapple",
+        "model": "Claude Code / Nano Banana 2",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
+        "href": "/zh/games/pumpkin-by-midnight",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "无引擎纯 HTML5 打造的单键灰姑娘万圣节冲刺跑酷，我们在第 1 夜一路跑到 23:43 并收集 109 颗星火，亲历 23:15 变回普通南瓜和大头菜奶奶骑扫帚阻拦。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -269,6 +339,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "把实时混音和自走棋结合的 Jam 冠军作：每上场一名角色都会实时叠加音轨，我们派两名 EDM 角色领衔 3 人阵容在第 1 回合连占三阶段上风。"
+      },
+      {
+        "no": "127",
+        "title": "trick or logic!",
+        "author": "readmaster",
+        "model": "Codex (WebSim) / Gemini-Flash",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
+        "href": "/zh/games/trick-or-logic",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "把数织与扫雷融为一体的万圣节双语逻辑解谜；我们在 NORMAL 模式下连过 STAGE 00 至 03（其中 01 与 03 无伤纯推理过关），并推进到了 6×6 的 STAGE 04。"
       },
       {
         "no": "95",
@@ -1840,18 +1924,18 @@
       }
     ],
     "sign": {
-      "count": "122 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga",
+      "count": "128 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "TRICK OR RUTABAGA"
+        "title": "Wardian: Worlds Under Glass"
       },
       {
         "label": "新收录",
-        "title": "PUMPOKO"
+        "title": "trick or logic!"
       },
       {
         "label": "评分最高",
@@ -1888,20 +1972,20 @@
       },
       {
         "rank": "4TH",
-        "title": "Fill to the Line",
-        "model": "Claude Code",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
         "model_px": true,
-        "score": "4.2",
-        "href": "/zh/games/fill-to-the-line",
+        "score": "4.6",
+        "href": "/zh/games/dwarf-breaks-out",
         "external": false
       },
       {
         "rank": "5TH",
-        "title": "Splice the Night",
-        "model": "Claude Code",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
         "model_px": true,
-        "score": "4.2",
-        "href": "/zh/games/splice-the-night",
+        "score": "4.6",
+        "href": "/zh/games/neko-hado-exodus",
         "external": false
       }
     ],

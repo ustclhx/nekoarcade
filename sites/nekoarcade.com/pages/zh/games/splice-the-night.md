@@ -194,30 +194,30 @@
         "external": false
       },
       {
-        "no": "101",
-        "title": "Fill to the Line",
-        "model": "Claude Code",
-        "score": "4.2",
-        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
-        "href": "/zh/games/fill-to-the-line",
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/zh/games/dwarf-breaks-out",
         "external": false
       },
       {
-        "no": "121",
-        "title": "PUMPOKO",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "href": "/zh/games/pumpoko",
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/zh/games/neko-hado-exodus",
         "external": false
       },
       {
-        "no": "09",
-        "title": "Cinderwatch",
-        "model": "Claude Fable 5.2",
-        "score": "4.2",
-        "cover": "/_a/cover-cinderwatch.6f698233a0.jpg",
-        "href": "/zh/games/cinderwatch",
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/zh/games/wardian",
         "external": false
       }
     ]

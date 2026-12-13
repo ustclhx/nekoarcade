@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-13",
+  "group": [
+    "claude"
+  ],
+  "blurb": {
+    "en": "Quiet 3D glass-terrarium clicker where every miniature world is shaded in code; across 406 touches we restored The Verdant Cathedral to 57%, summoned a rain fairy, and befriended a luna moth.",
+    "ja": "コード描画の立体ミニチュア世界をガラス瓶の中で蘇らせる癒やし系放置クリッカーで、406回のタッチで『The Verdant Cathedral』を57%まで修復し雨の妖精を招きオオミズアオと仲良くなりました。",
+    "zh": "纯代码着色的 3D 玻璃生态瓶微缩世界点击放置游戏；我们点按 406 次将「The Verdant Cathedral」修复到 57%，花 24 生命值召来雨精灵并结识了长尾水青蛾。"
+  },
+  "detail": {
+    "title": {
+      "en": "Wardian: Worlds Under Glass — 3D Terrarium (Claude)",
+      "ja": "Wardian: Worlds Under Glass｜瓶の3D箱庭 - Neko Arcade",
+      "zh": "Wardian: Worlds Under Glass：玻璃瓶3D箱庭 - Neko Arcade"
+    },
+    "description": {
+      "en": "Wardian: Worlds Under Glass is a free 3D terrarium idle game made with Claude Code and Codex: wake 17 worlds under glass, gather life, and invite fairies.",
+      "ja": "Wardian: Worlds Under GlassはClaude CodeとCodex製の無料3D箱庭クリッカー。17のガラス容器に命を吹き込み妖精を招きます。試遊メモと評価つき。",
+      "zh": "Wardian: Worlds Under Glass 是用 Claude Code 和 Codex 做的免费 3D 玻璃箱庭放置游戏：唤醒 17 座微缩世界、召精灵照料。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "Wardian: Worlds Under Glass",
+      "ja": "Wardian: Worlds Under Glass ─ ガラス瓶の3Dミニチュア箱庭",
+      "zh": "Wardian: Worlds Under Glass（玻璃瓶里的微缩世界）"
+    },
+    "lead": {
+      "en": "Touch and hold miniature habitats sealed inside 17 glass vessels to bring code-built 3D worlds to life, gather life from glowing spirits, and invite fairy keepers.",
+      "ja": "書斎の棚に並ぶ17のガラス容器に触れてコード生成の3Dミニチュア世界を少しずつ蘇らせ、光る精霊から命を集めて妖精の守り人を招く静かなクリッカーです。",
+      "zh": "轻触并长按书房架上 17 只沉睡玻璃容器里的生态节点，把纯代码生成的 3D 微缩世界一点点唤醒，收集光灵生命值并邀请精灵看守。"
+    },
+    "body": {
+      "en": "## What we played\n\nFrom a snowy study lined with 17 sleeping glass vessels, you open a vessel and click or hold glowing nodes to restore water, moss, and boughs while rotating the 3D terrarium with drag or arrow keys, gathering life from ripe spirits to invite fairy keepers. We entered the first vessel, \"The Verdant Cathedral,\" and logged 406 touches to reach 57% restoration with 71 life saved. We grew both \"Release the spring\" and \"Wake the mossy banks\" into full Living habitats, unlocked the water garden, canopy, and hollow nodes, spent 24 life to summon a rain fairy fluttering around the glass (with the next sun fairy listed at 80 life), and logged two entries in the Visitors journal: the kingfisher (seen) and the luna moth (befriended).\n\n## What stood out & little snags\n\nEvery 3D world, dithered Gothic brass frame, owl, stream, and fluttering fairy is built and shaded in code without image generators, paired with clean accessible node labels and automatic saving with zero errors. Early progress moves slowly and requires lots of holding or clicking to gather life, and the upgrade and fairy rules are understated until you check \"How it works\" or experiment.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the game fills the full 390×844 portrait viewport with working touch tending and drag rotation, though the wide study cabinet shrinks into a dim center band with tiny top and bottom icons—overall playable. Made by Atlas (Kay Kovalčík / Atlas House) for Ultimate AI-Powered Game Jam #6 using Claude Code (Claude Opus 5.5) for the full game, OpenAI Codex for the base game, and Suno for music; see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5200393).",
+      "ja": "## 遊んでみて\n\n雪の降る書斎に並ぶ17の眠れるガラス容器から1つを選び、クリックや長押しで水流や苔、枝葉を育てながらドラッグや矢印キーで3D箱庭を回し、熟した光る精霊から命（life）を集めて妖精の守り人を招く放置クリッカーです。試遊では最初の容器「The Verdant Cathedral」に入り、406回のタッチで修復率57%・命71まで進めました。「Release the spring」と「Wake the mossy banks」をLiving habitatまで育て切り、水辺の庭・樹冠・うろのノードを解放。命24を使ってガラスの周囲を舞う雨の妖精（rain fairy）を招き（次の太陽の妖精は命80）、Visitors日誌にもカワセミ（The kingfisher・目撃）とオオミズアオ（The luna moth・仲良し）が記録されました。\n\n## よかった点と引っかかった点\n\n画像生成モデルを使わずコードだけで描き出したドット調の3Dゴシック真鍮ケージやフクロウ、滝、妖精の造形が非常に美しく、各ノードに分かりやすい操作ラベルと自動保存が備わり不具合もゼロでした。ただ序盤は命を貯めるまで長押しや連打が続きテンポはゆっくりめで、妖精や成長の仕組みも控えめな表示なので「How it works」を見るか何度か試して掴む必要があります。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは390×844縦画面いっぱいに表示されタッチ育成もドラッグ回転も反応しますが、書斎全体の棚表示は中央に小さく暗めに収まり上下のアイコンも細かめです（総合的にはプレイ可能）。作者は Atlas（Kay Kovalčík / Atlas House、Ultimate AI-Powered Game Jam #6 参加作）、本編に Claude Code（Claude Opus 5.5）、土台に OpenAI Codex、音楽に Suno を使用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5200393)で読めます。",
+      "zh": "## 我们玩下来\n\n深夜飘雪的书房架上摆着 17 只沉睡的玻璃容器，点进容器后通过点按或长按生态节点唤醒水流与植被，支持拖拽或方向键旋转 3D 视角，并点击成熟光灵收集生命值（life）来邀请精灵看守。试玩我们进入第一座「The Verdant Cathedral」，累计点按 406 次将其修复到 57%、攒下 71 点生命值：先把「Release the spring」与「Wake the mossy banks」培育至 Living habitat，解锁了水景园、树冠与树洞节点，花 24 生命值召来绕瓶飞舞的雨精灵（下一档太阳精灵需 80 生命值），还在 Visitors 日志里记下了翠鸟（The kingfisher，已目击）与长尾水青蛾（The luna moth，已结伴）。\n\n## 亮点和小毛病\n\n不使用生图模型、全靠代码实时着色的像素抖动 3D 哥特黄铜玻璃罩和猫头鹰、水流、小精灵动画极具艺术质感，按钮与节点自带清晰的无障碍提示且自动存档，全程无报错。小毛病是前期需要反复长按或连点才能攒够生命值、节奏偏慢，且升级和精灵解锁机制说明含蓄，要点开 How it works 或多试几次才摸清。\n\n## 手机和作者\n\n390 像素宽触屏上游戏能全屏占满 390×844 竖屏，触屏点按与拖拽旋转均正常可用，只是书房总览架在竖屏下缩在中部偏暗、顶部和底部图标偏小，整体判定可玩。作者 Atlas（Kay Kovalčík / Atlas House，Ultimate AI-Powered Game Jam #6 参赛作），完整版使用 Claude Code（Claude Opus 5.5）、基础框架使用 OpenAI Codex、配乐使用 Suno；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-6/rate/5200393)。"
+    }
+  }
+}

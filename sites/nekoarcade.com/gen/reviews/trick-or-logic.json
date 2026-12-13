@@ -1,0 +1,36 @@
+{
+  "added": "2026-12-13",
+  "group": [],
+  "blurb": {
+    "en": "Halloween logic puzzle fusing Nonograms with Minesweeper across 3 lives and bilingual UI; on Normal we cleared Stages 00 through 03—including spotless sweeps of Stages 01 and 03—and opened Stage 04's 6×6 grid.",
+    "ja": "お絵かきロジックとマインスイーパーを融合させた日英対応ハロウィンパズルで、NORMAL難易度でSTAGE 00〜03を連続クリア（01と03は無傷）し6×6のSTAGE 04まで進めました。",
+    "zh": "把数织与扫雷融为一体的万圣节双语逻辑解谜；我们在 NORMAL 模式下连过 STAGE 00 至 03（其中 01 与 03 无伤纯推理过关），并推进到了 6×6 的 STAGE 04。"
+  },
+  "detail": {
+    "title": {
+      "en": "trick or logic!: Nonogram Meets Minesweeper - Neko Arcade",
+      "ja": "trick or logic!｜お絵かきロジック×地雷推理 - Neko Arcade",
+      "zh": "trick or logic!：数织加扫雷万圣节解谜 - Neko Arcade"
+    },
+    "description": {
+      "en": "trick or logic! is a free Japanese/English browser puzzle by readmaster combining Nonogram clues with Minesweeper pumpkin traps. Play notes and scores inside.",
+      "ja": "trick or logic!はreadmaster制作の無料日英対応パズル。外枠のロジック数字とマス内の地雷数字を組み合わせてカボチャ罠を避けます。試遊メモと評価つき。",
+      "zh": "trick or logic! 是日本作者 readmaster 做的免费日英解谜：结合数织外框数字和扫雷格内数字避开南瓜陷阱。附试玩记录和评分。"
+    },
+    "h1": {
+      "en": "trick or logic!",
+      "ja": "trick or logic! ─ ノノグラム×マインスイーパー",
+      "zh": "trick or logic!（捣蛋逻辑扫雷）"
+    },
+    "lead": {
+      "en": "Read outer Nonogram numbers to uncover safe Halloween treats, then use the Minesweeper digits inside each tile to flag hidden pumpkins without losing your three lives.",
+      "ja": "外枠のノノグラム数字から安全なハロウィンお菓子の形を推理し、開けたマスの数字で周囲のイタズラかぼちゃに旗を立てていくハイブリッド論理パズルです。",
+      "zh": "先靠外框数织数字找出安全糖果的形状，再凭翻开格子里的扫雷数字给隐藏捣蛋南瓜插旗，守住 3 点生命收齐所有糖果。"
+    },
+    "body": {
+      "en": "## What we played\n\nEach puzzle combines Nonogram row-and-column counts for safe candy tiles with Minesweeper neighbor counts for hidden trick pumpkins, giving you three ghost lives and EASY/NORMAL modes plus Japanese and English settings. Playing on NORMAL, we cleared four stages in a row and reached the fifth: Stage 00 PRACTICE (3×3, 0670 score, 00:55), a zero-damage sweep of Stage 01 PRACTICE 2 (5×5, 2017 score, 01:29, flagging all 4 pumpkins cleanly), Stage 02 lollipop (5×5, 1690 score, 00:43, losing one life to a bottom-corner 50/50 guess before clearing), and a zero-damage pure-deduction sweep of Stage 03 gingerbread man (5×5, 1380 score, 00:43, flagging all 8 pumpkins). From there we entered Stage 04's 6×6 grid (11 pumpkins) and uncovered 7 green gumdrop tiles.\n\n## What stood out & little snags\n\nBlending Nonograms and Minesweeper clicks together naturally, the candy reveal animations and post-jam UX upgrades (drag-opening tiles and right-click flag/? cycling) feel crisp and thoughtfully tuned with zero errors. A few boards still end in a pure 50/50 guess (like the bottom corners of Stage 02), and itch.io's 700×800 embed overflows on narrow screens.\n\n## On phones & credits\n\nOn a 390-pixel touch screen, the 700×800 iframe overflows off the right edge—clipping the right half of the title and Start Game button—and right-click flagging is awkward on touch, making it partially playable. Made by Japanese creator readmaster for Ultimate AI-Powered Game Jam #5 using Codex (WebSim) and Gemini-Flash for images, SFX, and code (with royalty-free BGM by alaki paca); see player feedback in the [comments](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271).",
+      "ja": "## 遊んでみて\n\n外枠の行列数字でお菓子の形を推理して安全に開け、開いたマスの数字から周囲8マスのイタズラかぼちゃを見抜いて旗を立てるハイブリッドパズルです。ライフは3つ（👻）、EASY／NORMAL難易度と日本語・英語の切替に対応します。試遊ではNORMALで4ステージを連続クリアして第5ステージへ到達しました。3×3のSTAGE 00 PRACTICE（0670点・00:55）、5×5のSTAGE 01 PRACTICE 2（2017点・01:29、かぼちゃ4個を無傷で完答）、5×5のSTAGE 02 棒付きキャンディ（1690点・00:43、終盤の二択で1ライフ減りつつクリア）、5×5のSTAGE 03 ジンジャーブレッド（1380点・00:43、かぼちゃ8個を完全推理で無傷クリア）を突破し、かぼちゃ11個の6×6盤STAGE 04でもグミを7マス開いています。\n\n## よかった点と引っかかった点\n\nお絵かきロジックとマインスイーパーの噛み合わせが気持ちよく、お菓子が弾ける演出やドラッグ連続オープン・旗／?切替などのUI調整も丁寧でエラーは出ませんでした。一方でSTAGE 02の下角のように終盤どうしても運任せの二択が残る盤面があり、itch.io側の700×800枠も狭い画面では横にはみ出します。\n\n## スマホと作者\n\n390ピクセル幅のスマホでは700×800枠が右端から大きくはみ出してタイトルやStart Gameボタンの右側が切れ、タッチでの右クリック旗立ても扱いにくいため部分対応です。作者は日本の readmaster（Ultimate AI-Powered Game Jam #5 参加作）、画像・SE・コードに Codex（WebSim）と Gemini-Flash を使用（BGMはフリー楽曲『カボチャの化け物襲来』）。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271)で読めます。",
+      "zh": "## 我们玩下来\n\n本作把数织的外框行列数字与扫雷的格内周围计数结合在了一起：先按行列提示安全翻开糖果，再凭格内数字标出周围隐藏的捣蛋南瓜陷阱，共有 3 点生命（👻），支持 EASY / NORMAL 难度与日英切换。试玩我们在 NORMAL 模式下连过 4 关并推进到第 5 关：先过 3×3 的 STAGE 00 PRACTICE（0670 分、00:55），无伤通关 5×5 的 STAGE 01 PRACTICE 2（2017 分、01:29，精准标出 4 颗南瓜），接着过 5×5 的 STAGE 02 棒棒糖（1690 分、00:43，末尾遇到经典二选一踩掉 1 点生命后收尾），再无伤纯推理过 5×5 的 STAGE 03 姜饼人（1380 分、00:43，标齐 8 颗南瓜），随后进到 6×6 含 11 颗南瓜的 STAGE 04 翻开了 7 格软糖。\n\n## 亮点和小毛病\n\n数织与扫雷两种规则咬合得非常顺畅，糖果翻开动效和后续补齐的拖拽连开、旗帜/? 切换等界面细节很舒服，全程无报错。不过个别关卡收尾仍会出现纯靠运气的 50/50 猜测（如 STAGE 02 底角），而且 itch.io 页面 700×800 的嵌入框在窄屏下会被裁切。\n\n## 手机和作者\n\n390 像素宽触屏上，700×800 嵌入框向右溢出屏幕，标题和 Start Game 按钮右侧被截断，触屏下右键插旗也不太顺手，属于部分可玩。作者为日本创作者 readmaster（Ultimate AI-Powered Game Jam #5 参赛作），图像、音效与代码使用 Codex（WebSim）与 Gemini-Flash（配乐采用免费曲目《カボチャの化け物襲来》）；玩家反馈可看[评论区](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5136271)。"
+    }
+  }
+}

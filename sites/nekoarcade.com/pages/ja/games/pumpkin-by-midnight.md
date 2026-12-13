@@ -1,0 +1,238 @@
+---
+{
+  "title": "Pumpkin by Midnight｜シンデレラ風ランナー - Neko Arcade",
+  "description": "Pumpkin by MidnightはClaude Code製の無料ワンボタンブラウザゲーム。真夜中までに魔法のカボチャ馬車で王宮を目指します。試遊メモと評価つき。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_claude": "Claude製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Pumpkin by Midnight ─ 真夜中のカボチャ馬車ランナー",
+    "lead": "ワンボタンで魔法のカボチャ馬車を操り、12時の鐘までに王宮を目指す横スクロールランナー。15分ごとに普通のカボチャへ戻るので、紫の星火を3つ集めて馬車へ戻します。",
+    "cover_alt": "Pumpkin by Midnightのゲーム画面",
+    "play_label": "itch.ioで遊ぶ",
+    "embed_note": "このゲームはitch.ioのpixel-pineappleさんのページで遊べます。コピーせずそのままリンクしています。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "pumpkin-by-midnight",
+      "no": "126",
+      "title": "Pumpkin by Midnight",
+      "author": "pixel-pineapple",
+      "author_url": "https://pixel-pineapple.itch.io/",
+      "url": "https://pixel-pineapple.itch.io/pumpkin-by-midnight",
+      "platform": "itch.io",
+      "model": "Claude Code / Nano Banana 2",
+      "model_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5105147",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-13",
+      "is_played": true,
+      "score": "4.2",
+      "scores": {
+        "fun": 4,
+        "polish": 5,
+        "mobile": 3,
+        "ai_use": 5
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 5,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            "f"
+          ]
+        }
+      ],
+      "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
+      "community": "",
+      "community_src": "https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5105147"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/ja/games/dwarf-breaks-out",
+        "external": false
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/ja/games/neko-hado-exodus",
+        "external": false
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/ja/games/wardian",
+        "external": false
+      }
+    ]
+  },
+  "noindex": true
+}
+---
+## 遊んでみて
+
+ゲームエンジンを使わず純HTML5で組まれたワンボタン横スクロールランナーで、スペースキーかクリックの長押しで大ジャンプ、空中再押しで二段ジャンプができます。全3夜とクリア後に解放されるエンドレスモードを備え、英語・日本語・ポーランド語の切替に対応します。試遊ではv0.3.3のタイトルから第1夜「Pumpkin fields」へ入り、カブおばあさん（Granny Rutabaga）の開幕セリフを見て23時00分からスタート。カボチャ畑や加速できるランタン飾り橋、川辺の木道を駆け抜け、23時43分・中間地点超えまで進んで星火109個と最大2匹のネズミを集めました。23時15分には普通のカボチャへ戻って木障を砕きながら紫の星火3個で馬車へ復帰し、23時35分からはほうきに乗ったカブおばあさんの妨害も体験しています。
+
+## よかった点と引っかかった点
+
+純HTML5とは思えない統一感ある絵本調ハロウィン美術、ネズミの御者や飾り橋の演出、川へ落ちても戻してくれる親切設計がとても好印象で、v0.3.3で干し草などの障害物に赤い輪郭線が入ったことで視認性も大きく改善されエラーもありませんでした。一方でitch.ioの標準埋め込み枠ではステージ選択のクリック焦点がやや鈍い場面があり（全画面や直接表示では快適）、エンドレスモードは第3夜まで終えないと遊べません。
+
+## スマホと作者
+
+390ピクセル幅のスマホではitch.ioの960×540横画面が上部へ約390×219で縮小表示され、大きなボタンとワンタップ操作は効くものの縦画面では小さく見え、部分対応です。作者は pixel-pineapple（Ultimate AI-Powered Game Jam #5 参加作）、全コードに Claude Code、全アートに Nano Banana 2（Google AI Studio）、テキストと一部SEにAIを使用し、音楽はOpenGameArt楽曲を採用。感想は[コメント欄](https://itch.io/jam/ultimate-ai-powered-game-jam-5/rate/5105147)で読めます。
