@@ -30,7 +30,12 @@
   <h2 class="sr" id="grid-h">{{ content.grid_label }}</h2>
   {{#if content.cards}}<div class="grid">
     {{#each content.cards as c}}{{> partials/card}}{{/each}}
-  </div>{{else}}<div class="empty"><span class="cat" data-state="sleep">{{> partials/cat}}</span><p>{{ content.ui.empty_list }}</p></div>{{/if}}
+  </div>{{else}}<div class="empty"><span class="cat" data-state="sleep">{{> partials/cat}}</span><p>{{ content.ui.empty_list }}</p></div>{{/if}}{{#if content.pagination}}
+  <nav class="pagination" aria-label="{{ content.pagination.label }}">
+    {{#if content.pagination.previous}}<a class="btn-line" href="{{ content.pagination.previous.href }}" rel="prev" aria-label="{{ content.pagination.previous.label }}">{{ content.pagination.previous.text }}</a>{{/if}}
+    {{#each content.pagination.pages as p}}<a class="btn-line" href="{{ p.href }}" aria-label="{{ p.label }}"{{#if p.current}} aria-current="page"{{/if}}>{{ p.number }}</a>{{/each}}
+    {{#if content.pagination.next}}<a class="btn-line" href="{{ content.pagination.next.href }}" rel="next" aria-label="{{ content.pagination.next.label }}">{{ content.pagination.next.text }}</a>{{/if}}
+  </nav>{{/if}}
 </section>
 {{#if content.models}}<section class="wrap models">
   <h2>{{ content.models_h2 }}</h2>

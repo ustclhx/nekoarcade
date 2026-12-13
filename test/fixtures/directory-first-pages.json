@@ -1,0 +1,53 @@
+{
+  "/": {
+    "title": "Play AI Browser Games | Neko Arcade",
+    "description": "Play AI browser games made with Claude and other models. Checked to load, scored only after we play.",
+    "h1": "AI Browser Games"
+  },
+  "/new": {
+    "title": "New AI Browser Games | Neko Arcade",
+    "description": "Latest AI browser games added to Neko Arcade, newest first. Every game is checked to load.",
+    "h1": "New AI Games",
+    "lead": "Latest additions, newest first."
+  },
+  "/claude-games": {
+    "title": "Browser Games Made with Claude | Neko Arcade",
+    "description": "Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play.",
+    "h1": "Games Made with Claude",
+    "lead": "Games built with Claude, Claude Code, or Claude Fable 5.2. Ones we've scored come first."
+  },
+  "/ja": {
+    "title": "AIゲーム｜ブラウザで遊べるAI製ゲーム - Neko Arcade",
+    "description": "Claudeなどで作られたAIゲームをブラウザで遊べるサイト。インストール不要・無料で、遊んだ作品だけ点をつけています。",
+    "h1": "AIゲーム"
+  },
+  "/ja/new": {
+    "title": "新着AIゲーム - Neko Arcade",
+    "description": "Neko Arcadeに追加した最新のAIゲーム一覧。起動できる作品だけを、新しい順に並べて載せています。",
+    "h1": "新着AIゲーム",
+    "lead": "最近追加したゲーム、新しい順です。"
+  },
+  "/ja/claude-games": {
+    "title": "Claudeで作ったAIゲーム - Neko Arcade",
+    "description": "Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。",
+    "h1": "Claudeで作ったゲーム",
+    "lead": "Claude・Claude Code・Claude Fable 5.2で作られたゲーム。評価済みが先頭です。"
+  },
+  "/zh": {
+    "title": "AI 网页游戏 - Neko Arcade",
+    "description": "在浏览器里直接玩 Claude 等 AI 做的网页游戏，免费、不用下载。我们玩过的游戏才打分，没玩过的只放介绍。",
+    "h1": "AI 网页游戏"
+  },
+  "/zh/new": {
+    "title": "新收录的 AI 游戏 - Neko Arcade",
+    "description": "Neko Arcade 最新收录的 AI 网页游戏，按收录时间从新到旧排，每款都确认能打开才放上来。",
+    "h1": "新收录的 AI 游戏",
+    "lead": "最近加进来的游戏，最新的在前面。"
+  },
+  "/zh/claude-games": {
+    "title": "Claude 做的游戏 - Neko Arcade",
+    "description": "用 Claude、Claude Code、Claude Fable 5.2 做的网页游戏，玩过的有我们的评分。",
+    "h1": "Claude 做的游戏",
+    "lead": "用 Claude、Claude Code 或 Claude Fable 5.2 做的游戏，打过分的排前面。"
+  }
+}
