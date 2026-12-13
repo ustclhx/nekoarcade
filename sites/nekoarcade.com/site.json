@@ -20,6 +20,7 @@
         "path": "/zh"
       }
     ],
+    "inline_css": "auto",
     "comments": "open",
     "owner_name": "Neko Arcade",
     "icon": {

@@ -1,4 +1,6 @@
 @font-face{font-family:"Silkscreen";src:url(/_a/silkscreen-400.17bb6d80ee.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+/* Space Grotesk © 2020 The Space Grotesk Project Authors. SIL OFL 1.1 https://openfontlicense.org/open-font-license-official-text/ */
+@font-face{font-family:"Space Grotesk";src:url(/_a/space-grotesk-latin.a0d054c4af.woff2) format("woff2");font-weight:500 700;font-style:normal;font-display:swap}
 :root{
   --bg:#eef0f3;--panel:#ffffff;--ink:#111318;--muted:#565d6b;--line:#111318;--soft:#d5d9e0;
   --accent:#2448c9;--accent-ink:#ffffff;--accent-hover:#1a379f;--signal:#f2c200;--signal-ink:#111318;
