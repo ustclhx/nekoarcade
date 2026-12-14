@@ -220,9 +220,10 @@
         "href": "/ja/games/fill-to-the-line",
         "external": false
       }
-    ]
+    ],
+    "modified": "2026-12-14"
   },
-  "noindex": true
+  "noindex": false
 }
 ---
 ## 遊んでみて
