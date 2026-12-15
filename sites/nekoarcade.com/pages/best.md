@@ -66,6 +66,7 @@
       "c_reply": "Reply",
       "basis_played": "Played and scored by us",
       "basis_collected": "From author & players",
+      "basis_author": "From the author's post",
       "basis_collected_short": "not scored yet",
       "not_played_yet": "Not yet",
       "community_rating": "{r} / 5 on {p} ({n} ratings)",

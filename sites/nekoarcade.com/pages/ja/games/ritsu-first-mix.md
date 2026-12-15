@@ -63,6 +63,7 @@
       "c_reply": "返信",
       "basis_played": "プレイして評価済み",
       "basis_collected": "作者・プレイヤーの声より",
+      "basis_author": "作者の投稿より",
       "basis_collected_short": "未評価",
       "not_played_yet": "未プレイ",
       "community_rating": "{p}で {r} / 5（{n}件）",

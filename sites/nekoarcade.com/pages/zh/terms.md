@@ -64,6 +64,7 @@
       "c_reply": "回复",
       "basis_played": "我们玩过并打了分",
       "basis_collected": "据作者和玩家介绍",
+      "basis_author": "来自作者原帖",
       "basis_collected_short": "暂未评分",
       "not_played_yet": "还没玩",
       "community_rating": "{p} 上 {r} / 5（{n} 人评分）",

@@ -85,9 +85,11 @@ for (const [id, r] of Object.entries(reviews)) {
 // 机台号：按收录日期、再按 id，固定下来
 entries.sort((a, b) => a.r.added.localeCompare(b.r.added) || a.id.localeCompare(b.id)).forEach((e, i) => (e.no = String(i + 1).padStart(2, '0')));
 
+// 没试玩、又没有任何玩家评论或评分的，只能说「来自作者原帖」，不能写「作者和玩家」
+const hasPlayerVoice = (p: Entry['p']) => (p.community?.comments_count ?? 0) > 0 || (p.community?.rating_count ?? 0) > 0;
 const href = (e: Entry, l: Lang) => (e.r.detail ? `${PREFIX[l]}/games/${e.id}` : e.p.url);
 const card = (e: Entry, l: Lang) => ({
-  no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : ui[l].basis_collected,
+  no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : hasPlayerVoice(e.p) ? ui[l].basis_collected : ui[l].basis_author,
   cover: coverOf(e.id), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
   // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
   ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
