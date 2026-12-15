@@ -58,18 +58,23 @@
     });
   });
 })();
-// 手机顶部标签栏：选中的那一项完整露出；右边还有内容时才显示渐隐
+// 手机顶部标签栏：选中的那一项完整露出且不被渐隐盖住；右边还有内容时才显示渐隐
 (function () {
   var row = document.querySelector('.tabs-row');
   if (!row) return;
-  var cur = row.querySelector('[aria-current]');
-  function fade() { row.classList.toggle('more', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }
-  if (cur) {
-    var r = row.getBoundingClientRect(), c = cur.getBoundingClientRect();
-    if (c.right > r.right) row.scrollLeft += c.right - r.right;
-    else if (c.left < r.left) row.scrollLeft -= r.left - c.left;
+  function update() {
+    var cur = row.querySelector('[aria-current]');
+    var more = function () { return row.scrollLeft + row.clientWidth < row.scrollWidth - 1; };
+    if (cur) {
+      var r = row.getBoundingClientRect(), c = cur.getBoundingClientRect();
+      if (c.left < r.left) row.scrollLeft -= r.left - c.left;
+      else if (c.right > r.right - (more() ? 28 : 0)) row.scrollLeft += c.right - (r.right - (more() ? 28 : 0));
+    }
+    row.classList.toggle('tabs-fade', more());
   }
-  fade();
-  row.addEventListener('scroll', fade, { passive: true });
-  window.addEventListener('resize', fade);
+  update();
+  row.addEventListener('scroll', function () { row.classList.toggle('tabs-fade', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }, { passive: true });
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
 })();

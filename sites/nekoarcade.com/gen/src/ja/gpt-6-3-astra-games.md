@@ -7,6 +7,8 @@
   "template": "directory.html",
   "content": {
     "h1": "GPT-6.3 Astraで作られたゲーム",
+    "h1_head": "GPT-6.3 Astra",
+    "h1_tail": "で作られたゲーム",
     "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。",
     "grid_label": "GPT-6.3 Astraで作られたゲーム",
     "faq": [

@@ -3,7 +3,7 @@
     {{#if c.cover}}<img{{#if c.cover_pos}} class="pos-{{ c.cover_pos }}"{{/if}} src="{{ c.cover }}" alt="" width="630" height="500" loading="lazy" decoding="async">{{else}}<span class="ph"><span class="ph-no">No.{{ c.no }}</span><span class="ph-t">{{ c.title }}</span></span>{{/if}}
   </a>
   <p class="no"><span class="px">No.{{ c.no }}</span>{{#if c.score}}<b title="{{ content.ui.score_title }}">{{ c.score }}</b>{{/if}}</p>
-  <div class="card-no px" aria-hidden="true">No.{{ c.no }}</div>
+  <div class="card-no px">No.{{ c.no }}</div>
   <h3 class="card-title"><a href="{{ c.href }}" title="{{ c.title }}"{{#if c.external}} target="_blank" rel="noopener"{{/if}}><span>{{ c.title }}</span>{{#if c.external}} <span class="ext" aria-label="{{ c.ext }}">↗</span>{{/if}}</a></h3>
   <div class="card-author">{{ c.author }}{{#if c.external}} · {{ c.ext }}{{/if}}</div>
   <div class="card-model">{{ c.model }}</div>

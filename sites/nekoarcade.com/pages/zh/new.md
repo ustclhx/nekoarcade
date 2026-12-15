@@ -224,7 +224,7 @@
         "external": true,
         "platform": "agoeldi.com",
         "ext": "在 agoeldi.com",
-        "blurb": "在瑞士圣加仑的街头漫游：逛大教堂广场、和居民聊天，还能开拉力赛车完成 7 个任务。",
+        "blurb": "在瑞士圣加仑的街头漫游的 3D 游戏：逛大教堂广场、和居民聊天，还能开拉力赛车完成 7 个任务。",
         "source": "https://x.com/agoeldi/status/2131809366533865654",
         "source_text": "来源：作者原帖"
       },
