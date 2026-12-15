@@ -129,16 +129,34 @@ test('49 款 Astra 游戏：分两页，第一页 48 张，第二页 1 张、不
 });
 
 test('Astra 游戏缺出处或打不开时生成报错，并说明怎么改', () => {
+  const review = (change: Record<string, unknown>) => ({ review: { ...fixture.review, ...change } });
   const cases: [string, Record<string, unknown>, RegExp][] = [
     ['no-model', { model: 'GPT-6.3' }, /写明 GPT-6\.3 Astra/],
-    ['no-source', { model_evidence: '作者说用了 GPT-6.3 Astra' }, /model_evidence 里没有 http 出处/],
-    ['no-url', { url: '' }, /游戏地址为空/],
+    ['astral', { model: 'GPT-6.3 Astral' }, /写明 GPT-6\.3 Astra/],
+    ['astra-x', { model: 'GPT-6.3 Astra-X' }, /写明 GPT-6\.3 Astra/],
+    ['no-source', { model_evidence: '作者说用了 GPT-6.3 Astra' }, /没有 https 开头的出处网址/],
+    ['http-source', { model_evidence: '“Made with GPT-6.3 Astra” — http://example.com/post' }, /没有 https 开头的出处网址/],
+    ['no-url', { url: '' }, /不是 https 开头的绝对网址/],
+    ['http-url', { url: 'http://example.com/game' }, /不是 https 开头的绝对网址/],
+    ['relative-url', { url: '/games/astra' }, /不是 https 开头的绝对网址/],
     ['broken', { status: 'broken' }, /状态是 broken/],
     ['skipped', { status: 'skipped' }, /状态是 skipped/],
+    ['mp4', { url: 'https://example.com/clip.mp4' }, /是录屏/],
+    ['webm', { url: 'https://example.com/clip.webm' }, /是录屏/],
+    ['mov', { url: 'https://example.com/clip.MOV' }, /是录屏/],
+    ['youtube', { url: 'https://www.youtube.com/watch?v=abc' }, /是录屏/],
+    ['youtu-be', { url: 'https://youtu.be/abc' }, /是录屏/],
+    ['x-video', { url: 'https://x.com/someone/status/123/video/1' }, /是录屏/],
+    ['twitter-video', { url: 'https://twitter.com/someone/status/123/video/1' }, /是录屏/],
   ];
   for (const [name, change, message] of cases) {
     const { ok, error } = build(name, fake(1, change));
     assert.ok(!ok, `${name} 应该报错`);
     assert.match(error, message, name);
   }
+  // 短评里的展示名不算数：收录表 model 没写明 Astra，短评写了也报错
+  const [game] = fake(1, { model: 'GPT-6.3' });
+  const { ok, error } = build('review-model', [{ ...game, ...review({ model: 'GPT-6.3 Astra' }) }]);
+  assert.ok(!ok, '短评 model 写了 Astra 但收录表没写，应该报错');
+  assert.match(error, /收录表 model 写的是「GPT-6\.3」/);
 });

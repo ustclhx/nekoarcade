@@ -47,6 +47,12 @@ const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.m
 const platformName = (p: Play) => (p.platform === '其他' || p.platform === '作者自建站' ? new URL(p.url).hostname.replace(/^www\./, '') : p.platform);
 // 模型依据里作者原帖的网址（卡片「来源」链接和详情页都用它）
 const sourceOf = (p: Play) => (/https?:\/\/\S+/.exec(p.model_evidence) ?? [''])[0].replace(/[)）。]+$/, '');
+// 录屏地址：视频文件，或 YouTube、X 上的视频链接
+const isRecording = (url: string) => {
+  const u = new URL(url);
+  const host = u.hostname.replace(/^(www\.|m\.|mobile\.)/, '');
+  return /\.(mp4|webm|mov)$/i.test(u.pathname) || ['youtube.com', 'youtu.be'].includes(host) || (['x.com', 'twitter.com'].includes(host) && /\/video\//.test(u.pathname));
+};
 const modelText = (m: string, l: Lang) => (m === '未注明' ? ui[l].model_unknown : m.replace(/、/g, ' / '));
 
 // 模型页：卡片按短评的 group 归页；首页「按模型找」只列有游戏的，至少两个才显示
@@ -65,9 +71,11 @@ for (const [id, r] of Object.entries(reviews)) {
   for (const g of r.group ?? []) if (!MODELS.some((m) => m.group === g)) throw new Error(`${id} 的 group 写了 ${g}，只能是 ${MODELS.map((m) => m.group).join('、')}`);
   // Astra 页只收作者本人写明用 GPT-6.3 Astra 做、能打开玩的，卡片要能链到作者原帖（主人要求标明信息来源）
   if (r.group?.includes('astra')) {
-    if (!/GPT-6\.3 Astra/.test(r.model ?? p.model)) throw new Error(`${id} 归在 astra 页，但模型写的是「${r.model ?? p.model}」：收录表 model 要照作者原话写明 GPT-6.3 Astra，作者没写明就别归 astra`);
-    if (!sourceOf(p)) throw new Error(`${id} 归在 astra 页，但 model_evidence 里没有 http 出处：在收录表 model_evidence 里补上作者说明用 GPT-6.3 Astra 的那条帖子网址`);
-    if (!p.url || p.status === 'broken' || p.status === 'skipped') throw new Error(`${id} 归在 astra 页，但游戏地址为空或状态是 ${p.status}：只收能在浏览器打开玩的，打不开的从 gen/reviews 删掉这一款`);
+    // 以收录表的 model 为准（不认短评里的展示名），词边界匹配：GPT-6.3 Astral 这类不算
+    if (!/(^|[^\w.-])GPT-6\.3 Astra(?![\w-])/.test(p.model)) throw new Error(`${id} 归在 astra 页，但收录表 model 写的是「${p.model}」：要照作者原话写明 GPT-6.3 Astra，作者没写明就别归 astra`);
+    if (!/^https:\/\//.test(sourceOf(p))) throw new Error(`${id} 归在 astra 页，但 model_evidence 里没有 https 开头的出处网址：在收录表 model_evidence 里补上作者说明用 GPT-6.3 Astra 的那条帖子网址`);
+    if (!/^https:\/\/\S+$/.test(p.url ?? '') || p.status === 'broken' || p.status === 'skipped') throw new Error(`${id} 归在 astra 页，但游戏地址不是 https 开头的绝对网址或状态是 ${p.status}：只收能在浏览器打开玩的，打不开的从 gen/reviews 删掉这一款`);
+    if (isRecording(p.url)) throw new Error(`${id} 归在 astra 页，但游戏地址 ${p.url} 是录屏：只收能在浏览器直接玩的，把 url 换成可玩的游戏页，没有就别收`);
   }
   if (p.status !== 'ok') throw new Error(`${id} 收录状态是 ${p.status}，不能上卡片`);
   const played = p.played === true && !!p.scores;
