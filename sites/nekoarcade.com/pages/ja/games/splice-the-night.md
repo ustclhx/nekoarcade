@@ -13,6 +13,7 @@
       "nav_label": "メニュー",
       "tab_all": "すべて",
       "tab_claude": "Claude製",
+      "tab_astra": "Astra製",
       "tab_new": "新着",
       "tab_best": "おすすめ",
       "score_title": "5点満点の評価",

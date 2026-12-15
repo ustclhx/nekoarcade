@@ -24,7 +24,7 @@ interface Play {
 interface Review {
   added: string; // 收录日期 YYYY-MM-DD
   model?: string; // 展示用的模型写法（不写用试玩记录里的）
-  group?: string[]; // 归到哪些模型页：claude
+  group?: string[]; // 归到哪些模型页：MODELS 里的 group（claude、astra）
   blurb: Record<Lang, string>;
   detail?: { cover?: string; h1: Record<Lang, string>; title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string> };
   cover?: string; // 卡片图（素材地址），不写用作者封面
@@ -47,6 +47,13 @@ const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.m
 const platformName = (p: Play) => (p.platform === '其他' || p.platform === '作者自建站' ? new URL(p.url).hostname.replace(/^www\./, '') : p.platform);
 const modelText = (m: string, l: Lang) => (m === '未注明' ? ui[l].model_unknown : m.replace(/、/g, ' / '));
 
+// 模型页：卡片按短评的 group 归页；首页「按模型找」只列有游戏的，至少两个才显示
+const MODELS = [
+  { group: 'claude', path: '/claude-games', name: 'Claude' },
+  { group: 'astra', path: '/gpt-6-3-astra-games', name: 'GPT-6.3 Astra' },
+];
+const groupOf = (r: Review, group: string) => r.group?.includes(group) ?? false;
+
 // score：只有试玩过（played: true）的才有编辑分，没试玩的是空字符串
 interface Entry { id: string; p: Play; r: Review; score: string; no: string; played: boolean; pop: number }
 const entries: Entry[] = [];
@@ -54,6 +61,7 @@ for (const [id, r] of Object.entries(reviews)) {
   const p = plays.get(id);
   if (!p) throw new Error(`reviews.json 里的 ${id} 在试玩记录里找不到`);
   if (p.status !== 'ok') throw new Error(`${id} 收录状态是 ${p.status}，不能上卡片`);
+  for (const g of r.group ?? []) if (!MODELS.some((m) => m.group === g)) throw new Error(`${id} 的 group 写了 ${g}，只能是 ${MODELS.map((m) => m.group).join('、')}`);
   const played = p.played === true && !!p.scores;
   if (!played && p.scores) throw new Error(`${id} 没标已试玩却有编辑分`);
   entries.push({ id, p, r, score: played ? overall(p.scores!) : '', no: '', played, pop: p.community?.rating_count ?? 0 });
@@ -124,12 +132,12 @@ const srcDir = join(here, 'src');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const LIST: Record<string, (l: Lang) => Entry[]> = {
   '': () => [...entries].sort((a, b) => Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)),
-  '/claude-games': () => entries.filter((e) => e.r.group?.includes('claude')).sort(byScore),
+  ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort(byScore)])),
   '/new': () => [...entries].sort(byNew),
   '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
 };
 const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];
-const TAB: Record<string, string> = { '': 'all', '/claude-games': 'claude', '/new': 'new', '/best': 'best' };
+const TAB: Record<string, string> = { '': 'all', ...Object.fromEntries(MODELS.map((m) => [m.path, m.group])), '/new': 'new', '/best': 'best' };
 for (const l of LANGS) {
   for (const f of walk(join(srcDir, l))) {
     const rel = pagePath(relative(join(srcDir, l), f));
@@ -154,8 +162,7 @@ for (const l of LANGS) {
           return { rank: RANKS[i], title: e.p.title, model, model_px: /^[\x20-\x7e]+$/.test(model), score: e.score, href: href(e, l), external: !e.r.detail };
         });
         content.board_all = `${PREFIX[l]}/best`;
-        const claude = entries.filter((e) => e.r.group?.includes('claude')).length;
-        const models = [{ name: 'Claude', count: claude, href: `${PREFIX[l]}/claude-games` }].filter((m) => m.count > 0);
+        const models = MODELS.map((m) => ({ name: m.name, count: entries.filter((e) => groupOf(e.r, m.group)).length, href: `${PREFIX[l]}${m.path}` })).filter((m) => m.count > 0);
         if (models.length >= 2) content.models = models;
       }
     }

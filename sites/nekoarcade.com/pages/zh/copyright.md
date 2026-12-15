@@ -14,6 +14,7 @@
       "nav_label": "分类",
       "tab_all": "全部",
       "tab_claude": "Claude 做的",
+      "tab_astra": "Astra 做的",
       "tab_new": "新收录",
       "tab_best": "推荐",
       "score_title": "满分 5 分的评分",

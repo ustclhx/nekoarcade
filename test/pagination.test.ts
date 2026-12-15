@@ -8,7 +8,7 @@ const root = join(import.meta.dirname, '..');
 const site = join(root, 'sites/nekoarcade.com');
 const pages = join(site, 'pages');
 const read = (file: string) => readFileSync(file, 'utf8');
-// 分页前 main 的九个列表页。改标题或首屏文字时需要明确更新对应的预期。
+// 分页前 main 的九个列表页，加上之后新增的模型页。改标题或首屏文字时需要明确更新对应的预期。
 const firstPages = JSON.parse(read(join(import.meta.dirname, 'fixtures/directory-first-pages.json'))) as
   Record<string, { title: string; description: string; h1: string; lead?: string }>;
 const batches = JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[];
@@ -23,7 +23,7 @@ for (const lang of ['en', 'ja']) {
 const reviews = join(site, 'gen/reviews');
 const games = readdirSync(reviews).filter((f) => f.endsWith('.json')).map((file) => {
   const review = JSON.parse(read(join(reviews, file)));
-  return { id: file.slice(0, -5), detail: !!review.detail, claude: review.group?.includes('claude') };
+  return { id: file.slice(0, -5), detail: !!review.detail, group: (review.group ?? []) as string[] };
 });
 
 interface Directory {
@@ -35,7 +35,8 @@ interface Directory {
 const expectedPaths: string[] = [];
 for (const [path, first] of Object.entries(firstPages)) {
   const prefix = path.match(/^\/(ja|zh)\b/)?.[0] ?? '';
-  const expected = games.filter((g) => !path.endsWith('/claude-games') || g.claude)
+  const model = { 'claude-games': 'claude', 'gpt-6-3-astra-games': 'astra' }[path.split('/').pop()!];
+  const expected = games.filter((g) => !model || g.group.includes(model))
     .map((g) => g.detail ? `${prefix}/games/${g.id}` : urls.get(g.id));
   const paths = Array.from({ length: Math.ceil(expected.length / 48) }, (_, i) => i ? `${path === '/' ? '' : path}/page/${i + 1}` : path);
   expectedPaths.push(...paths.slice(1));
