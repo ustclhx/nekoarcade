@@ -105,11 +105,22 @@ test('1 款 Astra 游戏（没详情页、没试玩）：卡片外链作者页�
     const { cards, pagination } = page(pages, path).content;
     assert.equal(cards.length, 1, path);
     assert.equal(pagination, undefined, `${path} 只有一页时不该有翻页导航`);
-    assert.deepEqual(cards[0], { ...cards[0], href: games[0].play.url, external: true, score: '', basis: ui[lang].basis_collected, source: SOURCE, source_text: ui[lang].source_post }, path);
+    assert.deepEqual(cards[0], { ...cards[0], href: games[0].play.url, external: true, score: '', basis: ui[lang].basis_author, source: SOURCE, source_text: ui[lang].source_post }, path);
     assert.deepEqual(page(pages, prefix || '/').content.models?.map((m) => m.href), [`${prefix}/claude-games`, `${prefix}${PATH}`]);
   }
   // 来源链接只给没试玩的 Astra 卡片，别的卡片不变
   assert.ok(page(pages, '/claude-games').content.cards.every((c) => c.source === undefined));
+});
+
+test('没试玩的卡片：没有玩家评论和评分写「来自作者原帖」，有玩家声音才写「作者和玩家」', () => {
+  const none = build('voice-none', fake(1, { community: { rating: null, rating_count: 0, comments_count: 0, sources: [] } }));
+  const some = build('voice-some', fake(1, { community: { rating: null, rating_count: 0, comments_count: 3, sources: [] } }));
+  assert.ok(none.ok, none.error);
+  assert.ok(some.ok, some.error);
+  for (const [lang, prefix] of Object.entries(LANGS)) {
+    assert.equal(page(none.pages, `${prefix}${PATH}`).content.cards[0].basis, ui[lang].basis_author, lang);
+    assert.equal(page(some.pages, `${prefix}${PATH}`).content.cards[0].basis, ui[lang].basis_collected, lang);
+  }
 });
 
 test('49 款 Astra 游戏：分两页，第一页 48 张，第二页 1 张、不收录、带页码', () => {
