@@ -1,0 +1,12 @@
+{
+  "added": "2026-12-15",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "blurb": {
+    "en": "A 3D aquarium simulator made with GPT-6.3 Astra where you arrange plants, feed fish, watch water care metrics, and breed new fish in a nursery tank.",
+    "ja": "GPT-6.3 Astraで作られた3Dアクアリウムゲーム。水草の配置やエサやり、水質管理に加え、育成タンクでの繁殖も楽しめます。",
+    "zh": "用 GPT-6.3 Astra 做的 3D 水族箱模拟游戏，可以摆水草、喂鱼、看水质，还能在独立育苗缸里繁育新鱼。"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "added": "2026-12-15",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "blurb": {
+    "en": "A one-shot 3D wave-defense FPS set in Budapest's Corvin Passage in November 1956, made with GPT-6.3 Astra with leaderboards, history notes, and EN/HU languages.",
+    "ja": "1956年11月のブダペスト・コルヴィン通りを舞台にGPT-6.3 Astraがワンショットで作った3D防衛FPS。ランキングや歴史解説、英語・ハンガリー語切替付きです。",
+    "zh": "用 GPT-6.3 Astra 一次生成的 1956 年布达佩斯柯文巷 3D 防守射击游戏，附排行榜、历史背景页与英匈双语。"
+  }
+}

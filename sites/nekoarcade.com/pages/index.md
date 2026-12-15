@@ -131,18 +131,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "128 games",
+      "count": "136 games",
       "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "Wardian: Worlds Under Glass"
+        "title": "Stillwater"
       },
       {
         "label": "New",
-        "title": "trick or logic!"
+        "title": "Slopwater"
       },
       {
         "label": "Top rated",

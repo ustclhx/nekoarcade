@@ -502,5 +502,33 @@
   "wardian": {
     "src": "/_a/cover-wardian.72b8f0f0ca.png",
     "from": "https://img.itch.zone/aW1nLzMxNTkwOTcyLnBuZw==/original/uQD3sW.png"
+  },
+  "alpenrush": {
+    "src": "/_a/cover-alpenrush.2758f4a7c5.jpg",
+    "from": "https://pbs.twimg.com/amplify_video_thumb/2131808002546008064/img/SNKUSzWpLizNNU0s.jpg"
+  },
+  "black-rain-requiem": {
+    "src": "/_a/cover-black-rain-requiem.affa144eae.jpg",
+    "from": "https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg"
+  },
+  "corvin-56": {
+    "src": "/_a/cover-corvin-56.0be4503f30.jpg",
+    "from": "https://1956.litbase.hu/corvin-share.jpg"
+  },
+  "heisei-game-castle": {
+    "src": "/_a/cover-heisei-game-castle.ccece7b28a.jpg",
+    "from": "https://pbs.twimg.com/amplify_video_thumb/2131909046802485248/img/6P0NYUesomiZi42C.jpg"
+  },
+  "konbini-seaside": {
+    "src": "/_a/cover-konbini-seaside.2d12c23fdd.jpg",
+    "from": "https://pbs.twimg.com/amplify_video_thumb/2131696526909190145/img/EIOlxABcZnxhYgSt.jpg"
+  },
+  "slopwater": {
+    "src": "/_a/cover-slopwater.2b06855f59.jpg",
+    "from": "https://games.tslop.org/slopwater/share.jpg"
+  },
+  "stillwater": {
+    "src": "/_a/cover-stillwater.b40b929752.jpg",
+    "from": "https://stillwater-aquarium.vercel.app/assets/water-garden-v014.jpg"
   }
 }

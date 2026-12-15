@@ -1,0 +1,12 @@
+{
+  "added": "2026-12-15",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "blurb": {
+    "en": "A browser zombie FPS built with GPT-6.3 Astra in 50 minutes using 80 Blender-scripted meshes, setting you in a stormy European street with a rifle.",
+    "ja": "GPT-6.3 Astraが50分で仕上げたブラウザFPS。Blenderスクリプトで生成した80個のモデルを使い、雨夜の欧州の街でゾンビを迎え撃ちます。",
+    "zh": "作者用 GPT-6.3 Astra 在 50 分钟内做出的雨夜丧尸射击游戏，80 个 3D 模型由脚本生成，打开就能端枪守街。"
+  }
+}

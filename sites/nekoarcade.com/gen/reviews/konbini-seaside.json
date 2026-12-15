@@ -1,0 +1,12 @@
+{
+  "added": "2026-12-15",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "blurb": {
+    "en": "A seaside 7-Eleven browser game whose 3D scene and characters were generated with Blender and GPT-6.3 Astra, complete with ¥2,000 to shop and a day-night toggle.",
+    "ja": "BlenderとGPT-6.3 Astraでシーンとキャラを作った海辺のコンビニゲーム。2,000円の所持金で店内を歩け、昼夜も切り替えられます。",
+    "zh": "用 Blender 搭配 GPT-6.3 Astra 做出的海边便利店 3D 小游戏，带着 2,000 日元进店逛街，还能切换昼夜光影。"
+  }
+}

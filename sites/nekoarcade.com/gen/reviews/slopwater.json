@@ -1,0 +1,12 @@
+{
+  "added": "2026-12-15",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "blurb": {
+    "en": "A 3D submarine exploration game built with GPT-6.3 Astra where you pilot a small sub past glowing coral, giant whales, and underwater rings.",
+    "ja": "GPT-6.3 Astraで作られた3D深海探索ゲーム。小型潜水艦を操縦して、光るサンゴや巨大なクジラ、海底の門を巡ります。",
+    "zh": "作者用 GPT-6.3 Astra 做的 3D 深海潜艇探索游戏，驾驶小型潜艇穿过发光珊瑚、巨鲸与海底门环。"
+  }
+}
