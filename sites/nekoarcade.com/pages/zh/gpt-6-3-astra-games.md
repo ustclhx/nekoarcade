@@ -7,6 +7,8 @@
   "template": "directory.html",
   "content": {
     "h1": "GPT-6.3 Astra 做的游戏",
+    "h1_head": "GPT-6.3 Astra",
+    "h1_tail": " 做的游戏",
     "lead": "作者用 GPT-6.3 Astra 做的网页游戏。打开卡片，就能去作者的公开页面玩。",
     "grid_label": "GPT-6.3 Astra 做的游戏",
     "faq": [
