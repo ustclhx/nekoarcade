@@ -14,7 +14,7 @@ R = B['R']
 for gid, v in R.items():
     g = plays[gid]
     assert g['status'] == 'ok', gid
-    out = {'added': B.get('ADDED', '2026-12-04'), 'group': ['claude'] if 'claude' in g['model'].lower() else [], 'blurb': v['blurb']}
+    out = {'added': B.get('ADDED', '2026-12-04'), 'group': [k for k, w in (('claude', 'claude'), ('astra', 'astra')) if w in g['model'].lower()], 'blurb': v['blurb']}
     d = v.get('detail')
     if d:
         src = ((g.get('community') or {}).get('sources') or [g['url']])[0]

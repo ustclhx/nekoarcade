@@ -6,7 +6,7 @@ AI 做的网页游戏导航站，英文 /、日文 /ja、中文 /zh。网站跑�
 - `sites/nekoarcade.com/`：主题、页面源稿（`gen/src`）、每款游戏的卡片和详情页文字（`gen/reviews`）、生成脚本（`gen/build.ts`）
 - `test/`：检查试玩时间、嵌入依据、封面、站名、收录批次和列表分页等
 
-三种语言的首页、新收录和 Claude 列表在构建时自动分页，每页 48 款。首页优先展示 `catalog/index-batches.json` 中的游戏，各组内沿用原排序。第一页网址不变，从第二页起追加 `/page/2` 等路径。页码页允许跟随链接，设为不收录，不进站点地图和 IndexNow。推荐列表不分页。
+三种语言的首页、新收录和各模型列表（Claude、GPT-6.3 Astra）在构建时自动分页，每页 48 款。首页优先展示 `catalog/index-batches.json` 中的游戏，各组内沿用原排序。第一页网址不变，从第二页起追加 `/page/2` 等路径。页码页允许跟随链接，设为不收录，不进站点地图和 IndexNow。推荐列表不分页。
 
 ## 和 gefeisites-sites 的关系
 

@@ -14,6 +14,7 @@
       "nav_label": "Browse",
       "tab_all": "All games",
       "tab_claude": "Claude games",
+      "tab_astra": "Astra games",
       "tab_new": "New",
       "tab_best": "Best",
       "score_title": "Our score out of 5",

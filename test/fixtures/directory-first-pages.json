@@ -49,5 +49,23 @@
     "description": "用 Claude、Claude Code、Claude Fable 5.2 做的网页游戏，玩过的有我们的评分。",
     "h1": "Claude 做的游戏",
     "lead": "用 Claude、Claude Code 或 Claude Fable 5.2 做的游戏，打过分的排前面。"
+  },
+  "/gpt-6-3-astra-games": {
+    "title": "GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade",
+    "description": "Browser games made with GPT-6.3 Astra, taken from the authors' own posts. Every game opens and plays in your browser. Not an OpenAI site.",
+    "h1": "Games Made with GPT-6.3 Astra",
+    "lead": "Browser games whose authors say they built them with GPT-6.3 Astra. Tap a card to play on the author's page."
+  },
+  "/ja/gpt-6-3-astra-games": {
+    "title": "GPT-6.3 Astra ゲーム｜ブラウザで遊べる作品 - Neko Arcade",
+    "description": "GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。どれもブラウザですぐ遊べます。OpenAI公式サイトではありません。",
+    "h1": "GPT-6.3 Astraで作ったゲーム",
+    "lead": "作者がGPT-6.3 Astraで作ったと書いているブラウザゲームです。カードから作者のページで遊べます。"
+  },
+  "/zh/gpt-6-3-astra-games": {
+    "title": "GPT-6.3 Astra 做的游戏 - Neko Arcade",
+    "description": "用 GPT-6.3 Astra 做的网页游戏，按作者本人公开的帖子收录，都能在浏览器里直接玩。本站不是 OpenAI 官方网站。",
+    "h1": "GPT-6.3 Astra 做的游戏",
+    "lead": "作者自己说是用 GPT-6.3 Astra 做的网页游戏，点卡片去作者页面玩。"
   }
 }

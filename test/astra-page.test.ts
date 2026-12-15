@@ -1,0 +1,162 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync, appendFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { after, test } from 'node:test';
+import { pageFile, pagePath, parsePage } from '../../gefeisites-sites/scripts/lib/layout.ts';
+
+const root = join(import.meta.dirname, '..');
+const site = join(root, 'sites/nekoarcade.com');
+const read = (file: string) => readFileSync(file, 'utf8');
+const ui = JSON.parse(read(join(site, 'gen/ui.json'))) as Record<string, Record<string, string>>;
+type Card = { href: string; score: string; external: boolean; basis: string; source?: string; source_text?: string };
+type Meta = {
+  title: string; description: string; noindex: boolean;
+  content: { h1: string; tab: string; translation_of?: string; cards: Card[]; models?: { name: string; href: string }[]; pagination?: { pages: { href: string }[] } };
+};
+const page = (pages: string, path: string) => parsePage(read(join(pages, pageFile(path)))).meta as Meta;
+const LANGS = { en: '', ja: '/ja', zh: '/zh' } as const;
+const PATH = '/gpt-6-3-astra-games';
+// 首页的标题、H1、描述不能因为加模型页被改动（和 main 上一致）
+const firstPages = JSON.parse(read(join(import.meta.dirname, 'fixtures/directory-first-pages.json'))) as Record<string, { title: string; description: string; h1: string }>;
+const fixture = JSON.parse(read(join(import.meta.dirname, 'fixtures/astra-game.json')));
+
+// 照引擎（GeFeiSites src/core/langs.ts alternatesOf、render.ts sitemap）的规则：
+// 去掉 site.json languages 里的语言前缀后路径相同（没写 translation_of）就是同一页；noindex 的页不进 hreflang 也不进站点地图
+const languages = JSON.parse(read(join(site, 'site.json'))).settings.languages as { code: string; path?: string }[];
+const langOf = (path: string) => languages.find((l) => l.path && (path === l.path || path.startsWith(`${l.path}/`))) ?? languages.find((l) => !l.path)!;
+const strip = (path: string) => { const p = langOf(path).path; return p ? path.slice(p.length) || '/' : path; };
+const allPages = (pages: string) => readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md')).map((f) => ({ path: pagePath(f), meta: page(pages, pagePath(f)) }));
+const hreflangOf = (pages: string, path: string) => {
+  const list = allPages(pages).filter((p) => !p.meta.noindex && strip(p.path) === strip(path));
+  return list.length < 2 || !list.some((p) => p.path === path) ? [] : list.map((p) => `${langOf(p.path).code} ${p.path}`).sort();
+};
+const sitemapOf = (pages: string) => new Set(allPages(pages).filter((p) => !p.meta.noindex).map((p) => p.path));
+
+test('三语 Astra 页都生成：英日进站点地图、互相 hreflang，中文排除在两者之外；标题描述不超长；首页不变', () => {
+  const pages = join(site, 'pages');
+  assert.deepEqual(languages.map((l) => [l.code, l.path ?? '']), [['en', ''], ['ja', '/ja'], ['zh-CN', '/zh']], 'site.json 的语言设置变了，先核对 hreflang 规则');
+  const sitemap = sitemapOf(pages);
+  for (const [lang, prefix] of Object.entries(LANGS)) {
+    const path = `${prefix}${PATH}`;
+    const meta = page(pages, path);
+    assert.equal(meta.content.tab, 'astra', `${path} 顶部要高亮 Astra 标签`);
+    assert.equal(meta.content.translation_of, undefined, `${path} 靠同一路径配对语言版本，不写 translation_of`);
+    assert.ok(meta.title.length <= 60, `${path} 的 title 有 ${meta.title.length} 个字，最多 60`);
+    assert.ok(meta.description.length <= 160, `${path} 的 description 有 ${meta.description.length} 个字，最多 160`);
+    assert.equal(sitemap.has(path), lang !== 'zh', `${path}：英日要进站点地图，中文不进`);
+    assert.deepEqual(hreflangOf(pages, path), lang === 'zh' ? [] : [`en ${PATH}`, `ja /ja${PATH}`], `${path} 的 hreflang 应只有英日两版互相指`);
+  }
+  assert.match(page(pages, PATH).title, /GPT-6\.3 Astra Games/);
+  assert.equal(page(pages, PATH).content.h1, 'Games Made with GPT-6.3 Astra');
+  assert.match(page(pages, `/ja${PATH}`).title, /GPT-6\.3 Astra ゲーム/);
+  for (const path of ['/', '/ja', '/zh']) {
+    const meta = page(pages, path);
+    assert.deepEqual({ title: meta.title, description: meta.description, h1: meta.content.h1 }, firstPages[path], `${path} 的标题、描述、H1 不能改`);
+  }
+});
+
+// 隔离样例：在临时目录复制生成器和收录表，去掉真实的 Astra 游戏，换成 n 款假游戏再生成，不碰真实收录表
+const tmp = mkdtempSync(join(tmpdir(), 'neko-astra-'));
+after(() => rmSync(tmp, { recursive: true, force: true }));
+symlinkSync(join(root, '..', 'gefeisites-sites'), join(tmp, 'gefeisites-sites'));
+function build(name: string, games: { play: Record<string, unknown>; review: Record<string, unknown> }[]) {
+  const repo = join(tmp, name);
+  const gen = join(repo, 'sites/nekoarcade.com/gen');
+  cpSync(join(root, 'catalog'), join(repo, 'catalog'), { recursive: true });
+  cpSync(join(site, 'gen'), gen, { recursive: true });
+  mkdirSync(join(repo, 'sites/nekoarcade.com/games'), { recursive: true });
+  if (existsSync(join(site, 'games/games.json'))) cpSync(join(site, 'games/games.json'), join(repo, 'sites/nekoarcade.com/games/games.json'));
+  for (const f of readdirSync(join(gen, 'reviews'))) {
+    if (JSON.parse(read(join(gen, 'reviews', f))).group?.includes('astra')) rmSync(join(gen, 'reviews', f));
+  }
+  for (const { play, review } of games) {
+    appendFileSync(join(repo, 'catalog/catalog-en.jsonl'), `${JSON.stringify(play)}\n`);
+    writeFileSync(join(gen, 'reviews', `${play.id}.json`), JSON.stringify(review));
+  }
+  const r = spawnSync(process.execPath, [join(gen, 'build.ts')], { encoding: 'utf8' });
+  return { ok: r.status === 0, error: r.stderr, pages: join(repo, 'sites/nekoarcade.com/pages') };
+}
+const fake = (n: number, change: Record<string, unknown> = {}) => Array.from({ length: n }, (_, i) => {
+  const id = `astra-fixture-${String(i + 1).padStart(2, '0')}`;
+  return { play: { ...fixture.play, id, title: `Astra Fixture ${i + 1}`, url: `${fixture.play.url}/${id}`, ...change }, review: fixture.review };
+});
+const SOURCE = /https?:\/\/\S+/.exec(fixture.play.model_evidence)![0];
+
+test('0 款 Astra 游戏：三语页照常生成、空列表、不分页；首页不出「按模型找」', () => {
+  const { ok, error, pages } = build('zero', []);
+  assert.ok(ok, error);
+  for (const prefix of Object.values(LANGS)) {
+    const meta = page(pages, `${prefix}${PATH}`);
+    assert.deepEqual(meta.content.cards, []);
+    assert.equal(meta.content.pagination, undefined);
+    assert.ok(!existsSync(join(pages, pageFile(`${prefix}${PATH}/page/2`))));
+    assert.equal(page(pages, prefix || '/').content.models, undefined, '只有一个模型有游戏时首页不显示按模型找');
+  }
+});
+
+test('1 款 Astra 游戏（没详情页、没试玩）：卡片外链作者页、不显示编辑分、标出作者原帖来源；首页出现 Astra 入口', () => {
+  const games = fake(1);
+  const { ok, error, pages } = build('one', games);
+  assert.ok(ok, error);
+  for (const [lang, prefix] of Object.entries(LANGS)) {
+    const path = `${prefix}${PATH}`;
+    const { cards, pagination } = page(pages, path).content;
+    assert.equal(cards.length, 1, path);
+    assert.equal(pagination, undefined, `${path} 只有一页时不该有翻页导航`);
+    assert.deepEqual(cards[0], { ...cards[0], href: games[0].play.url, external: true, score: '', basis: ui[lang].basis_collected, source: SOURCE, source_text: ui[lang].source_post }, path);
+    assert.deepEqual(page(pages, prefix || '/').content.models?.map((m) => m.href), [`${prefix}/claude-games`, `${prefix}${PATH}`]);
+  }
+  // 来源链接只给没试玩的 Astra 卡片，别的卡片不变
+  assert.ok(page(pages, '/claude-games').content.cards.every((c) => c.source === undefined));
+});
+
+test('49 款 Astra 游戏：分两页，第一页 48 张，第二页 1 张、不收录、带页码', () => {
+  const { ok, error, pages } = build('many', fake(49));
+  assert.ok(ok, error);
+  for (const [lang, prefix] of Object.entries(LANGS)) {
+    const path = `${prefix}${PATH}`;
+    const first = page(pages, path);
+    const second = page(pages, `${path}/page/2`);
+    assert.equal(first.content.cards.length, 48);
+    assert.equal(second.content.cards.length, 1);
+    assert.deepEqual(first.content.pagination?.pages.map((p) => p.href), [path, `${path}/page/2`]);
+    assert.equal(first.noindex, lang === 'zh');
+    assert.equal(second.noindex, true, '页码页不收录');
+    assert.ok(second.title.includes(ui[lang].page_number.replace('{n}', '2')), second.title);
+  }
+});
+
+test('Astra 游戏缺出处或打不开时生成报错，并说明怎么改', () => {
+  const review = (change: Record<string, unknown>) => ({ review: { ...fixture.review, ...change } });
+  const cases: [string, Record<string, unknown>, RegExp][] = [
+    ['no-model', { model: 'GPT-6.3' }, /写明 GPT-6\.3 Astra/],
+    ['astral', { model: 'GPT-6.3 Astral' }, /写明 GPT-6\.3 Astra/],
+    ['astra-x', { model: 'GPT-6.3 Astra-X' }, /写明 GPT-6\.3 Astra/],
+    ['no-source', { model_evidence: '作者说用了 GPT-6.3 Astra' }, /没有 https 开头的出处网址/],
+    ['http-source', { model_evidence: '“Made with GPT-6.3 Astra” — http://example.com/post' }, /没有 https 开头的出处网址/],
+    ['no-url', { url: '' }, /不是 https 开头的绝对网址/],
+    ['http-url', { url: 'http://example.com/game' }, /不是 https 开头的绝对网址/],
+    ['relative-url', { url: '/games/astra' }, /不是 https 开头的绝对网址/],
+    ['broken', { status: 'broken' }, /状态是 broken/],
+    ['skipped', { status: 'skipped' }, /状态是 skipped/],
+    ['mp4', { url: 'https://example.com/clip.mp4' }, /是录屏/],
+    ['webm', { url: 'https://example.com/clip.webm' }, /是录屏/],
+    ['mov', { url: 'https://example.com/clip.MOV' }, /是录屏/],
+    ['youtube', { url: 'https://www.youtube.com/watch?v=abc' }, /是录屏/],
+    ['youtu-be', { url: 'https://youtu.be/abc' }, /是录屏/],
+    ['x-video', { url: 'https://x.com/someone/status/123/video/1' }, /是录屏/],
+    ['twitter-video', { url: 'https://twitter.com/someone/status/123/video/1' }, /是录屏/],
+  ];
+  for (const [name, change, message] of cases) {
+    const { ok, error } = build(name, fake(1, change));
+    assert.ok(!ok, `${name} 应该报错`);
+    assert.match(error, message, name);
+  }
+  // 短评里的展示名不算数：收录表 model 没写明 Astra，短评写了也报错
+  const [game] = fake(1, { model: 'GPT-6.3' });
+  const { ok, error } = build('review-model', [{ ...game, ...review({ model: 'GPT-6.3 Astra' }) }]);
+  assert.ok(!ok, '短评 model 写了 Astra 但收录表没写，应该报错');
+  assert.match(error, /收录表 model 写的是「GPT-6\.3」/);
+});

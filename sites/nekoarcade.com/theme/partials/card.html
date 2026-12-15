@@ -8,5 +8,6 @@
   <div class="card-author">{{ c.author }}{{#if c.external}} · {{ c.ext }}{{/if}}</div>
   <div class="card-model">{{ c.model }}</div>
   <div class="card-basis">{{#if c.score}}{{> partials/paw}}{{/if}}{{ c.basis }}</div>
+  {{#if c.source}}<p class="card-src"><a href="{{ c.source }}" target="_blank" rel="noopener nofollow">{{ c.source_text }} ↗</a></p>{{/if}}
   <p class="card-blurb">{{ c.blurb }}</p>
 </article>

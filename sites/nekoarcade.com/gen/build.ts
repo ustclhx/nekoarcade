@@ -24,7 +24,7 @@ interface Play {
 interface Review {
   added: string; // 收录日期 YYYY-MM-DD
   model?: string; // 展示用的模型写法（不写用试玩记录里的）
-  group?: string[]; // 归到哪些模型页：claude
+  group?: string[]; // 归到哪些模型页：MODELS 里的 group（claude、astra）
   blurb: Record<Lang, string>;
   detail?: { cover?: string; h1: Record<Lang, string>; title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string> };
   cover?: string; // 卡片图（素材地址），不写用作者封面
@@ -45,7 +45,22 @@ const coverOf = (id: string) => covers[id]?.src ?? '';
 
 const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.mobile + s.ai_use) / 5).toFixed(1);
 const platformName = (p: Play) => (p.platform === '其他' || p.platform === '作者自建站' ? new URL(p.url).hostname.replace(/^www\./, '') : p.platform);
+// 模型依据里作者原帖的网址（卡片「来源」链接和详情页都用它）
+const sourceOf = (p: Play) => (/https?:\/\/\S+/.exec(p.model_evidence) ?? [''])[0].replace(/[)）。]+$/, '');
+// 录屏地址：视频文件，或 YouTube、X 上的视频链接
+const isRecording = (url: string) => {
+  const u = new URL(url);
+  const host = u.hostname.replace(/^(www\.|m\.|mobile\.)/, '');
+  return /\.(mp4|webm|mov)$/i.test(u.pathname) || ['youtube.com', 'youtu.be'].includes(host) || (['x.com', 'twitter.com'].includes(host) && /\/video\//.test(u.pathname));
+};
 const modelText = (m: string, l: Lang) => (m === '未注明' ? ui[l].model_unknown : m.replace(/、/g, ' / '));
+
+// 模型页：卡片按短评的 group 归页；首页「按模型找」只列有游戏的，至少两个才显示
+const MODELS = [
+  { group: 'claude', path: '/claude-games', name: 'Claude' },
+  { group: 'astra', path: '/gpt-6-3-astra-games', name: 'GPT-6.3 Astra' },
+];
+const groupOf = (r: Review, group: string) => r.group?.includes(group) ?? false;
 
 // score：只有试玩过（played: true）的才有编辑分，没试玩的是空字符串
 interface Entry { id: string; p: Play; r: Review; score: string; no: string; played: boolean; pop: number }
@@ -53,6 +68,15 @@ const entries: Entry[] = [];
 for (const [id, r] of Object.entries(reviews)) {
   const p = plays.get(id);
   if (!p) throw new Error(`reviews.json 里的 ${id} 在试玩记录里找不到`);
+  for (const g of r.group ?? []) if (!MODELS.some((m) => m.group === g)) throw new Error(`${id} 的 group 写了 ${g}，只能是 ${MODELS.map((m) => m.group).join('、')}`);
+  // Astra 页只收作者本人写明用 GPT-6.3 Astra 做、能打开玩的，卡片要能链到作者原帖（主人要求标明信息来源）
+  if (r.group?.includes('astra')) {
+    // 以收录表的 model 为准（不认短评里的展示名），词边界匹配：GPT-6.3 Astral 这类不算
+    if (!/(^|[^\w.-])GPT-6\.3 Astra(?![\w-])/.test(p.model)) throw new Error(`${id} 归在 astra 页，但收录表 model 写的是「${p.model}」：要照作者原话写明 GPT-6.3 Astra，作者没写明就别归 astra`);
+    if (!/^https:\/\//.test(sourceOf(p))) throw new Error(`${id} 归在 astra 页，但 model_evidence 里没有 https 开头的出处网址：在收录表 model_evidence 里补上作者说明用 GPT-6.3 Astra 的那条帖子网址`);
+    if (!/^https:\/\/\S+$/.test(p.url ?? '') || p.status === 'broken' || p.status === 'skipped') throw new Error(`${id} 归在 astra 页，但游戏地址不是 https 开头的绝对网址或状态是 ${p.status}：只收能在浏览器打开玩的，打不开的从 gen/reviews 删掉这一款`);
+    if (isRecording(p.url)) throw new Error(`${id} 归在 astra 页，但游戏地址 ${p.url} 是录屏：只收能在浏览器直接玩的，把 url 换成可玩的游戏页，没有就别收`);
+  }
   if (p.status !== 'ok') throw new Error(`${id} 收录状态是 ${p.status}，不能上卡片`);
   const played = p.played === true && !!p.scores;
   if (!played && p.scores) throw new Error(`${id} 没标已试玩却有编辑分`);
@@ -65,6 +89,8 @@ const href = (e: Entry, l: Lang) => (e.r.detail ? `${PREFIX[l]}/games/${e.id}` :
 const card = (e: Entry, l: Lang) => ({
   no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : ui[l].basis_collected,
   cover: coverOf(e.id), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
+  // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
+  ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
 });
 // 试玩过的按编辑分排在前；没试玩的排在后面，按社区评分人数
 const byScore = (a: Entry, b: Entry) => Number(b.played) - Number(a.played) || (+b.score || 0) - (+a.score || 0) || b.pop - a.pop || a.no.localeCompare(b.no);
@@ -99,8 +125,8 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
   writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
 };
 const uiFor = (l: Lang) => {
-  // 翻页文案只写进有分页的列表。
-  const { pagination, page_number, previous, next, previous_label, next_label, ...common } = ui[l];
+  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片。
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, ...common } = ui[l];
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -124,12 +150,12 @@ const srcDir = join(here, 'src');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const LIST: Record<string, (l: Lang) => Entry[]> = {
   '': () => [...entries].sort((a, b) => Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)),
-  '/claude-games': () => entries.filter((e) => e.r.group?.includes('claude')).sort(byScore),
+  ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort(byScore)])),
   '/new': () => [...entries].sort(byNew),
   '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
 };
 const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];
-const TAB: Record<string, string> = { '': 'all', '/claude-games': 'claude', '/new': 'new', '/best': 'best' };
+const TAB: Record<string, string> = { '': 'all', ...Object.fromEntries(MODELS.map((m) => [m.path, m.group])), '/new': 'new', '/best': 'best' };
 for (const l of LANGS) {
   for (const f of walk(join(srcDir, l))) {
     const rel = pagePath(relative(join(srcDir, l), f));
@@ -154,8 +180,7 @@ for (const l of LANGS) {
           return { rank: RANKS[i], title: e.p.title, model, model_px: /^[\x20-\x7e]+$/.test(model), score: e.score, href: href(e, l), external: !e.r.detail };
         });
         content.board_all = `${PREFIX[l]}/best`;
-        const claude = entries.filter((e) => e.r.group?.includes('claude')).length;
-        const models = [{ name: 'Claude', count: claude, href: `${PREFIX[l]}/claude-games` }].filter((m) => m.count > 0);
+        const models = MODELS.map((m) => ({ name: m.name, count: entries.filter((e) => groupOf(e.r, m.group)).length, href: `${PREFIX[l]}${m.path}` })).filter((m) => m.count > 0);
         if (models.length >= 2) content.models = models;
       }
     }
@@ -196,7 +221,7 @@ for (const l of LANGS) {
       takedown: `${PREFIX[l]}/contact`,
       g: {
         id: e.id, no: e.no, title: e.p.title, author: e.p.author, author_url: e.p.author_url, url: e.p.url, platform: platformName(e.p),
-        model: modelText(e.r.model ?? e.p.model, l), model_src: (/https?:\/\/\S+/.exec(e.p.model_evidence) ?? [''])[0].replace(/[)）。]+$/, ''),
+        model: modelText(e.r.model ?? e.p.model, l), model_src: sourceOf(e.p),
         mobile_text: e.played ? ui[l][`mobile_${e.p.mobile ?? 'no'}`] : '', played: e.played ? (e.p.played_at ?? '').slice(0, 10) : ui[l].not_played_yet,
         is_played: e.played, score: e.score, scores: e.p.scores,
         // 详情页记分牌：四项各一条五格分段条

@@ -1,0 +1,13 @@
+{
+  "play": {
+    "id": "astra-fixture", "title": "Astra Fixture", "author": "fixture-author", "author_url": "https://example.com/",
+    "url": "https://example.com/astra-fixture", "platform": "其他", "lang": "en", "model": "GPT-6.3 Astra",
+    "model_evidence": "“Made with GPT-6.3 Astra” — https://example.com/post", "embed": "no", "embed_evidence": "测试数据",
+    "cover_url": "", "mobile": null, "played_at": null, "play_minutes": 0, "scores": null, "status": "ok", "played": false
+  },
+  "review": {
+    "added": "2026-12-15",
+    "group": ["astra"],
+    "blurb": { "en": "Fixture blurb.", "ja": "テスト用の説明。", "zh": "测试用的介绍。" }
+  }
+}

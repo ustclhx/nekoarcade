@@ -5,6 +5,7 @@
   { "name": "列表 中间页", "path": "/page/2" },
   { "name": "新收录 日文翻页", "path": "/ja/new/page/2" },
   { "name": "Claude 中文翻页", "path": "/zh/claude-games/page/2" },
+  { "name": "Astra 模型页", "path": "/gpt-6-3-astra-games" },
   { "name": "列表 推荐", "path": "/best" },
   { "name": "详情 玩过 站内玩", "path": "/games/due-shift" },
   { "name": "详情 玩过 去原页面", "path": "/games/cinderwatch" },
