@@ -62,18 +62,26 @@
 (function () {
   var row = document.querySelector('.tabs-row');
   if (!row) return;
+  var placed = false;
+  function fadeOnly() { row.classList.toggle('tabs-fade', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }
   function update() {
     var cur = row.querySelector('[aria-current]');
     var more = function () { return row.scrollLeft + row.clientWidth < row.scrollWidth - 1; };
-    if (cur) {
+    if (cur && !placed) {
       var r = row.getBoundingClientRect(), c = cur.getBoundingClientRect();
       if (c.left < r.left) row.scrollLeft -= r.left - c.left;
       else if (c.right > r.right - (more() ? 28 : 0)) row.scrollLeft += c.right - (r.right - (more() ? 28 : 0));
     }
-    row.classList.toggle('tabs-fade', more());
+    fadeOnly();
   }
+  // 只在首次定位时把选中项滚进视野；用户自己滚动之后，加载完成、字体就绪、窗口变化都只重判渐隐
   update();
-  row.addEventListener('scroll', function () { row.classList.toggle('tabs-fade', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }, { passive: true });
+  var touched = function () { placed = true; };
+  row.addEventListener('touchstart', touched, { passive: true });
+  row.addEventListener('wheel', touched, { passive: true });
+  row.addEventListener('pointerdown', touched, { passive: true });
+  row.addEventListener('keydown', touched);
+  row.addEventListener('scroll', fadeOnly, { passive: true });
   window.addEventListener('resize', update);
   window.addEventListener('load', update);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
