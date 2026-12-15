@@ -513,7 +513,8 @@
   },
   "corvin-56": {
     "src": "/_a/cover-corvin-56.0be4503f30.jpg",
-    "from": "https://1956.litbase.hu/corvin-share.jpg"
+    "from": "https://1956.litbase.hu/corvin-share.jpg",
+    "pos": "left"
   },
   "heisei-game-castle": {
     "src": "/_a/cover-heisei-game-castle.ccece7b28a.jpg",
@@ -525,10 +526,12 @@
   },
   "slopwater": {
     "src": "/_a/cover-slopwater.2b06855f59.jpg",
-    "from": "https://games.tslop.org/slopwater/share.jpg"
+    "from": "https://games.tslop.org/slopwater/share.jpg",
+    "pos": "left"
   },
   "stillwater": {
     "src": "/_a/cover-stillwater.b40b929752.jpg",
-    "from": "https://stillwater-aquarium.vercel.app/assets/water-garden-v014.jpg"
+    "from": "https://stillwater-aquarium.vercel.app/assets/water-garden-v014.jpg",
+    "pos": "left"
   }
 }

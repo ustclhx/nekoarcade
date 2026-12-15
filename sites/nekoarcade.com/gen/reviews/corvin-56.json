@@ -5,8 +5,8 @@
     "astra"
   ],
   "blurb": {
-    "en": "A first-person wave-defense shooter set in Budapest's Corvin Passage in November 1956, made in one shot with GPT-6.3 Astra, with leaderboards, a history page, and EN/HU languages.",
-    "ja": "1956年11月のブダペスト・コルヴィン通りを舞台に、GPT-6.3 Astraがワンショットで作った一人称ウェーブ防衛シューター。ランキングや歴史解説ページ、英語・ハンガリー語切替付きです。",
-    "zh": "用 GPT-6.3 Astra 一次生成的第一人称波次防守射击游戏，背景设在 1956 年 11 月的布达佩斯柯文巷，带排行榜、历史说明页与英匈双语切换。"
+    "en": "Defend Budapest's Corvin Passage in November 1956 in this first-person wave shooter, made in one shot with GPT-6.3 Astra. Leaderboards, a history page, and English/Hungarian included.",
+    "ja": "1956年11月のブダペスト・コルヴィン通りを守る一人称ウェーブ防衛シューター。GPT-6.3 Astraへの1回の指示で作られ、ランキング、歴史解説、英語・ハンガリー語切替付きです。",
+    "zh": "在 1956 年 11 月的布达佩斯科尔文通道坚守阵地的第一人称波次射击游戏，用 GPT-6.3 Astra 一次指令做成，带排行榜、历史介绍页，可切换英语和匈牙利语。"
   }
 }

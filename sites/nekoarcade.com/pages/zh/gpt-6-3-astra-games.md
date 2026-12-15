@@ -1,22 +1,24 @@
 ---
 {
   "title": "GPT-6.3 Astra 做的游戏 - Neko Arcade",
-  "description": "用 GPT-6.3 Astra 做的网页游戏，按作者本人公开的帖子收录，都能在浏览器里直接玩。本站不是 OpenAI 官方网站。",
+  "description": "用 GPT-6.3 Astra 做的网页游戏，按作者本人的帖子收录，可到作者的公开页面里玩。本站是非官方站点，和 OpenAI 无关。",
   "kind": "page",
   "status": "ready",
   "template": "directory.html",
   "content": {
     "h1": "GPT-6.3 Astra 做的游戏",
-    "lead": "作者自己说是用 GPT-6.3 Astra 做的网页游戏，点卡片去作者页面玩。",
+    "h1_head": "GPT-6.3 Astra",
+    "h1_tail": " 做的游戏",
+    "lead": "作者用 GPT-6.3 Astra 做的网页游戏。打开卡片，就能去作者的公开页面玩。",
     "grid_label": "GPT-6.3 Astra 做的游戏",
     "faq": [
       {
         "q": "这是 OpenAI 官方的页面吗？",
-        "a": "不是。Neko Arcade 是给玩家用的独立导航站，和 OpenAI 没有关系。"
+        "a": "不是。Neko Arcade 是独立的非官方游戏导航站，和 OpenAI 没有关系。"
       },
       {
         "q": "什么样的游戏会收？",
-        "a": "作者本人公开说明是用 GPT-6.3 Astra 做的，而且能在浏览器里直接打开玩。只有录屏的不收。"
+        "a": "作者本人公开说明是用 GPT-6.3 Astra 做的，而且作者公开了能在浏览器里玩的链接。只有录屏的不收。"
       },
       {
         "q": "为什么有的游戏没有评分？",
@@ -29,6 +31,10 @@
       "lang_label": "语言",
       "nav_label": "分类",
       "tab_all": "全部",
+      "tab_all_short": "全部",
+      "tab_claude_short": "Claude 做的",
+      "tab_astra_short": "Astra 做的",
+      "tab_suffix": "",
       "tab_claude": "Claude 做的",
       "tab_astra": "Astra 做的",
       "tab_new": "新收录",
@@ -121,7 +127,7 @@
         "external": true,
         "platform": "agoeldi.com",
         "ext": "在 agoeldi.com",
-        "blurb": "用 GPT-6.3 Astra 做的瑞士圣加仑街头游戏，可以在大教堂广场步行、和路人对话，也能开着拉力赛车完成 7 个任务。",
+        "blurb": "在瑞士圣加仑的街头漫游的 3D 游戏：逛大教堂广场、和居民聊天，还能开拉力赛车完成 7 个任务。",
         "source": "https://x.com/agoeldi/status/2131809366533865654",
         "source_text": "来源：作者原帖"
       },
@@ -137,7 +143,7 @@
         "external": true,
         "platform": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "ext": "在 blackrain-last-district-7gz.tokengremlin.chatgpt.site",
-        "blurb": "用 GPT-6.3 Astra 在 50 分钟内做出的网页丧尸第一人称射击游戏，80 个模型由 Blender 脚本生成，在雨夜欧洲街头点 DEPLOY 即可端起步枪迎战感染者。",
+        "blurb": "在欧洲雨夜的街头拿着步枪对抗感染者的僵尸 FPS。用 GPT-6.3 Astra 花 50 分钟做成，用到 80 个 Blender 脚本生成的模型。",
         "source": "https://x.com/TokenGremlin/status/2131546330287784256",
         "source_text": "来源：作者原帖"
       },
@@ -149,11 +155,12 @@
         "score": "",
         "basis": "来自作者原帖",
         "cover": "/_a/cover-corvin-56.0be4503f30.jpg",
+        "cover_pos": "left",
         "href": "https://1956.litbase.hu/",
         "external": true,
         "platform": "1956.litbase.hu",
         "ext": "在 1956.litbase.hu",
-        "blurb": "用 GPT-6.3 Astra 一次生成的第一人称波次防守射击游戏，背景设在 1956 年 11 月的布达佩斯柯文巷，带排行榜、历史说明页与英匈双语切换。",
+        "blurb": "在 1956 年 11 月的布达佩斯科尔文通道坚守阵地的第一人称波次射击游戏，用 GPT-6.3 Astra 一次指令做成，带排行榜、历史介绍页，可切换英语和匈牙利语。",
         "source": "https://x.com/bella_artur/status/2131719671632306414",
         "source_text": "来源：作者原帖"
       },
@@ -169,7 +176,7 @@
         "external": true,
         "platform": "heisei-game-castle.pages.dev",
         "ext": "在 heisei-game-castle.pages.dev",
-        "blurb": "用 GPT-6.3 Astra 约一小时做出的 6 款小游戏合集，包含穿针引线、骑车跑酷与电车跑道 3 款平成 2D 怀旧版和 3 款令和立体改版，带实时排行榜。",
+        "blurb": "用 GPT-6.3 Astra 约一小时做成的 6 个日式复古小游戏：3 个平成风格 2D 经典（穿针、骑车跑、电车跑）和 3 个令和 3D 重制版，带实时排行榜。",
         "source": "https://x.com/jigyodebug/status/2131909098488975433",
         "source_text": "来源：作者原帖"
       },
@@ -185,7 +192,7 @@
         "external": true,
         "platform": "bubbbly.com",
         "ext": "在 bubbbly.com",
-        "blurb": "一款场景和角色用 Blender 配合 GPT-6.3 Astra 制作的海边 7-Eleven 网页游戏，开局带 2,000 日元可以进店，还能切换白天与夜晚。",
+        "blurb": "带着 2000 日元走进海边的 7-Eleven，还能切换白天和黑夜。场景和角色用 Blender 和 GPT-6.3 Astra 制作。",
         "source": "https://x.com/ann_nnng/status/2131697001763148184",
         "source_text": "来源：作者原帖"
       },
@@ -197,11 +204,12 @@
         "score": "",
         "basis": "来自作者原帖",
         "cover": "/_a/cover-slopwater.2b06855f59.jpg",
+        "cover_pos": "left",
         "href": "https://games.tslop.org/slopwater/",
         "external": true,
         "platform": "games.tslop.org",
         "ext": "在 games.tslop.org",
-        "blurb": "用 GPT-6.3 Astra 做的 3D 深海探索游戏，驾驶小型潜艇穿过发光珊瑚、巨鲸与海底光环。",
+        "blurb": "驾驶小潜艇穿过发光的珊瑚、巨大的鲸鱼和海底光环的 3D 海底探索游戏，用 GPT-6.3 Astra 制作。",
         "source": "https://x.com/theo/status/2131472985521607127",
         "source_text": "来源：作者原帖"
       },
@@ -213,11 +221,12 @@
         "score": "",
         "basis": "来自作者原帖",
         "cover": "/_a/cover-stillwater.b40b929752.jpg",
+        "cover_pos": "left",
         "href": "https://stillwater-aquarium.vercel.app/",
         "external": true,
         "platform": "stillwater-aquarium.vercel.app",
         "ext": "在 stillwater-aquarium.vercel.app",
-        "blurb": "用 GPT-6.3 Astra 做的 3D 水族箱模拟游戏，可以摆水草、喂鱼、管理水质，还能在单独的育苗缸里繁育新鱼。",
+        "blurb": "布置水草、喂鱼、保持水质的 3D 水族箱，还能在单独的育成缸里繁殖新鱼。用 GPT-6.3 Astra 制作。",
         "source": "https://x.com/DeryaTR_/status/2131476340490580220",
         "source_text": "来源：作者原帖"
       }
@@ -228,8 +237,4 @@
 ---
 ## 怎么挑的
 
-我们看作者本人发的帖子，写明用 GPT-6.3 Astra 做、又有能直接玩的链接，才收进来。只找得到视频的不收。
-
-## 玩的时候
-
-带 ↗ 的卡片去作者页面玩。玩过的游戏卡片上有分数，没玩过的标着来源，链到作者原帖。
+我们看作者本人发的帖子，写明用 GPT-6.3 Astra 做、作者又公开了能在浏览器里玩的链接，才收进来。只找得到视频的不收。

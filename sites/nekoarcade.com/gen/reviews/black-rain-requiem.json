@@ -5,8 +5,8 @@
     "astra"
   ],
   "blurb": {
-    "en": "A browser zombie FPS built with GPT-6.3 Astra in 50 minutes using 80 Blender-scripted meshes—click DEPLOY to fight off infected with a rifle in a rainy European street.",
-    "ja": "GPT-6.3 Astraが50分で仕上げたブラウザ向けゾンビFPS。Blenderスクリプトで生成した80個のモデルを使い、雨夜の欧州の街でDEPLOYを押すとライフルで感染者を迎え撃てます。",
-    "zh": "用 GPT-6.3 Astra 在 50 分钟内做出的网页丧尸第一人称射击游戏，80 个模型由 Blender 脚本生成，在雨夜欧洲街头点 DEPLOY 即可端起步枪迎战感染者。"
+    "en": "Fight off the infected with a rifle on a rainy night street in Europe. A zombie FPS made with GPT-6.3 Astra in 50 minutes, using 80 Blender-scripted models.",
+    "ja": "雨の夜の欧州の街でライフルを手に感染者と戦うゾンビFPS。GPT-6.3 Astraで50分、Blenderスクリプト製の80モデルを使って作られています。",
+    "zh": "在欧洲雨夜的街头拿着步枪对抗感染者的僵尸 FPS。用 GPT-6.3 Astra 花 50 分钟做成，用到 80 个 Blender 脚本生成的模型。"
   }
 }

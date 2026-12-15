@@ -5,8 +5,8 @@
     "astra"
   ],
   "blurb": {
-    "en": "A six-game collection built with GPT-6.3 Astra in about an hour, pairing three Heisei-era 2D classics—threading, cycling, and train running—with three Reiwa 3D remixes and live leaderboards.",
-    "ja": "GPT-6.3 Astraで約1時間かけて作られた6本のミニゲーム集。糸通し・チャリ走・電車ラン系の平成レトロ2D版3作と、立体改版の令和リミックス3作にリアルタイムランキングが付いています。",
-    "zh": "用 GPT-6.3 Astra 约一小时做出的 6 款小游戏合集，包含穿针引线、骑车跑酷与电车跑道 3 款平成 2D 怀旧版和 3 款令和立体改版，带实时排行榜。"
+    "en": "Six Japanese retro mini-games made in about an hour with GPT-6.3 Astra: three Heisei-era 2D classics (needle threading, bike running, train running) and three 3D Reiwa remakes, with live leaderboards.",
+    "ja": "GPT-6.3 Astraで約1時間で作られた6本のミニゲーム集。糸通し・チャリ走・電車ラン風の平成レトロ2D版3作と、令和の3Dリメイク版3作を、リアルタイムランキング付きで遊べます。",
+    "zh": "用 GPT-6.3 Astra 约一小时做成的 6 个日式复古小游戏：3 个平成风格 2D 经典（穿针、骑车跑、电车跑）和 3 个令和 3D 重制版，带实时排行榜。"
   }
 }
