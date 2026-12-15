@@ -106,7 +106,9 @@
         "external": true,
         "platform": "stillwater-aquarium.vercel.app",
         "ext": "在 stillwater-aquarium.vercel.app",
-        "blurb": "用 GPT-6.3 Astra 做的 3D 水族箱模拟游戏，可以摆水草、喂鱼、看水质，还能在独立育苗缸里繁育新鱼。"
+        "blurb": "用 GPT-6.3 Astra 做的 3D 水族箱模拟游戏，可以摆水草、喂鱼、管理水质，还能在单独的育苗缸里繁育新鱼。",
+        "source": "https://x.com/DeryaTR_/status/2131476340490580220",
+        "source_text": "来源：作者原帖"
       },
       {
         "no": "135",
@@ -120,7 +122,9 @@
         "external": true,
         "platform": "games.tslop.org",
         "ext": "在 games.tslop.org",
-        "blurb": "作者用 GPT-6.3 Astra 做的 3D 深海潜艇探索游戏，驾驶小型潜艇穿过发光珊瑚、巨鲸与海底门环。"
+        "blurb": "用 GPT-6.3 Astra 做的 3D 深海探索游戏，驾驶小型潜艇穿过发光珊瑚、巨鲸与海底光环。",
+        "source": "https://x.com/theo/status/2131472985521607127",
+        "source_text": "来源：作者原帖"
       },
       {
         "no": "134",
@@ -134,7 +138,9 @@
         "external": true,
         "platform": "bubbbly.com",
         "ext": "在 bubbbly.com",
-        "blurb": "用 Blender 搭配 GPT-6.3 Astra 做出的海边便利店 3D 小游戏，带着 2,000 日元进店逛街，还能切换昼夜光影。"
+        "blurb": "一款场景和角色用 Blender 配合 GPT-6.3 Astra 制作的海边 7-Eleven 网页游戏，开局带 2,000 日元可以进店，还能切换白天与夜晚。",
+        "source": "https://x.com/ann_nnng/status/2131697001763148184",
+        "source_text": "来源：作者原帖"
       },
       {
         "no": "133",
@@ -148,7 +154,9 @@
         "external": true,
         "platform": "heisei-game-castle.pages.dev",
         "ext": "在 heisei-game-castle.pages.dev",
-        "blurb": "日本作者用 GPT-6.3 Astra 约一小时做出的 6 款怀旧小游戏合集，包含穿针引线、单车跑酷等的平成 2D 版、令和立体版与实时榜单。"
+        "blurb": "用 GPT-6.3 Astra 约一小时做出的 6 款小游戏合集，包含穿针引线、骑车跑酷与电车跑道 3 款平成 2D 怀旧版和 3 款令和立体改版，带实时排行榜。",
+        "source": "https://x.com/jigyodebug/status/2131909098488975433",
+        "source_text": "来源：作者原帖"
       },
       {
         "no": "132",
@@ -162,7 +170,9 @@
         "external": true,
         "platform": "1956.litbase.hu",
         "ext": "在 1956.litbase.hu",
-        "blurb": "用 GPT-6.3 Astra 一次生成的 1956 年布达佩斯柯文巷 3D 防守射击游戏，附排行榜、历史背景页与英匈双语。"
+        "blurb": "用 GPT-6.3 Astra 一次生成的第一人称波次防守射击游戏，背景设在 1956 年 11 月的布达佩斯柯文巷，带排行榜、历史说明页与英匈双语切换。",
+        "source": "https://x.com/bella_artur/status/2131719671632306414",
+        "source_text": "来源：作者原帖"
       },
       {
         "no": "131",
@@ -176,7 +186,9 @@
         "external": true,
         "platform": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "ext": "在 blackrain-last-district-7gz.tokengremlin.chatgpt.site",
-        "blurb": "作者用 GPT-6.3 Astra 在 50 分钟内做出的雨夜丧尸射击游戏，80 个 3D 模型由脚本生成，打开就能端枪守街。"
+        "blurb": "用 GPT-6.3 Astra 在 50 分钟内做出的网页丧尸第一人称射击游戏，80 个模型由 Blender 脚本生成，在雨夜欧洲街头点 DEPLOY 即可端起步枪迎战感染者。",
+        "source": "https://x.com/TokenGremlin/status/2131546330287784256",
+        "source_text": "来源：作者原帖"
       },
       {
         "no": "130",
@@ -190,7 +202,7 @@
         "external": true,
         "platform": "GitHub Pages",
         "ext": "在 GitHub Pages",
-        "blurb": "由 Claude Fable 5.1 与 10 个子代理打造的开源 Three.js F1 赛车网页游戏，6 条赛道、20 位车手与音效全由代码实时生成。"
+        "blurb": "由 Claude Fable 5.1 与 10 个子代理打造的开源 Three.js F1 网页赛车游戏，包含 6 条程序生成赛道、20 位车手以及完整的比赛周末。"
       },
       {
         "no": "129",
@@ -204,7 +216,9 @@
         "external": true,
         "platform": "agoeldi.com",
         "ext": "在 agoeldi.com",
-        "blurb": "用 GPT-6.3 Astra 做的瑞士圣加仑街头任务游戏，可在大教堂广场步行、和路人对话，也能坐进拉力赛车跑 7 个任务。"
+        "blurb": "用 GPT-6.3 Astra 做的瑞士圣加仑街头游戏，可以在大教堂广场步行、和路人对话，也能开着拉力赛车完成 7 个任务。",
+        "source": "https://x.com/agoeldi/status/2131809366533865654",
+        "source_text": "来源：作者原帖"
       },
       {
         "no": "128",

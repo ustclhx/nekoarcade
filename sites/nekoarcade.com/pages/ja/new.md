@@ -106,7 +106,9 @@
         "external": true,
         "platform": "stillwater-aquarium.vercel.app",
         "ext": "stillwater-aquarium.vercel.app",
-        "blurb": "GPT-6.3 Astraで作られた3Dアクアリウムゲーム。水草の配置やエサやり、水質管理に加え、育成タンクでの繁殖も楽しめます。"
+        "blurb": "GPT-6.3 Astraで作られた3Dアクアリウムシミュレーター。水草の配置やエサやり、水質管理に加え、別の育成タンクで新しい魚を繁殖できます。",
+        "source": "https://x.com/DeryaTR_/status/2131476340490580220",
+        "source_text": "出典：作者の投稿"
       },
       {
         "no": "135",
@@ -120,7 +122,9 @@
         "external": true,
         "platform": "games.tslop.org",
         "ext": "games.tslop.org",
-        "blurb": "GPT-6.3 Astraで作られた3D深海探索ゲーム。小型潜水艦を操縦して、光るサンゴや巨大なクジラ、海底の門を巡ります。"
+        "blurb": "GPT-6.3 Astraで作られた3D深海探索ゲーム。小型潜水艦を操縦して、光るサンゴや巨大なクジラ、海底のリングを巡ります。",
+        "source": "https://x.com/theo/status/2131472985521607127",
+        "source_text": "出典：作者の投稿"
       },
       {
         "no": "134",
@@ -134,7 +138,9 @@
         "external": true,
         "platform": "bubbbly.com",
         "ext": "bubbbly.com",
-        "blurb": "BlenderとGPT-6.3 Astraでシーンとキャラを作った海辺のコンビニゲーム。2,000円の所持金で店内を歩け、昼夜も切り替えられます。"
+        "blurb": "シーンとキャラクターをBlenderとGPT-6.3 Astraで作った海辺の7-Elevenブラウザゲーム。所持金2,000円で店に入れるほか、昼夜の切り替えもできます。",
+        "source": "https://x.com/ann_nnng/status/2131697001763148184",
+        "source_text": "出典：作者の投稿"
       },
       {
         "no": "133",
@@ -148,7 +154,9 @@
         "external": true,
         "platform": "heisei-game-castle.pages.dev",
         "ext": "heisei-game-castle.pages.dev",
-        "blurb": "GPT-6.3 Astraで約1時間かけて作られた6本のミニゲーム集。糸通しやチャリ走風の平成レトロ2D版と令和リミックス版にランキングが付いています。"
+        "blurb": "GPT-6.3 Astraで約1時間かけて作られた6本のミニゲーム集。糸通し・チャリ走・電車ラン系の平成レトロ2D版3作と、立体改版の令和リミックス3作にリアルタイムランキングが付いています。",
+        "source": "https://x.com/jigyodebug/status/2131909098488975433",
+        "source_text": "出典：作者の投稿"
       },
       {
         "no": "132",
@@ -162,7 +170,9 @@
         "external": true,
         "platform": "1956.litbase.hu",
         "ext": "1956.litbase.hu",
-        "blurb": "1956年11月のブダペスト・コルヴィン通りを舞台にGPT-6.3 Astraがワンショットで作った3D防衛FPS。ランキングや歴史解説、英語・ハンガリー語切替付きです。"
+        "blurb": "1956年11月のブダペスト・コルヴィン通りを舞台に、GPT-6.3 Astraがワンショットで作った一人称ウェーブ防衛シューター。ランキングや歴史解説ページ、英語・ハンガリー語切替付きです。",
+        "source": "https://x.com/bella_artur/status/2131719671632306414",
+        "source_text": "出典：作者の投稿"
       },
       {
         "no": "131",
@@ -176,7 +186,9 @@
         "external": true,
         "platform": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "ext": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
-        "blurb": "GPT-6.3 Astraが50分で仕上げたブラウザFPS。Blenderスクリプトで生成した80個のモデルを使い、雨夜の欧州の街でゾンビを迎え撃ちます。"
+        "blurb": "GPT-6.3 Astraが50分で仕上げたブラウザ向けゾンビFPS。Blenderスクリプトで生成した80個のモデルを使い、雨夜の欧州の街でDEPLOYを押すとライフルで感染者を迎え撃てます。",
+        "source": "https://x.com/TokenGremlin/status/2131546330287784256",
+        "source_text": "出典：作者の投稿"
       },
       {
         "no": "130",
@@ -190,7 +202,7 @@
         "external": true,
         "platform": "GitHub Pages",
         "ext": "GitHub Pages",
-        "blurb": "Claude Fable 5.1と10体のサブエージェントが作ったオープンソースのF1レースゲーム。6コースと20人のドライバーをすべてコードで生成し、ブラウザで走れます。"
+        "blurb": "Claude Fable 5.1と10体のサブエージェントが作ったオープンソースのThree.js製F1ブラウザレースゲーム。プログラム生成の6コースと20人のドライバー、フルのレースウィークエンドを遊べます。"
       },
       {
         "no": "129",
@@ -204,7 +216,9 @@
         "external": true,
         "platform": "agoeldi.com",
         "ext": "agoeldi.com",
-        "blurb": "GPT-6.3 Astraで作られたスイス・ザンクトガレンが舞台の街歩き＆ドライブゲーム。広場を歩いて住民と話し、ラリーカーに乗り込んで7つの任務に挑みます。"
+        "blurb": "GPT-6.3 Astraで作られたスイス・ザンクトガレンが舞台の街歩きゲーム。大聖堂前の広場を歩いて住民と話し、ラリーカーを運転して7つの任務に挑みます。",
+        "source": "https://x.com/agoeldi/status/2131809366533865654",
+        "source_text": "出典：作者の投稿"
       },
       {
         "no": "128",

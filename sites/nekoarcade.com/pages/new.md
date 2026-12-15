@@ -106,7 +106,9 @@
         "external": true,
         "platform": "stillwater-aquarium.vercel.app",
         "ext": "on stillwater-aquarium.vercel.app",
-        "blurb": "A 3D aquarium simulator made with GPT-6.3 Astra where you arrange plants, feed fish, watch water care metrics, and breed new fish in a nursery tank."
+        "blurb": "A 3D aquarium simulator made with GPT-6.3 Astra where you arrange plants, feed fish, manage water quality, and breed new fish in a separate nursery tank.",
+        "source": "https://x.com/DeryaTR_/status/2131476340490580220",
+        "source_text": "Source: author's post"
       },
       {
         "no": "135",
@@ -120,7 +122,9 @@
         "external": true,
         "platform": "games.tslop.org",
         "ext": "on games.tslop.org",
-        "blurb": "A 3D submarine exploration game built with GPT-6.3 Astra where you pilot a small sub past glowing coral, giant whales, and underwater rings."
+        "blurb": "A 3D underwater exploration game built with GPT-6.3 Astra where you pilot a small submarine past glowing coral, giant whales, and seafloor rings.",
+        "source": "https://x.com/theo/status/2131472985521607127",
+        "source_text": "Source: author's post"
       },
       {
         "no": "134",
@@ -134,7 +138,9 @@
         "external": true,
         "platform": "bubbbly.com",
         "ext": "on bubbbly.com",
-        "blurb": "A seaside 7-Eleven browser game whose 3D scene and characters were generated with Blender and GPT-6.3 Astra, complete with ¥2,000 to shop and a day-night toggle."
+        "blurb": "A seaside 7-Eleven browser game whose scene and characters were made with Blender and GPT-6.3 Astra, starting with ¥2,000 to enter the store and a day-night toggle.",
+        "source": "https://x.com/ann_nnng/status/2131697001763148184",
+        "source_text": "Source: author's post"
       },
       {
         "no": "133",
@@ -148,7 +154,9 @@
         "external": true,
         "platform": "heisei-game-castle.pages.dev",
         "ext": "on heisei-game-castle.pages.dev",
-        "blurb": "A six-game Japanese arcade collection built with GPT-6.3 Astra in about an hour, pairing three Heisei-era 2D classics with Reiwa 3D remixes and live leaderboards."
+        "blurb": "A six-game collection built with GPT-6.3 Astra in about an hour, pairing three Heisei-era 2D classics—threading, cycling, and train running—with three Reiwa 3D remixes and live leaderboards.",
+        "source": "https://x.com/jigyodebug/status/2131909098488975433",
+        "source_text": "Source: author's post"
       },
       {
         "no": "132",
@@ -162,7 +170,9 @@
         "external": true,
         "platform": "1956.litbase.hu",
         "ext": "on 1956.litbase.hu",
-        "blurb": "A one-shot 3D wave-defense FPS set in Budapest's Corvin Passage in November 1956, made with GPT-6.3 Astra with leaderboards, history notes, and EN/HU languages."
+        "blurb": "A first-person wave-defense shooter set in Budapest's Corvin Passage in November 1956, made in one shot with GPT-6.3 Astra, with leaderboards, a history page, and EN/HU languages.",
+        "source": "https://x.com/bella_artur/status/2131719671632306414",
+        "source_text": "Source: author's post"
       },
       {
         "no": "131",
@@ -176,7 +186,9 @@
         "external": true,
         "platform": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "ext": "on blackrain-last-district-7gz.tokengremlin.chatgpt.site",
-        "blurb": "A browser zombie FPS built with GPT-6.3 Astra in 50 minutes using 80 Blender-scripted meshes, setting you in a stormy European street with a rifle."
+        "blurb": "A browser zombie FPS built with GPT-6.3 Astra in 50 minutes using 80 Blender-scripted meshes—click DEPLOY to fight off infected with a rifle in a rainy European street.",
+        "source": "https://x.com/TokenGremlin/status/2131546330287784256",
+        "source_text": "Source: author's post"
       },
       {
         "no": "130",
@@ -190,7 +202,7 @@
         "external": true,
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
-        "blurb": "An open-source Three.js Formula 1 browser racer built by Claude Fable 5.1 and ten sub-agents with six procedural circuits, twenty drivers, and full race weekends."
+        "blurb": "An open-source Three.js Formula 1 browser racer built by Claude Fable 5.1 and ten sub-agents, with six procedural circuits, twenty drivers, and full race weekends."
       },
       {
         "no": "129",
@@ -204,7 +216,9 @@
         "external": true,
         "platform": "agoeldi.com",
         "ext": "on agoeldi.com",
-        "blurb": "An open-street driving and mission game set in St. Gallen, Switzerland, made with GPT-6.3 Astra—walk the cathedral square, talk to locals, and hop into a rally car."
+        "blurb": "An open-street game set in St. Gallen, Switzerland, made with GPT-6.3 Astra—walk the cathedral square, talk to locals, and drive a rally car across seven missions.",
+        "source": "https://x.com/agoeldi/status/2131809366533865654",
+        "source_text": "Source: author's post"
       },
       {
         "no": "128",

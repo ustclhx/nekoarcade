@@ -197,6 +197,18 @@
       }
     ],
     "board_all": "/ja/best",
+    "models": [
+      {
+        "name": "Claude",
+        "count": 115,
+        "href": "/ja/claude-games"
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "count": 7,
+        "href": "/ja/gpt-6-3-astra-games"
+      }
+    ],
     "cards": [
       {
         "no": "114",
