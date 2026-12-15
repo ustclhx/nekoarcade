@@ -45,6 +45,8 @@ const coverOf = (id: string) => covers[id]?.src ?? '';
 
 const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.mobile + s.ai_use) / 5).toFixed(1);
 const platformName = (p: Play) => (p.platform === '其他' || p.platform === '作者自建站' ? new URL(p.url).hostname.replace(/^www\./, '') : p.platform);
+// 模型依据里作者原帖的网址（卡片「来源」链接和详情页都用它）
+const sourceOf = (p: Play) => (/https?:\/\/\S+/.exec(p.model_evidence) ?? [''])[0].replace(/[)）。]+$/, '');
 const modelText = (m: string, l: Lang) => (m === '未注明' ? ui[l].model_unknown : m.replace(/、/g, ' / '));
 
 // 模型页：卡片按短评的 group 归页；首页「按模型找」只列有游戏的，至少两个才显示
@@ -60,8 +62,14 @@ const entries: Entry[] = [];
 for (const [id, r] of Object.entries(reviews)) {
   const p = plays.get(id);
   if (!p) throw new Error(`reviews.json 里的 ${id} 在试玩记录里找不到`);
-  if (p.status !== 'ok') throw new Error(`${id} 收录状态是 ${p.status}，不能上卡片`);
   for (const g of r.group ?? []) if (!MODELS.some((m) => m.group === g)) throw new Error(`${id} 的 group 写了 ${g}，只能是 ${MODELS.map((m) => m.group).join('、')}`);
+  // Astra 页只收作者本人写明用 GPT-6.3 Astra 做、能打开玩的，卡片要能链到作者原帖（主人要求标明信息来源）
+  if (r.group?.includes('astra')) {
+    if (!/GPT-6\.3 Astra/.test(r.model ?? p.model)) throw new Error(`${id} 归在 astra 页，但模型写的是「${r.model ?? p.model}」：收录表 model 要照作者原话写明 GPT-6.3 Astra，作者没写明就别归 astra`);
+    if (!sourceOf(p)) throw new Error(`${id} 归在 astra 页，但 model_evidence 里没有 http 出处：在收录表 model_evidence 里补上作者说明用 GPT-6.3 Astra 的那条帖子网址`);
+    if (!p.url || p.status === 'broken' || p.status === 'skipped') throw new Error(`${id} 归在 astra 页，但游戏地址为空或状态是 ${p.status}：只收能在浏览器打开玩的，打不开的从 gen/reviews 删掉这一款`);
+  }
+  if (p.status !== 'ok') throw new Error(`${id} 收录状态是 ${p.status}，不能上卡片`);
   const played = p.played === true && !!p.scores;
   if (!played && p.scores) throw new Error(`${id} 没标已试玩却有编辑分`);
   entries.push({ id, p, r, score: played ? overall(p.scores!) : '', no: '', played, pop: p.community?.rating_count ?? 0 });
@@ -73,6 +81,8 @@ const href = (e: Entry, l: Lang) => (e.r.detail ? `${PREFIX[l]}/games/${e.id}` :
 const card = (e: Entry, l: Lang) => ({
   no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : ui[l].basis_collected,
   cover: coverOf(e.id), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
+  // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
+  ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
 });
 // 试玩过的按编辑分排在前；没试玩的排在后面，按社区评分人数
 const byScore = (a: Entry, b: Entry) => Number(b.played) - Number(a.played) || (+b.score || 0) - (+a.score || 0) || b.pop - a.pop || a.no.localeCompare(b.no);
@@ -107,8 +117,8 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
   writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
 };
 const uiFor = (l: Lang) => {
-  // 翻页文案只写进有分页的列表。
-  const { pagination, page_number, previous, next, previous_label, next_label, ...common } = ui[l];
+  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片。
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, ...common } = ui[l];
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -203,7 +213,7 @@ for (const l of LANGS) {
       takedown: `${PREFIX[l]}/contact`,
       g: {
         id: e.id, no: e.no, title: e.p.title, author: e.p.author, author_url: e.p.author_url, url: e.p.url, platform: platformName(e.p),
-        model: modelText(e.r.model ?? e.p.model, l), model_src: (/https?:\/\/\S+/.exec(e.p.model_evidence) ?? [''])[0].replace(/[)）。]+$/, ''),
+        model: modelText(e.r.model ?? e.p.model, l), model_src: sourceOf(e.p),
         mobile_text: e.played ? ui[l][`mobile_${e.p.mobile ?? 'no'}`] : '', played: e.played ? (e.p.played_at ?? '').slice(0, 10) : ui[l].not_played_yet,
         is_played: e.played, score: e.score, scores: e.p.scores,
         // 详情页记分牌：四项各一条五格分段条

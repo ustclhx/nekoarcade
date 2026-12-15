@@ -38,7 +38,7 @@ for (const [path, first] of Object.entries(firstPages)) {
   const model = { 'claude-games': 'claude', 'gpt-6-3-astra-games': 'astra' }[path.split('/').pop()!];
   const expected = games.filter((g) => !model || g.group.includes(model))
     .map((g) => g.detail ? `${prefix}/games/${g.id}` : urls.get(g.id));
-  const paths = Array.from({ length: Math.ceil(expected.length / 48) }, (_, i) => i ? `${path === '/' ? '' : path}/page/${i + 1}` : path);
+  const paths = Array.from({ length: Math.max(1, Math.ceil(expected.length / 48)) }, (_, i) => i ? `${path === '/' ? '' : path}/page/${i + 1}` : path);
   expectedPaths.push(...paths.slice(1));
 
   test(`${path} 保留第一页，按原网址翻页，卡片不丢不重`, () => {
@@ -58,10 +58,14 @@ for (const [path, first] of Object.entries(firstPages)) {
       assert.equal(meta.noindex, i > 0 || prefix === '/zh', `${url} 的收录设置不对，页码页必须排除在站点地图和 IndexNow 之外`);
       assert.equal(cards.length, Math.min(48, expected.length - i * 48), url);
       hrefs.push(...cards.map((c) => c.href));
-      assert.deepEqual(nav?.pages.map((p) => p.href), paths, url);
-      assert.deepEqual(nav?.pages.filter((p) => p.current).map((p) => p.href), [url], url);
-      assert.equal(nav?.previous?.href, paths[i - 1], url);
-      assert.equal(nav?.next?.href, paths[i + 1], url);
+      if (paths.length === 1) {
+        assert.equal(nav, undefined, `${url} 只有一页（48 款以内）时不该有翻页导航`);
+      } else {
+        assert.deepEqual(nav?.pages.map((p) => p.href), paths, url);
+        assert.deepEqual(nav?.pages.filter((p) => p.current).map((p) => p.href), [url], url);
+        assert.equal(nav?.previous?.href, paths[i - 1], url);
+        assert.equal(nav?.next?.href, paths[i + 1], url);
+      }
     }
     if (path === (prefix || '/')) {
       const priority = released.map((id) => `${prefix}/games/${id}`);
