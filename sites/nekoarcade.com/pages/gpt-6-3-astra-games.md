@@ -1,22 +1,22 @@
 ---
 {
   "title": "GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade",
-  "description": "Browser games made with GPT-6.3 Astra, taken from the authors' own posts. Every game opens and plays in your browser. Not an OpenAI site.",
+  "description": "Browser games made with GPT-6.3 Astra, picked from the authors' own posts, with links to play on their pages. Not affiliated with OpenAI.",
   "kind": "page",
   "status": "ready",
   "template": "directory.html",
   "content": {
     "h1": "Games Made with GPT-6.3 Astra",
-    "lead": "Browser games whose authors say they built them with GPT-6.3 Astra. Tap a card to play on the author's page.",
+    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site.",
     "grid_label": "Games made with GPT-6.3 Astra",
     "faq": [
       {
         "q": "Is this an official OpenAI page?",
-        "a": "No. Neko Arcade is an independent site for players. We're not part of OpenAI and don't speak for it."
+        "a": "No. Neko Arcade is an independent game directory, not affiliated with OpenAI."
       },
       {
         "q": "Which games make the list?",
-        "a": "The author has to say publicly that they made the game with GPT-6.3 Astra, and the game has to open and play in a browser. Demos that are only a video don't count."
+        "a": "The author has to say publicly that they made the game with GPT-6.3 Astra, and the author has to share a working browser link. Demos that are only a video don't count."
       },
       {
         "q": "Why do some games have no score?",
@@ -29,6 +29,10 @@
       "lang_label": "Language",
       "nav_label": "Browse",
       "tab_all": "All games",
+      "tab_all_short": "All",
+      "tab_claude_short": "Claude",
+      "tab_astra_short": "Astra",
+      "tab_suffix": " games",
       "tab_claude": "Claude games",
       "tab_astra": "Astra games",
       "tab_new": "New",
@@ -121,7 +125,7 @@
         "external": true,
         "platform": "agoeldi.com",
         "ext": "on agoeldi.com",
-        "blurb": "An open-street game set in St. Gallen, Switzerland, made with GPT-6.3 Astra—walk the cathedral square, talk to locals, and drive a rally car across seven missions.",
+        "blurb": "Roam St. Gallen, Switzerland: stroll the cathedral square, chat with locals, and drive a rally car through seven missions.",
         "source": "https://x.com/agoeldi/status/2131809366533865654",
         "source_text": "Source: author's post"
       },
@@ -137,7 +141,7 @@
         "external": true,
         "platform": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "ext": "on blackrain-last-district-7gz.tokengremlin.chatgpt.site",
-        "blurb": "A browser zombie FPS built with GPT-6.3 Astra in 50 minutes using 80 Blender-scripted meshes—click DEPLOY to fight off infected with a rifle in a rainy European street.",
+        "blurb": "Fight off the infected with a rifle on a rainy night street in Europe. A zombie FPS made with GPT-6.3 Astra in 50 minutes, using 80 Blender-scripted models.",
         "source": "https://x.com/TokenGremlin/status/2131546330287784256",
         "source_text": "Source: author's post"
       },
@@ -149,11 +153,12 @@
         "score": "",
         "basis": "From the author's post",
         "cover": "/_a/cover-corvin-56.0be4503f30.jpg",
+        "cover_pos": "left",
         "href": "https://1956.litbase.hu/",
         "external": true,
         "platform": "1956.litbase.hu",
         "ext": "on 1956.litbase.hu",
-        "blurb": "A first-person wave-defense shooter set in Budapest's Corvin Passage in November 1956, made in one shot with GPT-6.3 Astra, with leaderboards, a history page, and EN/HU languages.",
+        "blurb": "Defend Budapest's Corvin Passage in November 1956 in this first-person wave shooter, made in one shot with GPT-6.3 Astra. Leaderboards, a history page, and English/Hungarian included.",
         "source": "https://x.com/bella_artur/status/2131719671632306414",
         "source_text": "Source: author's post"
       },
@@ -169,7 +174,7 @@
         "external": true,
         "platform": "heisei-game-castle.pages.dev",
         "ext": "on heisei-game-castle.pages.dev",
-        "blurb": "A six-game collection built with GPT-6.3 Astra in about an hour, pairing three Heisei-era 2D classics—threading, cycling, and train running—with three Reiwa 3D remixes and live leaderboards.",
+        "blurb": "Six Japanese retro mini-games made in about an hour with GPT-6.3 Astra: three Heisei-era 2D classics (needle threading, bike running, train running) and three 3D Reiwa remakes, with live leaderboards.",
         "source": "https://x.com/jigyodebug/status/2131909098488975433",
         "source_text": "Source: author's post"
       },
@@ -185,7 +190,7 @@
         "external": true,
         "platform": "bubbbly.com",
         "ext": "on bubbbly.com",
-        "blurb": "A seaside 7-Eleven browser game whose scene and characters were made with Blender and GPT-6.3 Astra, starting with ¥2,000 to enter the store and a day-night toggle.",
+        "blurb": "Walk into a seaside 7-Eleven with ¥2,000 and switch between day and night. The scene and characters were made with Blender and GPT-6.3 Astra.",
         "source": "https://x.com/ann_nnng/status/2131697001763148184",
         "source_text": "Source: author's post"
       },
@@ -197,11 +202,12 @@
         "score": "",
         "basis": "From the author's post",
         "cover": "/_a/cover-slopwater.2b06855f59.jpg",
+        "cover_pos": "left",
         "href": "https://games.tslop.org/slopwater/",
         "external": true,
         "platform": "games.tslop.org",
         "ext": "on games.tslop.org",
-        "blurb": "A 3D underwater exploration game built with GPT-6.3 Astra where you pilot a small submarine past glowing coral, giant whales, and seafloor rings.",
+        "blurb": "Pilot a small submarine past glowing coral, giant whales, and seafloor rings in this 3D underwater game made with GPT-6.3 Astra.",
         "source": "https://x.com/theo/status/2131472985521607127",
         "source_text": "Source: author's post"
       },
@@ -213,11 +219,12 @@
         "score": "",
         "basis": "From the author's post",
         "cover": "/_a/cover-stillwater.b40b929752.jpg",
+        "cover_pos": "left",
         "href": "https://stillwater-aquarium.vercel.app/",
         "external": true,
         "platform": "stillwater-aquarium.vercel.app",
         "ext": "on stillwater-aquarium.vercel.app",
-        "blurb": "A 3D aquarium simulator made with GPT-6.3 Astra where you arrange plants, feed fish, manage water quality, and breed new fish in a separate nursery tank.",
+        "blurb": "Set up your own 3D aquarium: arrange plants, feed fish, keep the water clean, and breed new fish in a separate nursery tank. Made with GPT-6.3 Astra.",
         "source": "https://x.com/DeryaTR_/status/2131476340490580220",
         "source_text": "Source: author's post"
       }
@@ -228,8 +235,4 @@
 ---
 ## How we pick these
 
-We go through the authors' own posts and only list a game when the author says it was made with GPT-6.3 Astra and there's a link you can actually play. If all we can find is a video, the game isn't listed.
-
-## Playing these games
-
-Cards with a ↗ open the author's page. Games we've played have a score on the card; the rest link to the author's post as the source.
+We go through the authors' own posts and only list a game when the author says it was made with GPT-6.3 Astra and the author has shared a working browser link. If all we can find is a video, the game isn't listed.

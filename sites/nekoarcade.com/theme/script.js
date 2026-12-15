@@ -58,3 +58,18 @@
     });
   });
 })();
+// 手机顶部标签栏：选中的那一项完整露出；右边还有内容时才显示渐隐
+(function () {
+  var row = document.querySelector('.tabs-row');
+  if (!row) return;
+  var cur = row.querySelector('[aria-current]');
+  function fade() { row.classList.toggle('more', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }
+  if (cur) {
+    var r = row.getBoundingClientRect(), c = cur.getBoundingClientRect();
+    if (c.right > r.right) row.scrollLeft += c.right - r.right;
+    else if (c.left < r.left) row.scrollLeft -= r.left - c.left;
+  }
+  fade();
+  row.addEventListener('scroll', fade, { passive: true });
+  window.addEventListener('resize', fade);
+})();

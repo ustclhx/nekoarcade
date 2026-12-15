@@ -1,22 +1,22 @@
 ---
 {
   "title": "GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade",
-  "description": "Browser games made with GPT-6.3 Astra, taken from the authors' own posts. Every game opens and plays in your browser. Not an OpenAI site.",
+  "description": "Browser games made with GPT-6.3 Astra, picked from the authors' own posts, with links to play on their pages. Not affiliated with OpenAI.",
   "kind": "page",
   "status": "ready",
   "template": "directory.html",
   "content": {
     "h1": "Games Made with GPT-6.3 Astra",
-    "lead": "Browser games whose authors say they built them with GPT-6.3 Astra. Tap a card to play on the author's page.",
+    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site.",
     "grid_label": "Games made with GPT-6.3 Astra",
     "faq": [
       {
         "q": "Is this an official OpenAI page?",
-        "a": "No. Neko Arcade is an independent site for players. We're not part of OpenAI and don't speak for it."
+        "a": "No. Neko Arcade is an independent game directory, not affiliated with OpenAI."
       },
       {
         "q": "Which games make the list?",
-        "a": "The author has to say publicly that they made the game with GPT-6.3 Astra, and the game has to open and play in a browser. Demos that are only a video don't count."
+        "a": "The author has to say publicly that they made the game with GPT-6.3 Astra, and the author has to share a working browser link. Demos that are only a video don't count."
       },
       {
         "q": "Why do some games have no score?",
@@ -28,8 +28,4 @@
 ---
 ## How we pick these
 
-We go through the authors' own posts and only list a game when the author says it was made with GPT-6.3 Astra and there's a link you can actually play. If all we can find is a video, the game isn't listed.
-
-## Playing these games
-
-Cards with a ↗ open the author's page. Games we've played have a score on the card; the rest link to the author's post as the source.
+We go through the authors' own posts and only list a game when the author says it was made with GPT-6.3 Astra and the author has shared a working browser link. If all we can find is a video, the game isn't listed.

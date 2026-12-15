@@ -1,26 +1,26 @@
 ---
 {
   "title": "GPT-6.3 Astra ゲーム｜ブラウザで遊べる作品 - Neko Arcade",
-  "description": "GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。どれもブラウザですぐ遊べます。OpenAI公式サイトではありません。",
+  "description": "GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。作者の公開ページで遊べます。OpenAIとは関係のない非公式サイトです。",
   "kind": "page",
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "h1": "GPT-6.3 Astraで作ったゲーム",
-    "lead": "作者がGPT-6.3 Astraで作ったと書いているブラウザゲームです。カードから作者のページで遊べます。",
-    "grid_label": "GPT-6.3 Astraで作ったゲーム",
+    "h1": "GPT-6.3 Astraで作られたゲーム",
+    "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。",
+    "grid_label": "GPT-6.3 Astraで作られたゲーム",
     "faq": [
       {
         "q": "OpenAIの公式ページですか？",
-        "a": "いいえ。Neko Arcadeはプレイヤー向けの個人運営のサイトで、OpenAIとは関係ありません。"
+        "a": "いいえ。Neko Arcadeは独立した非公式のゲーム紹介サイトで、OpenAIとは関係ありません。"
       },
       {
         "q": "どんなゲームを載せていますか？",
-        "a": "作者本人がGPT-6.3 Astraで作ったと公開していて、ブラウザでそのまま遊べる作品だけです。動画しかないデモは載せません。"
+        "a": "作者本人がGPT-6.3 Astraで作ったと公開していて、ブラウザで遊べるリンクが公開されている作品だけです。動画しかないデモは載せません。"
       },
       {
-        "q": "評価がついていない作品があるのはなぜですか？",
-        "a": "自分たちで遊んだ作品にだけ点をつけています。点のないカードは作者本人の公開投稿をもとにしていて、その投稿へのリンクを載せています。"
+        "q": "スコアがついていない作品があるのはなぜですか？",
+        "a": "自分たちで遊んで確認した作品にだけスコアをつけています。スコアのないカードは作者本人の公開投稿をもとにしていて、その投稿へのリンクを載せています。"
       }
     ],
     "ui": {
@@ -29,6 +29,10 @@
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
+      "tab_all_short": "すべて",
+      "tab_claude_short": "Claude製",
+      "tab_astra_short": "Astra製",
+      "tab_suffix": "",
       "tab_claude": "Claude製",
       "tab_astra": "Astra製",
       "tab_new": "新着",
@@ -121,7 +125,7 @@
         "external": true,
         "platform": "agoeldi.com",
         "ext": "agoeldi.com",
-        "blurb": "GPT-6.3 Astraで作られたスイス・ザンクトガレンが舞台の街歩きゲーム。大聖堂前の広場を歩いて住民と話し、ラリーカーを運転して7つの任務に挑みます。",
+        "blurb": "スイス・ザンクトガレンの街を巡る3Dゲーム。大聖堂前の広場で住民と話し、ラリーカーで7つのミッションに挑めます。",
         "source": "https://x.com/agoeldi/status/2131809366533865654",
         "source_text": "出典：作者の投稿"
       },
@@ -137,7 +141,7 @@
         "external": true,
         "platform": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "ext": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
-        "blurb": "GPT-6.3 Astraが50分で仕上げたブラウザ向けゾンビFPS。Blenderスクリプトで生成した80個のモデルを使い、雨夜の欧州の街でDEPLOYを押すとライフルで感染者を迎え撃てます。",
+        "blurb": "雨の夜の欧州の街でライフルを手に感染者と戦うゾンビFPS。GPT-6.3 Astraで50分、Blenderスクリプト製の80モデルを使って作られています。",
         "source": "https://x.com/TokenGremlin/status/2131546330287784256",
         "source_text": "出典：作者の投稿"
       },
@@ -149,11 +153,12 @@
         "score": "",
         "basis": "作者の投稿より",
         "cover": "/_a/cover-corvin-56.0be4503f30.jpg",
+        "cover_pos": "left",
         "href": "https://1956.litbase.hu/",
         "external": true,
         "platform": "1956.litbase.hu",
         "ext": "1956.litbase.hu",
-        "blurb": "1956年11月のブダペスト・コルヴィン通りを舞台に、GPT-6.3 Astraがワンショットで作った一人称ウェーブ防衛シューター。ランキングや歴史解説ページ、英語・ハンガリー語切替付きです。",
+        "blurb": "1956年11月のブダペスト・コルヴィン通りを守る一人称ウェーブ防衛シューター。GPT-6.3 Astraへの1回の指示で作られ、ランキング、歴史解説、英語・ハンガリー語切替付きです。",
         "source": "https://x.com/bella_artur/status/2131719671632306414",
         "source_text": "出典：作者の投稿"
       },
@@ -169,7 +174,7 @@
         "external": true,
         "platform": "heisei-game-castle.pages.dev",
         "ext": "heisei-game-castle.pages.dev",
-        "blurb": "GPT-6.3 Astraで約1時間かけて作られた6本のミニゲーム集。糸通し・チャリ走・電車ラン系の平成レトロ2D版3作と、立体改版の令和リミックス3作にリアルタイムランキングが付いています。",
+        "blurb": "GPT-6.3 Astraで約1時間で作られた6本のミニゲーム集。糸通し・チャリ走・電車ラン風の平成レトロ2D版3作と、令和の3Dリメイク版3作を、リアルタイムランキング付きで遊べます。",
         "source": "https://x.com/jigyodebug/status/2131909098488975433",
         "source_text": "出典：作者の投稿"
       },
@@ -185,7 +190,7 @@
         "external": true,
         "platform": "bubbbly.com",
         "ext": "bubbbly.com",
-        "blurb": "シーンとキャラクターをBlenderとGPT-6.3 Astraで作った海辺の7-Elevenブラウザゲーム。所持金2,000円で店に入れるほか、昼夜の切り替えもできます。",
+        "blurb": "所持金2,000円で海辺の7-Elevenに入れるゲーム。昼夜も切り替えられます。シーンとキャラクターはBlenderとGPT-6.3 Astraで作られています。",
         "source": "https://x.com/ann_nnng/status/2131697001763148184",
         "source_text": "出典：作者の投稿"
       },
@@ -197,11 +202,12 @@
         "score": "",
         "basis": "作者の投稿より",
         "cover": "/_a/cover-slopwater.2b06855f59.jpg",
+        "cover_pos": "left",
         "href": "https://games.tslop.org/slopwater/",
         "external": true,
         "platform": "games.tslop.org",
         "ext": "games.tslop.org",
-        "blurb": "GPT-6.3 Astraで作られた3D深海探索ゲーム。小型潜水艦を操縦して、光るサンゴや巨大なクジラ、海底のリングを巡ります。",
+        "blurb": "小型潜水艦で光るサンゴや巨大なクジラ、海底のリングを巡る3D海中探索ゲーム。GPT-6.3 Astraで作られています。",
         "source": "https://x.com/theo/status/2131472985521607127",
         "source_text": "出典：作者の投稿"
       },
@@ -213,11 +219,12 @@
         "score": "",
         "basis": "作者の投稿より",
         "cover": "/_a/cover-stillwater.b40b929752.jpg",
+        "cover_pos": "left",
         "href": "https://stillwater-aquarium.vercel.app/",
         "external": true,
         "platform": "stillwater-aquarium.vercel.app",
         "ext": "stillwater-aquarium.vercel.app",
-        "blurb": "GPT-6.3 Astraで作られた3Dアクアリウムシミュレーター。水草の配置やエサやり、水質管理に加え、別の育成タンクで新しい魚を繁殖できます。",
+        "blurb": "水草の配置やエサやり、水質管理を楽しめる3Dアクアリウム。別の育成タンクで新しい魚を育てて増やせます。GPT-6.3 Astraで作られています。",
         "source": "https://x.com/DeryaTR_/status/2131476340490580220",
         "source_text": "出典：作者の投稿"
       }
@@ -228,8 +235,4 @@
 ---
 ## 載せる作品の選び方
 
-作者本人の投稿を見て、GPT-6.3 Astraで作ったと書いてあり、実際に遊べるリンクがある作品だけを載せています。動画しか見つからない作品は載せません。
-
-## 遊ぶときのポイント
-
-↗ のついたカードは作者のページで遊べます。遊んだ作品にはカードに点があり、ほかは出典として作者の投稿にリンクしています。
+作者本人の投稿を見て、GPT-6.3 Astraで作ったと書いてあり、作者がブラウザで遊べるリンクを公開している作品だけを載せています。動画しか見つからない作品は載せません。
