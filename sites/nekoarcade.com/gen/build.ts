@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
+import { frameUrlOf, isSpawnFrame } from './frame.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
 const site = join(here, '..');
@@ -25,6 +26,7 @@ interface Review {
   added: string; // 收录日期 YYYY-MM-DD
   model?: string; // 展示用的模型写法（不写用试玩记录里的）
   group?: string[]; // 归到哪些模型页：MODELS 里的 group（claude、astra）
+  pin?: string[]; // 在哪些模型页置顶（头牌），只能是 group 里有的
   blurb: Record<Lang, string>;
   detail?: { cover?: string; h1: Record<Lang, string>; title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string> };
   cover?: string; // 卡片图（素材地址），不写用作者封面
@@ -69,6 +71,10 @@ for (const [id, r] of Object.entries(reviews)) {
   const p = plays.get(id);
   if (!p) throw new Error(`reviews.json 里的 ${id} 在试玩记录里找不到`);
   for (const g of r.group ?? []) if (!MODELS.some((m) => m.group === g)) throw new Error(`${id} 的 group 写了 ${g}，只能是 ${MODELS.map((m) => m.group).join('、')}`);
+  for (const g of r.pin ?? []) if (!r.group?.includes(g)) throw new Error(`${id} 的 pin 写了 ${g}，但 group 里没有：只能在自己归属的模型页置顶`);
+  // 等核实资料的占位（«待补…»）不许生成上线
+  const hole = /«待补[^»]*»/.exec(JSON.stringify([r, p]));
+  if (hole) throw new Error(`${id} 还有占位 ${hole[0]}：等核实资料补进收录表 / gen/reviews/${id}.json 再生成`);
   // Astra 页只收作者本人写明用 GPT-6.3 Astra 做、能打开玩的，卡片要能链到作者原帖（主人要求标明信息来源）
   if (r.group?.includes('astra')) {
     // 以收录表的 model 为准（不认短评里的展示名），词边界匹配：GPT-6.3 Astral 这类不算
@@ -100,7 +106,8 @@ const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || b.no
 
 // 站内玩：只有收录表 embed=yes 的（作者原话 / 嵌入代码 / 平台条文，或主人逐款同意，test/catalog-embed.test.ts 管着依据），
 // 框架地址用收录表里实测能加载的那个地址，不手写
-const frameOf = (e: Entry) => (e.p.embed === 'yes' ? (/https:\/\/itch\.io\/embed-upload\/\d+/.exec(e.p.frame_loads_evidence ?? '') ?? [''])[0] : '');
+// 地址形状见 gen/frame.ts（itch.io/embed-upload、Spawn 官方嵌入）
+const frameOf = (e: Entry) => frameUrlOf(e.id, e.p.embed, e.p.frame_loads_evidence);
 const gamesFile = join(site, 'games', 'games.json');
 const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'utf8')) as { id?: string; title: string }[]) : [];
 const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
@@ -127,8 +134,8 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
   writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
 };
 const uiFor = (l: Lang) => {
-  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片。
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, ...common } = ui[l];
+  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，Spawn 专用文字只写进 Spawn 嵌入的详情页。
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, spawn_open, spawn_tip, spawn_embed_note, ...common } = ui[l];
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -152,7 +159,11 @@ const srcDir = join(here, 'src');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const LIST: Record<string, (l: Lang) => Entry[]> = {
   '': () => [...entries].sort((a, b) => Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)),
-  ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort(byScore)])),
+  // 模型页：短评 pin 写了这一页的排第一（头牌），其余照常按分数
+  ...Object.fromEntries(MODELS.map((m) => {
+    const pinned = (e: Entry) => Number(e.r.pin?.includes(m.group) ?? false);
+    return [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort((a, b) => pinned(b) - pinned(a) || byScore(a, b))];
+  })),
   '/new': () => [...entries].sort(byNew),
   '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
 };
@@ -215,11 +226,14 @@ for (const l of LANGS) {
     for (const u of d.body[l].match(/https?:\/\/[^\s)]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
     const frame = frameOf(e);
+    const spawn = isSpawnFrame(frame);
     const content = {
       ui: uiFor(l), tab: '', h1: d.h1[l], lead: d.lead[l],
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
       play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
-      embed_note: (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
+      embed_note: (spawn ? ui[l].spawn_embed_note : frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
+      // Spawn 嵌入的才有：醒目的「在 Spawn 打开」按钮（嵌入失效时的兜底）、WebGPU 和声音提示
+      ...(spawn ? { spawn: { open: ui[l].spawn_open, tip: ui[l].spawn_tip } } : {}),
       takedown: `${PREFIX[l]}/contact`,
       g: {
         id: e.id, no: e.no, title: e.p.title, author: e.p.author, author_url: e.p.author_url, url: e.p.url, platform: platformName(e.p),

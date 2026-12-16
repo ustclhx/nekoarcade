@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const pages = join(import.meta.dirname, '../sites/nekoarcade.com/pages');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const meta = (f: string) => JSON.parse(readFileSync(f, 'utf8').split('---')[1]!) as { noindex?: boolean };
-const batches = JSON.parse(readFileSync(join(import.meta.dirname, '../catalog/index-batches.json'), 'utf8')) as { batches: { date: string; ids: string[] }[] };
+const batches = JSON.parse(readFileSync(join(import.meta.dirname, '../catalog/index-batches.json'), 'utf8')) as { batches: { date: string; ids: string[]; approved?: string }[] };
 const released = new Set(batches.batches.flatMap((b) => b.ids));
 
 test('每页都明确写了 noindex（省略会沿用引擎里的旧值）', () => {
@@ -20,10 +20,17 @@ test('英日详情页只放开批次里列过的，且成对', () => {
   for (const dir of [join(pages, 'games'), join(pages, 'ja', 'games')])
     for (const f of readdirSync(dir)) assert.equal(meta(join(dir, f)).noindex, !released.has(f.replace(/\.md$/, '')), `${dir}/${f}：放开收录要写进 catalog/index-batches.json`);
 });
-test('批次：日期递增、一款只放开一次；第一批之后每批 2～4 款', () => {
+// 主人单独批准的批次写 approved（谁在哪天批准），可以只有 1 款（12-16 主人批准 item 329 Aftershock 单页上线）；没写的仍然 2～4 款
+test('批次：日期递增、一款只放开一次；第一批之后每批 2～4 款，主人单独批准（写了 approved）的可以 1 款', () => {
   const seen = new Set<string>();
   batches.batches.forEach((b, i) => {
-    if (i > 0) { assert.ok(b.date > batches.batches[i - 1]!.date, b.date); assert.ok(b.ids.length >= 2 && b.ids.length <= 4, `${b.date} 放开了 ${b.ids.length} 款，要 2～4 款`); }
+    if (i > 0) {
+      assert.ok(b.date > batches.batches[i - 1]!.date, b.date);
+      if (b.approved !== undefined) {
+        assert.ok(typeof b.approved === 'string' && b.approved.includes(b.date), `${b.date} 的 approved 要写明谁批准、哪天批准（带上 ${b.date}）`);
+        assert.ok(b.ids.length >= 1 && b.ids.length <= 4, `${b.date} 是主人单独批准的批次，放开了 ${b.ids.length} 款，要 1～4 款`);
+      } else assert.ok(b.ids.length >= 2 && b.ids.length <= 4, `${b.date} 放开了 ${b.ids.length} 款，要 2～4 款；只放 1 款要主人单独批准，并在这一批写 approved（谁在哪天批准）`);
+    }
     for (const id of b.ids) { assert.ok(!seen.has(id), `${id} 放开了两次`); seen.add(id); }
   });
 });

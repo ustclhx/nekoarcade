@@ -13,7 +13,7 @@
 | title | 游戏原名（照原页面写，不翻译） |
 | author / author_url | 作者署名和作者页面 |
 | url | 原游戏页面（玩的地方） |
-| platform | itch.io / 作者自建站 / GitHub Pages / 其他 |
+| platform | itch.io / Spawn / 作者自建站 / GitHub Pages / 其他 |
 | lang | en / ja（作者和游戏的主要语言） |
 | model / model_evidence | 作者自己说用什么 AI 做的（Claude、Claude Fable 5.2、Claude Code、ChatGPT、Gemini、未注明），依据写原文和出处网址；作者没写就填「未注明」，不猜 |
 | embed / embed_evidence | yes = 原作者本人上传且作者或平台明确开放嵌入（如 itch.io 作者开了允许嵌入、作者给了嵌入代码），写嵌入地址和依据网址；no = 只能外链；拿不准填 no |
@@ -48,6 +48,6 @@
 | embed_source | embed=yes 时必填：原话或条文所在网址（不能是游戏文件地址，如 itch.io/embed-upload/…） |
 | embed_evidence | 文字说明 |
 | frame_loads | 技术上能不能在框架里加载（yes / no）；这不是许可 |
-| frame_loads_evidence | 加载测试的地址和结果 |
+| frame_loads_evidence | 加载测试的地址和结果；站内玩的框架地址从这里取，只认 `https://itch.io/embed-upload/<编号>` 和 Spawn 官方嵌入 `https://www.spawn.co/embed/card/@<作者>/<游戏>`（gen/frame.ts，test/spawn-embed.test.ts） |
 
 检查：test/catalog-embed.test.ts。

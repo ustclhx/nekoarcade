@@ -27,7 +27,7 @@ for (const f of files) {
       assert.ok(typeof r.embed_quote === 'string' && r.embed_quote.trim().length >= 8, `${where}：embed=yes 要在 embed_quote 里抄下作者原话或条文原文`);
       const url = String(r.embed_source ?? '');
       assert.ok(/^https:\/\//.test(url), `${where}：embed_source 写原话或条文所在的网址`);
-      assert.ok(!/itch\.io\/embed-upload\//.test(url) && !/itch\.zone/.test(url), `${where}：游戏文件地址能加载不算依据，embed_source 要指向作者说明或平台条文`);
+      assert.ok(!/itch\.io\/embed-upload\//.test(url) && !/itch\.zone/.test(url) && !/spawn\.co\/embed\//.test(url), `${where}：游戏文件地址、嵌入地址能加载不算依据，embed_source 要指向作者说明或平台条文`);
     }
   });
 }

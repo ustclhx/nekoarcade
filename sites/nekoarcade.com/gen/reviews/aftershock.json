@@ -1,0 +1,42 @@
+{
+  "added": "2026-12-16",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "pin": [
+    "astra"
+  ],
+  "blurb": {
+    "en": "«待补：卡片一句话（en）»",
+    "ja": "«待补：卡片一句话（ja）»",
+    "zh": "«待补：卡片一句话（zh）»"
+  },
+  "detail": {
+    "title": {
+      "en": "Aftershock Game: 3D City Destruction Made with GPT-6.3 Astra",
+      "ja": "Aftershock｜GPT-6.3 Astraで作った3D都市破壊ブラウザゲーム - Neko Arcade",
+      "zh": "Aftershock：用 GPT-6.3 Astra 做的 3D 城市破坏网页游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Play the Aftershock browser game: Matt Shumer’s 3D city destruction sandbox made with GPT-6.3 Astra on Spawn. Runs on WebGPU, best in desktop Chrome or Edge.",
+      "ja": "AftershockはMatt ShumerさんがGPT-6.3 AstraとSpawnで作った3D都市破壊サンドボックス。ブラウザで遊べます。WebGPUを使うので、パソコンのChromeかEdgeがおすすめです。",
+      "zh": "Aftershock 是 Matt Shumer 用 GPT-6.3 Astra 在 Spawn 上做的 3D 城市破坏沙盒，浏览器里就能玩。需要 WebGPU，建议用电脑上的 Chrome 或 Edge。"
+    },
+    "h1": {
+      "en": "Aftershock Browser Game, Made with GPT-6.3 Astra",
+      "ja": "Aftershock：GPT-6.3 Astraで作られたブラウザゲーム",
+      "zh": "Aftershock：用 GPT-6.3 Astra 做的网页游戏"
+    },
+    "lead": {
+      "en": "«待补：导语（en）»",
+      "ja": "«待补：导语（ja）»",
+      "zh": "«待补：导语（zh）»"
+    },
+    "body": {
+      "en": "«待补：正文（en）»",
+      "ja": "«待补：正文（ja）»",
+      "zh": "«待补：正文（zh）»"
+    }
+  }
+}

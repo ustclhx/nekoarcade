@@ -68,9 +68,15 @@ function build(name: string, games: { play: Record<string, unknown>; review: Rec
   cpSync(join(site, 'gen'), gen, { recursive: true });
   mkdirSync(join(repo, 'sites/nekoarcade.com/games'), { recursive: true });
   if (existsSync(join(site, 'games/games.json'))) cpSync(join(site, 'games/games.json'), join(repo, 'sites/nekoarcade.com/games/games.json'));
+  const removed = new Set<string>();
   for (const f of readdirSync(join(gen, 'reviews'))) {
-    if (JSON.parse(read(join(gen, 'reviews', f))).group?.includes('astra')) rmSync(join(gen, 'reviews', f));
+    if (JSON.parse(read(join(gen, 'reviews', f))).group?.includes('astra')) { rmSync(join(gen, 'reviews', f)); removed.add(f.slice(0, -5)); }
   }
+  // 去掉的 Astra 游戏也从收录批次里拿掉（放开收录的必须有详情页）
+  const batchFile = join(repo, 'catalog/index-batches.json');
+  const batchData = JSON.parse(read(batchFile)) as { batches: { ids: string[] }[] };
+  batchData.batches = batchData.batches.map((b) => ({ ...b, ids: b.ids.filter((id) => !removed.has(id)) })).filter((b) => b.ids.length);
+  writeFileSync(batchFile, JSON.stringify(batchData));
   for (const { play, review } of games) {
     appendFileSync(join(repo, 'catalog/catalog-en.jsonl'), `${JSON.stringify(play)}\n`);
     writeFileSync(join(gen, 'reviews', `${play.id}.json`), JSON.stringify(review));
@@ -170,4 +176,29 @@ test('Astra 游戏缺出处或打不开时生成报错，并说明怎么改', ()
   const { ok, error } = build('review-model', [{ ...game, ...review({ model: 'GPT-6.3 Astra' }) }]);
   assert.ok(!ok, '短评 model 写了 Astra 但收录表没写，应该报错');
   assert.match(error, /收录表 model 写的是「GPT-6\.3」/);
+});
+
+// 头牌：短评 pin 写了 astra 的排在 Astra 页第一张（12-16 主人批准 item 329：Aftershock 置顶并链站内详情页）
+test('Astra 页三语第一张卡是 Aftershock，链到站内详情页', () => {
+  const pages = join(site, 'pages');
+  for (const prefix of Object.values(LANGS)) {
+    const [first] = page(pages, `${prefix}${PATH}`).content.cards;
+    assert.equal(first?.href, `${prefix}/games/aftershock`, `${prefix}${PATH} 第一张卡应是 Aftershock 的站内详情页`);
+    assert.equal(first?.external, false);
+  }
+});
+
+test('pin：置顶的排第一，其余照常按分数；pin 只能写自己 group 里的页', () => {
+  const games = fake(3);
+  games[2] = { ...games[2], review: { ...fixture.review, pin: ['astra'] } };
+  const { ok, error, pages } = build('pin', games);
+  assert.ok(ok, error);
+  for (const prefix of Object.values(LANGS)) {
+    assert.deepEqual(page(pages, `${prefix}${PATH}`).content.cards.map((c) => c.href), [games[2], games[0], games[1]].map((g) => g.play.url), prefix);
+  }
+  const wrong = fake(1);
+  wrong[0] = { ...wrong[0], review: { ...fixture.review, pin: ['claude'] } };
+  const bad = build('pin-wrong', wrong);
+  assert.ok(!bad.ok, 'pin 写了不属于自己的页应报错');
+  assert.match(bad.error, /pin 写了 claude，但 group 里没有/);
 });
