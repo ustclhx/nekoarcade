@@ -19,6 +19,7 @@
 | embed / embed_evidence | yes = 原作者本人上传且作者或平台明确开放嵌入（如 itch.io 作者开了允许嵌入、作者给了嵌入代码），写嵌入地址和依据网址；no = 只能外链；拿不准填 no |
 | cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
 | mobile | yes / no / partial（390 宽触屏实测） |
+| needs_webgpu | true = 游戏要 WebGPU，详情页显示「建议用电脑 Chrome / Edge 玩」的提示；不需要就不写 |
 | played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
 | played_end | 结束玩的时间（同上；手机检查在它之后做） |
 | play_minutes | played_end − played_at 的分钟数（一位小数，不估）；同一个 worker 的两条记录时间段不许重叠 |
@@ -49,5 +50,7 @@
 | embed_evidence | 文字说明 |
 | frame_loads | 技术上能不能在框架里加载（yes / no）；这不是许可 |
 | frame_loads_evidence | 加载测试的地址和结果 |
+
+Spawn 上的游戏一律 embed=no：Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）。
 
 检查：test/catalog-embed.test.ts。
