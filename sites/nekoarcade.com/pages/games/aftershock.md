@@ -97,9 +97,16 @@
     "tab": "",
     "h1": "Aftershock: A 3D City Destruction Browser Game Made with GPT-6.3 Astra",
     "lead": "Aftershock is a free 3D city-wrecking game where you bring down a seven-story hotel with rockets, a plasma cutter and a flamethrower. An AI agent played it for about 15 minutes, and the collapsing buildings are the best part.",
-    "h1_pre": "Aftershock: A 3D City Destruction Browser Game Made with ",
-    "h1_keep": "GPT-6.3 Astra",
-    "h1_post": "",
+    "h1_parts": [
+      {
+        "text": "Aftershock: A 3D City Destruction Browser Game Made with "
+      },
+      {
+        "text": "GPT-6.3 Astra",
+        "keep": true
+      }
+    ],
+    "prose_class": "keys",
     "single_play_link": true,
     "cover_alt": "Screenshot of Aftershock",
     "play_label": "Play on Spawn",
@@ -246,11 +253,11 @@ The physics are the star: chunks of wall, fire, black smoke, flattened cars and 
 
 ## Controls
 
-- **Move and look:** WASD to move, Shift to sprint, Space to jump or brake, C to crouch or dive, right mouse button to aim, left button to fire (hold it for the Cutter and Torch).
-- **Getting around:** hold V for the grappling hook, F to toggle flying, X to get unstuck (hold X to rebuild the map), E to drive a vehicle.
-- **Weapons:** 1 Rocket, 2 Cutter, 3 Torch, Q opens the wheel with all 13 tools, 0 Winch, K Demolition.
-- **City and stunts:** Enter for the stunt menu, J calls a helicopter or boat, U the money train, B a bulldozer (or a stunt ramp while driving), M switches the camera.
-- **Menus:** H for help, `,` for key bindings, `.` for the Armory, Esc for the menu. Every key can be rebound.
+- **Move and look:** `W` `A` `S` `D` to move, `Shift` to sprint, `Space` to jump or brake, `C` to crouch or dive, right mouse button to aim, left button to fire (hold it for the Cutter and Torch).
+- **Getting around:** hold `V` for the grappling hook, `F` to toggle flying, `X` to get unstuck (hold `X` to rebuild the map), `E` to drive a vehicle.
+- **Weapons:** `1` Rocket, `2` Cutter, `3` Torch, `Q` opens the wheel with all 13 tools, `0` Winch, `K` Demolition.
+- **City and stunts:** `Enter` for the stunt menu, `J` calls a helicopter or boat, `U` the money train, `B` a bulldozer (or a stunt ramp while driving), `M` switches the camera.
+- **Menus:** `H` opens help, the comma key `,` opens key bindings, the period key `.` opens the Armory, and `Esc` opens the menu. Every key can be rebound.
 
 ## Weapons
 

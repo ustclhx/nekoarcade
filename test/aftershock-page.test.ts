@@ -43,16 +43,32 @@ test('Aftershock 这一页专有的排版：H1 里 GPT-6.3 Astra 不断开、封
   for (const prefix of Object.values(LANGS)) {
     const { meta } = page(`${prefix}/games/aftershock`);
     const c = meta.content;
-    assert.equal(c.h1_keep, 'GPT-6.3 Astra');
-    assert.equal(`${c.h1_pre}${c.h1_keep}${c.h1_post}`, c.h1, '拆开的 H1 拼回去要和 content.h1 一样');
+    const parts = c.h1_parts as { text: string; keep?: boolean }[];
+    assert.equal(parts.map((p) => p.text).join(''), c.h1, '拆开的 H1 拼回去要和 content.h1 一样');
+    const kept = parts.filter((p) => p.keep).map((p) => p.text);
+    assert.ok(kept.includes('GPT-6.3 Astra'), `${prefix} H1 里 GPT-6.3 Astra 要整段不断行`);
+    if (prefix === '/ja') assert.ok(kept.some((k) => k.includes('都市')), '日文 H1 的「都市」不断开');
+    if (prefix === '/zh') assert.ok(kept.some((k) => k.includes('城市')), '中文 H1 的「城市」不断开');
+    assert.equal(c.prose_class, 'keys', '正文按键显示成键盘标签');
     assert.equal(c.single_play_link, true);
     assert.equal(c.g.cover_fill, true);
     assert.doesNotMatch(c.embed_note, /Play on|遊ぶ|去 Spawn 玩/, '封面下的说明不再重复「去 Spawn 玩」');
   }
   for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !f.endsWith('aftershock.md'))) {
     const { content } = (parsePage(read(join(pages, f))) as { meta: Record<string, any> }).meta;
-    for (const k of ['h1_keep', 'h1_pre', 'h1_post', 'single_play_link']) assert.ok(!(k in content), `${f} 不该有 ${k}`);
+    for (const k of ['h1_parts', 'prose_class', 'single_play_link']) assert.ok(!(k in content), `${f} 不该有 ${k}`);
     assert.ok(!('cover_fill' in content.g), `${f} 不该有 cover_fill`);
+  }
+});
+
+test('Astra 专题页 Aftershock 卡片用左上留空的实机截图，详情页大图仍是作者封面', () => {
+  const covers = JSON.parse(read(join(site, 'gen/covers.json'))) as Record<string, { src: string; card?: string }>;
+  assert.match(covers.aftershock!.card ?? '', /^\/_a\/card-aftershock\.[0-9a-f]{10}\.jpg$/);
+  for (const prefix of Object.values(LANGS)) {
+    const [first] = (page(`${prefix}/gpt-6-3-astra-games`).meta.content.cards as { title: string; cover: string }[]);
+    assert.equal(first!.title, 'Aftershock');
+    assert.equal(first!.cover, covers.aftershock!.card);
+    assert.equal(page(`${prefix}/games/aftershock`).meta.content.g.cover, covers.aftershock!.src);
   }
 });
 

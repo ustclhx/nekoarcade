@@ -21,17 +21,20 @@ test('英日详情页只放开批次里列过的，且成对', () => {
     for (const f of readdirSync(dir)) assert.equal(meta(join(dir, f)).noindex, !released.has(f.replace(/\.md$/, '')), `${dir}/${f}：放开收录要写进 catalog/index-batches.json`);
 });
 // 单款批次只有一个例外：12-16 主人批准事项 329 Aftershock 单页上线。别的批次写了 approved 也不算，仍然 2～4 款。
-const ONE_GAME_EXCEPTION = { date: '2026-12-16', ids: ['aftershock'], item: '329' };
+const FIRST_BATCH = { date: '2026-12-04', ids: ['cinderwatch', 'due-shift', 'little-heros-dungeon-asobiai', 'we-are-car-carriers', 'heir-guitar'] };
+const ONE_GAME_EXCEPTION = { date: '2026-12-16', ids: ['aftershock'], approved: '主人批准事项 329：Aftershock 单页上线（2026-12-16）' };
 type Batch = { date: string; ids: string[]; approved?: string };
 function batchErrors(list: Batch[]): string[] {
   const errors: string[] = [];
   const seen = new Set<string>();
   list.forEach((b, i) => {
-    if (i > 0) {
+    if (i === 0) {
+      if (b.date !== FIRST_BATCH.date || JSON.stringify(b.ids) !== JSON.stringify(FIRST_BATCH.ids) || b.approved !== undefined) errors.push(`第一批固定是 ${FIRST_BATCH.date} 的原 5 款（${FIRST_BATCH.ids.join('、')}），不能改；要放开新的往后加批次`);
+    } else {
       if (!(b.date > list[i - 1]!.date)) errors.push(`${b.date}：批次日期要递增`);
       const exception = b.date === ONE_GAME_EXCEPTION.date && JSON.stringify(b.ids) === JSON.stringify(ONE_GAME_EXCEPTION.ids);
       if (exception) {
-        if (!b.approved?.includes(ONE_GAME_EXCEPTION.item) || !b.approved.includes(b.date)) errors.push(`${b.date}：Aftershock 单款批次的 approved 要写明事项 ${ONE_GAME_EXCEPTION.item} 的批准和日期 ${b.date}`);
+        if (b.approved !== ONE_GAME_EXCEPTION.approved) errors.push(`${b.date}：Aftershock 单款批次的 approved 要照抄事项 329 的批准记录「${ONE_GAME_EXCEPTION.approved}」`);
       } else if (b.ids.length < 2 || b.ids.length > 4) errors.push(`${b.date} 放开了 ${b.ids.length} 款，要 2～4 款；单款例外只有 2026-12-16 的 aftershock（事项 329），写了 approved 也不能再开新的单款批次`);
       else if (b.approved !== undefined) errors.push(`${b.date}：approved 只用于 2026-12-16 aftershock 那一批，其他批次不要写`);
     }
@@ -47,6 +50,12 @@ test('批次检查拦得住：再加一个单款批次，写了 approved 也失�
   assert.ok(batchErrors(extra).some((e) => e.startsWith('2026-12-17 放开了 1 款')), '再开一个单款批次应该失败');
   const noApproval = batches.batches.map((b) => (b.date === '2026-12-16' ? { date: b.date, ids: b.ids } : b));
   assert.ok(batchErrors(noApproval).some((e) => e.includes('事项 329')), '例外批次没写批准应该失败');
+  const bareApproval = batches.batches.map((b) => (b.date === '2026-12-16' ? { ...b, approved: '329 2026-12-16' } : b));
+  assert.ok(batchErrors(bareApproval).some((e) => e.includes('事项 329')), '批准只剩事项编号和日期应该失败');
+  const firstSingle = batches.batches.map((b, i) => (i === 0 ? { date: b.date, ids: ['by-the-way'] } : b));
+  assert.ok(batchErrors(firstSingle).some((e) => e.startsWith('第一批固定')), '首批改成单款应该失败');
+  const firstMoved = batches.batches.map((b, i) => (i === 0 ? { ...b, date: '2026-12-03' } : b));
+  assert.ok(batchErrors(firstMoved).some((e) => e.startsWith('第一批固定')), '首批改日期应该失败');
   const twoGames = batches.batches.map((b) => (b.date === '2026-12-16' ? { ...b, ids: ['aftershock', 'by-the-way'] } : b));
   assert.ok(batchErrors(twoGames).some((e) => e.includes('approved 只用于')), '例外批次加了别的游戏就不再是例外');
 });

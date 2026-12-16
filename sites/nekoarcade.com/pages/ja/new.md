@@ -106,7 +106,7 @@
         "model": "GPT-6.3 Astra",
         "score": "3.6",
         "basis": "プレイして評価済み",
-        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "cover": "/_a/card-aftershock.9d07fb531f.jpg",
         "href": "/ja/games/aftershock",
         "external": false,
         "platform": "Spawn",

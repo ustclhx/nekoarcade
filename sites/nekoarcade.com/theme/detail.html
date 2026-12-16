@@ -3,7 +3,7 @@
   <div class="d-main">
     <div class="d-head">
       <div class="d-no px">No.{{ content.g.no }}</div>
-      <h1>{{#if content.h1_keep}}{{ content.h1_pre }}<span class="nowrap">{{ content.h1_keep }}</span>{{ content.h1_post }}{{else}}{{ content.h1 }}{{/if}}</h1>
+      <h1>{{#if content.h1_parts}}{{#each content.h1_parts as p}}{{#if p.keep}}<span class="nowrap">{{ p.text }}</span>{{else}}{{ p.text }}{{/if}}{{/each}}{{else}}{{ content.h1 }}{{/if}}</h1>
       <p class="lead">{{ content.lead }}</p>
     </div>
     <div class="d-play">
@@ -19,7 +19,7 @@
       <p class="embed-note">{{ content.embed_note }}</p>
     </div>
     <div class="d-social">{{> partials/social}}</div>
-    <div class="d-prose prose">{{{ page.html }}}</div>
+    <div class="d-prose prose{{#if content.prose_class}} {{ content.prose_class }}{{/if}}">{{{ page.html }}}</div>
     <div class="d-comments">{{> partials/comments}}</div>
   </div>
   <div class="d-side">

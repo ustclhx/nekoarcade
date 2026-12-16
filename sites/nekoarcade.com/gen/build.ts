@@ -29,7 +29,8 @@ interface Review {
   blurb: Record<Lang, string>;
   detail?: {
     cover?: string; h1: Record<Lang, string>;
-    h1_keep?: string; // H1 里不许断行的一段（如 GPT-6.3 Astra），手机上整段换行
+    h1_keep?: Record<Lang, string[]>; // H1 里不许断行的几段（如 GPT-6.3 Astra、3D都市破壊），每段整体换行
+    prose_class?: string; // 正文加的样式类（keys：行内代码显示成键盘按键）
     note?: Record<Lang, string>; // 换掉封面下的通用外链说明
     single_play_link?: boolean; // 封面按钮已经够用：作者框里不再重复「去某某玩」
     title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string>;
@@ -46,9 +47,11 @@ for (const f of ['catalog-en.jsonl', 'catalog-ja.jsonl']) {
 // 每款一份：gen/reviews/<id>.json（卡片概括、收录日期、详情页文字）
 const reviews = Object.fromEntries(readdirSync(join(here, 'reviews')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(here, 'reviews', f), 'utf8'))])) as Record<string, Review>;
 const ui = JSON.parse(readFileSync(join(here, 'ui.json'), 'utf8')) as Record<Lang, Record<string, string>>;
-const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string }>;
+const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string; card?: string }>;
 // 卡片和详情页用的封面：本站存好的那份优先（gen/covers.ts），没有就空着走占位，不盗链
 const coverOf = (id: string) => covers[id]?.src ?? '';
+// 卡片图：covers.json 的 card（本站素材，左上留给机台号和分数）优先，没有就用封面
+const cardCoverOf = (id: string) => covers[id]?.card ?? coverOf(id);
 
 const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.mobile + s.ai_use) / 5).toFixed(1);
 const platformName = (p: Play) => (p.platform === '其他' || p.platform === '作者自建站' ? new URL(p.url).hostname.replace(/^www\./, '') : p.platform);
@@ -101,7 +104,7 @@ const hasPlayerVoice = (p: Entry['p']) => (p.community?.comments_count ?? 0) > 0
 const href = (e: Entry, l: Lang) => (e.r.detail ? `${PREFIX[l]}/games/${e.id}` : e.p.url);
 const card = (e: Entry, l: Lang) => ({
   no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : hasPlayerVoice(e.p) ? ui[l].basis_collected : ui[l].basis_author,
-  cover: coverOf(e.id), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
+  cover: cardCoverOf(e.id), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
   // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
   ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
 });
@@ -117,10 +120,18 @@ const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'ut
 const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
 
 // H1 里不许断行的一段拆出来，模板用 nowrap 包住；每种语言的 H1 都要含这一段
-const h1Split = (id: string, h1: string, keep: string) => {
-  const i = h1.indexOf(keep);
-  if (i < 0) throw new Error(`${id} 的 detail.h1_keep「${keep}」不在 H1「${h1}」里`);
-  return { h1_pre: h1.slice(0, i), h1_keep: keep, h1_post: h1.slice(i + keep.length) };
+const h1Parts = (id: string, h1: string, keep: string[]) => {
+  const parts: { text: string; keep?: true }[] = [];
+  let rest = h1;
+  for (const k of keep) {
+    const i = rest.indexOf(k);
+    if (i < 0) throw new Error(`${id} 的 detail.h1_keep「${k}」不在 H1「${h1}」里（要按在 H1 里出现的先后写）`);
+    if (i > 0) parts.push({ text: rest.slice(0, i) });
+    parts.push({ text: k, keep: true });
+    rest = rest.slice(i + k.length);
+  }
+  if (rest) parts.push({ text: rest });
+  return { h1_parts: parts };
 };
 
 // 输出
@@ -240,7 +251,8 @@ for (const l of LANGS) {
     const frame = frameOf(e);
     const content = {
       ui: uiFor(l), tab: '', h1: d.h1[l], lead: d.lead[l],
-      ...(d.h1_keep ? h1Split(e.id, d.h1[l], d.h1_keep) : {}),
+      ...(d.h1_keep ? h1Parts(e.id, d.h1[l], d.h1_keep[l]) : {}),
+      ...(d.prose_class ? { prose_class: d.prose_class } : {}),
       ...(d.single_play_link ? { single_play_link: true } : {}),
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
       play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
@@ -260,7 +272,7 @@ for (const l of LANGS) {
         community: e.p.community?.rating ? ui[l].community_rating.replace('{r}', String(e.p.community.rating)).replace('{n}', String(e.p.community.rating_count)).replace('{p}', platformName(e.p)) : '',
         community_src: e.p.community?.sources?.[0] ?? '',
       },
-      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: coverOf(x.id), href: href(x, l), external: !x.r.detail })),
+      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), href: href(x, l), external: !x.r.detail })),
     };
     if ('iframe' in d) throw new Error(`${e.id} 的详情页手写了 iframe：站内玩只按收录表（embed=yes）生成`);
     const meta: Record<string, unknown> = { title: d.title[l], description: d.description[l], kind: frame ? 'game' : 'page', status: 'ready', template: frame ? 'game.html' : 'detail.html', content };

@@ -14,9 +14,10 @@ const approvals = existsSync(join(dir, 'owner-approvals.json')) ? (JSON.parse(re
 // Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（12-16 saas总管 定）：原页或框架地址的主机是 spawn.co 或它的子域，就不许 embed=yes。
 // 按解析后的主机名判断，respawn.com 这类名字里带 spawn 的不算。
 const isSpawnHost = (url: string) => {
-  try { const h = new URL(url).hostname.toLowerCase(); return h === 'spawn.co' || h.endsWith('.spawn.co'); } catch { return false; }
+  // 主机名末尾的点（DNS 根，spawn.co.）去掉再比
+  try { const h = new URL(url).hostname.toLowerCase().replace(/\.+$/, ''); return h === 'spawn.co' || h.endsWith('.spawn.co'); } catch { return false; }
 };
-const urlsIn = (text: string) => text.match(/https?:\/\/[^\s"'<>)）」”]+/g) ?? [];
+const urlsIn = (text: string) => text.match(/https?:\/\/[^\s"'<>)）」”]+/gi) ?? [];
 const onSpawn = (r: { url?: string; frame_loads_evidence?: string }) => [r.url ?? '', ...urlsIn(r.frame_loads_evidence ?? '')].some(isSpawnHost);
 
 test('Spawn 判定按主机名：spawn.co 和子域算，名字相似的别的域名不算', () => {
@@ -24,6 +25,12 @@ test('Spawn 判定按主机名：spawn.co 和子域算，名字相似的别的�
   for (const u of ['https://respawn.com/example-game', 'https://spawn.com/x', 'https://notspawn.co/x', 'https://spawn.co.example.com/x', 'https://example.com/?u=spawn.co', 'spawn.co']) assert.ok(!isSpawnHost(u), u);
   assert.ok(onSpawn({ url: 'https://example.com/g', frame_loads_evidence: '实测 https://www.spawn.co/embed/card/@a/b 能加载' }), '框架地址在 Spawn 也算');
   assert.ok(!onSpawn({ url: 'https://respawn.com/example-game', frame_loads_evidence: 'https://itch.io/embed-upload/1 能加载' }));
+  // 主机名带末尾的点、证据里协议写成大写，都还是 Spawn
+  assert.ok(isSpawnHost('https://www.spawn.co./@mattshumer/aftershock'), '主机名末尾带点');
+  assert.ok(isSpawnHost('https://spawn.co./x'));
+  assert.ok(onSpawn({ url: 'https://www.spawn.co./@a/b' }), '原页主机名末尾带点');
+  assert.ok(onSpawn({ url: 'https://example.com/g', frame_loads_evidence: '实测 HTTPS://WWW.SPAWN.CO/embed/card/@a/b 能加载' }), '证据里协议大写');
+  assert.ok(onSpawn({ url: 'https://example.com/g', frame_loads_evidence: '实测 Https://wall.spawn.co/w/1 能加载' }), '证据里协议大小写混写');
 });
 
 for (const f of files) {
