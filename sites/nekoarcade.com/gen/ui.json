@@ -90,7 +90,8 @@
     "tick_top": "Top rated",
     "empty_list": "No games here yet.",
     "load_fail": "The game didn't load. Check your connection.",
-    "retry": "Try again"
+    "retry": "Try again",
+    "webgpu_tip": "Needs a browser with WebGPU (desktop Firefox can't run it yet). It's most comfortable on a computer with a big screen."
   },
   "ja": {
     "skip": "ゲーム一覧へ",
@@ -181,7 +182,8 @@
     "tick_top": "最高評価",
     "empty_list": "まだゲームがありません。",
     "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
-    "retry": "もう一度試す"
+    "retry": "もう一度試す",
+    "webgpu_tip": "WebGPUに対応したブラウザが必要です（パソコン版Firefoxは今のところ非対応）。画面の大きいパソコンがいちばん遊びやすいです。"
   },
   "zh": {
     "skip": "跳到游戏列表",
@@ -272,6 +274,7 @@
     "tick_top": "评分最高",
     "empty_list": "这里还没有游戏。",
     "load_fail": "游戏没加载出来，检查一下网络。",
-    "retry": "重试"
+    "retry": "重试",
+    "webgpu_tip": "需要支持 WebGPU 的浏览器，电脑版 Firefox 暂时不行；用大屏幕的电脑玩最舒服。"
   }
 }

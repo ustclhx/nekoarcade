@@ -9,7 +9,7 @@
     "h1": "GPT-6.3 Astraで作られたゲーム",
     "h1_head": "GPT-6.3 Astra",
     "h1_tail": "で作られたゲーム",
-    "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。",
+    "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。先にレビューを読めるものもあります。",
     "grid_label": "GPT-6.3 Astraで作られたゲーム",
     "faq": [
       {
@@ -115,6 +115,20 @@
     },
     "tab": "astra",
     "cards": [
+      {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-aftershock.9d07fb531f.jpg",
+        "href": "/ja/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "Spawn",
+        "blurb": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した3D都市破壊サンドボックス。"
+      },
       {
         "no": "129",
         "title": "Alpenrush • St. Gallen",

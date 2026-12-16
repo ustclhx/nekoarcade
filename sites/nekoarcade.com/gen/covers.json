@@ -533,5 +533,11 @@
     "src": "/_a/cover-stillwater.b40b929752.jpg",
     "from": "https://stillwater-aquarium.vercel.app/assets/water-garden-v014.jpg",
     "pos": "left"
+  },
+  "aftershock": {
+    "src": "/_a/cover-aftershock.3ed56f314e.png",
+    "from": "https://www.spawn.co/api/og/box?owner=mattshumer&game=aftershock&pic=face&k=um8z1s",
+    "fit": "cover",
+    "card": "/_a/card-aftershock.9d07fb531f.jpg"
   }
 }

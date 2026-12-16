@@ -100,6 +100,20 @@
     "tab": "new",
     "cards": [
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/card-aftershock.9d07fb531f.jpg",
+        "href": "/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "on Spawn",
+        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox."
+      },
+      {
         "no": "136",
         "title": "Stillwater",
         "author": "Derya Unutmaz, MD",
@@ -773,20 +787,6 @@
         "platform": "asobiai.games",
         "ext": "on asobiai.games",
         "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
-      },
-      {
-        "no": "89",
-        "title": "Ikuta '73",
-        "author": "plinth",
-        "model": "Claude Code (Opus 5) / Grok Build",
-        "score": "3.2",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-ikuta-73.406518b3be.png",
-        "href": "/games/ikuta-73",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "A quiet 1973 Kawasaki lawn-mowing sim with Murakami-style narration; we wandered the sunlit yard from 7:00 to 7:30 am beneath power lines and a distant Ferris wheel."
       }
     ],
     "pagination": {

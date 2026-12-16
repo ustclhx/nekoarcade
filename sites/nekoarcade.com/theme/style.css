@@ -173,6 +173,10 @@ details p{margin:0;padding:0 16px 16px 40px}
 .stage[data-gf-fs="1"]{border:0;border-radius:0}
 .stage-bar,.social{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
 .embed-note{font-size:16px;color:var(--muted);margin:12px 0 0;max-width:70ch}
+.stage-tip{font-size:16px;margin:12px 0 0;max-width:70ch}
+.outshot img.fill{object-fit:cover}
+.nowrap{white-space:nowrap}
+.keys code{display:inline-block;min-width:1.6em;padding:1px 6px;font:600 14px/1.4 var(--body);text-align:center;background:var(--panel);color:var(--ink);border:2px solid var(--line);border-bottom-width:3px;border-radius:var(--r)}
 .share-msg{font-size:14px;color:var(--muted)}
 
 .facts{margin:0;background:var(--panel);border:2px solid var(--line);border-radius:var(--r)}
