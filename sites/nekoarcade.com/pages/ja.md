@@ -136,18 +136,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "136本",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian",
+      "count": "137本",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "Stillwater"
+        "title": "Aftershock"
       },
       {
         "label": "新着",
-        "title": "Slopwater"
+        "title": "Stillwater"
       },
       {
         "label": "最高評価",
@@ -210,7 +210,7 @@
       },
       {
         "name": "GPT-6.3 Astra",
-        "count": 7,
+        "count": 8,
         "href": "/ja/gpt-6-3-astra-games"
       }
     ],
@@ -622,6 +622,20 @@
         "blurb": "夢遊病の主演俳優ではなく舞台の仕掛けを操作してベッドへ導くパズル。第1幕の1〜3面をすべて夢3/3でクリアしました。"
       },
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "href": "/ja/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "Spawn",
+        "blurb": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した、GPT-6.3 Astra製の3D都市破壊サンドボックス。"
+      },
+      {
         "no": "60",
         "title": "雪山からの脱出",
         "author": "dipper",
@@ -872,20 +886,6 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "淡い色合いの3D河原をハクセキレイになってSpace溜め羽ばたきで飛ぶ探索ゲームで、キセキレイのチュートリアルを完走し高度40mまで上昇して番号リング挑戦を解放しました。"
-      },
-      {
-        "no": "16",
-        "title": "ドットアンドボックス",
-        "author": "hide",
-        "model": "Claude Code",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-dots-and-boxes-hide.c57f76e356.webp",
-        "href": "https://hifukasawa77-lgtm.github.io/main/dots-and-boxes.html",
-        "external": true,
-        "platform": "GitHub Pages",
-        "ext": "GitHub Pages",
-        "blurb": "序盤はのんびり進むのに終盤の連続取りで一気にひっくり返るドットアンドボックス、3×3のむずかしいは4連敗でした。"
       }
     ],
     "pagination": {

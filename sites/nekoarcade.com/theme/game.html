@@ -18,9 +18,8 @@
       </div>
       <div class="stage-bar">
         <button type="button" class="btn-line" data-gf-fullscreen>⤢ {{ content.ui.fullscreen }}</button>
-        {{#if content.spawn}}<a class="btn" href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.spawn.open }} ↗</a>{{else}}<a class="btn-line" href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.ui.original }} ↗</a>{{/if}}
+        <a class="btn-line" href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.ui.original }} ↗</a>
       </div>
-      {{#if content.spawn}}<p class="stage-tip">{{ content.spawn.tip }}</p>{{/if}}
       <div class="credit">
         <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>
         <p class="credit-links"><a href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a></p>

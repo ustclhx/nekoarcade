@@ -136,18 +136,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "136 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian",
+      "count": "137 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "Stillwater"
+        "title": "Aftershock"
       },
       {
         "label": "新收录",
-        "title": "Slopwater"
+        "title": "Stillwater"
       },
       {
         "label": "评分最高",
@@ -210,7 +210,7 @@
       },
       {
         "name": "GPT-6.3 Astra",
-        "count": 7,
+        "count": 8,
         "href": "/zh/gpt-6-3-astra-games"
       }
     ],
@@ -622,6 +622,20 @@
         "blurb": "不操控梦游主演、改点舞台活板门、屏风和升降台护送他回床的剧场像素解谜，我们以 3/3 满梦境连过第 1 幕前 3 关。"
       },
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "href": "/zh/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "在 Spawn",
+        "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹，一款用 GPT-6.3 Astra 做的 3D 城市拆楼沙盒。"
+      },
+      {
         "no": "60",
         "title": "雪山からの脱出",
         "author": "dipper",
@@ -872,20 +886,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "化身白鹡鸰在淡雅 3D 河岸按住空格蓄力拍翅起飞的治愈系探索游戏，我们打完灰鹡鸰全套飞行教学、飞上 40 米高空并解锁了编号光环路线。"
-      },
-      {
-        "no": "16",
-        "title": "ドットアンドボックス",
-        "author": "hide",
-        "model": "Claude Code",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-dots-and-boxes-hide.c57f76e356.webp",
-        "href": "https://hifukasawa77-lgtm.github.io/main/dots-and-boxes.html",
-        "external": true,
-        "platform": "GitHub Pages",
-        "ext": "在 GitHub Pages",
-        "blurb": "残局能连着收格翻盘的点格棋，我们试了 3×3 困难模式，直接四连败。"
       }
     ],
     "pagination": {

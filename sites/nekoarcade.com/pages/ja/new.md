@@ -100,6 +100,20 @@
     "tab": "new",
     "cards": [
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "href": "/ja/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "Spawn",
+        "blurb": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した、GPT-6.3 Astra製の3D都市破壊サンドボックス。"
+      },
+      {
         "no": "136",
         "title": "Stillwater",
         "author": "Derya Unutmaz, MD",
@@ -773,20 +787,6 @@
         "platform": "asobiai.games",
         "ext": "asobiai.games",
         "blurb": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。"
-      },
-      {
-        "no": "89",
-        "title": "Ikuta '73",
-        "author": "plinth",
-        "model": "Claude Code (Opus 5) / Grok Build",
-        "score": "3.2",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-ikuta-73.406518b3be.png",
-        "href": "/ja/games/ikuta-73",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "1973年夏の川崎・多摩区を歩く一人称シム。電線と遠くの観覧車を眺めながら、朝7時から7時30分まで庭を巡りました。"
       }
     ],
     "pagination": {

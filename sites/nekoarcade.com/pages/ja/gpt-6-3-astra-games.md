@@ -116,6 +116,20 @@
     "tab": "astra",
     "cards": [
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "href": "/ja/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "Spawn",
+        "blurb": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した、GPT-6.3 Astra製の3D都市破壊サンドボックス。"
+      },
+      {
         "no": "129",
         "title": "Alpenrush • St. Gallen",
         "author": "Andreas Goeldi",

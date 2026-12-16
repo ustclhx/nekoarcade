@@ -17,6 +17,8 @@ for (const f of files) {
       if (!line.trim()) continue;
       const r = JSON.parse(line);
       const where = `${f} 里的 ${r.id}`;
+      // Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service，12-16 saas总管 定）
+      if (/spawn\.co/i.test(`${r.url ?? ''} ${r.frame_loads_evidence ?? ''}`)) assert.notEqual(r.embed, 'yes', `${where}：Spawn 上的游戏不许 embed=yes——Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站，只能外链去原页`);
       if (r.embed !== 'yes') continue;
       assert.ok(BASIS.includes(r.embed_basis), `${where}：embed=yes 要写 embed_basis（${BASIS.join(' / ')}）；只是能在框架里加载的，embed 写 no，加载情况记在 frame_loads`);
       if (r.embed_basis === 'owner_approved') {
@@ -27,7 +29,7 @@ for (const f of files) {
       assert.ok(typeof r.embed_quote === 'string' && r.embed_quote.trim().length >= 8, `${where}：embed=yes 要在 embed_quote 里抄下作者原话或条文原文`);
       const url = String(r.embed_source ?? '');
       assert.ok(/^https:\/\//.test(url), `${where}：embed_source 写原话或条文所在的网址`);
-      assert.ok(!/itch\.io\/embed-upload\//.test(url) && !/itch\.zone/.test(url) && !/spawn\.co\/embed\//.test(url), `${where}：游戏文件地址、嵌入地址能加载不算依据，embed_source 要指向作者说明或平台条文`);
+      assert.ok(!/itch\.io\/embed-upload\//.test(url) && !/itch\.zone/.test(url), `${where}：游戏文件地址能加载不算依据，embed_source 要指向作者说明或平台条文`);
     }
   });
 }

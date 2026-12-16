@@ -136,18 +136,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "136 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian",
+      "count": "137 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "Stillwater"
+        "title": "Aftershock"
       },
       {
         "label": "New",
-        "title": "Slopwater"
+        "title": "Stillwater"
       },
       {
         "label": "Top rated",
@@ -210,7 +210,7 @@
       },
       {
         "name": "GPT-6.3 Astra",
-        "count": 7,
+        "count": 8,
         "href": "/gpt-6-3-astra-games"
       }
     ],
@@ -622,6 +622,20 @@
         "blurb": "Control theater trapdoors, folding screens, and stage lifts instead of the sleepwalking lead actor; we cleared Act I Scenes 1–3 with all 3/3 dreams."
       },
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "href": "/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "on Spawn",
+        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox made with GPT-6.3 Astra."
+      },
+      {
         "no": "60",
         "title": "雪山からの脱出",
         "author": "dipper",
@@ -872,20 +886,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Gentle 3D bird-flight sandbox along a pastel riverbank where you charge and release Space to flap; we finished the Grey Wagtail tutorial, climbed to 40 m, and unlocked the numbered ring course."
-      },
-      {
-        "no": "16",
-        "title": "ドットアンドボックス",
-        "author": "hide",
-        "model": "Claude Code",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-dots-and-boxes-hide.c57f76e356.webp",
-        "href": "https://hifukasawa77-lgtm.github.io/main/dots-and-boxes.html",
-        "external": true,
-        "platform": "GitHub Pages",
-        "ext": "on GitHub Pages",
-        "blurb": "Classic dots and boxes where late chain captures flip the board, and Hard mode on 3×3 beat us four straight times."
       }
     ],
     "pagination": {

@@ -5,7 +5,6 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
-import { frameUrlOf, isSpawnFrame } from './frame.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
 const site = join(here, '..');
@@ -19,7 +18,7 @@ interface Play {
   id: string; title: string; author: string; author_url: string; url: string; platform: string; lang: string;
   model: string; model_evidence: string; embed: string; embed_evidence: string; cover_url: string; mobile: string | null;
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
-  played?: boolean; intro_url?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
+  played?: boolean; needs_webgpu?: boolean; intro_url?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
 }
 interface Review {
@@ -106,8 +105,7 @@ const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || b.no
 
 // 站内玩：只有收录表 embed=yes 的（作者原话 / 嵌入代码 / 平台条文，或主人逐款同意，test/catalog-embed.test.ts 管着依据），
 // 框架地址用收录表里实测能加载的那个地址，不手写
-// 地址形状见 gen/frame.ts（itch.io/embed-upload、Spawn 官方嵌入）
-const frameOf = (e: Entry) => frameUrlOf(e.id, e.p.embed, e.p.frame_loads_evidence);
+const frameOf = (e: Entry) => (e.p.embed === 'yes' ? (/https:\/\/itch\.io\/embed-upload\/\d+/.exec(e.p.frame_loads_evidence ?? '') ?? [''])[0] : '');
 const gamesFile = join(site, 'games', 'games.json');
 const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'utf8')) as { id?: string; title: string }[]) : [];
 const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
@@ -134,8 +132,8 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
   writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
 };
 const uiFor = (l: Lang) => {
-  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，Spawn 专用文字只写进 Spawn 嵌入的详情页。
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, spawn_open, spawn_tip, spawn_embed_note, ...common } = ui[l];
+  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, ...common } = ui[l];
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -226,14 +224,13 @@ for (const l of LANGS) {
     for (const u of d.body[l].match(/https?:\/\/[^\s)]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
     const frame = frameOf(e);
-    const spawn = isSpawnFrame(frame);
     const content = {
       ui: uiFor(l), tab: '', h1: d.h1[l], lead: d.lead[l],
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
       play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
-      embed_note: (spawn ? ui[l].spawn_embed_note : frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
-      // Spawn 嵌入的才有：醒目的「在 Spawn 打开」按钮（嵌入失效时的兜底）、WebGPU 和声音提示
-      ...(spawn ? { spawn: { open: ui[l].spawn_open, tip: ui[l].spawn_tip } } : {}),
+      embed_note: (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
+      // 收录表 needs_webgpu=true 的才有：建议用电脑 Chrome / Edge 玩的提示
+      ...(e.p.needs_webgpu ? { tip: ui[l].webgpu_tip } : {}),
       takedown: `${PREFIX[l]}/contact`,
       g: {
         id: e.id, no: e.no, title: e.p.title, author: e.p.author, author_url: e.p.author_url, url: e.p.url, platform: platformName(e.p),

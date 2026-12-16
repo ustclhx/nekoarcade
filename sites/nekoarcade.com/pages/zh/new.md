@@ -100,6 +100,20 @@
     "tab": "new",
     "cards": [
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "href": "/zh/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "在 Spawn",
+        "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹，一款用 GPT-6.3 Astra 做的 3D 城市拆楼沙盒。"
+      },
+      {
         "no": "136",
         "title": "Stillwater",
         "author": "Derya Unutmaz, MD",
@@ -773,20 +787,6 @@
         "platform": "asobiai.games",
         "ext": "在 asobiai.games",
         "blurb": "把冰箱、洗衣机、椅子和泰迪熊统统塞进大炮往框里叠的物理计分游戏，我们打完 15 发稳稳叠出 2080 分。"
-      },
-      {
-        "no": "89",
-        "title": "Ikuta '73",
-        "author": "plinth",
-        "model": "Claude Code (Opus 5) / Grok Build",
-        "score": "3.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-ikuta-73.406518b3be.png",
-        "href": "/zh/games/ikuta-73",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "1973 年夏天川崎多摩区的第一人称割草生活模拟，我们在电线杆和远处的摩天轮下从早七点溜达到七点半。"
       }
     ],
     "pagination": {

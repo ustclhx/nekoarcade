@@ -91,9 +91,7 @@
     "empty_list": "No games here yet.",
     "load_fail": "The game didn't load. Check your connection.",
     "retry": "Try again",
-    "spawn_open": "Open on Spawn",
-    "spawn_tip": "Best played in desktop Chrome or Edge (it needs WebGPU). Click the game once to turn on sound.",
-    "spawn_embed_note": "Loaded through Spawn's own embed player for {a}'s game, with credit and a link back. If you're the author and want it taken down, let us know and we'll remove it the same day."
+    "webgpu_tip": "Best played in Chrome or Edge on a computer, since the game needs WebGPU."
   },
   "ja": {
     "skip": "ゲーム一覧へ",
@@ -185,9 +183,7 @@
     "empty_list": "まだゲームがありません。",
     "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
     "retry": "もう一度試す",
-    "spawn_open": "Spawnで開く",
-    "spawn_tip": "パソコンのChromeかEdgeで遊ぶのがおすすめです（WebGPUを使います）。音は画面を一度クリックすると鳴ります。",
-    "spawn_embed_note": "{a}さんのゲームをSpawnの公式埋め込みで表示しています。作者名と元リンク付きです。ご本人から削除の連絡があれば、その日のうちに外します。"
+    "webgpu_tip": "WebGPUを使うゲームなので、パソコンのChromeかEdgeで遊ぶのがおすすめです。"
   },
   "zh": {
     "skip": "跳到游戏列表",
@@ -279,8 +275,6 @@
     "empty_list": "这里还没有游戏。",
     "load_fail": "游戏没加载出来，检查一下网络。",
     "retry": "重试",
-    "spawn_open": "在 Spawn 打开",
-    "spawn_tip": "建议用电脑上的 Chrome 或 Edge 玩（需要 WebGPU）。点一下游戏画面就有声音。",
-    "spawn_embed_note": "这里用 Spawn 官方的嵌入播放器展示 {a} 的游戏，已标明作者并附原链接。如果你是作者、希望撤下，告诉我们，当天移除。"
+    "webgpu_tip": "这款游戏需要 WebGPU，建议用电脑上的 Chrome 或 Edge 玩。"
   }
 }

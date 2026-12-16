@@ -116,6 +116,20 @@
     "tab": "astra",
     "cards": [
       {
+        "no": "137",
+        "title": "Aftershock",
+        "author": "Matt Shumer",
+        "model": "GPT-6.3 Astra",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-aftershock.3ed56f314e.png",
+        "href": "/zh/games/aftershock",
+        "external": false,
+        "platform": "Spawn",
+        "ext": "在 Spawn",
+        "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹，一款用 GPT-6.3 Astra 做的 3D 城市拆楼沙盒。"
+      },
+      {
         "no": "129",
         "title": "Alpenrush • St. Gallen",
         "author": "Andreas Goeldi",

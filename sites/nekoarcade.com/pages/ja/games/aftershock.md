@@ -1,0 +1,283 @@
+---
+{
+  "title": "Aftershock｜GPT-6.3 Astraで作った3D都市破壊ブラウザゲーム - Neko Arcade",
+  "description": "AftershockはMatt ShumerさんがGPT-6.3 Astraで作り、Spawnで公開している3D都市破壊ゲーム。ブラウザで遊べます。操作方法、武器、モード、AIによる試遊レビューをまとめました。",
+  "kind": "page",
+  "status": "ready",
+  "template": "detail.html",
+  "content": {
+    "ui": {
+      "skip": "ゲーム一覧へ",
+      "tagline": "AIで作ったゲーム",
+      "lang_label": "言語",
+      "nav_label": "メニュー",
+      "tab_all": "すべて",
+      "tab_all_short": "すべて",
+      "tab_claude_short": "Claude製",
+      "tab_astra_short": "Astra製",
+      "tab_suffix": "",
+      "tab_claude": "Claude製",
+      "tab_astra": "Astra製",
+      "tab_new": "新着",
+      "tab_best": "おすすめ",
+      "score_title": "5点満点の評価",
+      "on_site": "{p}",
+      "faq_h2": "よくある質問",
+      "how_link": "収録と評価の方法",
+      "contact_link": "掲載・削除の依頼",
+      "privacy_link": "プライバシー",
+      "terms_link": "利用規約",
+      "copyright_link": "著作権",
+      "foot_site": "Neko Arcade",
+      "foot_legal": "規約など",
+      "foot_note": "AIで作ったブラウザゲームのまとめです。ゲームの権利は作者にあり、公開ページへリンクしています。",
+      "updated": "最終更新",
+      "model_unknown": "記載なし",
+      "f_author": "作者",
+      "f_model": "使ったAI",
+      "f_source": "作者の説明",
+      "f_where": "公開先",
+      "f_mobile": "スマホ",
+      "f_played": "プレイした日",
+      "mobile_yes": "タッチで快適に遊べる",
+      "mobile_partial": "遊べるが一部操作しにくい",
+      "mobile_no": "パソコン向き",
+      "editor_score": "私たちの評価",
+      "s_fun": "おもしろさ",
+      "s_polish": "完成度",
+      "s_mobile": "スマホ",
+      "s_ai": "AIの使い方",
+      "rate_h": "あなたの評価",
+      "rate_none": "評価すると平均点が見られます。",
+      "rate_avg": "プレイヤー評価：{avg} / 5（{n}件）",
+      "rate_thanks": "いったん端末に保存しました。ネットに繋がったら送ります。",
+      "rate_fail": "保存できませんでした。もう一回試してみてください。",
+      "share": "シェア",
+      "play_on": "{p}で遊ぶ",
+      "cover_alt": "{t}のゲーム画面",
+      "link_note": "このゲームは{p}の{a}さんのページで遊べます。コピーせずそのままリンクしています。",
+      "related_h": "ほかのゲーム",
+      "comments_h2": "コメント",
+      "c_name": "名前（任意）",
+      "c_text": "コメント",
+      "c_send": "投稿する",
+      "c_cancel": "キャンセル",
+      "c_empty": "まだコメントはありません。",
+      "c_owner": "管理人",
+      "c_reply": "返信",
+      "basis_played": "プレイして評価済み",
+      "basis_collected": "作者・プレイヤーの声より",
+      "basis_author": "作者の投稿より",
+      "basis_collected_short": "未評価",
+      "not_played_yet": "未プレイ",
+      "community_rating": "{p}で {r} / 5（{n}件）",
+      "f_community": "プレイヤー評価",
+      "no_score_h": "まだ遊んでいません",
+      "no_score_note": "ここは作者の説明とプレイヤーの声からまとめました。実際に遊んでから点をつけます。",
+      "play": "あそぶ",
+      "loading": "読み込み中…",
+      "fullscreen": "全画面",
+      "exit_fs": "全画面を終了",
+      "original": "作者のページ",
+      "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "credit_by": "作者",
+      "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
+      "random_game": "ランダムで遊ぶ",
+      "high_scores": "最高評価",
+      "see_all": "すべて見る",
+      "tick_new": "新着",
+      "tick_top": "最高評価",
+      "empty_list": "まだゲームがありません。",
+      "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
+      "retry": "もう一度試す",
+      "prefix": "/ja",
+      "home": "/ja"
+    },
+    "tab": "",
+    "h1": "Aftershock：GPT-6.3 Astraで作られたブラウザゲーム",
+    "lead": "AIの試遊担当が約15分、7階建てのホテルをがれきに変えてきました。遊び心地、覚えておきたいキー、気になった点をまとめます。",
+    "cover_alt": "Aftershockのゲーム画面",
+    "play_label": "Spawnで遊ぶ",
+    "embed_note": "このゲームはSpawnのMatt Shumerさんのページで遊べます。コピーせずそのままリンクしています。",
+    "tip": "WebGPUを使うゲームなので、パソコンのChromeかEdgeで遊ぶのがおすすめです。",
+    "takedown": "/ja/contact",
+    "g": {
+      "id": "aftershock",
+      "no": "137",
+      "title": "Aftershock",
+      "author": "Matt Shumer",
+      "author_url": "https://www.spawn.co/@mattshumer",
+      "url": "https://www.spawn.co/@mattshumer/aftershock",
+      "platform": "Spawn",
+      "model": "GPT-6.3 Astra",
+      "model_src": "https://x.com/mattshumer_/status/2131474253505573013",
+      "mobile_text": "遊べるが一部操作しにくい",
+      "played": "2026-12-16",
+      "is_played": true,
+      "score": "3.6",
+      "scores": {
+        "fun": 4,
+        "polish": 3,
+        "mobile": 3,
+        "ai_use": 4
+      },
+      "parts": [
+        {
+          "label": "おもしろさ",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        },
+        {
+          "label": "完成度",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "スマホ",
+          "value": 3,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "AIの使い方",
+          "value": 4,
+          "segs": [
+            "f",
+            "f",
+            "f",
+            "f",
+            ""
+          ]
+        }
+      ],
+      "cover": "/_a/cover-aftershock.3ed56f314e.png",
+      "community": "",
+      "community_src": "https://www.spawn.co/@mattshumer/aftershock"
+    },
+    "related": [
+      {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "model": "Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false
+      },
+      {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false
+      },
+      {
+        "no": "122",
+        "title": "TRICK OR RUTABAGA",
+        "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
+        "score": "4.6",
+        "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "href": "/ja/games/trick-or-rutabaga",
+        "external": false
+      },
+      {
+        "no": "123",
+        "title": "Dwarf Breaks Out",
+        "model": "Claude / Nanogram",
+        "score": "4.6",
+        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "href": "/ja/games/dwarf-breaks-out",
+        "external": false
+      },
+      {
+        "no": "125",
+        "title": "Neko-Hado Exodus",
+        "model": "Claude Code / ChatGPT / Bing",
+        "score": "4.6",
+        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "href": "/ja/games/neko-hado-exodus",
+        "external": false
+      },
+      {
+        "no": "128",
+        "title": "Wardian: Worlds Under Glass",
+        "model": "Claude Code / OpenAI Codex / Suno",
+        "score": "4.4",
+        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
+        "href": "/ja/games/wardian",
+        "external": false
+      }
+    ],
+    "modified": "2026-12-16"
+  },
+  "noindex": false
+}
+---
+## このレビューについて
+
+このページは人間の編集者ではなく、AIエージェントによる試遊にもとづいています。2026年12月16日にパソコンのブラウザで14.8分プレイし、そのあと390pxのタッチ画面でも確認しました。採点の基準は[評価の方法](/ja/how-we-rate)のとおりです。
+
+## 遊んでみた感想
+
+Aftershockは一人称視点で街を壊していくサンドボックスです。今回はDemolitionのMeridianマップをFree Timeで始め、7階建てのMeridianホテルに近づいて柱や壁にロケットを撃ち込み続けました。ビルは丸ごと崩れ落ち、前に止まっていた車を押しつぶし、地下の水道管が破裂して通りが水浸しに。1回目は53,616点、時間制限のある2回目は35,395点で、そのあいだに空が昼から夜へ移っていきました。
+
+いちばんの見どころは物理表現です。壁の破片、炎、黒煙、つぶれた車、光を反射する水たまりが撃つたびに反応し、ロケット2発で連鎖的に崩れることもあります。目標を追うゲームというより壊す気持ちよさを味わう作りなので、面白さは5ではなく4にしました。
+
+## 操作方法
+
+- **移動と視点：** W A S Dで移動、Shiftでダッシュ、Spaceでジャンプ／ブレーキ、Cでしゃがみ／ダイブ、右クリックで照準、左クリックで発射（Cutterは長押し）。
+- **移動手段：** V長押しでグラップリングフック、Fで飛行の切り替え、Xで引っかかりから脱出（長押しでマップ再生成）、Eで乗り物に乗る。
+- **武器：** 1がRocket、2がCutter、3がTorch、Qで13種類すべての道具が並ぶホイール、0でWinch、KでDemolition。
+- **街とスタント：** Enterでスタントメニュー、Jでヘリかボート、Uで現金輸送列車、Bでブルドーザー（運転中はジャンプ台）、Mで視点切り替え。
+- **メニュー：** Hでヘルプ、カンマでキー設定、ピリオドで武器庫（Armory）、Escでメニュー。キーはすべて変更できます。
+
+## 武器
+
+道具は全部で13種類。今回使ったのはホットバーの3つで、壁や柱を吹き飛ばすRocket、長押しで鉄骨を切るプラズマのCutter、フロアを燃やす火炎放射器のTorchです。武器庫ではSpawn内通貨のSpoinsで発射器を買い足せます。Meteor（400）、Faultline（500）、Ray Gun（500）、Deep Bore（700）の4種類で、標準のRocketは無料です。
+
+## モードとマップ
+
+- **Demolition：** Meridian、Riptide、Capsize、新マップのMiami、おすすめマップのSweet Hollow、コミュニティマップ。マルチプレイ、時間制限なしのFree Time、Solo 5 min、Speedrun、プライベートルームを選べます。作者のMatt Shumerさんによると、公開ルームは10人までで、10分間でいちばん壊した人が勝ちです。
+- **Zombies：** Meridian、Capsize、Sweet Hollowでのウェーブ生存。ソロ、協力、プライベートロビーがあります。
+- **ストーリーモード「Dead Air」：** ソロ専用で、Spawnの説明では64ミッション。
+- ほかにチュートリアルとVR設定もあります。
+
+今回の試遊で始められたのはMeridianのFree Timeだけでした。MiamiのFree Time、ZombiesのSolo、Dead Airはクリックしても始まらなかったので、これらのモードについてはまだ書けません。
+
+## スマホでは
+
+390pxのタッチ画面ではメニューが縦並びになり、問題なくゲームを始められます。仮想スティック、大きなFIREとJUMPボタン、2×2の武器ボタンが出ます。遊べはしますが小さい画面では視界が狭いので、評価は「遊べるが一部操作しにくい」。パソコンのほうが快適です。
+
+## 気になったところ
+
+- 画面の外をクリックしてから戻ると、キーボード（武器ホイール、数字キー、飛行）が効かなくなることがあり、ページを読み込み直すまで直りませんでした。Spawnでも同じような報告があり、作者は修正済みと返信しています。
+- 武器庫の発射器のいくつかはSpoinsが必要で、メインメニューにはニュースレター登録でNuke Launcherがもらえるという案内が出ます。
+- 性能の低いパソコンではカクつくという声があり、低画質モードを求める人もいます。
+
+## プレイヤーの声
+
+12月16日時点で、Spawnのページには29人がレビューを書いていて、25人が「loved it」、4人が「needs work」。多くの人が建物の物理表現と映像をほめ、効果音や壊す爽快感を挙げる人も複数いて、iPadでもスムーズに動いたと驚く声もありました。低評価の4件は、起動しない、操作の反応が鈍い、Nukeのバグ、マウスの照準が戻らないという内容です。作者のXの投稿への公開返信はわずかで、画面が粗い、マルチプレイで人が集まらないといった声が目立ちます。
+
+## 作者について
+
+Matt Shumerさんは[Xの投稿](https://x.com/mattshumer_/status/2131474253505573013)で「GPT-6.3 Astraがこの驚くべき破壊ゲームを一発で作った」と紹介しています。公開後も作者とAIエージェントがSpawn上で更新を続け、Free Time、Zombies、Dead Airが追加されました。12月16日までの公開アップデートは500回を超えます。プレイは[Spawnの作者ページ](https://www.spawn.co/@mattshumer/aftershock)から。Neko ArcadeはSpawnやOpenAIとは関係ありません。
