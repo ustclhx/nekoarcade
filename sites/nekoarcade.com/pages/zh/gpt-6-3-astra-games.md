@@ -9,7 +9,7 @@
     "h1": "GPT-6.3 Astra 做的游戏",
     "h1_head": "GPT-6.3 Astra",
     "h1_tail": " 做的游戏",
-    "lead": "作者用 GPT-6.3 Astra 做的网页游戏。打开卡片，就能去作者的公开页面玩。",
+    "lead": "作者用 GPT-6.3 Astra 做的网页游戏。打开卡片，就能去作者的公开页面玩，也可以先看我们的评测。",
     "grid_label": "GPT-6.3 Astra 做的游戏",
     "faq": [
       {
@@ -127,7 +127,7 @@
         "external": false,
         "platform": "Spawn",
         "ext": "在 Spawn",
-        "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹，一款用 GPT-6.3 Astra 做的 3D 城市拆楼沙盒。"
+        "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹的 3D 城市拆楼沙盒。"
       },
       {
         "no": "129",

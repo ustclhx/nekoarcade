@@ -95,12 +95,16 @@
       "home": "/"
     },
     "tab": "",
-    "h1": "Aftershock Browser Game, Made with GPT-6.3 Astra",
-    "lead": "Our AI tester spent about 15 minutes turning a seven-story hotel into rubble. Here's how Aftershock plays, the keys you'll need, and where it stumbles.",
+    "h1": "Aftershock: A 3D City Destruction Browser Game Made with GPT-6.3 Astra",
+    "lead": "Aftershock is a free 3D city-wrecking game where you bring down a seven-story hotel with rockets, a plasma cutter and a flamethrower. An AI agent played it for about 15 minutes, and the collapsing buildings are the best part.",
+    "h1_pre": "Aftershock: A 3D City Destruction Browser Game Made with ",
+    "h1_keep": "GPT-6.3 Astra",
+    "h1_post": "",
+    "single_play_link": true,
     "cover_alt": "Screenshot of Aftershock",
     "play_label": "Play on Spawn",
-    "embed_note": "Plays on Matt Shumer's Spawn page. We link to the original instead of copying it.",
-    "tip": "Best played in Chrome or Edge on a computer, since the game needs WebGPU.",
+    "embed_note": "You play Aftershock on Matt Shumer's Spawn page. This page links there and doesn't host the game.",
+    "tip": "Needs a browser with WebGPU (desktop Firefox can't run it yet). It's most comfortable on a computer with a big screen.",
     "takedown": "/contact",
     "g": {
       "id": "aftershock",
@@ -169,6 +173,7 @@
         }
       ],
       "cover": "/_a/cover-aftershock.3ed56f314e.png",
+      "cover_fill": true,
       "community": "",
       "community_src": "https://www.spawn.co/@mattshumer/aftershock"
     },
@@ -233,27 +238,23 @@
   "noindex": false
 }
 ---
-## How this review was played
-
-This page is based on a play session by an AI agent, not a human editor. On December 16, 2026, it played Aftershock for 14.8 minutes in a desktop browser, then checked it on a 390-pixel touch screen. Scores follow [how we rate games](/how-we-rate).
-
 ## What playing it is like
 
-Aftershock is a first-person city destruction sandbox. Our session went into Demolition on the Meridian map in Free Time, walked up to the seven-story Meridian hotel, and kept firing rockets at its supports. The whole building came down, crushed the cars parked out front, and burst a water main that flooded the street. That first round ended at 53,616 points. A second, timed round reached 35,395 points while the sky slowly turned from day to night.
+Aftershock is a first-person city destruction sandbox. We started Demolition on the Meridian map in Free Time, walked up to the seven-story Meridian hotel, and kept firing rockets at its supports. The whole building came down, crushed the cars parked out front, and burst a water main that flooded the street. The first run ended at 53,616 points, and a second Free Time run reached 35,395 while the sky shifted from day to night.
 
-The physics are the star: chunks of wall, fire, black smoke, flattened cars and reflective floodwater all react to what you do, and two well-placed rockets are enough to start a chain collapse. It is pure, satisfying wrecking more than a game with goals, which is why fun gets a 4 rather than a 5.
+The physics are the star: chunks of wall, fire, black smoke, flattened cars and reflective floodwater all react to what you do, and two well-placed rockets are enough to start a chain collapse. It's pure, satisfying wrecking rather than a goal-driven game.
 
 ## Controls
 
-- **Move and look:** W A S D to move, Shift to sprint, Space to jump or brake, C to crouch or dive, right mouse button to aim, left button to fire (hold it for the Cutter).
+- **Move and look:** WASD to move, Shift to sprint, Space to jump or brake, C to crouch or dive, right mouse button to aim, left button to fire (hold it for the Cutter and Torch).
 - **Getting around:** hold V for the grappling hook, F to toggle flying, X to get unstuck (hold X to rebuild the map), E to drive a vehicle.
 - **Weapons:** 1 Rocket, 2 Cutter, 3 Torch, Q opens the wheel with all 13 tools, 0 Winch, K Demolition.
 - **City and stunts:** Enter for the stunt menu, J calls a helicopter or boat, U the money train, B a bulldozer (or a stunt ramp while driving), M switches the camera.
-- **Menus:** H for help, comma for key bindings, period for the Armory, Esc for the menu. Every key can be rebound.
+- **Menus:** H for help, `,` for key bindings, `.` for the Armory, Esc for the menu. Every key can be rebound.
 
 ## Weapons
 
-The game lists 13 tools. The three on the hotbar are the ones we used: the Rocket launcher for knocking out walls and columns, a plasma Cutter you hold down to slice through steel, and a flamethrower Torch that sets floors on fire. The Armory adds four more launchers bought with Spawn's Spoins currency: Meteor (400), Faultline (500), Ray Gun (500) and Deep Bore (700). The standard Rocket is free.
+The game lists 13 tools. The three on the hotbar are the ones we used: the Rocket launcher for knocking out walls and columns, a plasma Cutter you hold down to slice through steel, and a flamethrower Torch that sets the building alight. The Armory adds four more launchers bought with Spawn's Spoins currency: Meteor (400), Faultline (500), Ray Gun (500) and Deep Bore (700). The standard Rocket is free.
 
 ## Modes and maps
 
@@ -262,22 +263,26 @@ The game lists 13 tools. The three on the hotbar are the ones we used: the Rocke
 - **Story mode, Dead Air:** played solo; Spawn lists 64 missions.
 - There is also a tutorial and a VR setup option.
 
-In our session only Meridian Free Time started. Miami Free Time, Zombies Solo and Dead Air didn't launch when we clicked them, so we can't speak to those modes yet.
+In our test setup (the game running inside an embedded frame, see the end of this page), only Meridian Free Time started. Miami Free Time, Zombies Solo and Dead Air didn't launch there. We haven't retried them on Spawn's own page yet, so we can't speak to those modes.
 
 ## On phones
 
-On a 390-pixel touch screen, the menu switches to a vertical layout and a round starts fine: you get a virtual joystick, big FIRE and JUMP buttons and a 2×2 weapon grid. It works, but the view is narrow on a small screen, so we rate it as playable with rough spots. A computer is the better choice.
+We checked phones with a simulated 390-pixel touch screen, again in the embedded frame. The menu switches to a vertical layout and a round starts fine: you get a virtual joystick, big FIRE and JUMP buttons and a 2×2 weapon grid. It works, but the view is narrow on a small screen, so we rate it as playable with rough spots. We haven't tried it on a real phone on Spawn's page yet.
 
 ## Rough edges
 
-- After clicking away from the game and back, the keyboard sometimes stopped responding (the weapon wheel, number keys and flying) until we reloaded the page. A Spawn player reported a similar focus problem, and the author replied that it was fixed.
+- In our embedded test, after clicking away from the game and back, the keyboard sometimes stopped responding (the weapon wheel, number keys and flying) until we reloaded. A Spawn player reported a similar focus problem, and the author replied that it was fixed. We haven't checked this on Spawn's own page.
 - Several launchers in the Armory cost Spoins, and the main menu shows a banner offering a Nuke Launcher for signing up to a newsletter.
 - Players on lower-end computers report stutter, and a few ask for a low-graphics setting.
 
 ## What players say
 
-On its Spawn page, 29 players had left reviews by December 16: 25 marked it "loved it" and 4 "needs work". Most praise the building physics and the visuals, several mention the sound and how relaxing it is to tear things down, and one iPad player was surprised it ran smoothly. The four negative reviews cover the game not opening, controls feeling sluggish, a bug with the Nuke, and losing mouse aim. One fan summed it up as "Best destructible environments I've ever seen!" Under the author's posts on X, the few public replies are more mixed, with complaints about rough graphics and empty multiplayer matches.
+On its Spawn page, 29 players had left reviews by December 16: 25 marked it "loved it" and 4 "needs work". Most praise the building physics and the visuals, several mention the sound and how relaxing it is to tear things down, and one iPad player was surprised it ran smoothly. The four negative reviews cover the game not opening, controls feeling sluggish, a bug with the Nuke, and losing mouse aim. One fan summed it up as "Best destructible environments I've ever seen!" The few public replies under the author's posts on X are more mixed: two found the graphics rough, and one said it was hard to fill a multiplayer match.
 
 ## About the maker
 
-Matt Shumer [posted on X](https://x.com/mattshumer_/status/2131474253505573013) that "GPT-6.3 Astra one-shotted this jaw-dropping destruction game." Since launch he and an AI agent have kept updating it on Spawn, adding Free Time, Zombies and Dead Air, with more than 500 public updates by December 16. You can play it on [Matt Shumer's Spawn page](https://www.spawn.co/@mattshumer/aftershock); Neko Arcade isn't affiliated with Spawn or OpenAI.
+Matt Shumer [posted on X](https://x.com/mattshumer_/status/2131474253505573013) that "GPT-6.3 Astra one-shotted this jaw-dropping destruction game." He and an AI agent have kept updating it on Spawn since launch. It now includes Free Time, Zombies and Dead Air, with more than 500 public updates by December 16. You can play it on [Matt Shumer's Spawn page](https://www.spawn.co/@mattshumer/aftershock); Neko Arcade isn't affiliated with Spawn or OpenAI.
+
+## How we played it
+
+This review comes from an AI agent's play session, not a human editor. On December 16, 2026, the agent played for about 15 minutes (14.8) on a desktop browser, with the game loaded through Spawn's embed view inside a test page rather than on Spawn's own game page. The phone check used a simulated 390-pixel touch screen. We haven't retested on Spawn's own page yet. Scores follow [how we rate games](/how-we-rate).

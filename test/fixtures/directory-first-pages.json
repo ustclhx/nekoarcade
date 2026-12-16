@@ -54,18 +54,18 @@
     "title": "GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade",
     "description": "Browser games made with GPT-6.3 Astra, picked from the authors' own posts, with links to play on their pages. Not affiliated with OpenAI.",
     "h1": "Games Made with GPT-6.3 Astra",
-    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site."
+    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site, or read our review first."
   },
   "/ja/gpt-6-3-astra-games": {
     "title": "GPT-6.3 Astra ゲーム｜ブラウザで遊べる作品 - Neko Arcade",
     "description": "GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。作者の公開ページで遊べます。OpenAIとは関係のない非公式サイトです。",
     "h1": "GPT-6.3 Astraで作られたゲーム",
-    "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。"
+    "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。先にレビューを読めるものもあります。"
   },
   "/zh/gpt-6-3-astra-games": {
     "title": "GPT-6.3 Astra 做的游戏 - Neko Arcade",
     "description": "用 GPT-6.3 Astra 做的网页游戏，按作者本人的帖子收录，可到作者的公开页面里玩。本站是非官方站点，和 OpenAI 无关。",
     "h1": "GPT-6.3 Astra 做的游戏",
-    "lead": "作者用 GPT-6.3 Astra 做的网页游戏。打开卡片，就能去作者的公开页面玩。"
+    "lead": "作者用 GPT-6.3 Astra 做的网页游戏。打开卡片，就能去作者的公开页面玩，也可以先看我们的评测。"
   }
 }

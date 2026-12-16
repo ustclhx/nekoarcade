@@ -111,7 +111,7 @@
         "external": false,
         "platform": "Spawn",
         "ext": "在 Spawn",
-        "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹，一款用 GPT-6.3 Astra 做的 3D 城市拆楼沙盒。"
+        "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹的 3D 城市拆楼沙盒。"
       },
       {
         "no": "136",

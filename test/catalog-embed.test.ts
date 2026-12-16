@@ -11,14 +11,28 @@ const BASIS = ['author_words', 'author_embed_code', 'platform_terms', 'owner_app
 // 主人逐款同意的名单：只有名单里的才能写 owner_approved（2026-12-04 主人同意原预览里的 17 款）
 const approvals = existsSync(join(dir, 'owner-approvals.json')) ? (JSON.parse(readFileSync(join(dir, 'owner-approvals.json'), 'utf8')) as { embed?: { date: string; ids: string[] } }) : {};
 
+// Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（12-16 saas总管 定）：原页或框架地址的主机是 spawn.co 或它的子域，就不许 embed=yes。
+// 按解析后的主机名判断，respawn.com 这类名字里带 spawn 的不算。
+const isSpawnHost = (url: string) => {
+  try { const h = new URL(url).hostname.toLowerCase(); return h === 'spawn.co' || h.endsWith('.spawn.co'); } catch { return false; }
+};
+const urlsIn = (text: string) => text.match(/https?:\/\/[^\s"'<>)）」”]+/g) ?? [];
+const onSpawn = (r: { url?: string; frame_loads_evidence?: string }) => [r.url ?? '', ...urlsIn(r.frame_loads_evidence ?? '')].some(isSpawnHost);
+
+test('Spawn 判定按主机名：spawn.co 和子域算，名字相似的别的域名不算', () => {
+  for (const u of ['https://spawn.co/@a/b', 'https://www.spawn.co/@mattshumer/aftershock', 'https://wall.spawn.co/w/1', 'https://WWW.SPAWN.CO/x']) assert.ok(isSpawnHost(u), u);
+  for (const u of ['https://respawn.com/example-game', 'https://spawn.com/x', 'https://notspawn.co/x', 'https://spawn.co.example.com/x', 'https://example.com/?u=spawn.co', 'spawn.co']) assert.ok(!isSpawnHost(u), u);
+  assert.ok(onSpawn({ url: 'https://example.com/g', frame_loads_evidence: '实测 https://www.spawn.co/embed/card/@a/b 能加载' }), '框架地址在 Spawn 也算');
+  assert.ok(!onSpawn({ url: 'https://respawn.com/example-game', frame_loads_evidence: 'https://itch.io/embed-upload/1 能加载' }));
+});
+
 for (const f of files) {
   test(`${f}：能否嵌入的依据合格`, () => {
     for (const line of readFileSync(join(dir, f), 'utf8').split('\n')) {
       if (!line.trim()) continue;
       const r = JSON.parse(line);
       const where = `${f} 里的 ${r.id}`;
-      // Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service，12-16 saas总管 定）
-      if (/spawn\.co/i.test(`${r.url ?? ''} ${r.frame_loads_evidence ?? ''}`)) assert.notEqual(r.embed, 'yes', `${where}：Spawn 上的游戏不许 embed=yes——Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站，只能外链去原页`);
+      if (onSpawn(r)) assert.notEqual(r.embed, 'yes', `${where}：Spawn 上的游戏不许站内嵌入，把 embed 改成 no——Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）`);
       if (r.embed !== 'yes') continue;
       assert.ok(BASIS.includes(r.embed_basis), `${where}：embed=yes 要写 embed_basis（${BASIS.join(' / ')}）；只是能在框架里加载的，embed 写 no，加载情况记在 frame_loads`);
       if (r.embed_basis === 'owner_approved') {

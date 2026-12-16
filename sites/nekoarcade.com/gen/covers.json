@@ -536,6 +536,7 @@
   },
   "aftershock": {
     "src": "/_a/cover-aftershock.3ed56f314e.png",
-    "from": "https://www.spawn.co/api/og/box?owner=mattshumer&game=aftershock&pic=face&k=um8z1s"
+    "from": "https://www.spawn.co/api/og/box?owner=mattshumer&game=aftershock&pic=face&k=um8z1s",
+    "fit": "cover"
   }
 }

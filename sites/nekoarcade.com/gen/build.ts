@@ -18,7 +18,7 @@ interface Play {
   id: string; title: string; author: string; author_url: string; url: string; platform: string; lang: string;
   model: string; model_evidence: string; embed: string; embed_evidence: string; cover_url: string; mobile: string | null;
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
-  played?: boolean; needs_webgpu?: boolean; intro_url?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
+  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
 }
 interface Review {
@@ -27,7 +27,13 @@ interface Review {
   group?: string[]; // 归到哪些模型页：MODELS 里的 group（claude、astra）
   pin?: string[]; // 在哪些模型页置顶（头牌），只能是 group 里有的
   blurb: Record<Lang, string>;
-  detail?: { cover?: string; h1: Record<Lang, string>; title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string> };
+  detail?: {
+    cover?: string; h1: Record<Lang, string>;
+    h1_keep?: string; // H1 里不许断行的一段（如 GPT-6.3 Astra），手机上整段换行
+    note?: Record<Lang, string>; // 换掉封面下的通用外链说明
+    single_play_link?: boolean; // 封面按钮已经够用：作者框里不再重复「去某某玩」
+    title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string>;
+  };
   cover?: string; // 卡片图（素材地址），不写用作者封面
 }
 
@@ -40,7 +46,7 @@ for (const f of ['catalog-en.jsonl', 'catalog-ja.jsonl']) {
 // 每款一份：gen/reviews/<id>.json（卡片概括、收录日期、详情页文字）
 const reviews = Object.fromEntries(readdirSync(join(here, 'reviews')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(here, 'reviews', f), 'utf8'))])) as Record<string, Review>;
 const ui = JSON.parse(readFileSync(join(here, 'ui.json'), 'utf8')) as Record<Lang, Record<string, string>>;
-const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string }>;
+const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string }>;
 // 卡片和详情页用的封面：本站存好的那份优先（gen/covers.ts），没有就空着走占位，不盗链
 const coverOf = (id: string) => covers[id]?.src ?? '';
 
@@ -109,6 +115,13 @@ const frameOf = (e: Entry) => (e.p.embed === 'yes' ? (/https:\/\/itch\.io\/embed
 const gamesFile = join(site, 'games', 'games.json');
 const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'utf8')) as { id?: string; title: string }[]) : [];
 const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
+
+// H1 里不许断行的一段拆出来，模板用 nowrap 包住；每种语言的 H1 都要含这一段
+const h1Split = (id: string, h1: string, keep: string) => {
+  const i = h1.indexOf(keep);
+  if (i < 0) throw new Error(`${id} 的 detail.h1_keep「${keep}」不在 H1「${h1}」里`);
+  return { h1_pre: h1.slice(0, i), h1_keep: keep, h1_post: h1.slice(i + keep.length) };
+};
 
 // 输出
 const pagesDir = join(site, 'pages');
@@ -222,14 +235,17 @@ for (const l of LANGS) {
     // 正文里的网址只能是收录表里这一款记下的（原页面、作者页、评论来源、简介出处、模型依据），防止手写错链接
     const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
     for (const u of d.body[l].match(/https?:\/\/[^\s)]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
+    if (e.p.needs_webgpu && (!/^https:\/\//.test(e.p.needs_webgpu_source ?? '') || !(e.p.needs_webgpu_quote ?? '').includes('WebGPU'))) throw new Error(`${e.id} 写了 needs_webgpu，但没记出处：在收录表补 needs_webgpu_source（https 网址）和 needs_webgpu_quote（写明 WebGPU 的原文）`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
     const frame = frameOf(e);
     const content = {
       ui: uiFor(l), tab: '', h1: d.h1[l], lead: d.lead[l],
+      ...(d.h1_keep ? h1Split(e.id, d.h1[l], d.h1_keep) : {}),
+      ...(d.single_play_link ? { single_play_link: true } : {}),
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
       play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
-      embed_note: (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
-      // 收录表 needs_webgpu=true 的才有：建议用电脑 Chrome / Edge 玩的提示
+      embed_note: d.note?.[l] ?? (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
+      // 收录表 needs_webgpu=true 的才有：要支持 WebGPU 的浏览器（出处记在 needs_webgpu_source / needs_webgpu_quote）
       ...(e.p.needs_webgpu ? { tip: ui[l].webgpu_tip } : {}),
       takedown: `${PREFIX[l]}/contact`,
       g: {
@@ -239,6 +255,8 @@ for (const l of LANGS) {
         is_played: e.played, score: e.score, scores: e.p.scores,
         // 详情页记分牌：四项各一条五格分段条
         parts: e.p.scores ? ([['s_fun', e.p.scores.fun], ['s_polish', e.p.scores.polish], ['s_mobile', e.p.scores.mobile], ['s_ai', e.p.scores.ai_use]] as const).map(([k, v]) => ({ label: ui[l][k], value: v, segs: [1, 2, 3, 4, 5].map((j) => (j <= v ? 'f' : '')) })) : [], cover: coverOf(e.id),
+        // 封面比例和容器差得多时，covers.json 写 fit: cover 铺满，不留黑边
+        ...(covers[e.id]?.fit === 'cover' ? { cover_fill: true } : {}),
         community: e.p.community?.rating ? ui[l].community_rating.replace('{r}', String(e.p.community.rating)).replace('{n}', String(e.p.community.rating_count)).replace('{p}', platformName(e.p)) : '',
         community_src: e.p.community?.sources?.[0] ?? '',
       },

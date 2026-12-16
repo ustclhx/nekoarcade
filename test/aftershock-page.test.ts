@@ -36,13 +36,37 @@ test('Aftershock 详情页：三语外链去 Spawn 玩、带 WebGPU 提示、写
     assert.doesNotMatch(`${meta.title} ${meta.content.h1}`, /official|公式|官方/i, `${path} 不能写得像 OpenAI 或 Spawn 官方页面`);
   }
   assert.match(page('/games/aftershock').meta.title, /Aftershock Game/);
-  assert.match(page('/games/aftershock').meta.content.h1, /Aftershock Browser Game/);
+  assert.match(page('/games/aftershock').meta.content.h1, /3D City Destruction Browser Game/);
 });
 
-test('WebGPU 提示只出现在收录表 needs_webgpu=true 的详情页，其他页面的 content.ui 不带它', () => {
+test('Aftershock 这一页专有的排版：H1 里 GPT-6.3 Astra 不断开、封面铺满、作者框不重复「去 Spawn 玩」；别的详情页都不带这些字段', () => {
+  for (const prefix of Object.values(LANGS)) {
+    const { meta } = page(`${prefix}/games/aftershock`);
+    const c = meta.content;
+    assert.equal(c.h1_keep, 'GPT-6.3 Astra');
+    assert.equal(`${c.h1_pre}${c.h1_keep}${c.h1_post}`, c.h1, '拆开的 H1 拼回去要和 content.h1 一样');
+    assert.equal(c.single_play_link, true);
+    assert.equal(c.g.cover_fill, true);
+    assert.doesNotMatch(c.embed_note, /Play on|遊ぶ|去 Spawn 玩/, '封面下的说明不再重复「去 Spawn 玩」');
+  }
+  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !f.endsWith('aftershock.md'))) {
+    const { content } = (parsePage(read(join(pages, f))) as { meta: Record<string, any> }).meta;
+    for (const k of ['h1_keep', 'h1_pre', 'h1_post', 'single_play_link']) assert.ok(!(k in content), `${f} 不该有 ${k}`);
+    assert.ok(!('cover_fill' in content.g), `${f} 不该有 cover_fill`);
+  }
+});
+
+test('WebGPU 提示只出现在收录表 needs_webgpu=true 的详情页，有官方出处，不点名浏览器品牌推荐；其他页面的 content.ui 不带它', () => {
   const needs = new Set<string>();
   for (const f of ['catalog-en.jsonl', 'catalog-ja.jsonl'])
-    for (const l of read(join(root, 'catalog', f)).split('\n')) if (l.trim()) { const g = JSON.parse(l); if (g.needs_webgpu) needs.add(g.id); }
+    for (const l of read(join(root, 'catalog', f)).split('\n')) if (l.trim()) {
+      const g = JSON.parse(l);
+      if (!g.needs_webgpu) continue;
+      needs.add(g.id);
+      assert.match(g.needs_webgpu_source, /^https:\/\//, `${g.id}：needs_webgpu 要记官方出处网址`);
+      assert.match(g.needs_webgpu_quote, /WebGPU/, `${g.id}：needs_webgpu_quote 抄写明 WebGPU 的原文`);
+    }
+  for (const l of Object.keys(LANGS)) assert.doesNotMatch(ui[l].webgpu_tip, /Chrome|Edge/, `${l} 的 WebGPU 提示不点名 Chrome / Edge（官方只说要支持 WebGPU 的浏览器、电脑版 Firefox 不行）`);
   for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md'))) {
     const { meta } = parsePage(read(join(pages, f))) as { meta: Record<string, any> };
     assert.ok(!('webgpu_tip' in (meta.content?.ui ?? {})), `${f} 的 content.ui 带了 webgpu_tip：只放进需要它的详情页的 content.tip`);

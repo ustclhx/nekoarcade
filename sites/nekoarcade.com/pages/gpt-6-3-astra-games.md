@@ -7,7 +7,7 @@
   "template": "directory.html",
   "content": {
     "h1": "Games Made with GPT-6.3 Astra",
-    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site.",
+    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site, or read our review first.",
     "grid_label": "Games made with GPT-6.3 Astra",
     "faq": [
       {
@@ -125,7 +125,7 @@
         "external": false,
         "platform": "Spawn",
         "ext": "on Spawn",
-        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox made with GPT-6.3 Astra."
+        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox."
       },
       {
         "no": "129",
