@@ -183,10 +183,12 @@ test('Astra 页三语前两张卡依次是 Aftershock、Swingverse，都链到�
   const pages = join(site, 'pages');
   for (const prefix of Object.values(LANGS)) {
     const [first, second] = page(pages, `${prefix}${PATH}`).content.cards;
-    assert.equal(first?.href, `${prefix}/games/aftershock`, `${prefix}${PATH} 第一张卡应是 Aftershock 的站内详情页`);
-    assert.equal(second?.href, `${prefix}/games/swingverse`, `${prefix}${PATH} 第二张卡应是 Swingverse 的站内详情页`);
-    assert.equal(first?.external, false);
-    assert.equal(second?.external, false);
+    const fix = '：检查 gen/reviews/aftershock.json 的 pin.astra 是 1、gen/reviews/swingverse.json 的 pin.astra 是 2，再 npm run build';
+    assert.equal(first?.href, `${prefix}/games/aftershock`, `${prefix}${PATH} 第一张卡应是 Aftershock 的站内详情页 ${prefix}/games/aftershock${fix}`);
+    assert.equal(second?.href, `${prefix}/games/swingverse`, `${prefix}${PATH} 第二张卡应是 Swingverse 的站内详情页 ${prefix}/games/swingverse${fix}`);
+    const link = '：卡片要链站内详情页，不外链作者站——这一款的 gen/reviews/<id>.json 要有 detail（有详情页的卡片自动链站内）';
+    assert.equal(first?.external, false, `${prefix}${PATH} 第一张卡 external 应为 false${link}`);
+    assert.equal(second?.external, false, `${prefix}${PATH} 第二张卡 external 应为 false${link}`);
   }
 });
 

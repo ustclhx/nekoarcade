@@ -109,6 +109,7 @@
     "prose_class": "keys",
     "single_play_link": true,
     "noreferrer": true,
+    "has_table": true,
     "cover_alt": "Screenshot of Swingverse",
     "play_label": "Play on swingverse.app",
     "embed_note": "You play Swingverse on Jake Fitzgerald's own site. This page links there and doesn't host the game.",
@@ -281,16 +282,16 @@ The key bar at the bottom disappears once a race starts, so press `Esc` if you f
 
 Each map has a race through 17 ring checkpoints. The clock starts when you jump off the tower, and an arrow, the distance in meters, and a round minimap that turns with the camera show the way. A few tips from our run:
 
-- Let go of `E` near the top of a swing to carry speed into the next one.
+- Let go of `E` near the top of a swing to fling yourself forward.
 - Tap `Space` in midair for a rope zip, and hold `Q` to dive when you need to drop toward a low checkpoint.
-- Hold `E` with `A` or `D` to whip around a corner instead of losing speed.
+- Hold `E` and steer hard with `A` or `D` to whip around a corner.
 - Press `F` whenever you lose track of the next ring, and `R` to restart from the tower.
 
 Press `Tab` for the Top 50 leaderboard. On December 17, the fastest Manhattan run was 0:47.62 and the fastest Sunset City run was 0:42.33, with more than 10,000 finished runs listed on each. Every finished run goes on the leaderboard right away, under a name the game picks for you the first time.
 
 Choose **Make a course** in the pause menu to build your own: fly around freely, set a gold start ball, place up to 30 checkpoint balls, and try the course with `Enter`. Publishing unlocks after you finish it once. The course list also shows 50 player-made courses with their author, city, best time and number of finishes.
 
-You can also pick one of four characters (Rook, Tam, Nia and Kai), four outfits plus two you unlock by finishing a race (Ember) or finishing in under 1:30 (Gold), and six rope colors.
+You can also pick one of four characters (Rook, Tam, Nia and Kai), four outfits plus two you unlock: Ember for finishing a race, and Gold for finishing a race in under 1:30, and six rope colors.
 
 ## On phones
 
@@ -298,7 +299,7 @@ We checked it on a simulated 390-pixel touch screen, not a real phone. The game 
 
 ## What could be better
 
-- The first load takes about 10 to 15 seconds on "Building skyline…".
+- In our session, the first load took about 10 to 15 seconds on "Building skyline…".
 - Close to a building, the camera sometimes tucks behind a ledge and briefly hides your character.
 - Swinging fast across Manhattan caused an occasional one-frame hitch.
 - Finished races post to the public leaderboard automatically, with no way to skip that or keep a time local.

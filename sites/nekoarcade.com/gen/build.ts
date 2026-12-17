@@ -271,6 +271,8 @@ for (const l of LANGS) {
       ...(d.prose_class ? { prose_class: d.prose_class } : {}),
       ...(d.single_play_link ? { single_play_link: true } : {}),
       ...(d.noreferrer ? { noreferrer: true } : {}),
+      // 正文里有表格的详情页才内联表格样式（不进全站共享的 style.css）
+      ...(/^\|(\s*:?-+:?\s*\|)+\s*$/m.test(d.body[l]) ? { has_table: true } : {}),
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
       play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
       embed_note: d.note?.[l] ?? (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),

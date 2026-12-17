@@ -14,6 +14,8 @@ const page = (path: string) => parsePage(read(join(pages, pageFile(path)))) as {
 const ui = JSON.parse(read(join(site, 'gen/ui.json'))) as Record<string, Record<string, string>>;
 const LANGS = { en: '', ja: '/ja', zh: '/zh' } as const;
 const AI: Record<string, RegExp> = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 代理/ };
+// 玩家数只照游戏内排行榜写，同一句里带本语言写法的日期（12-17 看到的数）
+const PLAYERS_ON: Record<string, RegExp> = { en: /December 17, 2026/, ja: /2026年12月17日/, zh: /2026 年 12 月 17 日/ };
 const REPO = 'https://github.com/earthtojake/swingverse';
 
 test('Swingverse 详情页：三语外链去 swingverse.app 玩、署名作者、附 MIT 源码、写明 AI 试玩；英日收录，中文 noindex', () => {
@@ -38,7 +40,10 @@ test('Swingverse 详情页：三语外链去 swingverse.app 玩、署名作者�
     assert.match(body, AI[l], `${path} 正文要写明是 AI 试玩`);
     assert.doesNotMatch(body, /<iframe/i, `${path} 不放 iframe`);
     assert.doesNotMatch(`${meta.description} ${c.lead} ${body}`, /Codex/i, `${path}：Codex 只出自第三方转述，页面不写`);
-    assert.match(body, /307,918 total players/, `${path}：玩家数照游戏内排行榜写，带日期`);
+    const players = body.split(/(?<=[.。])\s+|\n+/).filter((s) => s.includes('307,918'));
+    assert.equal(players.length, 1, `${path}：正文要有一句写游戏内排行榜的 307,918 total players`);
+    assert.match(players[0]!, /307,918 total players/, `${path}：照排行榜原文写 307,918 total players`);
+    assert.match(players[0]!, PLAYERS_ON[l]!, `${path}：写玩家数的那一句要带日期（${PLAYERS_ON[l]!.source}），这个数只代表那天`);
     const head = `${meta.title} ${c.h1}`;
     assert.match(head, /GPT-6\.3 Astra/, path);
     assert.doesNotMatch(head, /official|公式|官方/i, `${path} 不能写得像官方页面`);
@@ -66,4 +71,15 @@ test('去原页玩的链接新标签打开；带 noreferrer 的详情页是 rel=
     const { content } = (parsePage(read(join(pages, f))) as { meta: Record<string, any> }).meta;
     assert.equal('noreferrer' in content, f.endsWith('swingverse.md'), `${f}：noreferrer 只给短评写了 detail.noreferrer 的游戏`);
   }
+});
+
+test('操控表样式只内联在正文有表格的详情页；全站 style.css 不带；「更多游戏」缩略图懒加载并保留宽高', () => {
+  assert.doesNotMatch(read(join(site, 'theme/style.css')), /\.prose (table|th|td)/, '表格样式不进全站共享的 style.css：放在 detail.html 的 content.has_table 条件里');
+  assert.match(read(join(site, 'theme/detail.html')), /\{\{#if content\.has_table\}\}<style>\.prose table\{/, 'detail.html 只在 content.has_table 时内联表格样式');
+  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md'))) {
+    const { meta, body } = parsePage(read(join(pages, f))) as { meta: Record<string, any>; body: string };
+    const hasTable = /^\|(\s*:?-+:?\s*\|)+\s*$/m.test(body);
+    assert.equal(meta.content?.has_table === true, hasTable && meta.template === 'detail.html', `${f}：has_table 只给正文里有表格的详情页（gen/build.ts 按正文自动判断，不手写）`);
+  }
+  assert.ok(read(join(site, 'theme/partials/related.html')).includes('<img src="{{ r.cover }}" alt="" width="120" height="95" loading="lazy" decoding="async">'), '「更多游戏」缩略图在正文下方：要懒加载，并保留 width / height 防跳动');
 });
