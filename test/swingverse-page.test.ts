@@ -40,7 +40,7 @@ test('Swingverse 详情页：三语外链去 swingverse.app 玩、署名作者�
     assert.match(body, AI[l], `${path} 正文要写明是 AI 试玩`);
     assert.doesNotMatch(body, /<iframe/i, `${path} 不放 iframe`);
     assert.doesNotMatch(`${meta.description} ${c.lead} ${body}`, /Codex/i, `${path}：Codex 只出自第三方转述，页面不写`);
-    const players = body.split(/(?<=[.。])\s+|\n+/).filter((s) => s.includes('307,918'));
+    const players = body.split(/(?<=\.)\s+|(?<=。)|\n+/).filter((s) => s.includes('307,918'));
     assert.equal(players.length, 1, `${path}：正文要有一句写游戏内排行榜的 307,918 total players`);
     assert.match(players[0]!, /307,918 total players/, `${path}：照排行榜原文写 307,918 total players`);
     assert.match(players[0]!, PLAYERS_ON[l]!, `${path}：写玩家数的那一句要带日期（${PLAYERS_ON[l]!.source}），这个数只代表那天`);
