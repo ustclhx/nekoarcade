@@ -270,7 +270,7 @@ The art is the standout. Hand-written shaders give the buildings painted brushst
 | Menu | `Esc`, `P` or `/` | Pause button at the top | `Menu` |
 | Music on/off | `M` | Music button at the top | — |
 
-Keyboard and mouse controls were tested on a desktop; touch controls were tested on a simulated phone screen; gamepad controls come from the official README and weren't tested.
+Keyboard and mouse controls were tested on a desktop. On a simulated phone screen we tested the joystick, Jump, swing and Dive; the top buttons (online-player count for the leaderboard, Pause, Music) and swiping to turn the camera are what we saw on screen and in the game's notes, not tested one by one. Gamepad controls come from the official README and weren't tested.
 
 The key bar at the bottom disappears once a race starts, so press `Esc` if you forget a control.
 
@@ -303,7 +303,7 @@ We checked it on a simulated 390-pixel touch screen, not a real phone. The game 
 
 ## What players say
 
-The in-game leaderboard showed 307,918 total players on December 17, 2026. Among the 10 people whose comments we found on GitHub and in public X replies, six showed support through praise or their own pull requests. Two of them praised the city art and the swinging physics directly: "The city is beautiful, and the swinging physics are the best I have seen in a browser game," one wrote ([GitHub](https://github.com/earthtojake/swingverse/pull/1)). The others added features such as a dance move, split times and a full city map. Three asked for camera or aiming changes, such as turning off auto-aim or re-centering the camera on phones, and the author has since added Auto cam. One reported early bugs, which are now fixed, and one found the first load slow. On X, two highly liked replies were critical: one objected to games made with AI, and one compared the rings to Superman 64. Some people fall into more than one of these groups.
+The in-game leaderboard showed 307,918 total players on December 17, 2026. Among the 10 people whose comments we found on GitHub and in public X replies, two praised the city art and the swinging physics directly: "The city is beautiful, and the swinging physics are the best I have seen in a browser game," one wrote ([GitHub](https://github.com/earthtojake/swingverse/pull/1)). Four others submitted improvements of their own; the proposals include a dance move, split times and a full city map, none of which has been merged into the game yet. Three asked for camera or aiming changes, such as turning off auto-aim or re-centering the camera on phones, and the author has since added Auto cam. One reported early bugs, which are now fixed, and one found the first load slow. On X, two highly liked replies were critical: one objected to games made with AI, and one compared the rings to Superman 64. Some people fall into more than one of these groups.
 
 ## About the author
 

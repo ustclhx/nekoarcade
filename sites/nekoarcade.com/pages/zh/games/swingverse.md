@@ -272,7 +272,7 @@
 | 菜单 | `Esc`、`P` 或 `/` | 顶部的 Pause 按钮 | `Menu` |
 | 音乐开关 | `M` | 顶部的 Music 按钮 | — |
 
-键鼠在电脑上实测，触屏在模拟手机屏上实测；手柄照官方 README 写，没有实测。
+键鼠在电脑上实测。触屏在模拟手机屏上实测了摇杆、Jump、荡绳和 Dive；顶部的在线人数（排行榜）、Pause、Music 按钮和划屏转视角是界面上和资料里看到的，没有逐个实测。手柄照官方 README 写，没有实测。
 
 竞速开始后，底部的键位条会消失，忘了键位就按 `Esc` 看。
 
@@ -305,7 +305,7 @@
 
 ## 玩家怎么说
 
-2026 年 12 月 17 日，游戏内排行榜显示累计 307,918 名玩家。在 GitHub 和 X 公开回复里能找到的 10 个人中，6 人用称赞或亲手提交代码表示认可：其中 2 人直接称赞城市美术和荡绳物理，有人写道「城市很美，荡绳物理是我在网页游戏里见过最好的」（"The city is beautiful, and the swinging physics are the best I have seen in a browser game."，[GitHub](https://github.com/earthtojake/swingverse/pull/1)）；其他人加了舞蹈动作、分段成绩、全城地图等功能。3 人希望改进镜头和瞄准，比如关掉自动瞄准、手机上镜头能自动回正，作者后来加了 Auto cam。1 人报告了早期 bug（已修），1 人说首次加载慢。X 上两条高赞回复是批评：一条反感用 AI 做游戏，一条说光环玩法像《超人 64》。有人同时属于上面几类。
+2026 年 12 月 17 日，游戏内排行榜显示累计 307,918 名玩家。在 GitHub 和 X 公开回复里能找到的 10 个人中，2 人直接称赞城市美术和荡绳物理，有人写道「城市很美，荡绳物理是我在网页游戏里见过最好的」（"The city is beautiful, and the swinging physics are the best I have seen in a browser game."，[GitHub](https://github.com/earthtojake/swingverse/pull/1)）。另有 4 人提交了改进，相关提案包括舞蹈动作、分段成绩和全城地图，都还没合入游戏。3 人希望改进镜头和瞄准，比如关掉自动瞄准、手机上镜头能自动回正，作者后来加了 Auto cam。1 人报告了早期 bug（已修），1 人说首次加载慢。X 上两条高赞回复是批评：一条反感用 AI 做游戏，一条说光环玩法像《超人 64》。有人同时属于上面几类。
 
 ## 关于作者
 
