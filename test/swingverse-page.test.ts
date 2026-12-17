@@ -84,5 +84,12 @@ test('操控表样式只内联在正文有表格的详情页；全站 style.css 
     const hasTable = /^\|(\s*:?-+:?\s*\|)+\s*$/m.test(body);
     assert.equal(meta.content?.has_table === true, hasTable && meta.template === 'detail.html', `${f}：has_table 只给正文里有表格的详情页（gen/build.ts 按正文自动判断，不手写）`);
   }
+  const detail = read(join(site, 'theme/detail.html'));
+  const style = read(join(site, 'theme/style.css'));
+  const toggled = [...detail.matchAll(/(?:classList\.toggle|toggleAttribute)\("([\w-]+)"/g)].map((m) => m[1]);
+  assert.ok(toggled.length > 0, 'detail.html 的表格渐隐脚本应通过 classList.toggle / toggleAttribute 切换一个表格专属的类或属性');
+  for (const name of toggled) {
+    assert.doesNotMatch(style, new RegExp(`(\\.|\\[)${name}(?![\\w-])`), `表格渐隐切换的「${name}」也出现在 theme/style.css 的规则里：会让表格同时命中共享样式（如 .more 改字重和最小高度），换一个表格专属的类名或 data 属性`);
+  }
   assert.ok(read(join(site, 'theme/partials/related.html')).includes('<img src="{{ r.cover }}" alt="" width="120" height="95" loading="lazy" decoding="async">'), '「更多游戏」缩略图在正文下方：要懒加载，并保留 width / height 防跳动');
 });
