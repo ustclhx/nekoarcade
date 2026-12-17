@@ -256,7 +256,7 @@ The art is the standout. Hand-written shaders give the buildings painted brushst
 
 ## Controls
 
-| Action | Keyboard and mouse (tested) | Touch (tested on a simulated phone screen) | Gamepad (from the official README, not tested) |
+| Action | Keyboard & mouse | Touch | Gamepad |
 | --- | --- | --- | --- |
 | Move | `W` `A` `S` `D` | Joystick, bottom left | Left stick |
 | Sprint / walk | `Shift` sprints, `C` walks | — | Hold `LT` to sprint, push the stick gently to walk |
@@ -269,6 +269,8 @@ The art is the standout. Hand-written shaders give the buildings painted brushst
 | Leaderboard | `Tab` | Online-player count button at the top | — |
 | Menu | `Esc`, `P` or `/` | Pause button at the top | `Menu` |
 | Music on/off | `M` | Music button at the top | — |
+
+Keyboard and mouse controls were tested on a desktop; touch controls were tested on a simulated phone screen; gamepad controls come from the official README and weren't tested.
 
 The key bar at the bottom disappears once a race starts, so press `Esc` if you forget a control.
 
