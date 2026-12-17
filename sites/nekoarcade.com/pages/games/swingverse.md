@@ -96,7 +96,7 @@
     },
     "tab": "",
     "h1": "Swingverse: A 3D City Swinging Browser Game Made with GPT-6.3 Astra",
-    "lead": "Swingverse is a free 3D swinging game in your browser: swing between towers through a painted city at sunset, explore, or race the clock. An AI agent played it for about 8.5 minutes, and the swinging feels great.",
+    "lead": "Swingverse is a free 3D swinging game in your browser: swing between towers through a painted city at sunset, explore, or race the clock. This page is based on about 8.5 minutes of AI play; the highlights are the smooth swinging and the painted look of the city.",
     "h1_parts": [
       {
         "text": "Swingverse: A 3D City Swinging Browser Game Made with "
@@ -252,7 +252,7 @@
 
 You start on top of a tower. Hold `E` to throw a line and swing, let go near the top of the arc to fling yourself forward, tap `Space` in midair to zip along the rope, and hold `Q` to dive and pick up speed. Chaining those together feels smooth and fast, and it makes you want to try a shorter line every time.
 
-The art is the standout. Hand-written shaders give the buildings painted brushstrokes, a dive adds comic-book speed lines, and fast swings leave a red-and-blue halftone trail. In our desktop test both maps ran at around 120 FPS with no console or WebGL errors.
+The art is the standout. Hand-written shaders give the buildings painted brushstrokes, a dive adds comic-book speed lines, and fast swings leave a red-and-blue halftone trail. In our desktop test both maps ran smoothly at around 120 FPS.
 
 ## Controls
 
@@ -263,12 +263,12 @@ The art is the standout. Hand-written shaders give the buildings painted brushst
 | Jump / rope zip in midair | `Space` | Jump button | `A` |
 | Swing | Hold `E`; hold `E` and steer hard with `A` or `D` to whip around a corner | Hold and drag the large swing button | Hold `RT`; push the stick sideways for a corner swing |
 | Dive | Hold `Q` or `Ctrl` | Hold the Dive button | Hold `B` |
-| Camera | Arrow keys or right-drag to turn, scroll wheel to zoom | — | Right stick to turn, `LB` / `RB` to zoom |
+| Camera | Arrow keys or right-drag to turn, scroll wheel to zoom | Swipe on the screen | Right stick to turn, `LB` / `RB` to zoom |
 | Face the next checkpoint | `F` or `T` | — | Press the right stick |
 | Restart from the tower | `R` or `V` | — | `View` |
-| Leaderboard | `Tab` | — | — |
-| Menu | `Esc`, `P` or `/` | — | `Menu` |
-| Music on/off | `M` | — | — |
+| Leaderboard | `Tab` | Online-player count button at the top | — |
+| Menu | `Esc`, `P` or `/` | Pause button at the top | `Menu` |
+| Music on/off | `M` | Music button at the top | — |
 
 The key bar at the bottom disappears once a race starts, so press `Esc` if you forget a control.
 
@@ -280,18 +280,13 @@ The key bar at the bottom disappears once a race starts, so press `Esc` if you f
 
 ## Racing and making your own courses
 
-Each map has a race through 17 ring checkpoints. The clock starts when you jump off the tower, and an arrow, the distance in meters, and a round minimap that turns with the camera show the way. A few tips from our run:
-
-- Let go of `E` near the top of a swing to fling yourself forward.
-- Tap `Space` in midair for a rope zip, and hold `Q` to dive when you need to drop toward a low checkpoint.
-- Hold `E` and steer hard with `A` or `D` to whip around a corner.
-- Press `F` whenever you lose track of the next ring, and `R` to restart from the tower.
+Each map has a race through 17 ring checkpoints. The clock starts when you jump off the tower, and an arrow, the distance in meters, and a round minimap that turns with the camera show the way. The rhythm of a race is linking swings, rope zips and dives into one flowing line instead of stopping on rooftops. If you lose sight of the next ring, `F` turns you toward it, and `R` sends you back to the tower for another try.
 
 Press `Tab` for the Top 50 leaderboard. On December 17, the fastest Manhattan run was 0:47.62 and the fastest Sunset City run was 0:42.33, with more than 10,000 finished runs listed on each. Every finished run goes on the leaderboard right away, under a name the game picks for you the first time.
 
 Choose **Make a course** in the pause menu to build your own: fly around freely, set a gold start ball, place up to 30 checkpoint balls, and try the course with `Enter`. Publishing unlocks after you finish it once. The course list also shows 50 player-made courses with their author, city, best time and number of finishes.
 
-You can also pick one of four characters (Rook, Tam, Nia and Kai), four outfits plus two you unlock: Ember for finishing a race, and Gold for finishing a race in under 1:30, and six rope colors.
+You can also pick one of four characters (Rook, Tam, Nia and Kai), four starter outfits (plus two unlockables: Ember for finishing a race, Gold for finishing in under 1:30) and six rope colors.
 
 ## On phones
 
@@ -302,18 +297,18 @@ We checked it on a simulated 390-pixel touch screen, not a real phone. The game 
 - In our session, the first load took about 10 to 15 seconds on "Building skyline…".
 - Close to a building, the camera sometimes tucks behind a ledge and briefly hides your character.
 - Swinging fast across Manhattan caused an occasional one-frame hitch.
-- Finished races post to the public leaderboard automatically, with no way to skip that or keep a time local.
+- There's no option to skip the leaderboard or keep a finished time local.
 
 ## What players say
 
-The in-game leaderboard showed 307,918 total players on December 17, 2026. We could check 10 people's comments one by one on GitHub and in X replies visible without logging in. Two praised the city art and the swinging physics, and four more sent their own pull requests adding features such as a dance move, split times and a full city map. "The city is beautiful, and the swinging physics are the best I have seen in a browser game," one wrote ([GitHub](https://github.com/earthtojake/swingverse/pull/1)). Three asked for camera or aiming changes, such as turning off auto-aim or making the phone camera re-center (the author has since added Auto cam). Two reported early bugs and the slow first load; the bugs were fixed. Two popular X replies were critical, one objecting to games made with AI and one comparing the rings to Superman 64.
+The in-game leaderboard showed 307,918 total players on December 17, 2026. Among the 10 people whose comments we found on GitHub and in public X replies, six showed support through praise or their own pull requests. Two of them praised the city art and the swinging physics directly: "The city is beautiful, and the swinging physics are the best I have seen in a browser game," one wrote ([GitHub](https://github.com/earthtojake/swingverse/pull/1)). The others added features such as a dance move, split times and a full city map. Three asked for camera or aiming changes, such as turning off auto-aim or re-centering the camera on phones, and the author has since added Auto cam. One reported early bugs, which are now fixed, and one found the first load slow. On X, two highly liked replies were critical: one objected to games made with AI, and one compared the rings to Superman 64. Some people fall into more than one of these groups.
 
 ## About the author
 
-Jake Fitzgerald ([@earthtojake](https://x.com/earthtojake)) [posted on X](https://x.com/earthtojake/status/2131870709098107222): "So I asked Astra 6.3 to cook up a spiderman game in the style of those movies." In [a follow-up](https://x.com/earthtojake/status/2132153521906852340) he said it took about 68 prompts over 23 hours on Astra 6.3 persistent mode, with a lot of playtesting and specific feedback on the style and physics, and that they started from scratch twice. He modeled in Blender and renders the city with Three.js and custom shaders.
+Jake Fitzgerald ([@earthtojake](https://x.com/earthtojake)) [posted on X](https://x.com/earthtojake/status/2131870709098107222): "So I asked Astra 6.3 to cook up a spiderman game in the style of those movies." In [a follow-up](https://x.com/earthtojake/status/2132153521906852340) he said it took about 68 prompts over 23 hours on Astra 6.3 persistent mode, with a lot of playtesting and specific feedback on the style and physics, and started from scratch twice. He handled the characters and some assets in Blender, and the city is rendered with Three.js and custom shaders.
 
 The [source code is on GitHub](https://github.com/earthtojake/swingverse) under the MIT license (copyright Thompson Labs LLC); the character model comes from Renderpeople and isn't in the repository. Play it at [swingverse.app](https://swingverse.app). Neko Arcade isn't affiliated with Jake Fitzgerald or OpenAI.
 
 ## How we played it
 
-This review comes from an AI agent's play session, not a human editor. On December 17, 2026, the agent played for about 8.5 minutes on swingverse.app in a desktop browser (1280×720), on both maps and in the course maker. It didn't finish a full race, because finished runs go on the public leaderboard automatically; the times on this page are other players' leaderboard entries. The phone check used a simulated 390-pixel touch screen, and we didn't test a gamepad, so that column comes from the official README. Scores follow [how we rate games](/how-we-rate).
+This review comes from an AI agent's play session, not a human editor. On December 17, 2026, the agent played for about 8.5 minutes on swingverse.app in a desktop browser (1280×720), on both maps and in the course maker, with no console or WebGL errors. It didn't finish a full race (that would post to the leaderboard), so the times on this page are other players' entries. The phone check used a simulated 390-pixel touch screen, and we didn't test a gamepad, so that column comes from the official README. Scores follow [how we rate games](/how-we-rate).

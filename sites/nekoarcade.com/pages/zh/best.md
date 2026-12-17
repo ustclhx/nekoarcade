@@ -181,7 +181,7 @@
         "external": false,
         "platform": "swingverse.app",
         "ext": "在 swingverse.app",
-        "blurb": "我们在落日下的 Manhattan 和 Sunset City 高楼间荡绳、俯冲、拉索加速，冲向竞速检查点。"
+        "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
       },
       {
         "no": "128",

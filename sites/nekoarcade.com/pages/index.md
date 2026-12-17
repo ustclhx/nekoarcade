@@ -255,7 +255,7 @@
         "external": false,
         "platform": "swingverse.app",
         "ext": "on swingverse.app",
-        "blurb": "We swung between sunset skyscrapers in Manhattan and Sunset City, diving and zipping toward race checkpoints."
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints."
       },
       {
         "no": "101",

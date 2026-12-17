@@ -181,7 +181,7 @@
         "external": false,
         "platform": "swingverse.app",
         "ext": "swingverse.app",
-        "blurb": "夕焼けのManhattanとSunset Cityでビルの間をスイングし、急降下とロープの加速でチェックポイントを目指しました。"
+        "blurb": "ManhattanとSunset Cityの夕焼けの高層ビル街をスイング、急降下、ロープ加速で飛び回り、17個のリングを回るタイムアタックに挑む。"
       },
       {
         "no": "128",

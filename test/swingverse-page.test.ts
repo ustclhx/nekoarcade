@@ -13,9 +13,11 @@ const read = (f: string) => readFileSync(f, 'utf8');
 const page = (path: string) => parsePage(read(join(pages, pageFile(path)))) as { meta: Record<string, any>; body: string };
 const ui = JSON.parse(read(join(site, 'gen/ui.json'))) as Record<string, Record<string, string>>;
 const LANGS = { en: '', ja: '/ja', zh: '/zh' } as const;
-const AI: Record<string, RegExp> = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 代理/ };
+const AI: Record<string, RegExp> = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
 // 玩家数只照游戏内排行榜写，同一句里带本语言写法的日期（12-17 看到的数）
 const PLAYERS_ON: Record<string, RegExp> = { en: /December 17, 2026/, ja: /2026年12月17日/, zh: /2026 年 12 月 17 日/ };
+// 英文照排行榜原文写 total players；日中写本语言（不夹英文原词）
+const PLAYERS: Record<string, RegExp> = { en: /307,918 total players/, ja: /累計307,918人/, zh: /累计 307,918 名玩家/ };
 const REPO = 'https://github.com/earthtojake/swingverse';
 
 test('Swingverse 详情页：三语外链去 swingverse.app 玩、署名作者、附 MIT 源码、写明 AI 试玩；英日收录，中文 noindex', () => {
@@ -41,8 +43,9 @@ test('Swingverse 详情页：三语外链去 swingverse.app 玩、署名作者�
     assert.doesNotMatch(body, /<iframe/i, `${path} 不放 iframe`);
     assert.doesNotMatch(`${meta.description} ${c.lead} ${body}`, /Codex/i, `${path}：Codex 只出自第三方转述，页面不写`);
     const players = body.split(/(?<=\.)\s+|(?<=。)|\n+/).filter((s) => s.includes('307,918'));
-    assert.equal(players.length, 1, `${path}：正文要有一句写游戏内排行榜的 307,918 total players`);
-    assert.match(players[0]!, /307,918 total players/, `${path}：照排行榜原文写 307,918 total players`);
+    assert.equal(players.length, 1, `${path}：正文要有一句写游戏内排行榜的累计玩家数 307,918`);
+    assert.match(players[0]!, PLAYERS[l]!, `${path}：玩家数要写成 ${PLAYERS[l]!.source}`);
+    if (l !== 'en') assert.doesNotMatch(body, /total players/, `${path}：日中正文不夹 total players 原词`);
     assert.match(players[0]!, PLAYERS_ON[l]!, `${path}：写玩家数的那一句要带日期（${PLAYERS_ON[l]!.source}），这个数只代表那天`);
     const head = `${meta.title} ${c.h1}`;
     assert.match(head, /GPT-6\.3 Astra/, path);
