@@ -20,6 +20,7 @@
 | cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
 | mobile | yes / no / partial（390 宽触屏实测） |
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
+| source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（如 MIT），两项一起写；详情页作者框多一条「源代码（MIT）」链接，没写的游戏页面不变 |
 | played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
 | played_end | 结束玩的时间（同上；手机检查在它之后做） |
 | play_minutes | played_end − played_at 的分钟数（一位小数，不估）；同一个 worker 的两条记录时间段不许重叠 |
@@ -52,5 +53,7 @@
 | frame_loads_evidence | 加载测试的地址和结果 |
 
 Spawn 上的游戏一律 embed=no：Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）。
+
+swingverse.app 上的游戏一律 embed=no：官网响应头 `content-security-policy: frame-ancestors 'self' https://x.com https://twitter.com https://*.x.com https://*.twitter.com`，只许它自己和 X 嵌入（2026-12-17 `curl -sIL https://swingverse.app` 实测）。也不自托管它仓库里的代码或角色包。
 
 检查：test/catalog-embed.test.ts。

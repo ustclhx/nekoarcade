@@ -136,18 +136,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "137 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock",
+      "count": "138 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock /zh/games/swingverse",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "Aftershock"
+        "title": "Swingverse"
       },
       {
         "label": "新收录",
-        "title": "Stillwater"
+        "title": "Aftershock"
       },
       {
         "label": "评分最高",
@@ -210,7 +210,7 @@
       },
       {
         "name": "GPT-6.3 Astra",
-        "count": 8,
+        "count": 9,
         "href": "/zh/gpt-6-3-astra-games"
       }
     ],
@@ -242,6 +242,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
+      },
+      {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/zh/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "在 swingverse.app",
+        "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
       },
       {
         "no": "101",
@@ -872,20 +886,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
-      },
-      {
-        "no": "113",
-        "title": "I’m a White Wagtail",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-im-a-white-wagtail.901dfbf01e.gif",
-        "href": "/zh/games/im-a-white-wagtail",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "化身白鹡鸰在淡雅 3D 河岸按住空格蓄力拍翅起飞的治愈系探索游戏，我们打完灰鹡鸰全套飞行教学、飞上 40 米高空并解锁了编号光环路线。"
       }
     ],
     "pagination": {

@@ -128,6 +128,20 @@
         "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox."
       },
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "on swingverse.app",
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints."
+      },
+      {
         "no": "129",
         "title": "Alpenrush • St. Gallen",
         "author": "Andreas Goeldi",

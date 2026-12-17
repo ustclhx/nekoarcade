@@ -136,18 +136,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "137 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock",
+      "count": "138 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "Aftershock"
+        "title": "Swingverse"
       },
       {
         "label": "New",
-        "title": "Stillwater"
+        "title": "Aftershock"
       },
       {
         "label": "Top rated",
@@ -210,7 +210,7 @@
       },
       {
         "name": "GPT-6.3 Astra",
-        "count": 8,
+        "count": 9,
         "href": "/gpt-6-3-astra-games"
       }
     ],
@@ -242,6 +242,20 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode."
+      },
+      {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "on swingverse.app",
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints."
       },
       {
         "no": "101",
@@ -872,20 +886,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1."
-      },
-      {
-        "no": "113",
-        "title": "I’m a White Wagtail",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-im-a-white-wagtail.901dfbf01e.gif",
-        "href": "/games/im-a-white-wagtail",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Gentle 3D bird-flight sandbox along a pastel riverbank where you charge and release Space to flap; we finished the Grey Wagtail tutorial, climbed to 40 m, and unlocked the numbered ring course."
       }
     ],
     "pagination": {

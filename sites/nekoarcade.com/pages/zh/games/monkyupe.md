@@ -218,12 +218,12 @@
         "external": false
       },
       {
-        "no": "128",
-        "title": "Wardian: Worlds Under Glass",
-        "model": "Claude Code / OpenAI Codex / Suno",
-        "score": "4.4",
-        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
-        "href": "/zh/games/wardian",
+        "no": "138",
+        "title": "Swingverse",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/zh/games/swingverse",
         "external": false
       }
     ]

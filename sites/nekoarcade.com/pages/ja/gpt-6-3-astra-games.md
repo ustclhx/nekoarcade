@@ -130,6 +130,20 @@
         "blurb": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した3D都市破壊サンドボックス。"
       },
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/ja/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "swingverse.app",
+        "blurb": "ManhattanとSunset Cityの夕焼けの高層ビル街をスイング、急降下、ロープ加速で飛び回り、17個のリングを回るタイムアタックに挑む。"
+      },
+      {
         "no": "129",
         "title": "Alpenrush • St. Gallen",
         "author": "Andreas Goeldi",

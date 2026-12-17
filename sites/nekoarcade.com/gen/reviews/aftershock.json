@@ -4,9 +4,9 @@
   "group": [
     "astra"
   ],
-  "pin": [
-    "astra"
-  ],
+  "pin": {
+    "astra": 1
+  },
   "blurb": {
     "en": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox.",
     "ja": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した3D都市破壊サンドボックス。",

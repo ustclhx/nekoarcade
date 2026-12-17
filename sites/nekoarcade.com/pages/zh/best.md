@@ -170,6 +170,20 @@
         "blurb": "日英双语赛博朋克猫咪肉鸽构筑卡牌对战游戏，1 上场 2 替补配五属性相克；我们以 16 比 0 HP 赢下教学战，并在正式ブースター战第 1 阶把主力猫叠到 ATK 12 激战至第 16 回合。"
       },
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/zh/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "在 swingverse.app",
+        "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
+      },
+      {
         "no": "128",
         "title": "Wardian: Worlds Under Glass",
         "author": "Atlas",
@@ -364,20 +378,6 @@
         "platform": "asobiai.games",
         "ext": "在 asobiai.games",
         "blurb": "这款手机上特别顺手的走格撞击肉鸽，我们先在一层被围殴倒下，重开才一路摸到地下三层。"
-      },
-      {
-        "no": "51",
-        "title": "Prompt Panic",
-        "author": "Deep Byte",
-        "model": "Claude",
-        "score": "4.0",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
-        "href": "/zh/games/prompt-panic",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "帮顾客拼图块、挑诗句，还得挡掉不该接的单、应付临时改需求：我们一口气拿了前四班三星冲进第五班。"
       }
     ]
   },

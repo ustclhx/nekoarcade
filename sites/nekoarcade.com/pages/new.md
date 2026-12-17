@@ -100,6 +100,20 @@
     "tab": "new",
     "cards": [
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "on swingverse.app",
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints."
+      },
+      {
         "no": "137",
         "title": "Aftershock",
         "author": "Matt Shumer",
@@ -773,20 +787,6 @@
         "platform": "itch.io",
         "ext": "on itch.io",
         "blurb": "One-button rhythm fishing inside a crayon sketchbook; we landed two stationery-themed lake fish and flipped through all four area books."
-      },
-      {
-        "no": "90",
-        "title": "なんでもキャノン",
-        "author": "だいこんだいこん",
-        "model": "ChatGPT / Codex",
-        "score": "4.0",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-nandemo-cannon-asobiai.25c730c28e.jpg",
-        "href": "/games/nandemo-cannon-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "on asobiai.games",
-        "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
       }
     ],
     "pagination": {

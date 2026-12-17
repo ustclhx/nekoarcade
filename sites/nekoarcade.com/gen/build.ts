@@ -18,14 +18,14 @@ interface Play {
   id: string; title: string; author: string; author_url: string; url: string; platform: string; lang: string;
   model: string; model_evidence: string; embed: string; embed_evidence: string; cover_url: string; mobile: string | null;
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
-  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
+  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
 }
 interface Review {
   added: string; // 收录日期 YYYY-MM-DD
   model?: string; // 展示用的模型写法（不写用试玩记录里的）
   group?: string[]; // 归到哪些模型页：MODELS 里的 group（claude、astra）
-  pin?: string[]; // 在哪些模型页置顶（头牌），只能是 group 里有的
+  pin?: Record<string, number>; // 在哪些模型页置顶、排第几（{ astra: 1 } = Astra 页第 1 张），只能是 group 里有的，同一页的名次不能重复
   blurb: Record<Lang, string>;
   detail?: {
     cover?: string; h1: Record<Lang, string>;
@@ -33,6 +33,7 @@ interface Review {
     prose_class?: string; // 正文加的样式类（keys：行内代码显示成键盘按键）
     note?: Record<Lang, string>; // 换掉封面下的通用外链说明
     single_play_link?: boolean; // 封面按钮已经够用：作者框里不再重复「去某某玩」
+    noreferrer?: boolean; // 去原页玩的链接加 rel="noopener noreferrer"（不把本站地址带给对方）
     title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string>;
   };
   cover?: string; // 卡片图（素材地址），不写用作者封面
@@ -79,7 +80,12 @@ for (const [id, r] of Object.entries(reviews)) {
   const p = plays.get(id);
   if (!p) throw new Error(`reviews.json 里的 ${id} 在试玩记录里找不到`);
   for (const g of r.group ?? []) if (!MODELS.some((m) => m.group === g)) throw new Error(`${id} 的 group 写了 ${g}，只能是 ${MODELS.map((m) => m.group).join('、')}`);
-  for (const g of r.pin ?? []) if (!r.group?.includes(g)) throw new Error(`${id} 的 pin 写了 ${g}，但 group 里没有：只能在自己归属的模型页置顶`);
+  for (const [g, n] of Object.entries(r.pin ?? {})) {
+    if (!r.group?.includes(g)) throw new Error(`${id} 的 pin 写了 ${g}，但 group 里没有：只能在自己归属的模型页置顶`);
+    if (!Number.isInteger(n) || n < 1) throw new Error(`${id} 的 pin.${g} 写了 ${n}：写从 1 开始的名次（1 = 第一张）`);
+  }
+  // 有源码仓库的：只收 https 地址，并写明许可证
+  if (p.source_url !== undefined && (!/^https:\/\/\S+$/.test(p.source_url) || !p.license)) throw new Error(`${id} 写了 source_url，但不是 https 地址或没写 license：两项一起在收录表补齐`);
   // 等核实资料的占位（«待补…»）不许生成上线
   const hole = /«待补[^»]*»/.exec(JSON.stringify([r, p]));
   if (hole) throw new Error(`${id} 还有占位 ${hole[0]}：等核实资料补进收录表 / gen/reviews/${id}.json 再生成`);
@@ -95,6 +101,16 @@ for (const [id, r] of Object.entries(reviews)) {
   const played = p.played === true && !!p.scores;
   if (!played && p.scores) throw new Error(`${id} 没标已试玩却有编辑分`);
   entries.push({ id, p, r, score: played ? overall(p.scores!) : '', no: '', played, pop: p.community?.rating_count ?? 0 });
+}
+// 同一个模型页的置顶名次不能重复
+for (const m of MODELS) {
+  const taken = new Map<number, string>();
+  for (const e of entries) {
+    const n = e.r.pin?.[m.group];
+    if (n === undefined) continue;
+    if (taken.has(n)) throw new Error(`${taken.get(n)} 和 ${e.id} 都写了 pin.${m.group} = ${n}：同一页的置顶名次不能重复`);
+    taken.set(n, e.id);
+  }
 }
 // 机台号：按收录日期、再按 id，固定下来
 entries.sort((a, b) => a.r.added.localeCompare(b.r.added) || a.id.localeCompare(b.id)).forEach((e, i) => (e.no = String(i + 1).padStart(2, '0')));
@@ -157,7 +173,7 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
 };
 const uiFor = (l: Lang) => {
   // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, ...common } = ui[l];
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, ...common } = ui[l];
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -181,10 +197,10 @@ const srcDir = join(here, 'src');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const LIST: Record<string, (l: Lang) => Entry[]> = {
   '': () => [...entries].sort((a, b) => Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)),
-  // 模型页：短评 pin 写了这一页的排第一（头牌），其余照常按分数
+  // 模型页：短评 pin 写了这一页的按名次排在最前（头牌），其余照常按分数
   ...Object.fromEntries(MODELS.map((m) => {
-    const pinned = (e: Entry) => Number(e.r.pin?.includes(m.group) ?? false);
-    return [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort((a, b) => pinned(b) - pinned(a) || byScore(a, b))];
+    const rank = (e: Entry) => e.r.pin?.[m.group] ?? Infinity;
+    return [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort((a, b) => (rank(a) === rank(b) ? 0 : rank(a) < rank(b) ? -1 : 1) || byScore(a, b))];
   })),
   '/new': () => [...entries].sort(byNew),
   '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
@@ -244,7 +260,7 @@ for (const l of LANGS) {
     const d = e.r.detail;
     if (!d) continue;
     // 正文里的网址只能是收录表里这一款记下的（原页面、作者页、评论来源、简介出处、模型依据），防止手写错链接
-    const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
+    const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', e.p.source_url ?? '', ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
     for (const u of d.body[l].match(/https?:\/\/[^\s)]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
     if (e.p.needs_webgpu && (!/^https:\/\//.test(e.p.needs_webgpu_source ?? '') || !(e.p.needs_webgpu_quote ?? '').includes('WebGPU'))) throw new Error(`${e.id} 写了 needs_webgpu，但没记出处：在收录表补 needs_webgpu_source（https 网址）和 needs_webgpu_quote（写明 WebGPU 的原文）`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
@@ -254,6 +270,9 @@ for (const l of LANGS) {
       ...(d.h1_keep ? h1Parts(e.id, d.h1[l], d.h1_keep[l]) : {}),
       ...(d.prose_class ? { prose_class: d.prose_class } : {}),
       ...(d.single_play_link ? { single_play_link: true } : {}),
+      ...(d.noreferrer ? { noreferrer: true } : {}),
+      // 正文里有表格的详情页才内联表格样式（不进全站共享的 style.css）
+      ...(/^\|(\s*:?-+:?\s*\|)+\s*$/m.test(d.body[l]) ? { has_table: true } : {}),
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
       play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
       embed_note: d.note?.[l] ?? (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),
@@ -271,6 +290,8 @@ for (const l of LANGS) {
         ...(covers[e.id]?.fit === 'cover' ? { cover_fill: true } : {}),
         community: e.p.community?.rating ? ui[l].community_rating.replace('{r}', String(e.p.community.rating)).replace('{n}', String(e.p.community.rating_count)).replace('{p}', platformName(e.p)) : '',
         community_src: e.p.community?.sources?.[0] ?? '',
+        // 收录表写了源码仓库的才有（作者公开源码，如 MIT）
+        ...(e.p.source_url ? { source_url: e.p.source_url, source_text: ui[l].source_code.replace('{l}', e.p.license!) } : {}),
       },
       related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), href: href(x, l), external: !x.r.detail })),
     };

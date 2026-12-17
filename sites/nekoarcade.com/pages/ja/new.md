@@ -100,6 +100,20 @@
     "tab": "new",
     "cards": [
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/ja/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "swingverse.app",
+        "blurb": "ManhattanとSunset Cityの夕焼けの高層ビル街をスイング、急降下、ロープ加速で飛び回り、17個のリングを回るタイムアタックに挑む。"
+      },
+      {
         "no": "137",
         "title": "Aftershock",
         "author": "Matt Shumer",
@@ -773,20 +787,6 @@
         "platform": "itch.io",
         "ext": "itch.io",
         "blurb": "クレヨンのスケッチブックで遊ぶワンボタンのリズム釣り。湖の魚を2種釣り上げ、4つの図鑑を覗き込みました。"
-      },
-      {
-        "no": "90",
-        "title": "なんでもキャノン",
-        "author": "だいこんだいこん",
-        "model": "ChatGPT / Codex",
-        "score": "4.0",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-nandemo-cannon-asobiai.25c730c28e.jpg",
-        "href": "/ja/games/nandemo-cannon-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "asobiai.games",
-        "blurb": "冷蔵庫や洗濯機、ぬいぐるみまで大砲で枠内へ積み上げる物理ゲーム。15発すべて撃ち切って2080点を記録しました。"
       }
     ],
     "pagination": {

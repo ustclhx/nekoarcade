@@ -6,20 +6,21 @@
       <h1>{{#if content.h1_parts}}{{#each content.h1_parts as p}}{{#if p.keep}}<span class="nowrap">{{ p.text }}</span>{{else}}{{ p.text }}{{/if}}{{/each}}{{else}}{{ content.h1 }}{{/if}}</h1>
       <p class="lead">{{ content.lead }}</p>
     </div>
-    <div class="d-play">
-      <a class="outshot" href="{{ content.g.url }}" target="_blank" rel="noopener">
+    <div class="d-play">{{#if content.g.cover_fill}}<style>.outshot .play{top:10px;transform:translateX(-50%)}@media (max-width:767px){.outshot .play{top:auto;bottom:12px}}</style>{{/if}}
+      <a class="outshot" href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}">
         {{#if content.g.cover}}<img src="{{ content.g.cover }}" alt="{{ content.cover_alt }}" width="630" height="500"{{#if content.g.cover_fill}} class="fill"{{/if}}>{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
         <span class="btn play">{{ content.play_label }} ↗</span>
       </a>
       {{#if content.tip}}<p class="stage-tip">{{ content.tip }}</p>{{/if}}
       <div class="credit">
         <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>
-        <p class="credit-links">{{#if content.single_play_link}}<a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{else}}<a href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{/if}}</p>
+        <p class="credit-links">{{#if content.single_play_link}}<a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{else}}<a href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{/if}}</p>{{#if content.g.source_url}}
+        <p class="credit-links"><a href="{{ content.g.source_url }}" target="_blank" rel="noopener">{{ content.g.source_text }} ↗</a></p>{{/if}}
       </div>
       <p class="embed-note">{{ content.embed_note }}</p>
     </div>
     <div class="d-social">{{> partials/social}}</div>
-    <div class="d-prose prose{{#if content.prose_class}} {{ content.prose_class }}{{/if}}">{{{ page.html }}}</div>
+    <div class="d-prose prose{{#if content.prose_class}} {{ content.prose_class }}{{/if}}">{{#if content.has_table}}<style>.prose table{display:block;max-width:100%;overflow-x:auto;border-collapse:separate;border-spacing:0;margin:0 0 8px;font-size:15px;line-height:1.5}.prose table[data-fade]{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent)}.prose th,.prose td{border:0 solid var(--line);border-width:0 2px 2px 0;padding:6px 10px;text-align:left;vertical-align:top;min-width:7em}.prose thead th{border-top-width:2px;background:var(--panel);font-weight:700}.prose tr>:first-child{position:sticky;left:0;z-index:1;border-left-width:2px;background:var(--bg);font-weight:700}.prose thead tr>:first-child{background:var(--panel)}</style>{{/if}}{{{ page.html }}}{{#if content.has_table}}<script>document.querySelectorAll(".prose table").forEach(function(t){function f(){t.toggleAttribute("data-fade",t.scrollLeft+t.clientWidth<t.scrollWidth-2)}f();t.addEventListener("scroll",f,{passive:true});addEventListener("resize",f)})</script>{{/if}}</div>
     <div class="d-comments">{{> partials/comments}}</div>
   </div>
   <div class="d-side">
