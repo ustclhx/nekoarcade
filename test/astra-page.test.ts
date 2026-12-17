@@ -178,27 +178,39 @@ test('Astra 游戏缺出处或打不开时生成报错，并说明怎么改', ()
   assert.match(error, /收录表 model 写的是「GPT-6\.3」/);
 });
 
-// 头牌：短评 pin 写了 astra 的排在 Astra 页第一张（12-16 主人批准 item 329：Aftershock 置顶并链站内详情页）
-test('Astra 页三语第一张卡是 Aftershock，链到站内详情页', () => {
+// 头牌：短评 pin 按名次排在 Astra 页最前（12-16 事项 329：Aftershock 第 1 张；12-17 事项 343：Swingverse 第 2 张），都链站内详情页
+test('Astra 页三语前两张卡依次是 Aftershock、Swingverse，都链到站内详情页', () => {
   const pages = join(site, 'pages');
   for (const prefix of Object.values(LANGS)) {
-    const [first] = page(pages, `${prefix}${PATH}`).content.cards;
+    const [first, second] = page(pages, `${prefix}${PATH}`).content.cards;
     assert.equal(first?.href, `${prefix}/games/aftershock`, `${prefix}${PATH} 第一张卡应是 Aftershock 的站内详情页`);
+    assert.equal(second?.href, `${prefix}/games/swingverse`, `${prefix}${PATH} 第二张卡应是 Swingverse 的站内详情页`);
     assert.equal(first?.external, false);
+    assert.equal(second?.external, false);
   }
 });
 
-test('pin：置顶的排第一，其余照常按分数；pin 只能写自己 group 里的页', () => {
-  const games = fake(3);
-  games[2] = { ...games[2], review: { ...fixture.review, pin: ['astra'] } };
+test('pin：按名次排在最前（名次小的在前），其余照常按分数；pin 只能写自己 group 里的页，名次不能重复', () => {
+  const games = fake(4);
+  games[3] = { ...games[3], review: { ...fixture.review, pin: { astra: 1 } } };
+  games[1] = { ...games[1], review: { ...fixture.review, pin: { astra: 2 } } };
   const { ok, error, pages } = build('pin', games);
   assert.ok(ok, error);
   for (const prefix of Object.values(LANGS)) {
-    assert.deepEqual(page(pages, `${prefix}${PATH}`).content.cards.map((c) => c.href), [games[2], games[0], games[1]].map((g) => g.play.url), prefix);
+    assert.deepEqual(page(pages, `${prefix}${PATH}`).content.cards.map((c) => c.href), [games[3], games[1], games[0], games[2]].map((g) => g.play.url), prefix);
   }
   const wrong = fake(1);
-  wrong[0] = { ...wrong[0], review: { ...fixture.review, pin: ['claude'] } };
+  wrong[0] = { ...wrong[0], review: { ...fixture.review, pin: { claude: 1 } } };
   const bad = build('pin-wrong', wrong);
   assert.ok(!bad.ok, 'pin 写了不属于自己的页应报错');
   assert.match(bad.error, /pin 写了 claude，但 group 里没有/);
+  const twice = fake(2).map((g) => ({ ...g, review: { ...fixture.review, pin: { astra: 1 } } }));
+  const dup = build('pin-dup', twice);
+  assert.ok(!dup.ok, '两款写了同一个名次应报错');
+  assert.match(dup.error, /同一页的置顶名次不能重复/);
+  const zero = fake(1);
+  zero[0] = { ...zero[0], review: { ...fixture.review, pin: { astra: 0 } } };
+  const z = build('pin-zero', zero);
+  assert.ok(!z.ok, '名次写 0 应报错');
+  assert.match(z.error, /写从 1 开始的名次/);
 });

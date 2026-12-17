@@ -7,14 +7,15 @@
       <p class="lead">{{ content.lead }}</p>
     </div>
     <div class="d-play">
-      <a class="outshot" href="{{ content.g.url }}" target="_blank" rel="noopener">
+      <a class="outshot" href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}">
         {{#if content.g.cover}}<img src="{{ content.g.cover }}" alt="{{ content.cover_alt }}" width="630" height="500"{{#if content.g.cover_fill}} class="fill"{{/if}}>{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
         <span class="btn play">{{ content.play_label }} ↗</span>
       </a>
       {{#if content.tip}}<p class="stage-tip">{{ content.tip }}</p>{{/if}}
       <div class="credit">
         <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>
-        <p class="credit-links">{{#if content.single_play_link}}<a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{else}}<a href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{/if}}</p>
+        <p class="credit-links">{{#if content.single_play_link}}<a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{else}}<a href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{/if}}</p>
+        {{#if content.g.source_url}}<p class="credit-links"><a href="{{ content.g.source_url }}" target="_blank" rel="noopener">{{ content.g.source_text }} ↗</a></p>{{/if}}
       </div>
       <p class="embed-note">{{ content.embed_note }}</p>
     </div>

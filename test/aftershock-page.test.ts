@@ -43,6 +43,8 @@ test('Aftershock 这一页专有的排版：H1 里 GPT-6.3 Astra 不断开、封
   for (const prefix of Object.values(LANGS)) {
     const { meta } = page(`${prefix}/games/aftershock`);
     const c = meta.content;
+    assert.ok(!('noreferrer' in c), 'Aftershock 不加 noreferrer（输出不变）');
+    assert.ok(!('source_url' in c.g), 'Aftershock 没有源码仓库');
     const parts = c.h1_parts as { text: string; keep?: boolean }[];
     assert.equal(parts.map((p) => p.text).join(''), c.h1, '拆开的 H1 拼回去要和 content.h1 一样');
     const kept = parts.filter((p) => p.keep).map((p) => p.text);
@@ -54,10 +56,11 @@ test('Aftershock 这一页专有的排版：H1 里 GPT-6.3 Astra 不断开、封
     assert.equal(c.g.cover_fill, true);
     assert.doesNotMatch(c.embed_note, /Play on|遊ぶ|去 Spawn 玩/, '封面下的说明不再重复「去 Spawn 玩」');
   }
-  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !f.endsWith('aftershock.md'))) {
+  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !/(aftershock|swingverse)\.md$/.test(f))) {
     const { content } = (parsePage(read(join(pages, f))) as { meta: Record<string, any> }).meta;
-    for (const k of ['h1_parts', 'prose_class', 'single_play_link']) assert.ok(!(k in content), `${f} 不该有 ${k}`);
+    for (const k of ['h1_parts', 'prose_class', 'single_play_link', 'noreferrer']) assert.ok(!(k in content), `${f} 不该有 ${k}`);
     assert.ok(!('cover_fill' in content.g), `${f} 不该有 cover_fill`);
+    assert.ok(!('source_url' in content.g), `${f} 不该有 source_url（只给收录表写了源码仓库的游戏）`);
   }
 });
 

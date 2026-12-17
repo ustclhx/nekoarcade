@@ -1,0 +1,64 @@
+{
+  "added": "2026-12-17",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "pin": {
+    "astra": 2
+  },
+  "blurb": {
+    "en": "«待补：evidence.md 到了再写»",
+    "ja": "«待补：evidence.md 到了再写»",
+    "zh": "«待补：evidence.md 到了再写»"
+  },
+  "detail": {
+    "title": {
+      "en": "Swingverse Game: 3D Swinging Parkour Made with GPT-6.3 Astra",
+      "ja": "Swingverse｜GPT-6.3 Astraで作った3Dスイングブラウザゲーム - Neko Arcade",
+      "zh": "Swingverse：用 GPT-6.3 Astra 做的 3D 城市荡绳跑酷网页游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "Swingverse browser game review: Jake Fitzgerald's open-world 3D city swinging game made with GPT-6.3 Astra. Controls, maps, racing tips and AI play notes.",
+      "ja": "SwingverseはJake FitzgeraldさんがGPT-6.3 AstraとThree.jsで作った、街をスイングで飛び回る3Dブラウザゲーム。操作方法、マップ、レースのコツ、AIによる試遊レビューをまとめました。",
+      "zh": "Swingverse 是 Jake Fitzgerald 用 GPT-6.3 Astra 和 Three.js 做的 3D 开放世界城市荡绳跑酷网页游戏。这里有操作对照、两张地图、竞速技巧和我们的 AI 试玩评测。"
+    },
+    "h1": {
+      "en": "Swingverse: A 3D City Swinging Browser Game Made with GPT-6.3 Astra",
+      "ja": "Swingverse：GPT-6.3 Astra製、街を飛び回る3Dスイングブラウザゲーム",
+      "zh": "Swingverse：GPT-6.3 Astra 做的 3D 城市荡绳跑酷网页游戏"
+    },
+    "h1_keep": {
+      "en": [
+        "GPT-6.3 Astra"
+      ],
+      "ja": [
+        "GPT-6.3 Astra",
+        "3Dスイングブラウザゲーム"
+      ],
+      "zh": [
+        "GPT-6.3 Astra",
+        "3D 城市荡绳跑酷",
+        "网页游戏"
+      ]
+    },
+    "prose_class": "keys",
+    "single_play_link": true,
+    "noreferrer": true,
+    "note": {
+      "en": "You play Swingverse on Jake Fitzgerald's own site. This page links there and doesn't host the game.",
+      "ja": "SwingverseはJake Fitzgeraldさん本人のサイトで遊べます。このページにはゲーム本体を置かず、リンクだけを載せています。",
+      "zh": "Swingverse 在 Jake Fitzgerald 自己的网站上玩，本页只放链接，不放游戏本体。"
+    },
+    "lead": {
+      "en": "«待补：evidence.md 到了再写»",
+      "ja": "«待补：evidence.md 到了再写»",
+      "zh": "«待补：evidence.md 到了再写»"
+    },
+    "body": {
+      "en": "«待补：evidence.md 到了再写»",
+      "ja": "«待补：evidence.md 到了再写»",
+      "zh": "«待补：evidence.md 到了再写»"
+    }
+  }
+}

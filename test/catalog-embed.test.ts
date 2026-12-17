@@ -13,12 +13,17 @@ const approvals = existsSync(join(dir, 'owner-approvals.json')) ? (JSON.parse(re
 
 // Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（12-16 saas总管 定）：原页或框架地址的主机是 spawn.co 或它的子域，就不许 embed=yes。
 // 按解析后的主机名判断，respawn.com 这类名字里带 spawn 的不算。
-const isSpawnHost = (url: string) => {
+const isHost = (url: string, host: string) => {
   // 主机名末尾的点（DNS 根，spawn.co.）去掉再比
-  try { const h = new URL(url).hostname.toLowerCase().replace(/\.+$/, ''); return h === 'spawn.co' || h.endsWith('.spawn.co'); } catch { return false; }
+  try { const h = new URL(url).hostname.toLowerCase().replace(/\.+$/, ''); return h === host || h.endsWith(`.${host}`); } catch { return false; }
 };
+const isSpawnHost = (url: string) => isHost(url, 'spawn.co');
 const urlsIn = (text: string) => text.match(/https?:\/\/[^\s"'<>)）」”]+/gi) ?? [];
-const onSpawn = (r: { url?: string; frame_loads_evidence?: string }) => [r.url ?? '', ...urlsIn(r.frame_loads_evidence ?? '')].some(isSpawnHost);
+const onHost = (host: string) => (r: { url?: string; frame_loads_evidence?: string }) => [r.url ?? '', ...urlsIn(r.frame_loads_evidence ?? '')].some((u) => isHost(u, host));
+const onSpawn = onHost('spawn.co');
+// Swingverse 官网只许自己和 X 嵌入（12-17 saas总管 定，事项 343）：响应头 content-security-policy: frame-ancestors 'self' https://x.com https://twitter.com https://*.x.com https://*.twitter.com
+// （2026-12-17 curl -sIL https://swingverse.app 实测）。原页或框架地址在 swingverse.app 或它的子域，就不许 embed=yes。
+const onSwingverse = onHost('swingverse.app');
 
 test('Spawn 判定按主机名：spawn.co 和子域算，名字相似的别的域名不算', () => {
   for (const u of ['https://spawn.co/@a/b', 'https://www.spawn.co/@mattshumer/aftershock', 'https://wall.spawn.co/w/1', 'https://WWW.SPAWN.CO/x']) assert.ok(isSpawnHost(u), u);
@@ -33,6 +38,12 @@ test('Spawn 判定按主机名：spawn.co 和子域算，名字相似的别的�
   assert.ok(onSpawn({ url: 'https://example.com/g', frame_loads_evidence: '实测 Https://wall.spawn.co/w/1 能加载' }), '证据里协议大小写混写');
 });
 
+test('swingverse.app 判定按主机名：本域和子域算，名字相似的别的域名不算', () => {
+  for (const u of ['https://swingverse.app', 'https://swingverse.app/?map=sunset', 'https://www.swingverse.app/', 'https://SWINGVERSE.APP./x']) assert.ok(onSwingverse({ url: u }), u);
+  for (const u of ['https://github.com/earthtojake/swingverse', 'https://swingverse.app.example.com/', 'https://notswingverse.app/', 'https://example.com/?u=swingverse.app']) assert.ok(!onSwingverse({ url: u }), u);
+  assert.ok(onSwingverse({ url: 'https://example.com/g', frame_loads_evidence: '实测 HTTPS://swingverse.app/ 被 frame-ancestors 拦下' }), '框架地址在 swingverse.app 也算');
+});
+
 for (const f of files) {
   test(`${f}：能否嵌入的依据合格`, () => {
     for (const line of readFileSync(join(dir, f), 'utf8').split('\n')) {
@@ -40,6 +51,7 @@ for (const f of files) {
       const r = JSON.parse(line);
       const where = `${f} 里的 ${r.id}`;
       if (onSpawn(r)) assert.notEqual(r.embed, 'yes', `${where}：Spawn 上的游戏不许站内嵌入，把 embed 改成 no——Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）`);
+      if (onSwingverse(r)) assert.notEqual(r.embed, 'yes', `${where}：swingverse.app 的游戏不许站内嵌入，把 embed 改成 no——官网响应头 frame-ancestors 只许它自己和 x.com / twitter.com 嵌入（2026-12-17 curl -sIL https://swingverse.app 实测）`);
       if (r.embed !== 'yes') continue;
       assert.ok(BASIS.includes(r.embed_basis), `${where}：embed=yes 要写 embed_basis（${BASIS.join(' / ')}）；只是能在框架里加载的，embed 写 no，加载情况记在 frame_loads`);
       if (r.embed_basis === 'owner_approved') {
