@@ -37,6 +37,8 @@ test('Swingverse 详情页：三语外链去 swingverse.app 玩、署名作者�
     assert.ok(!('tip' in c), `${path}：没记 WebGPU 要求，不出提示`);
     assert.match(body, AI[l], `${path} 正文要写明是 AI 试玩`);
     assert.doesNotMatch(body, /<iframe/i, `${path} 不放 iframe`);
+    assert.doesNotMatch(`${meta.description} ${c.lead} ${body}`, /Codex/i, `${path}：Codex 只出自第三方转述，页面不写`);
+    assert.match(body, /307,918 total players/, `${path}：玩家数照游戏内排行榜写，带日期`);
     const head = `${meta.title} ${c.h1}`;
     assert.match(head, /GPT-6\.3 Astra/, path);
     assert.doesNotMatch(head, /official|公式|官方/i, `${path} 不能写得像官方页面`);

@@ -132,6 +132,9 @@ h3{font-size:18px;font-weight:700}
 .prose h2{margin:32px 0 12px}
 .prose h3{margin:24px 0 8px}
 .prose p,.prose li{margin:0 0 12px}
+.prose table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:0 0 16px;font-size:15px;line-height:1.5}
+.prose th,.prose td{border:2px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;min-width:7em}
+.prose th{background:var(--panel);font-weight:700}
 details{background:var(--panel);border:2px solid var(--line);border-radius:var(--r);margin:0 0 8px;max-width:820px}
 summary{cursor:pointer;min-height:48px;display:flex;align-items:center;padding:8px 16px;font-weight:600;list-style:none}
 summary::-webkit-details-marker{display:none}

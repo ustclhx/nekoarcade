@@ -218,12 +218,12 @@
         "external": false
       },
       {
-        "no": "101",
-        "title": "Fill to the Line",
-        "model": "Claude Code",
-        "score": "4.2",
-        "cover": "/_a/cover-fill-to-the-line.d4674d18b7.png",
-        "href": "/zh/games/fill-to-the-line",
+        "no": "138",
+        "title": "Swingverse",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/zh/games/swingverse",
         "external": false
       }
     ]

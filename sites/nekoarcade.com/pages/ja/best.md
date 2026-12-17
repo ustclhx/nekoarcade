@@ -170,6 +170,20 @@
         "blurb": "前衛1匹＋ベンチ2匹で戦う日英切替対応のサイバーパンク猫ローグライクカードゲームで、チュートリアル戦をHP16対0で制しブースター戦1階ではATK12まで強化して16ターン目まで戦いました。"
       },
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/ja/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "swingverse.app",
+        "blurb": "夕焼けのManhattanとSunset Cityでビルの間をスイングし、急降下とロープの加速でチェックポイントを目指しました。"
+      },
+      {
         "no": "128",
         "title": "Wardian: Worlds Under Glass",
         "author": "Atlas",
@@ -364,20 +378,6 @@
         "platform": "asobiai.games",
         "ext": "asobiai.games",
         "blurb": "1階で囲まれてやられたあと、やり直して地下3階まで潜れた、スマホでもすごく遊びやすいマス目ローグライク。"
-      },
-      {
-        "no": "51",
-        "title": "Prompt Panic",
-        "author": "Deep Byte",
-        "model": "Claude",
-        "score": "4.0",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
-        "href": "/ja/games/prompt-panic",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "絵タイルや詩の言葉で注文をさばき、変な依頼は断るシフト制ゲームで、4連続星3を取って5シフト目まで突っ走りました。"
       }
     ]
   },

@@ -100,6 +100,20 @@
     "tab": "new",
     "cards": [
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/zh/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "在 swingverse.app",
+        "blurb": "我们在落日下的 Manhattan 和 Sunset City 高楼间荡绳、俯冲、拉索加速，冲向竞速检查点。"
+      },
+      {
         "no": "137",
         "title": "Aftershock",
         "author": "Matt Shumer",
@@ -773,20 +787,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "在蜡笔素描本里按单键踩节奏钓鱼，我们在湖泊图鉴里钓上了两条文具主题鱼，还翻看了四个区域的图鉴。"
-      },
-      {
-        "no": "90",
-        "title": "なんでもキャノン",
-        "author": "だいこんだいこん",
-        "model": "ChatGPT / Codex",
-        "score": "4.0",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-nandemo-cannon-asobiai.25c730c28e.jpg",
-        "href": "/zh/games/nandemo-cannon-asobiai",
-        "external": false,
-        "platform": "asobiai.games",
-        "ext": "在 asobiai.games",
-        "blurb": "把冰箱、洗衣机、椅子和泰迪熊统统塞进大炮往框里叠的物理计分游戏，我们打完 15 发稳稳叠出 2080 分。"
       }
     ],
     "pagination": {

@@ -130,6 +130,20 @@
         "blurb": "我们用火箭筒把 7 层酒店轰到倒塌、街道被淹的 3D 城市拆楼沙盒。"
       },
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/zh/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "在 swingverse.app",
+        "blurb": "我们在落日下的 Manhattan 和 Sunset City 高楼间荡绳、俯冲、拉索加速，冲向竞速检查点。"
+      },
+      {
         "no": "129",
         "title": "Alpenrush • St. Gallen",
         "author": "Andreas Goeldi",

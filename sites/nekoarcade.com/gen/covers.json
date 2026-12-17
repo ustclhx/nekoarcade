@@ -539,5 +539,10 @@
     "from": "https://www.spawn.co/api/og/box?owner=mattshumer&game=aftershock&pic=face&k=um8z1s",
     "fit": "cover",
     "card": "/_a/card-aftershock.9d07fb531f.jpg"
+  },
+  "swingverse": {
+    "src": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+    "from": "https://swingverse.app/share.jpg?v=ae3bb2d9f4",
+    "fit": "cover"
   }
 }

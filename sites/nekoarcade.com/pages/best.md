@@ -170,6 +170,20 @@
         "blurb": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1."
       },
       {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "on swingverse.app",
+        "blurb": "We swung between sunset skyscrapers in Manhattan and Sunset City, diving and zipping toward race checkpoints."
+      },
+      {
         "no": "128",
         "title": "Wardian: Worlds Under Glass",
         "author": "Atlas",
@@ -364,20 +378,6 @@
         "platform": "asobiai.games",
         "ext": "on asobiai.games",
         "blurb": "We got cornered on floor one before restarting and making it down to B3F in this phone-friendly bump-to-attack grid roguelike."
-      },
-      {
-        "no": "51",
-        "title": "Prompt Panic",
-        "author": "Deep Byte",
-        "model": "Claude",
-        "score": "4.0",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-prompt-panic.562190a8aa.png",
-        "href": "/games/prompt-panic",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Match picture tiles and poem words while dodging bad requests and last-minute changes: we three-starred four shifts straight into shift five."
       }
     ]
   },
