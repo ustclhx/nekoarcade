@@ -26,12 +26,33 @@
   <h1>{{#if content.h1_head}}<span class="h1-head">{{ content.h1_head }}</span>{{ content.h1_tail }}{{else}}{{ content.h1 }}{{/if}}</h1>
   <p class="lead">{{ content.lead }}</p>
 </section>{{/if}}
-{{#if content.models}}<section class="wrap models">
+{{#if content.tools}}<section class="wrap tbs" aria-labelledby="tb-h" data-tb="{{ content.tools.src }}" data-t-count="{{ content.tools.count }}" data-t-count-one="{{ content.tools.count_one }}" data-t-on="{{ content.tools.tag_on }}" data-t-off="{{ content.tools.tag_off }}" data-t-off-sr="{{ content.tools.tag_off_sr }}" data-t-phone="{{ content.tools.tag_phone }}" data-t-score="{{ content.tools.score_title }}">
+  <h2 class="sr" id="tb-h">{{ content.models_h2 }}</h2>
+  <div class="tb">
+    <div class="tb-q"><label class="sr" for="tb-q">{{ content.tools.search_label }}</label><input id="tb-q" type="search" placeholder="{{ content.tools.search }}" autocomplete="off" enterkeyhint="done" data-q><button type="button" class="tb-x" data-clear aria-label="{{ content.tools.clear }}" hidden>×</button><button type="button" class="tb-done" data-done>{{ content.tools.done }}</button></div>
+    <button type="button" class="tb-t" aria-pressed="false" data-f="on">{{ content.tools.here }}</button>
+    <button type="button" class="tb-t" aria-pressed="false" data-f="ph">{{ content.tools.phone }}</button>
+    <button type="button" class="tb-fb" aria-label="{{ content.tools.filters }}" aria-expanded="false" aria-controls="tb-p" data-open><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true"><path d="M3 7h18M3 17h18M8 4v6M16 14v6"/></svg><span class="tb-n" data-n hidden></span></button>
+    <div class="tb-bd" data-close hidden></div>
+    <div class="tb-p" id="tb-p" aria-label="{{ content.tools.filters }}" data-panel>
+      <p class="tb-ph"><b>{{ content.tools.filters }}</b><button type="button" class="tb-c" data-close aria-label="{{ content.tools.close }}">×</button></p>
+      <label><span>{{ content.tools.model }}</span><select data-s="m"><option value="">{{ content.tools.all_models }}</option>{{#each content.tools.models as m}}<option value="{{ m.v }}">{{ m.label }}</option>{{/each}}</select></label>
+      <label><span>{{ content.tools.genre }}</span><select data-s="g"><option value="">{{ content.tools.all_genres }}</option>{{#each content.tools.genres as g}}<option value="{{ g.v }}">{{ g.label }}</option>{{/each}}</select></label>
+      <label><span>{{ content.tools.sort }}</span><select data-s="o"><option value="">{{ content.tools.default }}</option><option value="top">{{ content.tools.top }}</option><option value="new">{{ content.tools.new }}</option></select></label>
+      <p class="tb-links">{{#each content.tools.topics as m}}<a href="{{ m.href }}" aria-label="{{ m.label }}">{{ m.text }} →</a>{{/each}}</p>
+      <p class="tb-pa"><button type="button" class="btn-line" data-preset>{{ content.tools.reset }}</button><button type="button" class="btn" data-apply>{{ content.tools.show }}</button></p>
+    </div>
+  </div>
+  <p class="tb-st" data-st hidden><span data-count aria-live="polite"></span><button type="button" class="tb-r" data-reset>{{ content.tools.reset }}</button></p>
+  <p class="tb-st" data-err hidden><span>{{ content.tools.fail }}</span><button type="button" class="tb-r" data-retry>{{ content.tools.retry }}</button></p>
+  <template data-none><div class="empty"><span class="cat" data-state="sleep"></span><p>{{ content.tools.none }}</p><button type="button" class="btn-line" data-reset>{{ content.tools.clear_all }}</button></div></template>
+  <template data-more><p class="tb-more"><button type="button" class="btn-line" data-more>{{ content.tools.more }}</button></p></template>
+</section>{{else}}{{#if content.models}}<section class="wrap models">
   <h2>{{ content.models_h2 }}</h2>
   <div class="model-row">
     {{#each content.models as m}}<a class="model" href="{{ m.href }}"><span class="model-name">{{ m.name }}</span><span class="model-n">{{ m.count }}</span></a>{{/each}}
   </div>
-</section>{{/if}}
+</section>{{/if}}{{/if}}
 <section class="wrap" aria-labelledby="grid-h">
   <h2 class="sr" id="grid-h">{{ content.grid_label }}</h2>
   {{#if content.cards}}<div class="grid">
@@ -41,7 +62,8 @@
     {{#if content.pagination.previous}}<a class="btn-line" href="{{ content.pagination.previous.href }}" rel="prev" aria-label="{{ content.pagination.previous.label }}">{{ content.pagination.previous.text }}</a>{{/if}}
     {{#each content.pagination.pages as p}}<a class="btn-line" href="{{ p.href }}" aria-label="{{ p.label }}"{{#if p.current}} aria-current="page"{{/if}}>{{ p.number }}</a>{{/each}}
     {{#if content.pagination.next}}<a class="btn-line" href="{{ content.pagination.next.href }}" rel="next" aria-label="{{ content.pagination.next.label }}">{{ content.pagination.next.text }}</a>{{/if}}
-  </nav>{{/if}}
+  </nav>{{/if}}{{#if content.all_link}}
+  <p class="all-link"><a class="btn-line" href="{{ content.all_link.href }}">{{ content.all_link.text }} →</a></p>{{/if}}
 </section>
 {{#if content.rules}}<section class="wrap rules">
   <h2><span class="idx">01</span>{{ content.rules_h2 }}</h2>

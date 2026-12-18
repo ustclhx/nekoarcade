@@ -5,6 +5,7 @@
   <p class="no"><span class="px">No.{{ c.no }}</span>{{#if c.score}}<b title="{{ content.ui.score_title }}">{{ c.score }}</b>{{/if}}</p>
   <div class="card-no px">No.{{ c.no }}</div>
   <h3 class="card-title"><a href="{{ c.href }}" title="{{ c.title }}"{{#if c.external}} target="_blank" rel="noopener"{{/if}}><span>{{ c.title }}</span>{{#if c.external}} <span class="ext" aria-label="{{ c.ext }}">↗</span>{{/if}}</a></h3>
+  {{#if c.tags}}<p class="tags"><span class="tg{{#if c.tags.on}} tg-on{{/if}}">{{#if c.tags.play_sr}}<span aria-hidden="true">{{ c.tags.play }}{{#if c.tags.arrow}}<i> ↗</i>{{/if}}</span><span class="sr">{{ c.tags.play_sr }}</span>{{else}}{{ c.tags.play }}{{/if}}</span>{{#if c.tags.phone}}<span class="tg tg-ph">{{ c.tags.phone }}</span>{{/if}}</p>{{/if}}
   <div class="card-author">{{ c.author }}{{#if c.external}} · {{ c.ext }}{{/if}}</div>
   <div class="card-model">{{ c.model }}</div>
   <div class="card-basis">{{#if c.score}}{{> partials/paw}}{{/if}}{{ c.basis }}</div>

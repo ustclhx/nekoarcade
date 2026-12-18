@@ -43,7 +43,7 @@
       "on_site": "{p}",
       "faq_h2": "よくある質問",
       "how_link": "収録と評価の方法",
-      "contact_link": "掲載・削除の依頼",
+      "contact_link": "お問い合わせ・掲載停止",
       "privacy_link": "プライバシー",
       "terms_link": "利用規約",
       "copyright_link": "著作権",
@@ -110,6 +110,10 @@
       "empty_list": "まだゲームがありません。",
       "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
       "retry": "もう一度試す",
+      "tab_vibe": "バイブコーディング",
+      "vibe_link": "バイブコーディングのゲーム",
+      "submit_link": "ゲームの掲載申請",
+      "sponsor_link": "スポンサーのご相談",
       "prefix": "/ja",
       "home": "/ja"
     },
@@ -127,7 +131,13 @@
         "external": false,
         "platform": "Spawn",
         "ext": "Spawn",
-        "blurb": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した3D都市破壊サンドボックス。"
+        "blurb": "7階建てのホテルにロケットを撃ち込み、崩れて通りが水浸しになるまで壊した3D都市破壊サンドボックス。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        }
       },
       {
         "no": "138",
@@ -141,7 +151,14 @@
         "external": false,
         "platform": "swingverse.app",
         "ext": "swingverse.app",
-        "blurb": "ManhattanとSunset Cityの夕焼けの高層ビル街をスイング、急降下、ロープ加速で飛び回り、17個のリングを回るタイムアタックに挑む。"
+        "blurb": "ManhattanとSunset Cityの夕焼けの高層ビル街をスイング、急降下、ロープ加速で飛び回り、17個のリングを回るタイムアタックに挑む。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true,
+          "phone": "スマホOK"
+        }
       },
       {
         "no": "129",
@@ -157,7 +174,11 @@
         "ext": "agoeldi.com",
         "blurb": "スイス・ザンクトガレンの街を巡る3Dゲーム。大聖堂前の広場で住民と話し、ラリーカーで7つのミッションに挑めます。",
         "source": "https://x.com/agoeldi/status/2131809366533865654",
-        "source_text": "出典：作者の投稿"
+        "source_text": "出典：作者の投稿",
+        "tags": {
+          "on": false,
+          "play": "外部"
+        }
       },
       {
         "no": "131",
@@ -173,7 +194,11 @@
         "ext": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "blurb": "雨の夜の欧州の街でライフルを手に感染者と戦うゾンビFPS。GPT-6.3 Astraで50分、Blenderスクリプト製の80モデルを使って作られています。",
         "source": "https://x.com/TokenGremlin/status/2131546330287784256",
-        "source_text": "出典：作者の投稿"
+        "source_text": "出典：作者の投稿",
+        "tags": {
+          "on": false,
+          "play": "外部"
+        }
       },
       {
         "no": "132",
@@ -190,7 +215,11 @@
         "ext": "1956.litbase.hu",
         "blurb": "1956年11月のブダペスト・コルヴィン通りを守る一人称ウェーブ防衛シューター。GPT-6.3 Astraへの1回の指示で作られ、ランキング、歴史解説、英語・ハンガリー語切替付きです。",
         "source": "https://x.com/bella_artur/status/2131719671632306414",
-        "source_text": "出典：作者の投稿"
+        "source_text": "出典：作者の投稿",
+        "tags": {
+          "on": false,
+          "play": "外部"
+        }
       },
       {
         "no": "133",
@@ -206,7 +235,11 @@
         "ext": "heisei-game-castle.pages.dev",
         "blurb": "GPT-6.3 Astraで約1時間で作られた6本のミニゲーム集。糸通し・チャリ走・電車ラン風の平成レトロ2D版3作と、令和の3Dリメイク版3作を、リアルタイムランキング付きで遊べます。",
         "source": "https://x.com/jigyodebug/status/2131909098488975433",
-        "source_text": "出典：作者の投稿"
+        "source_text": "出典：作者の投稿",
+        "tags": {
+          "on": false,
+          "play": "外部"
+        }
       },
       {
         "no": "134",
@@ -222,7 +255,11 @@
         "ext": "bubbbly.com",
         "blurb": "所持金2,000円で海辺の7-Elevenに入れるゲーム。昼夜も切り替えられます。シーンとキャラクターはBlenderとGPT-6.3 Astraで作られています。",
         "source": "https://x.com/ann_nnng/status/2131697001763148184",
-        "source_text": "出典：作者の投稿"
+        "source_text": "出典：作者の投稿",
+        "tags": {
+          "on": false,
+          "play": "外部"
+        }
       },
       {
         "no": "135",
@@ -239,7 +276,11 @@
         "ext": "games.tslop.org",
         "blurb": "小型潜水艦で光るサンゴや巨大なクジラ、海底のリングを巡る3D海中探索ゲーム。GPT-6.3 Astraで作られています。",
         "source": "https://x.com/theo/status/2131472985521607127",
-        "source_text": "出典：作者の投稿"
+        "source_text": "出典：作者の投稿",
+        "tags": {
+          "on": false,
+          "play": "外部"
+        }
       },
       {
         "no": "136",
@@ -256,10 +297,14 @@
         "ext": "stillwater-aquarium.vercel.app",
         "blurb": "水草の配置やエサやり、水質管理を楽しめる3Dアクアリウム。別の育成タンクで新しい魚を育てて増やせます。GPT-6.3 Astraで作られています。",
         "source": "https://x.com/DeryaTR_/status/2131476340490580220",
-        "source_text": "出典：作者の投稿"
+        "source_text": "出典：作者の投稿",
+        "tags": {
+          "on": false,
+          "play": "外部"
+        }
       }
     ],
-    "modified": "2026-12-17"
+    "modified": "2026-12-18"
   },
   "noindex": false
 }

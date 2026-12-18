@@ -37,7 +37,7 @@
       "on_site": "on {p}",
       "faq_h2": "Questions",
       "how_link": "How we pick and rate games",
-      "contact_link": "Submit or remove a game",
+      "contact_link": "Contact or remove a game",
       "privacy_link": "Privacy",
       "terms_link": "Terms",
       "copyright_link": "Copyright",
@@ -104,14 +104,20 @@
       "empty_list": "No games here yet.",
       "load_fail": "The game didn't load. Check your connection.",
       "retry": "Try again",
+      "tab_vibe": "Vibe coded",
+      "vibe_link": "Vibe-coded games",
+      "submit_link": "Submit a game",
+      "sponsor_link": "Sponsorship",
       "prefix": "",
       "home": "/"
     },
-    "modified": "2026-12-15"
+    "modified": "2026-12-18"
   },
   "noindex": false
 }
 ---
+To list a new game, use the [submit form](/submit) instead.
+
 Use this form to suggest a game, report a problem or ask for removal. Replies appear below the form the next time you open this page in the same browser.
 
 - **Suggesting a game**: send the link to the page where the author published it. We list games whose authors say they used AI, that are free to play and that we can actually play.

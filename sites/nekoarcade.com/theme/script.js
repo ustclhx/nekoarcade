@@ -86,3 +86,300 @@
   window.addEventListener('load', update);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
 })();
+// 首页搜索和筛选（事项 351）：全部是页面里的状态，不改地址栏；全库索引只在第一次用搜索、开关或筛选时读一次
+(function () {
+  var box = document.querySelector('[data-tb]');
+  if (!box) return;
+  var d = document, src = box.getAttribute('data-tb');
+  var tb = box.querySelector('.tb'), qWrap = box.querySelector('.tb-q'), q = box.querySelector('[data-q]');
+  var clearB = box.querySelector('[data-clear]'), doneB = box.querySelector('[data-done]');
+  var openB = box.querySelector('[data-open]'), panel = box.querySelector('[data-panel]'), bd = box.querySelector('.tb-bd'), nBadge = box.querySelector('[data-n]');
+  var st = box.querySelector('[data-st]'), cnt = box.querySelector('[data-count]'), err = box.querySelector('[data-err]');
+  var sel = {};
+  Array.prototype.forEach.call(box.querySelectorAll('[data-s]'), function (s) { sel[s.getAttribute('data-s')] = s; });
+  var gridH = d.getElementById('grid-h'), sec = gridH && gridH.parentNode, grid = sec && sec.querySelector('.grid');
+  if (!grid) return;
+  var pag = sec.querySelector('.pagination'), orig = grid.innerHTML, moreP = null;
+  var wide = window.matchMedia('(min-width:1100px)');
+  var state = { q: '', on: false, ph: false, m: '', g: '', o: '' };
+  var data = null, loading = null, list = [], shown = 0, composing = false, timer = 0;
+  var T = function (k) { return box.getAttribute('data-t-' + k) || ''; };
+  var pawEl = d.querySelector('.card .paw'), PAW = pawEl ? pawEl.outerHTML : '';
+  var label = {};
+  ['m', 'g'].forEach(function (k) { Array.prototype.forEach.call(sel[k].options, function (o) { if (o.value) label[o.value] = o.textContent; }); });
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function norm(s) { s = String(s || ''); try { s = s.normalize('NFKC'); } catch (e) {} return s.toLowerCase(); }
+  // 和 partials/card.html 同一个结构
+  function card(g) {
+    var ext = g.x ? ' target="_blank" rel="noopener"' : '';
+    return '<article class="card"><a class="card-shot" href="' + esc(g.h) + '"' + ext + ' tabindex="-1" aria-hidden="true">' +
+      (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
+      '</a><p class="no"><span class="px">No.' + esc(g.no) + '</span>' + (g.s ? '<b title="' + esc(T('score')) + '">' + esc(g.s) + '</b>' : '') + '</p>' +
+      '<div class="card-no px">No.' + esc(g.no) + '</div>' +
+      '<h3 class="card-title"><a href="' + esc(g.h) + '" title="' + esc(g.t) + '"' + ext + '><span>' + esc(g.t) + '</span>' + (g.x ? ' <span class="ext" aria-label="' + esc(g.ext) + '">↗</span>' : '') + '</a></h3>' +
+      '<p class="tags"><span class="tg' + (g.on ? ' tg-on">' + esc(T('on')) : g.dt ? '"><span aria-hidden="true">' + esc(T('off')) + '<i> ↗</i></span><span class="sr">' + esc(T('off-sr')) + '</span>' : '">' + esc(T('off'))) + '</span>' +
+      (g.ph ? '<span class="tg tg-ph">' + esc(T('phone')) + '</span>' : '') + '</p>' +
+      '<div class="card-author">' + esc(g.a) + (g.x ? ' · ' + esc(g.ext) : '') + '</div><div class="card-model">' + esc(g.m) + '</div>' +
+      '<div class="card-basis">' + (g.s ? PAW : '') + esc(g.bs) + '</div>' +
+      (g.src ? '<p class="card-src"><a href="' + esc(g.src) + '" target="_blank" rel="noopener nofollow">' + esc(g.srt) + ' ↗</a></p>' : '') +
+      '<p class="card-blurb">' + esc(g.b) + '</p></article>';
+  }
+  function hay(g) {
+    if (g._k == null) g._k = norm([g.t, g.a, g.m].concat((g.g || []).map(function (x) { return label[x] || x; }), (g.mg || []).map(function (x) { return label[x] || x; })).join(' '));
+    return g._k;
+  }
+  var byScore = function (a, b) { return (b.pl ? 1 : 0) - (a.pl ? 1 : 0) || (+b.s || 0) - (+a.s || 0) || (b.pp || 0) - (a.pp || 0) || (a.no < b.no ? -1 : a.no > b.no ? 1 : 0); };
+  var byNew = function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : a.no < b.no ? 1 : a.no > b.no ? -1 : 0; };
+  function active() { return !!(state.q || state.on || state.ph || state.m || state.g || state.o); }
+  function load() {
+    if (data) return Promise.resolve(data);
+    if (!loading) {
+      err.hidden = true;
+      loading = fetch(src, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+        .then(function (j) { data = Array.isArray(j) ? j : (j && j.value) || []; return data; }, function (e) { loading = null; throw e; });
+    }
+    return loading;
+  }
+  function compute() {
+    var words = norm(state.q).split(/\s+/).filter(Boolean);
+    var out = data.filter(function (g) {
+      if ((state.on && !g.on) || (state.ph && !g.ph)) return false;
+      if (state.m && (g.mg || []).indexOf(state.m) < 0) return false;
+      if (state.g && (g.g || []).indexOf(state.g) < 0) return false;
+      for (var i = 0; i < words.length; i++) if (hay(g).indexOf(words[i]) < 0) return false;
+      return true;
+    });
+    if (state.o === 'top') out.sort(byScore); else if (state.o === 'new') out.sort(byNew);
+    return out;
+  }
+  function more() {
+    var from = shown;
+    shown = Math.min(list.length, shown + 48);
+    grid.insertAdjacentHTML('beforeend', list.slice(from, shown).map(card).join(''));
+    if (moreP) { moreP.remove(); moreP = null; }
+    if (shown < list.length) {
+      moreP = box.querySelector('template[data-more]').content.firstElementChild.cloneNode(true);
+      grid.after(moreP);
+      moreP.querySelector('button').addEventListener('click', function () {
+        var first = more();
+        if (first) first.focus();
+      });
+    }
+    var cards = grid.querySelectorAll('.card-title a');
+    return from ? cards[from] : null;
+  }
+  function render() {
+    var on = active();
+    st.hidden = !on || !data;
+    if (pag) pag.hidden = on && !!data;
+    if (moreP) { moreP.remove(); moreP = null; }
+    if (!on || !data) { if (grid.getAttribute('data-filtered')) { grid.innerHTML = orig; grid.removeAttribute('data-filtered'); } return; }
+    list = compute();
+    cnt.textContent = list.length === 1 ? T('count-one') : T('count').replace('{n}', list.length);
+    grid.setAttribute('data-filtered', '1');
+    grid.innerHTML = '';
+    shown = 0;
+    if (!list.length) {
+      var none = box.querySelector('template[data-none]').content.firstElementChild.cloneNode(true);
+      var cat = d.querySelector('.foot .cat');
+      if (cat) none.querySelector('.cat').innerHTML = cat.innerHTML;
+      none.querySelector('[data-reset]').addEventListener('click', reset);
+      grid.appendChild(none);
+      return;
+    }
+    more();
+  }
+  function badge() {
+    var n = (state.m ? 1 : 0) + (state.g ? 1 : 0) + (state.o ? 1 : 0);
+    nBadge.hidden = !n;
+    nBadge.textContent = n ? String(n) : '';
+  }
+  function update() {
+    badge();
+    if (!active()) { render(); return; }
+    load().then(render, function () { err.hidden = false; render(); });
+  }
+  function reset() {
+    state = { q: '', on: false, ph: false, m: '', g: '', o: '' };
+    q.value = '';
+    clearB.hidden = true;
+    Array.prototype.forEach.call(box.querySelectorAll('[data-f]'), function (b) { b.setAttribute('aria-pressed', 'false'); });
+    for (var k in sel) sel[k].value = '';
+    update();
+  }
+  // 搜索：输入法组字时不刷新，组字中的回车也不算完成
+  function onInput() {
+    if (composing) return;
+    clearB.hidden = !q.value;
+    clearTimeout(timer);
+    timer = setTimeout(function () { state.q = q.value.trim(); update(); }, 120);
+  }
+  function done() { tb.classList.remove('searching'); q.blur(); }
+  q.addEventListener('focus', function () { load().catch(function () {}); if (!wide.matches) tb.classList.add('searching'); });
+  q.addEventListener('input', onInput);
+  q.addEventListener('compositionstart', function () { composing = true; });
+  q.addEventListener('compositionend', function () { composing = false; onInput(); });
+  q.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || e.isComposing || composing || e.keyCode === 229) return;
+    e.preventDefault();
+    clearTimeout(timer);
+    state.q = q.value.trim();
+    update();
+    done();
+  });
+  qWrap.addEventListener('focusout', function (e) { if (!qWrap.contains(e.relatedTarget)) tb.classList.remove('searching'); });
+  doneB.addEventListener('click', done);
+  clearB.addEventListener('click', function () { q.value = ''; clearB.hidden = true; state.q = ''; update(); q.focus(); });
+  Array.prototype.forEach.call(box.querySelectorAll('[data-f]'), function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-f');
+      state[k] = !state[k];
+      b.setAttribute('aria-pressed', String(state[k]));
+      update();
+    });
+  });
+  box.querySelector('[data-reset]').addEventListener('click', reset);
+  box.querySelector('[data-retry]').addEventListener('click', function () { err.hidden = true; update(); });
+  // 桌面：筛选项在同一行，选了就生效；手机：底部面板，「结果を見る」才生效，关掉就放弃没应用的改动
+  for (var k in sel) sel[k].addEventListener('change', function () {
+    if (!wide.matches) return;
+    state.m = sel.m.value; state.g = sel.g.value; state.o = sel.o.value;
+    update();
+  });
+  function focusables() { return Array.prototype.filter.call(panel.querySelectorAll('button,select,a[href]'), function (x) { return x.offsetParent !== null; }); }
+  function trap(e) {
+    if (e.key === 'Escape') { e.preventDefault(); close(); return; }
+    if (e.key !== 'Tab') return;
+    var f = focusables(), first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && d.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && d.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+  function open() {
+    load().catch(function () {});
+    panel.classList.add('open');
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+    bd.hidden = false;
+    openB.setAttribute('aria-expanded', 'true');
+    d.addEventListener('keydown', trap);
+    sel.m.focus();
+  }
+  function close(apply) {
+    if (apply) { state.m = sel.m.value; state.g = sel.g.value; state.o = sel.o.value; }
+    else { sel.m.value = state.m; sel.g.value = state.g; sel.o.value = state.o; }
+    panel.classList.remove('open');
+    panel.removeAttribute('role');
+    panel.removeAttribute('aria-modal');
+    bd.hidden = true;
+    openB.setAttribute('aria-expanded', 'false');
+    d.removeEventListener('keydown', trap);
+    openB.focus();
+    if (apply) update();
+  }
+  openB.addEventListener('click', open);
+  Array.prototype.forEach.call(box.querySelectorAll('[data-close]'), function (b) { b.addEventListener('click', function () { close(false); }); });
+  box.querySelector('[data-apply]').addEventListener('click', function () { close(true); });
+  box.querySelector('[data-preset]').addEventListener('click', function () { for (var k in sel) sel[k].value = ''; });
+  wide.addEventListener('change', function () { if (panel.classList.contains('open')) close(false); tb.classList.remove('searching'); });
+})();
+// 掲載徽章：衬底切换、复制代码（复制不了就选中代码让人手动复制）
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-badge]'), function (bk) {
+    var prev = bk.querySelector('.bk-prev'), msg = bk.querySelector('[data-copy-msg]'), t = 0;
+    var bgs = bk.querySelectorAll('[data-bg-set]');
+    Array.prototype.forEach.call(bgs, function (b) {
+      b.addEventListener('click', function () {
+        prev.setAttribute('data-bg', b.getAttribute('data-bg-set'));
+        Array.prototype.forEach.call(bgs, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      });
+    });
+    function say(k) { msg.textContent = msg.getAttribute(k); clearTimeout(t); t = setTimeout(function () { msg.textContent = ''; }, 4000); }
+    Array.prototype.forEach.call(bk.querySelectorAll('[data-copy]'), function (b) {
+      var ta = b.previousElementSibling.querySelector('textarea');
+      function fail() { ta.focus(); ta.select(); say('data-fail'); }
+      b.addEventListener('click', function () {
+        if (!navigator.clipboard) return fail();
+        navigator.clipboard.writeText(ta.value).then(function () { say('data-ok'); }, fail);
+      });
+    });
+  });
+})();
+// 投稿和赞助咨询：自己的表单调引擎工单（GF.ticket.send），提示按页面语言写在表单的 data-e-* 上
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('form[data-sub]'), function (f) {
+    var kind = f.getAttribute('data-sub'), msg = f.querySelector('[data-msg]'), btn = f.querySelector('[type=submit]'), text = btn.textContent, busy = false;
+    var done = document.querySelector('[data-done-for="' + kind + '"]');
+    var E = function (c) { return f.getAttribute('data-e-' + c) || f.getAttribute('data-e-other'); };
+    var v = function (n) { var x = f.elements[n]; return x ? String(x.value || '').trim() : ''; };
+    // 嵌入授权：选了允许才露出嵌入地址；禁止嵌入的平台只能外链
+    var yes = f.querySelector('[data-embed-yes]'), embedUrl = f.querySelector('[data-embed-url]'), blocked = f.querySelector('[data-embed-blocked]');
+    function embedState() {
+      if (!yes) return;
+      var host = '';
+      try { host = new URL(v('url')).hostname.replace(/^www\./, ''); } catch (e) {}
+      var no = /(^|\.)(spawn\.co|swingverse\.app)$/.test(host);
+      yes.hidden = no;
+      blocked.hidden = !no;
+      if (no) f.elements.embed[0].checked = true;
+      embedUrl.hidden = no || f.elements.embed.value !== 'yes';
+    }
+    if (yes) { f.elements.url.addEventListener('input', embedState); Array.prototype.forEach.call(f.elements.embed, function (r) { r.addEventListener('change', embedState); }); }
+    function clearErr(x) { x.removeAttribute('aria-invalid'); var p = x.parentNode.querySelector('.err'); if (p) p.remove(); }
+    function setErr(x, t) {
+      clearErr(x);
+      var p = document.createElement('p');
+      p.className = 'err';
+      p.id = 'err-' + kind + '-' + x.name;
+      p.textContent = t;
+      x.setAttribute('aria-invalid', 'true');
+      x.setAttribute('aria-describedby', p.id);
+      x.after(p);
+    }
+    function check() {
+      var bad = null;
+      Array.prototype.forEach.call(f.querySelectorAll('input:not([name=website]),select,textarea'), function (x) {
+        if (x.type === 'radio') return;
+        var val = String(x.value || '').trim(), t = '';
+        if (x.closest('[hidden]')) val = '';
+        else if (x.required && !val) t = E('required');
+        else if (val && x.hasAttribute('data-https') && !/^https:\/\/[^\s/]+\.[^\s]+$/.test(val)) t = E('url');
+        else if (val && x.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) t = E('bad_email');
+        if (t) { setErr(x, t); if (!bad) bad = x; } else clearErr(x);
+      });
+      if (bad) bad.focus();
+      return !bad;
+    }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy) return;
+      msg.textContent = '';
+      if (!check()) return;
+      var subject, body, name = '';
+      if (kind === 'submit') {
+        var allow = f.elements.embed.value === 'yes' && !yes.hidden;
+        subject = '[Submit] ' + v('title');
+        body = ['Game title: ' + v('title'), 'Game URL: ' + v('url'), 'AI tools: ' + v('ai'), 'Genre: ' + (v('genre') || '-'), 'Creator: ' + v('creator'), 'Creator URL: ' + (v('creator_url') || '-'),
+          'Embed: ' + (allow ? 'creator allows embedding' : 'link only') + (allow && v('embed_url') ? ' (' + v('embed_url') + ')' : ''), 'Page: ' + location.pathname].join('\n');
+        name = v('creator');
+      } else {
+        subject = '[Sponsor] ' + v('product');
+        body = ['Type: ' + v('type'), 'Product: ' + v('product'), 'Website: ' + v('url'), 'Notes: ' + (v('notes') || '-'), 'Page: ' + location.pathname].join('\n');
+      }
+      if (!window.GF || !GF.ticket) { msg.textContent = E('other'); return; }
+      busy = true;
+      btn.disabled = true;
+      btn.textContent = f.getAttribute('data-sending');
+      GF.ticket.send({ subject: subject.slice(0, 120), text: body, email: v('email'), name: name, website: v('website') }).then(function () {
+        f.reset();
+        embedState();
+        f.hidden = true;
+        done.hidden = false;
+        done.focus();
+      }, function (x) {
+        msg.textContent = E(x && x.code);
+      }).then(function () { busy = false; btn.disabled = false; btn.textContent = text; });
+    });
+    var again = done && done.querySelector('[data-again]');
+    if (again) again.addEventListener('click', function () { done.hidden = true; f.hidden = false; f.elements.title.focus(); });
+  });
+})();

@@ -3339,6 +3339,26 @@
       "プライバシーポリシー"
     ]
   },
+  "/ja/submit": {
+    "title": [
+      "ゲームの掲載申請 - Neko Arcade"
+    ],
+    "description": [
+      "AIで作った無料ブラウザゲームを募集しています。作者が使用したAIを公開している作品が対象です。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/submit"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/submit",
+      "ja https://nekoarcade.com/ja/submit",
+      "x-default https://nekoarcade.com/submit"
+    ],
+    "h1": [
+      "ゲームの掲載申請"
+    ]
+  },
   "/ja/terms": {
     "title": [
       "利用規約 - Neko Arcade"
@@ -3357,6 +3377,26 @@
     ],
     "h1": [
       "利用規約"
+    ]
+  },
+  "/ja/vibe-coded-games": {
+    "title": [
+      "バイブコーディングで作ったゲーム - Neko Arcade"
+    ],
+    "description": [
+      "バイブコーディングで作ったゲームとは何か、どう確かめて評価しているか。実際に遊んで評価した中から、点数の高いブラウザゲームを紹介します。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/vibe-coded-games"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/vibe-coded-games",
+      "ja https://nekoarcade.com/ja/vibe-coded-games",
+      "x-default https://nekoarcade.com/vibe-coded-games"
+    ],
+    "h1": [
+      "バイブコーディングのゲーム"
     ]
   },
   "/new": {
@@ -3471,6 +3511,26 @@
       "Privacy Policy"
     ]
   },
+  "/submit": {
+    "title": [
+      "Submit a Game | Neko Arcade"
+    ],
+    "description": [
+      "We list free browser games made with AI. The creator must name the AI tools on a public page."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/submit"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/submit",
+      "ja https://nekoarcade.com/ja/submit",
+      "x-default https://nekoarcade.com/submit"
+    ],
+    "h1": [
+      "Submit a game"
+    ]
+  },
   "/terms": {
     "title": [
       "Terms of Use | Neko Arcade"
@@ -3489,6 +3549,26 @@
     ],
     "h1": [
       "Terms of Use"
+    ]
+  },
+  "/vibe-coded-games": {
+    "title": [
+      "Vibe-Coded Games You Can Play Free | Neko Arcade"
+    ],
+    "description": [
+      "What vibe coding means for games, how we check and score them, and the vibe-coded browser games that scored highest when we played them."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/vibe-coded-games"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/vibe-coded-games",
+      "ja https://nekoarcade.com/ja/vibe-coded-games",
+      "x-default https://nekoarcade.com/vibe-coded-games"
+    ],
+    "h1": [
+      "Vibe-Coded Games"
     ]
   },
   "/zh": {

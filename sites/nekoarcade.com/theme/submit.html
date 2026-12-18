@@ -1,0 +1,45 @@
+<style>.sub{max-width:640px}.sub .lead{margin-bottom:24px}.sub form{display:grid;gap:16px;margin:0 0 8px}.sub label,.sub legend{display:grid;gap:4px;font-size:15px;font-weight:600}.sub .opt{font-weight:400;color:var(--muted)}.sub .hint{font-size:14px;font-weight:400;color:var(--muted)}.sub fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}.sub legend{margin-bottom:8px}.sub .radio{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;background:var(--panel);border:2px solid var(--line);border-radius:var(--r);font-weight:400;cursor:pointer}.sub .radio:has(input:checked){border-color:var(--accent);color:var(--accent);font-weight:600}.sub .radio input{width:20px;height:20px;min-height:0;margin:0;flex:none;accent-color:var(--accent)}.sub [aria-invalid="true"]{border-color:#c62828}.sub .err{margin:0;font-size:14px;font-weight:600;color:#c62828}@media (prefers-color-scheme:dark){.sub [aria-invalid="true"]{border-color:#ff8a80}.sub .err{color:#ff8a80}}.sub .msg{margin:0;font-size:15px}.sub .done{margin:0 0 24px;padding:16px;background:var(--panel);border:2px solid var(--accent);border-radius:var(--r)}.sub .done p{margin:0 0 8px;font-weight:600}.sub section{margin-top:48px;padding-top:32px;border-top:2px solid var(--line)}.sub h2{margin-bottom:12px}.sub .btn{justify-self:start}.sub .pledge{padding:12px 16px;background:var(--panel);border:2px solid var(--line);border-radius:var(--r);margin:0 0 16px}.sub .pledge p{margin:0}.sub .pledge p+p{margin-top:4px;color:var(--muted);font-size:15px}#sponsor{scroll-margin-top:16px}</style>
+<article class="wrap doc sub">
+  <h1>{{ content.h1 }}</h1>
+  <p class="lead">{{ content.lead }}</p>
+  <form novalidate data-sub="submit" data-e-required="{{ content.errors.required }}" data-e-url="{{ content.errors.url }}" data-e-empty="{{ content.errors.empty }}" data-e-too_long="{{ content.errors.too_long }}" data-e-bad_email="{{ content.errors.bad_email }}" data-e-rate="{{ content.errors.rate }}" data-e-busy="{{ content.errors.busy }}" data-e-challenge="{{ content.errors.challenge }}" data-e-network="{{ content.errors.network }}" data-e-other="{{ content.errors.other }}" data-sending="{{ content.form.sending }}">
+    <label>{{ content.form.title }}<input name="title" required maxlength="120" autocomplete="off"></label>
+    <label>{{ content.form.url }}<input name="url" type="url" required placeholder="https://" inputmode="url" autocomplete="url" data-https></label>
+    <label>{{ content.form.ai }}<span class="hint">{{ content.form.ai_hint }}</span><input name="ai" required maxlength="200" autocomplete="off"></label>
+    <label>{{ content.form.genre }}<select name="genre"><option value="">{{ content.form.genre_pick }}</option>{{#each content.genres as g}}<option>{{ g.label }}</option>{{/each}}<option>{{ content.form.genre_other }}</option></select></label>
+    <label>{{ content.form.creator }}<input name="creator" required maxlength="120" autocomplete="name"></label>
+    <label>{{ content.form.creator_url }} <span class="opt">{{ content.form.optional }}</span><input name="creator_url" type="url" placeholder="https://" inputmode="url" data-https></label>
+    <fieldset>
+      <legend>{{ content.form.embed }}</legend>
+      <label class="radio"><input type="radio" name="embed" value="no" checked>{{ content.form.embed_no }}</label>
+      <label class="radio" data-embed-yes><input type="radio" name="embed" value="yes">{{ content.form.embed_yes }}</label>
+      <p class="hint" data-embed-blocked hidden>{{ content.form.embed_blocked }}</p>
+      <label data-embed-url hidden>{{ content.form.embed_url }} <span class="opt">{{ content.form.optional }}</span><span class="hint">{{ content.form.embed_url_hint }}</span><input name="embed_url" type="url" placeholder="https://" inputmode="url" data-https></label>
+    </fieldset>
+    <label>{{ content.form.email }}<input name="email" type="email" autocomplete="email"></label>
+    <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="sr">
+    <button class="btn" type="submit">{{ content.form.send }}</button>
+    <p class="msg" role="status" data-msg></p>
+  </form>
+  <div class="done" data-done-for="submit" tabindex="-1" hidden><p>{{ content.form.ok }}</p><button type="button" class="btn-line" data-again>{{ content.form.again }}</button></div>
+  <section aria-labelledby="badge-h">
+    <h2 id="badge-h">{{ content.badge_h2 }}</h2>
+    <p>{{ content.badge_note }}</p>
+    {{> partials/badge}}
+  </section>
+  <section id="sponsor" aria-labelledby="sponsor-h">
+    <h2 id="sponsor-h">{{ content.sponsor.h2 }}</h2>
+    <div class="pledge"><p>{{ content.sponsor.note }}</p><p>{{ content.sponsor.note2 }}</p></div>
+    <form novalidate data-sub="sponsor" data-e-required="{{ content.errors.required }}" data-e-url="{{ content.errors.url }}" data-e-empty="{{ content.errors.required }}" data-e-too_long="{{ content.errors.too_long }}" data-e-bad_email="{{ content.errors.bad_email }}" data-e-rate="{{ content.errors.rate }}" data-e-busy="{{ content.errors.busy }}" data-e-challenge="{{ content.errors.challenge }}" data-e-network="{{ content.errors.network }}" data-e-other="{{ content.errors.other }}" data-sending="{{ content.form.sending }}">
+      <label>{{ content.sponsor.type }}<select name="type">{{#each content.sponsor.types as t}}<option>{{ t }}</option>{{/each}}</select></label>
+      <label>{{ content.sponsor.product }}<input name="product" required maxlength="120" autocomplete="organization"></label>
+      <label>{{ content.sponsor.url }}<input name="url" type="url" required placeholder="https://" inputmode="url" autocomplete="url" data-https></label>
+      <label>{{ content.sponsor.email }}<input name="email" type="email" required autocomplete="email"></label>
+      <label>{{ content.sponsor.notes }}<textarea name="notes" rows="4" maxlength="2000"></textarea></label>
+      <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="sr">
+      <button class="btn" type="submit">{{ content.sponsor.send }}</button>
+      <p class="msg" role="status" data-msg></p>
+    </form>
+    <div class="done" data-done-for="sponsor" tabindex="-1" hidden><p>{{ content.sponsor.ok }}</p></div>
+  </section>
+</article>

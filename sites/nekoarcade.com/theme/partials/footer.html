@@ -8,8 +8,11 @@
     </div>
     <nav aria-label="{{ content.ui.foot_site }}">
       <p class="foot-h">{{ content.ui.foot_site }}</p>
-      <a href="{{ content.ui.prefix }}/how-we-rate">{{ content.ui.how_link }}</a>
-      <a href="{{ content.ui.prefix }}/contact">{{ content.ui.contact_link }}</a>
+      <a href="{{ content.ui.prefix }}/how-we-rate">{{ content.ui.how_link }}</a>{{#if content.ui.submit_link}}
+      <a href="{{ content.ui.prefix }}/vibe-coded-games">{{ content.ui.vibe_link }}</a>
+      <a href="{{ content.ui.prefix }}/submit">{{ content.ui.submit_link }}</a>{{/if}}
+      <a href="{{ content.ui.prefix }}/contact">{{ content.ui.contact_link }}</a>{{#if content.ui.sponsor_link}}
+      <a class="foot-sp" href="{{ content.ui.prefix }}/submit#sponsor">{{ content.ui.sponsor_link }}</a>{{/if}}
     </nav>
     <nav aria-label="{{ content.ui.foot_legal }}">
       <p class="foot-h">{{ content.ui.foot_legal }}</p>

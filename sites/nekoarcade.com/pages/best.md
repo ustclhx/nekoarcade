@@ -27,7 +27,7 @@
       "on_site": "on {p}",
       "faq_h2": "Questions",
       "how_link": "How we pick and rate games",
-      "contact_link": "Submit or remove a game",
+      "contact_link": "Contact or remove a game",
       "privacy_link": "Privacy",
       "terms_link": "Terms",
       "copyright_link": "Copyright",
@@ -94,6 +94,10 @@
       "empty_list": "No games here yet.",
       "load_fail": "The game didn't load. Check your connection.",
       "retry": "Try again",
+      "tab_vibe": "Vibe coded",
+      "vibe_link": "Vibe-coded games",
+      "submit_link": "Submit a game",
+      "sponsor_link": "Sponsorship",
       "prefix": "",
       "home": "/"
     },
@@ -111,7 +115,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
+        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "119",
@@ -125,7 +135,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode."
+        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "122",
@@ -139,7 +155,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters."
+        "blurb": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "123",
@@ -153,7 +175,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Roguelite brick-breaker where your dwarf catches flying pickaxes on a shield to dig through four acts; playing Brann, we hit a 16×2 chain, built a four-pick crew, and chipped the Act 1 Stone Golem boss down to a sliver."
+        "blurb": "Roguelite brick-breaker where your dwarf catches flying pickaxes on a shield to dig through four acts; playing Brann, we hit a 16×2 chain, built a four-pick crew, and chipped the Act 1 Stone Golem boss down to a sliver.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "125",
@@ -167,7 +195,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1."
+        "blurb": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "138",
@@ -181,7 +215,14 @@
         "external": false,
         "platform": "swingverse.app",
         "ext": "on swingverse.app",
-        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints."
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "128",
@@ -195,7 +236,14 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Quiet 3D glass-terrarium clicker where every miniature world is shaded in code; across 406 touches we restored The Verdant Cathedral to 57%, summoned a rain fairy, and befriended a luna moth."
+        "blurb": "Quiet 3D glass-terrarium clicker where every miniature world is shaded in code; across 406 touches we restored The Verdant Cathedral to 57%, summoned a rain fairy, and befriended a luna moth.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "101",
@@ -209,7 +257,14 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "On POUR cups, hold one button to pour tea between the two dashed lines; we reached Best 11, and the portrait canvas plays cleanly on phones."
+        "blurb": "On POUR cups, hold one button to pour tea between the two dashed lines; we reached Best 11, and the portrait canvas plays cleanly on phones.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "104",
@@ -223,7 +278,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three."
+        "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "121",
@@ -237,7 +298,14 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
+        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "09",
@@ -251,7 +319,14 @@
         "external": false,
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
-        "blurb": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight."
+        "blurb": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "108",
@@ -265,7 +340,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
+        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "124",
@@ -279,7 +360,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "3D Three.js Reversi with anime gyaru partners and a one-tap Horror switch; we tested the candlelit Horror menu, used Luna's skill to lead 33–20 midgame, and still lost 16–48 after Natsume swept the corners."
+        "blurb": "3D Three.js Reversi with anime gyaru partners and a one-tap Horror switch; we tested the candlelit Horror menu, used Luna's skill to lead 33–20 midgame, and still lost 16–48 after Natsume swept the corners.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "126",
@@ -293,7 +380,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "One-button Cinderella Halloween runner built in pure HTML5 without an engine; we dashed to 23:43 on Night 1 with 109 sparks, rolling as a plain pumpkin at 23:15 and dodging Granny Rutabaga."
+        "blurb": "One-button Cinderella Halloween runner built in pure HTML5 without an engine; we dashed to 23:43 on Night 1 with 109 sparks, rolling as a plain pumpkin at 23:15 and dodging Granny Rutabaga.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "17",
@@ -307,7 +400,12 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars."
+        "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "102",
@@ -321,7 +419,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Music-making auto-chess that won Ultimate AI-Powered Game Jam #7: every unit you place layers live audio tracks, and our 3-unit squad with two EDM units led Round 1 across all three early phases."
+        "blurb": "Music-making auto-chess that won Ultimate AI-Powered Game Jam #7: every unit you place layers live audio tracks, and our 3-unit squad with two EDM units led Round 1 across all three early phases.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "127",
@@ -335,7 +439,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Halloween logic puzzle fusing Nonograms with Minesweeper across 3 lives and bilingual UI; on Normal we cleared Stages 00 through 03—including spotless sweeps of Stages 01 and 03—and opened Stage 04's 6×6 grid."
+        "blurb": "Halloween logic puzzle fusing Nonograms with Minesweeper across 3 lives and bilingual UI; on Normal we cleared Stages 00 through 03—including spotless sweeps of Stages 01 and 03—and opened Stage 04's 6×6 grid.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "95",
@@ -349,7 +459,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "One-button popcorn incremental where holding heats the pan and letting go catches the pop; we buried the bowl, kitchen, house, and street on our way into the city."
+        "blurb": "One-button popcorn incremental where holding heats the pan and letting go catches the pop; we buried the bowl, kitchen, house, and street on our way into the city.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "24",
@@ -363,7 +479,12 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Pass the guitar down, train skill, hair and confidence—we rode our fifth generation to an arena and roughly 460 million Rock."
+        "blurb": "Pass the guitar down, train skill, hair and confidence—we rode our fifth generation to an arena and roughly 460 million Rock.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "33",
@@ -377,10 +498,17 @@
         "external": false,
         "platform": "asobiai.games",
         "ext": "on asobiai.games",
-        "blurb": "We got cornered on floor one before restarting and making it down to B3F in this phone-friendly bump-to-attack grid roguelike."
+        "blurb": "We got cornered on floor one before restarting and making it down to B3F in this phone-friendly bump-to-attack grid roguelike.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       }
     ],
-    "modified": "2026-12-17"
+    "modified": "2026-12-18"
   },
   "noindex": false
 }

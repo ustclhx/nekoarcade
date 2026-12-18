@@ -28,7 +28,8 @@
     </div>
     <div class="d-social">{{> partials/social}}</div>
     <div class="d-prose prose">{{{ page.html }}}</div>
-    <div class="d-comments">{{> partials/comments}}</div>
+    <div class="d-comments">{{> partials/comments}}</div>{{#if content.badge}}
+    <details class="d-badge"><summary>{{ content.badge.summary }}</summary><p>{{ content.badge.note }}</p>{{> partials/badge}}</details>{{/if}}
   </div>
   <div class="d-side">
     <div class="d-scores">{{> partials/scores}}</div>

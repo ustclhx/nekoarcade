@@ -64,7 +64,7 @@
       "on_site": "on {p}",
       "faq_h2": "Questions",
       "how_link": "How we pick and rate games",
-      "contact_link": "Submit or remove a game",
+      "contact_link": "Contact or remove a game",
       "privacy_link": "Privacy",
       "terms_link": "Terms",
       "copyright_link": "Copyright",
@@ -131,6 +131,10 @@
       "empty_list": "No games here yet.",
       "load_fail": "The game didn't load. Check your connection.",
       "retry": "Try again",
+      "tab_vibe": "Vibe coded",
+      "vibe_link": "Vibe-coded games",
+      "submit_link": "Submit a game",
+      "sponsor_link": "Sponsorship",
       "prefix": "",
       "home": "/"
     },
@@ -202,18 +206,100 @@
       }
     ],
     "board_all": "/best",
-    "models": [
-      {
-        "name": "Claude",
-        "count": 115,
-        "href": "/claude-games"
-      },
-      {
-        "name": "GPT-6.3 Astra",
-        "count": 9,
-        "href": "/gpt-6-3-astra-games"
-      }
-    ],
+    "tools": {
+      "search": "Search",
+      "search_label": "Search by game, AI model or genre",
+      "clear": "Clear search",
+      "done": "Done",
+      "here": "Play here",
+      "phone": "Phone OK",
+      "filters": "Filters",
+      "close": "Close",
+      "model": "AI model",
+      "all_models": "All models",
+      "genre": "Genre",
+      "all_genres": "All genres",
+      "sort": "Sort",
+      "default": "Default",
+      "top": "Top rated",
+      "new": "Newest",
+      "show": "Show games",
+      "reset": "Reset",
+      "count": "{n} games",
+      "count_one": "1 game",
+      "more": "Load more",
+      "fail": "Couldn’t load games.",
+      "retry": "Retry",
+      "none": "No matches",
+      "clear_all": "Clear filters",
+      "loading": "Loading games…",
+      "tag_on": "On-site",
+      "tag_off": "Off-site",
+      "tag_off_sr": "Plays on the maker’s site",
+      "tag_phone": "Phone OK",
+      "score_title": "Our score out of 5",
+      "src": "/_d/catalog/en",
+      "models": [
+        {
+          "v": "claude",
+          "label": "Claude"
+        },
+        {
+          "v": "openai",
+          "label": "ChatGPT / OpenAI"
+        },
+        {
+          "v": "gemini",
+          "label": "Gemini"
+        },
+        {
+          "v": "astra",
+          "label": "GPT-6.3 Astra"
+        }
+      ],
+      "genres": [
+        {
+          "v": "action",
+          "label": "Action"
+        },
+        {
+          "v": "puzzle",
+          "label": "Puzzle"
+        },
+        {
+          "v": "arcade",
+          "label": "Arcade"
+        },
+        {
+          "v": "sim",
+          "label": "Sim & Strategy"
+        },
+        {
+          "v": "casual",
+          "label": "Cozy & Idle"
+        },
+        {
+          "v": "roguelike",
+          "label": "Roguelike & RPG"
+        },
+        {
+          "v": "escape",
+          "label": "Escape & Mystery"
+        }
+      ],
+      "topics": [
+        {
+          "href": "/claude-games",
+          "text": "Claude",
+          "label": "Claude games"
+        },
+        {
+          "href": "/gpt-6-3-astra-games",
+          "text": "Astra",
+          "label": "Astra games"
+        }
+      ]
+    },
     "cards": [
       {
         "no": "114",
@@ -227,7 +313,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin."
+        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "119",
@@ -241,7 +333,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode."
+        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "138",
@@ -255,7 +353,14 @@
         "external": false,
         "platform": "swingverse.app",
         "ext": "on swingverse.app",
-        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints."
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "101",
@@ -269,7 +374,14 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "On POUR cups, hold one button to pour tea between the two dashed lines; we reached Best 11, and the portrait canvas plays cleanly on phones."
+        "blurb": "On POUR cups, hold one button to pour tea between the two dashed lines; we reached Best 11, and the portrait canvas plays cleanly on phones.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "104",
@@ -283,7 +395,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three."
+        "blurb": "Work the dream office night desk as Morpheus splicing guests and places into a 3-frame reel; lowering Fear too far on Night 1 made Mira skip her final rehearsal and blank on slide three.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "09",
@@ -297,7 +415,14 @@
         "external": false,
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
-        "blurb": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight."
+        "blurb": "A valley tower defense where we added towers too late on the snow map and watched our beacon go out on wave eight.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "108",
@@ -311,7 +436,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left."
+        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "17",
@@ -325,7 +456,12 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars."
+        "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "102",
@@ -339,7 +475,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Music-making auto-chess that won Ultimate AI-Powered Game Jam #7: every unit you place layers live audio tracks, and our 3-unit squad with two EDM units led Round 1 across all three early phases."
+        "blurb": "Music-making auto-chess that won Ultimate AI-Powered Game Jam #7: every unit you place layers live audio tracks, and our 3-unit squad with two EDM units led Round 1 across all three early phases.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "95",
@@ -353,7 +495,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "One-button popcorn incremental where holding heats the pan and letting go catches the pop; we buried the bowl, kitchen, house, and street on our way into the city."
+        "blurb": "One-button popcorn incremental where holding heats the pan and letting go catches the pop; we buried the bowl, kitchen, house, and street on our way into the city.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "24",
@@ -367,7 +515,12 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Pass the guitar down, train skill, hair and confidence—we rode our fifth generation to an arena and roughly 460 million Rock."
+        "blurb": "Pass the guitar down, train skill, hair and confidence—we rode our fifth generation to an arena and roughly 460 million Rock.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "33",
@@ -381,7 +534,14 @@
         "external": false,
         "platform": "asobiai.games",
         "ext": "on asobiai.games",
-        "blurb": "We got cornered on floor one before restarting and making it down to B3F in this phone-friendly bump-to-attack grid roguelike."
+        "blurb": "We got cornered on floor one before restarting and making it down to B3F in this phone-friendly bump-to-attack grid roguelike.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "51",
@@ -395,7 +555,12 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Match picture tiles and poem words while dodging bad requests and last-minute changes: we three-starred four shifts straight into shift five."
+        "blurb": "Match picture tiles and poem words while dodging bad requests and last-minute changes: we three-starred four shifts straight into shift five.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "71",
@@ -409,7 +574,12 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Drop ramps, release locks, reverse a sports car onto the rack, and tighten six straps: every fussy mechanical step kept us hooked."
+        "blurb": "Drop ramps, release locks, reverse a sports car onto the rack, and tighten six straps: every fussy mechanical step kept us hooked.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "76",
@@ -423,7 +593,14 @@
         "external": false,
         "platform": "yamamu-youtube.jp",
         "ext": "on yamamu-youtube.jp",
-        "blurb": "Floppy one-on-one physics football where balls bounce off fallen players—we edged our opener 6–5, then dropped three straight."
+        "blurb": "Floppy one-on-one physics football where balls bounce off fallen players—we edged our opener 6–5, then dropped three straight.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "90",
@@ -437,7 +614,14 @@
         "external": false,
         "platform": "asobiai.games",
         "ext": "on asobiai.games",
-        "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points."
+        "blurb": "Fire fridges, washing machines, chairs, and teddy bears from a cannon into a stacking zone; our 15-shot run piled up to 2,080 points.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "91",
@@ -451,7 +635,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "One-button rhythm fishing inside a crayon sketchbook; we landed two stationery-themed lake fish and flipped through all four area books."
+        "blurb": "One-button rhythm fishing inside a crayon sketchbook; we landed two stationery-themed lake fish and flipped through all four area books.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "97",
@@ -465,7 +655,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep."
+        "blurb": "Pixel-art counting-sheep incremental mapped onto real sleep stages; we sheared flocks, shooed Bigio the cat, and counted sheep jumping the fence in deep sleep.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "106",
@@ -479,7 +675,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3."
+        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "19",
@@ -493,7 +695,11 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Six tickets where Grandma's words keep clashing with her screen: we solved all six with one slip, and mouse drift gets tricky."
+        "blurb": "Six tickets where Grandma's words keep clashing with her screen: we solved all six with one slip, and mouse drift gets tricky.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
       },
       {
         "no": "30",
@@ -507,7 +713,11 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "We went from in the red to 190M in-game yen and a house by 55; midlife gets rich, even if yearly events repeat."
+        "blurb": "We went from in the red to 190M in-game yen and a house by 55; midlife gets rich, even if yearly events repeat.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
       },
       {
         "no": "40",
@@ -521,7 +731,11 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Farm beans and herbs to raise monsters—we levelled Wanda to 12 by day seven and still got walled by Harpyura."
+        "blurb": "Farm beans and herbs to raise monsters—we levelled Wanda to 12 by day seven and still got walled by Harpyura.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
       },
       {
         "no": "43",
@@ -535,7 +749,14 @@
         "external": false,
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
-        "blurb": "We hit 378,630 points and Commander rank on this mobile-ready neon pinball table, after restarting past two balls stuck in the launch lane."
+        "blurb": "We hit 378,630 points and Commander rank on this mobile-ready neon pinball table, after restarting past two balls stuck in the launch lane.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "50",
@@ -549,7 +770,14 @@
         "external": false,
         "platform": "yamamu-youtube.jp",
         "ext": "on yamamu-youtube.jp",
-        "blurb": "Our 14 colour-matched towers beat the wave 5 boss before wave 9 healers swarmed us; fun planning, though we never found tower upgrades."
+        "blurb": "Our 14 colour-matched towers beat the wave 5 boss before wave 9 healers swarmed us; fun planning, though we never found tower upgrades.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "65",
@@ -563,7 +791,14 @@
         "external": false,
         "platform": "tamagolabo.vercel.app",
         "ext": "on tamagolabo.vercel.app",
-        "blurb": "We popped a forest egg into the incubator and sent an evolved creature out with a fire crab in this phone-friendly idle lab."
+        "blurb": "We popped a forest egg into the incubator and sent an evolved creature out with a fire crab in this phone-friendly idle lab.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "80",
@@ -577,7 +812,12 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Lemonade-stand sim where wrong weather forecasts keep you honest—we peaked at 84 cups on day 13 and ended with 252.10."
+        "blurb": "Lemonade-stand sim where wrong weather forecasts keep you honest—we peaked at 84 cups on day 13 and ended with 252.10.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "81",
@@ -591,7 +831,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Deliver colored pollen as a bee to brighten a gray meadow; by Day 2 we were zapping storm clouds into rainbows with puns."
+        "blurb": "Deliver colored pollen as a bee to brighten a gray meadow; by Day 2 we were zapping storm clouds into rainbows with puns.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "83",
@@ -605,7 +851,14 @@
         "external": false,
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
-        "blurb": "Drift a six-wheel rover across Neptune's icy moon: we restarted two relay towers, upgraded our gear, and drove through night into dawn."
+        "blurb": "Drift a six-wheel rover across Neptune's icy moon: we restarted two relay towers, upgraded our gear, and drove through night into dawn.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "86",
@@ -619,7 +872,14 @@
         "external": false,
         "platform": "GitHub Pages",
         "ext": "on GitHub Pages",
-        "blurb": "Pixel horror where Santa gets locked in: we were caught pausing in the hallway, then hit a creepy Easter egg skipping clues."
+        "blurb": "Pixel horror where Santa gets locked in: we were caught pausing in the hallway, then hit a creepy Easter egg skipping clues.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "96",
@@ -633,7 +893,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Control theater trapdoors, folding screens, and stage lifts instead of the sleepwalking lead actor; we cleared Act I Scenes 1–3 with all 3/3 dreams."
+        "blurb": "Control theater trapdoors, folding screens, and stage lifts instead of the sleepwalking lead actor; we cleared Act I Scenes 1–3 with all 3/3 dreams.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "137",
@@ -647,7 +913,13 @@
         "external": false,
         "platform": "Spawn",
         "ext": "on Spawn",
-        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox."
+        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "60",
@@ -661,7 +933,14 @@
         "external": false,
         "platform": "asobiai.games",
         "ext": "on asobiai.games",
-        "blurb": "Pixel-art snowy mountain escape where we melted well ice for a key, got caught by the yamauba once, and stopped one flame short."
+        "blurb": "Pixel-art snowy mountain escape where we melted well ice for a key, got caught by the yamauba once, and stopped one flame short.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "94",
@@ -675,7 +954,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Charming clicker where an expressive Earth blows out birthday torches across geological eras; we beat the Hadean cookie boss and reached candle 198 in the Proterozoic."
+        "blurb": "Charming clicker where an expressive Earth blows out birthday torches across geological eras; we beat the Hadean cookie boss and reached candle 198 in the Proterozoic.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "87",
@@ -689,7 +974,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Shake your mouse to pressurize a cola bottle and spray fizzy arcs at paper planes and sheep; we scored 200 points on our second run."
+        "blurb": "Shake your mouse to pressurize a cola bottle and spray fizzy arcs at paper planes and sheep; we scored 200 points on our second run.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "89",
@@ -703,7 +994,177 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "A quiet 1973 Kawasaki lawn-mowing sim with Murakami-style narration; we wandered the sunlit yard from 7:00 to 7:30 am beneath power lines and a distant Ferris wheel."
+        "blurb": "A quiet 1973 Kawasaki lawn-mowing sim with Murakami-style narration; we wandered the sunlit yard from 7:00 to 7:30 am beneath power lines and a distant Ferris wheel.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
+      },
+      {
+        "no": "32",
+        "title": "Lantern Inn (Demo)",
+        "author": "Lemon Porch",
+        "model": "Claude Code",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-lantern-inn-demo.6608221841.png",
+        "href": "/games/lantern-inn-demo",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Seat travellers, brew tea and rush soup out—our wizard tipped extra on day two, while two impatient guests walked out.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
+      },
+      {
+        "no": "35",
+        "title": "Melody Search",
+        "author": "Antal",
+        "model": "ChatGPT / Claude",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-melody-search.68c2300336.png",
+        "href": "/games/melody-search",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Hunt nine familiar tunes hidden in a strip of numbers: we cleared them in two passes, watching out for sly one-note decoys.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
+      },
+      {
+        "no": "63",
+        "title": "Stockroom",
+        "author": "Raigh",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-stockroom.9f8b960716.png",
+        "href": "/games/stockroom",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Drag expedition loot into bins, the market, or the next team's stash: smart sell-or-save tension, though big deliveries crowd the screen.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        }
+      },
+      {
+        "no": "20",
+        "title": "Quest for Gravy I: So You Want to Be a Thief",
+        "author": "havocy28",
+        "model": "Claude + ChatGPT",
+        "score": "",
+        "basis": "From author & players",
+        "cover": "/_a/cover-gravy-quest.cbe4b33f13.png",
+        "href": "/games/gravy-quest",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Author says a Persian cat dodges a cleaning bot for fridge gravy, and commenters rave about the pixel art and snarky narrator.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
+      },
+      {
+        "no": "38",
+        "title": "Minimal Rogue",
+        "author": "Hirotaka Adachi（乙一）",
+        "model": "Claude Code / Suno AI",
+        "score": "",
+        "basis": "From author & players",
+        "cover": "/_a/cover-minimal-rogue.8227323206.png",
+        "href": "/games/minimal-rogue",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "A symbol-map roguelike the author puts at 3–5 hours; both commenters stayed hooked, one reaching floor 100 before losing a save on 101.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
+      },
+      {
+        "no": "56",
+        "title": "Shifter",
+        "author": "themanuelshift",
+        "model": "Claude Code + ElevenLabs",
+        "score": "",
+        "basis": "From author & players",
+        "cover": "/_a/cover-shifter.cb5c548663.png",
+        "href": "/games/shifter",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Author says you sculpt sand with toy diggers across 19 scenarios, and commenters love the author's own funny vocal sound effects.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
+      },
+      {
+        "no": "49",
+        "title": "Pipknot",
+        "author": "lative",
+        "model": "Claude",
+        "score": "",
+        "basis": "From author & players",
+        "cover": "/_a/cover-pipknot.3e5200c1ae.jpg",
+        "href": "/games/pipknot",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Commenters say linking touching dot balls in a glass globe to match each die roll is easy to learn and has real depth.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
+      },
+      {
+        "no": "21",
+        "title": "Groveyard",
+        "author": "drawlop",
+        "model": "Claude / Claude Code + ChatGPT + Gemini",
+        "score": "",
+        "basis": "From author & players",
+        "cover": "/_a/cover-groveyard.2f09c40af9.png",
+        "href": "/games/groveyard",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Players love the hand-drawn pixel art in this sapling-escort adventure, though a few say they stalled early on unclear goals.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
+      },
+      {
+        "no": "59",
+        "title": "SNIP",
+        "author": "QuantumWhisker",
+        "model": "Claude Code / Claude",
+        "score": "",
+        "basis": "From author & players",
+        "cover": "/_a/cover-snip.b3ce029dc5.png",
+        "href": "/games/snip",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "The maker pitches 12 fold-and-cut paper puzzles; commenters love the unfold reveal, though two wished the target had a grid.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        }
       },
       {
         "no": "122",
@@ -717,7 +1178,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters."
+        "blurb": "Cozy Exit 8-style Halloween anomaly-spotting puzzle at your doorstep with 8 costumed kids and 37 anomalies; we went 6-for-6 in Japanese UI, serving 3 real kids and turning away 3 monsters.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "123",
@@ -731,7 +1198,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Roguelite brick-breaker where your dwarf catches flying pickaxes on a shield to dig through four acts; playing Brann, we hit a 16×2 chain, built a four-pick crew, and chipped the Act 1 Stone Golem boss down to a sliver."
+        "blurb": "Roguelite brick-breaker where your dwarf catches flying pickaxes on a shield to dig through four acts; playing Brann, we hit a 16×2 chain, built a four-pick crew, and chipped the Act 1 Stone Golem boss down to a sliver.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "125",
@@ -745,7 +1218,13 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1."
+        "blurb": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "128",
@@ -759,133 +1238,14 @@
         "external": false,
         "platform": "itch.io",
         "ext": "on itch.io",
-        "blurb": "Quiet 3D glass-terrarium clicker where every miniature world is shaded in code; across 406 touches we restored The Verdant Cathedral to 57%, summoned a rain fairy, and befriended a luna moth."
-      },
-      {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "href": "/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait."
-      },
-      {
-        "no": "124",
-        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
-        "author": "haruka_apps",
-        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
-        "score": "4.2",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
-        "href": "/games/gal-reversi-twilight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "3D Three.js Reversi with anime gyaru partners and a one-tap Horror switch; we tested the candlelit Horror menu, used Luna's skill to lead 33–20 midgame, and still lost 16–48 after Natsume swept the corners."
-      },
-      {
-        "no": "126",
-        "title": "Pumpkin by Midnight",
-        "author": "pixel-pineapple",
-        "model": "Claude Code / Nano Banana 2",
-        "score": "4.2",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
-        "href": "/games/pumpkin-by-midnight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "One-button Cinderella Halloween runner built in pure HTML5 without an engine; we dashed to 23:43 on Night 1 with 109 sparks, rolling as a plain pumpkin at 23:15 and dodging Granny Rutabaga."
-      },
-      {
-        "no": "127",
-        "title": "trick or logic!",
-        "author": "readmaster",
-        "model": "Codex (WebSim) / Gemini-Flash",
-        "score": "4.0",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
-        "href": "/games/trick-or-logic",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Halloween logic puzzle fusing Nonograms with Minesweeper across 3 lives and bilingual UI; on Normal we cleared Stages 00 through 03—including spotless sweeps of Stages 01 and 03—and opened Stage 04's 6×6 grid."
-      },
-      {
-        "no": "105",
-        "title": "By the way.",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-by-the-way.9f370ce939.png",
-        "href": "/games/by-the-way",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Ten no-tutorial one-button minigames packed into a 16×16 pixel frame; we cleared the three-track slider and falling-item pot before stalling at the tricky faucet-and-pot stage."
-      },
-      {
-        "no": "118",
-        "title": "DreamOfDeadMan",
-        "author": "SatyrikaErga",
-        "model": "Claude Code / PixelLab / Kokoro / ACE-Step",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-dreamofdeadman.9513099bd7.png",
-        "href": "/games/dreamofdeadman",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Isometric pixel-art gothic story where a dead vampire hunter's hat fights you over every decision; we finished a full run accepting the vampiress's offer and watched the title screen change."
-      },
-      {
-        "no": "92",
-        "title": "Zero Charge",
-        "author": "Focaccai",
-        "model": "Claude Opus 5 / Google Gemini / Suno",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-zero-charge.42e5ce150b.png",
-        "href": "/games/zero-charge",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "A neon 3D cyberbike runner where your battery is your only headlight; we burned OVERCHARGE past 696m and hit 867m before wrecking."
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
-        "href": "/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints."
-      },
-      {
-        "no": "103",
-        "title": "Sleepless Sheep",
-        "author": "vendatta77",
-        "model": "Claude",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
-        "href": "/games/sleepless-sheep",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1."
+        "blurb": "Quiet 3D glass-terrarium clicker where every miniature world is shaded in code; across 406 touches we restored The Verdant Cathedral to 57%, summoned a rain fairy, and befriended a luna moth.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       }
     ],
     "pagination": {
@@ -916,7 +1276,7 @@
         "label": "Next page"
       }
     },
-    "modified": "2026-12-17"
+    "modified": "2026-12-18"
   },
   "noindex": false
 }
