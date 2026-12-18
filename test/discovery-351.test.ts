@@ -219,6 +219,9 @@ test('索引坏了（不是数组、条目不对、请求失败）：保留静�
     async () => new Response('not json'),
     async () => new Response('', { status: 503 }),
     async () => { throw new TypeError('offline'); },
+    // 排序用的字段类型不对（同分排序的 pp 是对象）
+    async () => { const j = JSON.parse(read(join(site, 'data/catalog/en.json'))); j.value[1].pp = { n: 1 }; return new Response(JSON.stringify(j)); },
+    async () => { const j = JSON.parse(read(join(site, 'data/catalog/en.json'))); j.value[2].d = 12; return new Response(JSON.stringify(j)); },
   ];
   for (const fail of bad) {
     let broken = true;
@@ -237,6 +240,27 @@ test('索引坏了（不是数组、条目不对、请求失败）：保留静�
     assert.deepEqual(errors, []);
     win.close();
   }
+});
+test('渲染失败（索引已读到）：丢掉已完成的请求和数据，保留静态卡片和分页，重试会发第 2 次请求', { skip }, async () => {
+  const { win, doc, requests } = await runHome('/', okIndex);
+  const tpl = doc.querySelector('template[data-none]')!;
+  const parent = tpl.parentNode!;
+  tpl.remove(); // 没结果时要用的模板没了，渲染时出错
+  const before = doc.querySelector('.grid')!.innerHTML;
+  const q = doc.querySelector('[data-q]') as HTMLInputElement;
+  q.value = 'zzzz-no-such-game';
+  q.dispatchEvent(new win.Event('input'));
+  await settle();
+  assert.equal(requests.filter(indexOf).length, 1);
+  assert.equal(doc.querySelector('.grid')!.innerHTML, before, '渲染失败要保留原来的静态卡片');
+  assert.ok(!(doc.querySelector('.pagination') as HTMLElement).hidden, '渲染失败要保留分页');
+  assert.ok(!(doc.querySelector('[data-err]') as HTMLElement).hidden, '渲染失败要显示重试');
+  parent.appendChild(tpl);
+  (doc.querySelector('[data-retry]') as HTMLButtonElement).click();
+  await settle();
+  assert.equal(requests.filter(indexOf).length, 2, '重试要重新请求索引，不能用上次已完成的请求');
+  assert.ok(doc.querySelector('.grid .empty'), '重试成功后显示无结果');
+  win.close();
 });
 test('预览里（引擎给了 __gfPreviewUrl）脚本拼的卡片地址带预览前缀；正式站保持原地址', { skip }, async () => {
   const base = '/_preview/nekoarcade~sig';
@@ -345,6 +369,10 @@ test('投稿和赞助表单：用 POST、提交按钮先禁用并显示等待提
     }
     const sp = forms.find((f) => attr(f, 'data-sub') === 'sponsor')!;
     const sub = forms.find((f) => attr(f, 'data-sub') === 'submit')!;
+    // 主题脚本加载失败时也能打开赞助表单、看到等待提示：展开用 <details>，表单本身不带 hidden
+    const box = one(dom(p), (e) => e.tagName === 'details' && attr(e, 'data-sponsor-open') != null);
+    assert.ok(box && one(box, (e) => e === sp), `${p} 的赞助表单要放在 <details> 里，没有脚本也能展开`);
+    assert.equal(attr(sp, 'hidden'), undefined, `${p} 的赞助表单不能用 hidden 藏起来（没有脚本就打不开）`);
     const email = one(sp, (e) => e.tagName === 'input' && attr(e, 'name') === 'email')!;
     assert.notEqual(attr(email, 'required'), undefined, `${p} 赞助表单的邮箱必填`);
     assert.notEqual(attr(sp, 'data-e-bad_email'), attr(sub, 'data-e-bad_email'), `${p} 赞助表单邮箱必填，邮箱错误不能沿用投稿表单「可以留空」的说法`);

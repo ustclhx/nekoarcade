@@ -64,7 +64,15 @@
   if (!row) return;
   var placed = false;
   function fadeOnly() { row.classList.toggle('tabs-fade', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }
+  // Vibe coded 入口：页头一行放不下时先收起（按实际宽度量，字体加载后、窗口变化时重量）；正在看这一页时不收
+  var vibe = row.querySelector('.tab-vibe:not([aria-current])');
+  function fit() {
+    if (!vibe) return;
+    vibe.hidden = false;
+    if (row.scrollWidth > row.clientWidth + 1) vibe.hidden = true;
+  }
   function update() {
+    fit();
     var cur = row.querySelector('[aria-current]');
     var more = function () { return row.scrollLeft + row.clientWidth < row.scrollWidth - 1; };
     if (cur && !placed) {
@@ -140,10 +148,15 @@
   var site = function (v) { return typeof v === 'string' && /^\/(?![\/\\])/.test(v); };
   var web = function (v) { return typeof v === 'string' && /^https?:\/\//.test(v); };
   var tags = function (v) { return v == null || (Array.isArray(v) && v.every(str)); };
+  // 排序和筛选要用的字段：数字的必须是有限数字，分数是能转成数字的字符串，日期是 YYYY-MM-DD
+  var num = function (v) { return v == null || (typeof v === 'number' && isFinite(v)); };
+  var score = function (v) { return v == null || v === '' || (typeof v === 'string' && isFinite(+v)); };
+  var day = function (v) { return v == null || (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v)); };
   function valid(g) {
     return !!g && typeof g === 'object' && str(g.id) && str(g.no) && str(g.t) && (g.x ? web(g.h) : site(g.h)) &&
       (!g.c || site(g.c) || web(g.c)) && (!g.src || web(g.src)) && tags(g.g) && tags(g.mg) &&
-      opt(g.a) && opt(g.m) && opt(g.s) && opt(g.bs) && opt(g.b) && opt(g.cp) && opt(g.ext) && opt(g.srt) && opt(g.d);
+      opt(g.a) && opt(g.m) && score(g.s) && opt(g.bs) && opt(g.b) && opt(g.cp) && opt(g.ext) && opt(g.srt) && day(g.d) &&
+      num(g.pp) && num(g.pl) && num(g.on) && num(g.ph) && num(g.x) && num(g.dt);
   }
   function load() {
     if (data) return Promise.resolve(data);
@@ -217,7 +230,8 @@
   function update() {
     badge();
     if (!active()) { render(); return; }
-    var fail = function () { data = null; err.hidden = false; render(); };
+    // 请求失败和渲染失败一样：丢掉已完成的请求和数据，重试时重新请求
+    var fail = function () { data = null; loading = null; err.hidden = false; render(); };
     load().then(function () { try { render(); } catch (e) { fail(); } }, fail);
   }
   function reset() {
@@ -414,11 +428,10 @@
     }
     if (!arm()) window.addEventListener('load', arm);
     // 赞助：先只露说明和「打开咨询表单」，点开才出表单
-    var opener = d.querySelector('[data-sponsor-open][aria-controls="' + f.id + '"]');
-    if (opener) opener.addEventListener('click', function () {
-      f.hidden = false;
-      opener.setAttribute('aria-expanded', 'true');
-      opener.hidden = true;
+    // （展开用 <details>，没有脚本也能打开，打开后能看到等待提示；有脚本时展开就把焦点放到第一项）
+    var opener = f.closest('[data-sponsor-open]');
+    if (opener) opener.addEventListener('toggle', function () {
+      if (!opener.open) return;
       var first = f.querySelector('select,input:not([name=website]),textarea');
       if (first) first.focus();
     });
