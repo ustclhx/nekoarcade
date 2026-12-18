@@ -273,13 +273,15 @@ for (const l of LANGS) {
       const suffix = n === 1 ? '' : ` – ${pageLabel(l, n)}`;
       const title = String(meta.title).replace(/ [|-] Neko Arcade$/, `${suffix}$&`);
       const cards = list.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE).map((e) => card(e, l));
-      // 翻页只换卡片：第一页的正文、常见问题和招牌补充语不带过去（事项 156 审查），招牌数量行用原来的写法
+      // 首页的翻页只换卡片：第一页的正文、常见问题和招牌补充语不带过去，招牌数量行用原来的写法（事项 156 审查）。
+      // 其他列表的翻页照旧带正文和常见问题；第一页正文改过、翻页要保持原文的，原文放在 gen/paged/<语言>/<路径>.md
       const { faq, sign, ...rest } = content as { faq?: unknown; sign?: Record<string, unknown> } & Record<string, unknown>;
-      const paged = n === 1 ? content : { ...rest, ...(sign ? { sign: { ...sign, count: countText } } : {}) };
+      const paged = n === 1 || local !== '' ? content : { ...rest, ...(sign ? { sign: { ...sign, count: countText } } : {}) };
+      const pagedBody = n === 1 ? body : local === '' ? '' : existsSync(join(here, 'paged', l, `${local}.md`)) ? readFileSync(join(here, 'paged', l, `${local}.md`), 'utf8') : body;
       write(nav.pages[n - 1].href, {
         ...meta, title, description: `${meta.description}${suffix}`,
         content: { ...paged, cards, pagination: nav },
-      }, n === 1 ? body : '');
+      }, pagedBody);
     }
   }
   // 详情页

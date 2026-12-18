@@ -8,7 +8,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { engineAvailable, engineDir, fixtureDir, renderSite, seoOf, type PageSeo } from '../sites/nekoarcade.com/gen/render.ts';
+import { PAGED, pagedParts } from './paged-parts.ts';
+import { engineAvailable, engineDir, fixtureDir, renderSite, seoOf, tagsOf, type PageSeo } from '../sites/nekoarcade.com/gen/render.ts';
 
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
 const rendered = engineAvailable ? await renderSite(join(import.meta.dirname, '../sites/nekoarcade.com')) : undefined;
@@ -41,7 +42,8 @@ const firstDiff = (a: string, b: string, sep: string) => {
 
 test('sitemap.xml 和改动前线上的逐字节一致（网址、lastmod、多语言互指）', { skip }, () => {
   const want = fixture('sitemap.xml');
-  assert.ok(rendered!.sitemap === want, `sitemap.xml 变了。${firstDiff(want, rendered!.sitemap, '</url>')}\nlastmod 来自每页的 content.modified：可收录的列表页、说明页在 gen/pinned-dates.json 写死，详情页按放开日（catalog/index-batches.json）。${HOW}`);
+  const undated = rendered!.undated.length ? `\n这些页进站点地图却没写 content.modified，本机渲染不出 lastmod：${rendered!.undated.join('、')}。增长官同意后，按 node sites/nekoarcade.com/gen/render.ts --write 的提示拿引擎草稿预览或线上的真实 sitemap.xml 重写对照表（--sitemap <文件>）` : '';
+  assert.ok(rendered!.sitemap === want, `sitemap.xml 变了。${firstDiff(want, rendered!.sitemap, '</url>')}\nlastmod 来自每页的 content.modified：可收录的列表页、说明页在 gen/pinned-dates.json 写死，详情页按放开日（catalog/index-batches.json）。${HOW}${undated}`);
 });
 
 test('llms.txt 和 main 逐字节一致', { skip }, () => {
@@ -64,7 +66,9 @@ test('「ダウンロード不要」只在 /ja 招牌数量行和正文各一次
 
 test('样式仍内联：网页不引外部样式表，字体和样式里的地址只用站内素材', { skip }, () => {
   for (const [path, html] of rendered!.html) {
-    assert.doesNotMatch(html, /<link\b[^>]*rel="?stylesheet/i, `${path} 引了外部样式表：样式写进 theme/style.css（引擎内联）`);
+    const links = tagsOf(html, ['link']);
+    const rel = (t: { attrs: Record<string, string> }) => (t.attrs.rel ?? '').toLowerCase().split(/\s+/);
+    for (const t of links.filter((t) => rel(t).includes('stylesheet'))) assert.fail(`${path} 引了样式表 ${t.attrs.href}：样式写进 theme/style.css（引擎内联），不许外链`);
     for (const [, css] of html.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)) {
       assert.doesNotMatch(css!, /@import/i, `${path} 的样式里有 @import：不许从外部加载样式`);
       for (const [, raw] of css!.matchAll(/url\(([^)]*)\)/gi)) {
@@ -72,7 +76,16 @@ test('样式仍内联：网页不引外部样式表，字体和样式里的地�
         assert.ok(/^\/_a\//.test(u) || /^data:/.test(u), `${path} 的样式里引用了 ${u}：字体和图片只用站内素材（/_a/…，用 asset_put 上传），不许引其他域名`);
       }
     }
-    for (const tag of html.match(/<link\b[^>]*\bas="font"[^>]*>/gi) ?? [])
-      assert.match(tag, /href="\/_a\//, `${path} 预加载了站外字体 ${tag}：字体只用站内素材 /_a/…`);
+    for (const t of links.filter((t) => (t.attrs.as ?? '').toLowerCase() === 'font' || /\.(woff2?|ttf|otf)(\?|$)/i.test(t.attrs.href ?? '')))
+      assert.ok(/^\/_a\//.test(t.attrs.href ?? ''), `${path} 加载了站外字体 ${t.attrs.href}：字体只用站内素材 /_a/…`);
+  }
+});
+
+test('三语 /new、/claude-games 第 2、3 页的正文、常见问题和结构化数据和 main 一致（只有首页的翻页不带正文和问答）', { skip }, () => {
+  const want = JSON.parse(fixture('paged.json')) as Record<string, ReturnType<typeof pagedParts>>;
+  for (const path of PAGED) {
+    const got = pagedParts(rendered!.html.get(path) ?? '');
+    for (const k of ['prose', 'faq', 'jsonld'] as const)
+      assert.deepEqual(got[k], want[path]![k], `${path} 的 ${k} 和 main 不一样：翻页照旧带列表原来的正文和常见问题（gen/build.ts 只对首页的翻页去掉）；第一页正文改过而翻页要保持原文的，原文放 gen/paged/<语言>/<路径>.md`);
   }
 });
