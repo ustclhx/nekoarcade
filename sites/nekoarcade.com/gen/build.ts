@@ -173,7 +173,8 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
 };
 const uiFor = (l: Lang) => {
   // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, ...common } = ui[l];
+  // 招牌数量行只在首页用（日文「ダウンロード不要」只许出现在首页招牌，test/seo-freeze.test.ts 管着），面包屑和侧栏分类链接按游戏单独写进 content。
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, count_games, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...common } = ui[l];
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -264,6 +265,8 @@ for (const l of LANGS) {
     for (const u of d.body[l].match(/https?:\/\/[^\s)]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
     if (e.p.needs_webgpu && (!/^https:\/\//.test(e.p.needs_webgpu_source ?? '') || !(e.p.needs_webgpu_quote ?? '').includes('WebGPU'))) throw new Error(`${e.id} 写了 needs_webgpu，但没记出处：在收录表补 needs_webgpu_source（https 网址）和 needs_webgpu_quote（写明 WebGPU 的原文）`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
+    // 面包屑中间一级和「更多游戏」底部链接：归在模型分类的指向分类页，不归类的只在侧栏底部链回首页
+    const model = MODELS.find((m) => groupOf(e.r, m.group));
     const frame = frameOf(e);
     const content = {
       ui: uiFor(l), tab: '', h1: d.h1[l], lead: d.lead[l],
@@ -273,6 +276,8 @@ for (const l of LANGS) {
       ...(d.noreferrer ? { noreferrer: true } : {}),
       // 正文里有表格的详情页才内联表格样式（不进全站共享的 style.css）
       ...(/^\|(\s*:?-+:?\s*\|)+\s*$/m.test(d.body[l]) ? { has_table: true } : {}),
+      ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
+      related_more: model ? { href: `${PREFIX[l]}${model.path}`, text: ui[l][`more_${model.group}`] } : { href: PREFIX[l] || '/', text: ui[l].more_all },
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
       play_label: ui[l].play_on.replace('{p}', platformName(e.p)),
       embed_note: d.note?.[l] ?? (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p)),

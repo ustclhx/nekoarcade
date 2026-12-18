@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -108,6 +107,14 @@
     ],
     "prose_class": "keys",
     "single_play_link": true,
+    "crumb": {
+      "href": "/gpt-6-3-astra-games",
+      "text": "Astra games"
+    },
+    "related_more": {
+      "href": "/gpt-6-3-astra-games",
+      "text": "More games made with GPT-6.3 Astra"
+    },
     "cover_alt": "Screenshot of Aftershock",
     "play_label": "Play on Spawn",
     "embed_note": "You play Aftershock on Matt Shumer's Spawn page. This page links there and doesn't host the game.",

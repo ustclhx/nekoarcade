@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -97,6 +96,10 @@
     "tab": "",
     "h1": "I’m a White Wagtail",
     "lead": "Walk, dash, and charge-and-release your wings along a calm low-poly riverbank as a guide wagtail walks you through flight basics and opens a ring course overhead.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of I’m a White Wagtail",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on readmaster's itch.io page. We link to the original instead of copying it.",

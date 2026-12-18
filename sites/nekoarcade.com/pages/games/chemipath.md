@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -97,6 +96,10 @@
     "tab": "",
     "h1": "ChemiPath",
     "lead": "Place extractors on element veins, drag auto-routing conveyors, and chain reactors to synthesize H2, H2O, and more across ten progressive delivery stages.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of ChemiPath",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on readmaster's itch.io page. We link to the original instead of copying it.",

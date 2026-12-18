@@ -82,7 +82,6 @@
       "owner_embed_note": "这里展示的是 {a} 自己上传到 {p} 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",
       "credit_by": "作者",
       "takedown": "申请下架",
-      "count_games": "{n} 款游戏",
       "random_game": "随机玩一个",
       "high_scores": "评分最高",
       "see_all": "查看全部",
@@ -97,6 +96,10 @@
     "tab": "",
     "h1": "SKYBIRD（天空小鸟）",
     "lead": "借左右穿屏捷径在飘动云层间向上攀爬，跨局攒金币买强化，挑战三座天空关卡（50F、100F、125F）。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "SKYBIRD 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 JAPAN_NINJA 的 itch.io 页面玩，本站不搬运，只放链接。",

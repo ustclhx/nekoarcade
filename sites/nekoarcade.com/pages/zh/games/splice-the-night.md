@@ -82,7 +82,6 @@
       "owner_embed_note": "这里展示的是 {a} 自己上传到 {p} 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",
       "credit_by": "作者",
       "takedown": "申请下架",
-      "count_games": "{n} 款游戏",
       "random_game": "随机玩一个",
       "high_scores": "评分最高",
       "see_all": "查看全部",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "Splice the Night（梦境夜班剪辑室）",
     "lead": "读日记、翻档案、盘问排队来客、拉老虎机摇梦境场景，再把三格胶片拼成一整晚的梦——情绪太高不行，压太低也会出事。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Splice the Night 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 pizza-pesto 的 itch.io 页面玩，本站不搬运，只放链接。",

@@ -6,6 +6,7 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
+    "modified": "2026-12-17",
     "h1": "GPT-6.3 Astraで作られたゲーム",
     "h1_head": "GPT-6.3 Astra",
     "h1_tail": "で作られたゲーム",
@@ -27,7 +28,7 @@
     ],
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -101,7 +102,6 @@
       "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
       "credit_by": "作者",
       "takedown": "掲載停止を依頼",
-      "count_games": "{n}本",
       "random_game": "ランダムで遊ぶ",
       "high_scores": "最高評価",
       "see_all": "すべて見る",

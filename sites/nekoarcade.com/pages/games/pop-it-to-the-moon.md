@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "Pop it to the Moon!",
     "lead": "Hold a second too long and the batch burns, let go early and you leave triple-value red kernels behind—all controlled by a single press.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Pop it to the Moon!",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on NMNV's itch.io page. We link to the original instead of copying it.",

@@ -6,6 +6,7 @@
   "status": "ready",
   "template": "legal.html",
   "content": {
+    "modified": "2026-12-15",
     "h1": "利用規約"
   }
 }

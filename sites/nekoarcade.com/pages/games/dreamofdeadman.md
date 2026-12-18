@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "DreamOfDeadMan",
     "lead": "Fall into a graveyard tomb, put on a dead vampire hunter's plumed hat, and wrestle its voice across 28 choices and 11 endings in isometric pixel art.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of DreamOfDeadMan",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on SatyrikaErga's itch.io page. We link to the original instead of copying it.",

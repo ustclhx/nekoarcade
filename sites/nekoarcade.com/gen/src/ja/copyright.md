@@ -6,6 +6,7 @@
   "status": "ready",
   "template": "legal.html",
   "content": {
+    "modified": "2026-12-15",
     "h1": "著作権と掲載停止の依頼"
   }
 }

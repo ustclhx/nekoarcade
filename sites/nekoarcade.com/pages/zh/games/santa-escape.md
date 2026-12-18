@@ -82,7 +82,6 @@
       "owner_embed_note": "这里展示的是 {a} 自己上传到 {p} 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",
       "credit_by": "作者",
       "takedown": "申请下架",
-      "count_games": "{n} 款游戏",
       "random_game": "随机玩一个",
       "high_scores": "评分最高",
       "see_all": "查看全部",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "SANTA ESCAPE — サンタは かえれない（像素恐怖逃脱）",
     "lead": "一部氛围很紧绷的像素恐怖逃脱，我们好不容易推完密码却在走廊被抓，二周目不信邪直接输密码还撞出了隐藏反应。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "SANTA ESCAPE — サンタは かえれない 游戏画面",
     "play_label": "去 GitHub Pages 玩",
     "embed_note": "这款游戏在 kk-ro 的 GitHub Pages 页面玩，本站不搬运，只放链接。",

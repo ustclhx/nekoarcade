@@ -6,6 +6,7 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
+    "modified": "2026-12-17",
     "h1": "GPT-6.3 Astraで作られたゲーム",
     "h1_head": "GPT-6.3 Astra",
     "h1_tail": "で作られたゲーム",

@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "幽霊のいる部屋 The Room Where the Ghost Is",
     "lead": "Boarded into a rain-soaked Showa tea room, the quiet ghost in the corner is your only ally—offering spoken hints that react to what you examine.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of 幽霊のいる部屋 The Room Where the Ghost Is",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on KM's itch.io page. We link to the original instead of copying it.",

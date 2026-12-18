@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -82,7 +82,6 @@
       "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
       "credit_by": "作者",
       "takedown": "掲載停止を依頼",
-      "count_games": "{n}本",
       "random_game": "ランダムで遊ぶ",
       "high_scores": "最高評価",
       "see_all": "すべて見る",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "Wool done! ─ 睡眠段階の羊数えゲーム",
     "lead": "入眠N1・牧場N2・柵跳びカウントN3・夢のREMまで実際の睡眠段階をなぞり、合間に本物の睡眠豆知識も集まる温かなドット絵ゲームです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claudeで作ったゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Wool done! (a counting sheep game)のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのGG Vibes Gamesさんのページで遊べます。コピーせずそのままリンクしています。",

@@ -6,6 +6,7 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
+    "modified": "2026-12-17",
     "h1": "新着AIゲーム",
     "lead": "最近追加したゲーム、新しい順です。",
     "grid_label": "新着ゲーム"

@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -82,7 +82,6 @@
       "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
       "credit_by": "作者",
       "takedown": "掲載停止を依頼",
-      "count_games": "{n}本",
       "random_game": "ランダムで遊ぶ",
       "high_scores": "最高評価",
       "see_all": "すべて見る",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "雪山からの脱出",
     "lead": "ちょっぴり不気味な雪山のドット絵脱出ゲーム、火種さえ見つかればという終盤手前まで進みました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claudeで作ったゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "雪山からの脱出のゲーム画面",
     "play_label": "asobiai.gamesで遊ぶ",
     "embed_note": "このゲームはasobiai.gamesのdipperさんのページで遊べます。コピーせずそのままリンクしています。",

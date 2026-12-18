@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "PRISM TOWER",
     "lead": "A four-colour tower defense where matching enemy weaknesses pays off—we made it to wave 9 before healers overwhelmed our line.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of PRISM TOWER ─ 光の防衛戦",
     "play_label": "Play on yamamu-youtube.jp",
     "embed_note": "Plays on やまむー's yamamu-youtube.jp page. We link to the original instead of copying it.",

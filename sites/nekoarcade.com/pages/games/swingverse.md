@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -110,6 +109,14 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "crumb": {
+      "href": "/gpt-6-3-astra-games",
+      "text": "Astra games"
+    },
+    "related_more": {
+      "href": "/gpt-6-3-astra-games",
+      "text": "More games made with GPT-6.3 Astra"
+    },
     "cover_alt": "Screenshot of Swingverse",
     "play_label": "Play on swingverse.app",
     "embed_note": "You play Swingverse on Jake Fitzgerald's own site. This page links there and doesn't host the game.",

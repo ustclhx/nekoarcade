@@ -82,7 +82,6 @@
       "owner_embed_note": "这里展示的是 {a} 自己上传到 {p} 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",
       "credit_by": "作者",
       "takedown": "申请下架",
-      "count_games": "{n} 款游戏",
       "random_game": "随机玩一个",
       "high_scores": "评分最高",
       "see_all": "查看全部",
@@ -97,6 +96,10 @@
     "tab": "",
     "h1": "なんでもキャノン（万物大炮）",
     "lead": "照着抛物线虚线把十五件家电家具轰进框里叠罗汉，最后连烤面包机都得稳稳架上去。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "なんでもキャノン 游戏画面",
     "play_label": "去 asobiai.games 玩",
     "embed_note": "这款游戏在 だいこんだいこん 的 asobiai.games 页面玩，本站不搬运，只放链接。",

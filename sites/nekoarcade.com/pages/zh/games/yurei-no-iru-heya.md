@@ -82,7 +82,6 @@
       "owner_embed_note": "这里展示的是 {a} 自己上传到 {p} 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",
       "credit_by": "作者",
       "takedown": "申请下架",
-      "count_games": "{n} 款游戏",
       "random_game": "随机玩一个",
       "high_scores": "评分最高",
       "see_all": "查看全部",
@@ -97,6 +96,14 @@
     "tab": "",
     "h1": "幽霊のいる部屋（有幽灵的房间）",
     "lead": "雨夜醒来被木板封在昭和老茶室里，角落正坐的白衣幽灵不是敌人而是唯一线索，会根据你调查过的物件开口提示。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "幽霊のいる部屋 The Room Where the Ghost Is 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 KM 的 itch.io 页面玩，本站不搬运，只放链接。",

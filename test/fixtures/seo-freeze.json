@@ -1,0 +1,2658 @@
+{
+  "pages": {
+    "/best": {
+      "title": "Best AI Browser Games | Neko Arcade",
+      "description": "Top-rated AI browser games we've played, ranked by fun, polish, phone play, and AI use. Fun counts double.",
+      "h1": "Best AI Browser Games",
+      "canonical": null,
+      "noindex": false
+    },
+    "/claude-games": {
+      "title": "Browser Games Made with Claude | Neko Arcade",
+      "description": "Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play.",
+      "h1": "Games Made with Claude",
+      "canonical": null,
+      "noindex": false
+    },
+    "/claude-games/page/2": {
+      "title": "Browser Games Made with Claude – Page 2 | Neko Arcade",
+      "description": "Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play. – Page 2",
+      "h1": "Games Made with Claude",
+      "canonical": null,
+      "noindex": true
+    },
+    "/claude-games/page/3": {
+      "title": "Browser Games Made with Claude – Page 3 | Neko Arcade",
+      "description": "Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play. – Page 3",
+      "h1": "Games Made with Claude",
+      "canonical": null,
+      "noindex": true
+    },
+    "/contact": {
+      "title": "Submit or Remove a Game | Neko Arcade",
+      "description": "Submit an AI browser game, report a broken link, or ask us to remove your game (handled the same day).",
+      "h1": "Submit a Game or Request Removal",
+      "canonical": null,
+      "noindex": false
+    },
+    "/copyright": {
+      "title": "Copyright and Removal Requests | Neko Arcade",
+      "description": "Ask Neko Arcade to remove a game, screenshot, or text you own. Valid requests are handled the same day.",
+      "h1": "Copyright and Removal Requests",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/aftershock": {
+      "title": "Aftershock Game: 3D City Destruction Made with GPT-6.3 Astra",
+      "description": "Aftershock browser game review: Matt Shumer's 3D city destruction sandbox made with GPT-6.3 Astra on Spawn. Controls, weapons, modes and our play notes.",
+      "h1": "Aftershock: A 3D City Destruction Browser Game Made with GPT-6.3 Astra",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/bee-positive": {
+      "title": "Bee Positive: Cozy Bee Delivery Game Made with Claude",
+      "description": "Bee Positive is a free browser game made with Claude where you deliver colored pollen and zap storm clouds with puns. Includes our play notes and ratings.",
+      "h1": "Bee Positive",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/by-the-way": {
+      "title": "By the way.: Ten 16×16 One-Button Minigames in Browser",
+      "description": "By the way. is a free browser collection by SukimaStock (made with ChatGPT) packing ten no-tutorial one-button minigames onto a 16×16 pixel screen.",
+      "h1": "By the way.",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/change-calibur-dream": {
+      "title": "Change Calibur Dream: 3D Browser Action Game",
+      "description": "Change Calibur Dream is a free 3D browser action game by Kacchyan where a living holy sword fights in a knight's body and forms pacts to swap bodies.",
+      "h1": "Change Calibur Dream",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/chemipath": {
+      "title": "ChemiPath: Chemical Factory Automation Puzzle (Codex)",
+      "description": "ChemiPath is a free browser factory puzzle by readmaster (mostly Codex, possibly some Opus) where you mine elements and synthesize molecules across 10 stages.",
+      "h1": "ChemiPath",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/cinderwatch": {
+      "title": "Cinderwatch: Tower Defense Made with Claude Fable 5.2",
+      "description": "Cinderwatch is a free browser tower defense game made with Claude Fable 5.2. Place archers, cannons and storm towers to keep the beacon lit.",
+      "h1": "Cinderwatch",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/claude-code-quest": {
+      "title": "Claude Code Quest: Terminal RPG About Claude Code",
+      "description": "Claude Code Quest is a free browser RPG made with Claude Code where you fight by typing terminal commands. Our notes after finishing every chapter.",
+      "h1": "Claude Code Quest",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/coat-on-the-door": {
+      "title": "Coat on the Door: 3 AM Torch Horror Game Made with Claude",
+      "description": "Coat on the Door is a free browser horror game made with Claude where a wind-up torch shrinks looming bedroom shapes back into clothes until 7 AM.",
+      "h1": "Coat on the Door",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/cola-break-shake-shot": {
+      "title": "COLA BREAK: Shake & Shot – Cola Defense Shooter Made with AI",
+      "description": "COLA BREAK:SHAKE & SHOT is a free browser defense shooter made with AI tools. Shake the mouse to build cola pressure and blast enemies. Play notes and ratings.",
+      "h1": "COLA BREAK:SHAKE ＆ SHOT",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/counting-sheep-of-splorr": {
+      "title": "Counting Sheep of SPLORR!!: Card Sheep Incremental (Claude)",
+      "description": "Counting Sheep of SPLORR!! is a free pixel browser game made with Claude Code that mixes sheep counting, Connect Four, and cribbage scoring. Play notes inside.",
+      "h1": "Counting Sheep of SPLORR!!",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/dream-flora": {
+      "title": "DREAM FLORA: 10-Stage Evolution Roguelike Made with Claude",
+      "description": "DREAM FLORA is a free Claude-made browser roguelike: end stage 10 with a population of 300+ and evolve into one of 20+ creatures. Play notes and scores inside.",
+      "h1": "DREAM FLORA",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/dream-guardian": {
+      "title": "Dream Guardian: Teddy Bear Defender Made with Claude",
+      "description": "Dream Guardian is a free Godot browser game made with Claude: move with WASD and swing with Space to banish nightmares without hitting good dreams.",
+      "h1": "Dream Guardian",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/dreamofdeadman": {
+      "title": "DreamOfDeadMan: Tug-of-War Narrative Made with Claude Code",
+      "description": "DreamOfDeadMan is a free Godot browser story made with Claude Code: 28 choices, 11 endings, and a talking hat pulling every decision. Play notes inside.",
+      "h1": "DreamOfDeadMan",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/dreamstravaganza": {
+      "title": "Dreamstravaganza: Surreal Shadow-Theater Browser Game",
+      "description": "Dreamstravaganza by SukimaStock lets you reshape three shadows on a red curtain that turn into platforms and sights in a dream world. With play notes.",
+      "h1": "Dreamstravaganza - 夢想天外",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/due-shift": {
+      "title": "Due Shift: A Credit Card Due Date Game Made with Claude",
+      "description": "Due Shift is a free browser game made with Claude Code: plan bills, savings and card purchases over 30 days and learn how statement dates move your debt.",
+      "h1": "Due Shift",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/dwarf-breaks-out": {
+      "title": "Dwarf Breaks Out: Roguelite Brick-Breaker (Claude)",
+      "description": "Dwarf Breaks Out is a free browser roguelite brick-breaker made with Claude and Nanogram: bounce pickaxes, draft boons and relics, and battle 13 bosses.",
+      "h1": "Dwarf Breaks Out",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/echo-noein-battlefront": {
+      "title": "ECHO NOEIN: 残響戦線: Pixel Mecha Roguelite Shooter Made with Claude",
+      "description": "ECHO NOEIN: 残響戦線 is a free browser pixel mecha roguelite shooter made by noanoa with Claude AI in about three hours, featuring 8 mechs, wingman support, and permanent garage upgrades. Includes our play notes and ratings.",
+      "h1": "ECHO NOEIN: 残響戦線",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/escape-the-everyday-rooms": {
+      "title": "Escape the Everyday Rooms: 3D Browser Escape Room Made with Claude Opus 5.5",
+      "description": "Escape the Everyday Rooms is a free Japanese/English 3D browser escape game made with Claude Opus 5.5 and Three.js. Search the room, inspect clues, and unlock puzzles. Includes our play notes and ratings.",
+      "h1": "Escape the Everyday Rooms",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/fernfind": {
+      "title": "Fernfind: Notebook Word Search Made with Claude",
+      "description": "Fernfind is a free browser word search made with Claude where leftover letters form a hidden phrase in a calm notebook layout. Play notes and ratings inside.",
+      "h1": "Fernfind",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/fill-to-the-line": {
+      "title": "Fill to the Line: One-Button Tea Game Made with Claude",
+      "description": "Fill to the Line is a free browser one-button game made with Claude Code where you pour tea between two dashed lines on moving cups. Includes play notes.",
+      "h1": "Fill to the Line",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/gal-reversi-twilight": {
+      "title": "GAL REVERSI TWILIGHT: 3D Reversi & Horror (Claude)",
+      "description": "GAL REVERSI TWILIGHT is a free 3D Reversi browser game made with Claude and ChatGPT: toggle Normal and Horror modes, use partner skills, and face adaptive AI.",
+      "h1": "GAL REVERSI TWILIGHT",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/galatea-neptune-vi": {
+      "title": "Galatea — Neptune VI: Moon Explorer Made with Claude Code",
+      "description": "Galatea — Neptune VI is a free browser exploration game made with Claude Code: drive a rover across Neptune's icy moon and upgrade gear. Play notes & ratings.",
+      "h1": "Galatea — Neptune VI",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/glyphstrike": {
+      "title": "Glyphstrike: 3D Spell-Drawing Duel Made with Claude",
+      "description": "Glyphstrike is a free 3D browser mage duel made with Claude where you draw glyphs to cast spells and claim territory. Includes our play notes and ratings.",
+      "h1": "Glyphstrike",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/grandmas-tech-support": {
+      "title": "Grandma's Tech Support: Puzzle Game Made with Claude Code",
+      "description": "Grandma's Tech Support is a free browser puzzle game made with Claude Code: solve six tech support tickets from Grandma. Our play notes and score.",
+      "h1": "Grandma's Tech Support",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/gravy-quest": {
+      "title": "Quest for Gravy: Retro Cat Stealth Game Made with AI",
+      "description": "Quest for Gravy I is a free retro browser game made with Claude and ChatGPT: sneak a cat past a robot to the gravy. What the author and players say.",
+      "h1": "Quest for Gravy I: So You Want to Be a Thief",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/groveyard": {
+      "title": "Groveyard: Pixel Art Adventure Made with Claude and AI",
+      "description": "Groveyard is a free browser adventure made with Claude Code, ChatGPT and Gemini. What the author says about it and what players think, with links.",
+      "h1": "Groveyard",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/growblocks-gp": {
+      "title": "GROWBLOCKS GP: Browser Racing Game Made with Claude Code",
+      "description": "GROWBLOCKS GP is a free browser arcade racer made with Claude Code, with tracks from glaciers to Mars. What the author says and what players think.",
+      "h1": "GROWBLOCKS GP",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/happy-birthday-the-earth": {
+      "title": "HAPPY BIRTHDAY THE EARTH!!!: Geological History Clicker",
+      "description": "HAPPY BIRTHDAY THE EARTH!!! is a free browser clicker (KIRO & Gemini): blow out birthday candles from the Hadean eon to today. Includes play notes & ratings.",
+      "h1": "HAPPY BIRTHDAY THE EARTH!!!",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/heir-guitar": {
+      "title": "HEIR GUITAR: Generational Rock Idle Game Made with AI",
+      "description": "HEIR GUITAR is a free browser idle game made with Claude and Gemini: train each generation of rockers and pass the guitar on. Our play notes and score.",
+      "h1": "HEIR GUITAR",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/humanoid-zero": {
+      "title": "HUMANOID ZERO: 3D Boss-Rush Action (Codex & Claude Code)",
+      "description": "HUMANOID ZERO is a free 3D boss-rush browser action game by nekodaman using Codex and Claude Code: 30 bosses, dash i-frames, and Practice mode.",
+      "h1": "HUMANOID ZERO",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/ikuta-73": {
+      "title": "Ikuta '73: 1973 Summer Lawn-Mowing Sim Made with Claude Code",
+      "description": "Ikuta '73 is a free first-person browser sim built with Claude Code and Grok Build. Manage sun and stamina in 1973 Kawasaki. Our play notes and ratings.",
+      "h1": "Ikuta '73",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/im-a-white-wagtail": {
+      "title": "I’m a White Wagtail: Cozy 3D Bird Flight Game (Codex)",
+      "description": "I’m a White Wagtail is a free cozy 3D browser flight game by readmaster (Websim/Codex) with no game-overs or timers. Includes our play notes and ratings.",
+      "h1": "I’m a White Wagtail",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/jack-o-lantern-drop": {
+      "title": "Jack-o’-Lantern Drop: Pumpkin Merge Puzzle (Claude Code)",
+      "description": "Jack-o’-Lantern Drop is a free physics merge puzzle made with Claude Code by nekodaman: crossbreed turnips and cabbages, grow pumpkins, and light lanterns.",
+      "h1": "Jack-o’-Lantern Drop",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/jinsei-builder": {
+      "title": "Jinsei Builder: Life Simulator Game Made with Claude Code",
+      "description": "Jinsei Builder is a free browser life simulator made with Claude Code: grow up, choose a career, invest and buy a home. Our play notes and score.",
+      "h1": "Jinsei Builder (Life Builder)",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/lantern-inn-demo": {
+      "title": "Lantern Inn Demo: A Cozy Inn Game Made with Claude Code",
+      "description": "Lantern Inn is a free browser demo made with Claude Code: seat guests, cook and serve during a lantern festival week. Our notes and score from a full session.",
+      "h1": "Lantern Inn (Demo)",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/little-dreamer": {
+      "title": "Little Dreamer: Toy-Sized 3D Bedroom Game Made with Claude",
+      "description": "Little Dreamer is a free Godot 3D browser game made with Claude Opus 5.5 where you shrink to toy size in your bedroom and collect 21 stars. Play notes included.",
+      "h1": "Little Dreamer",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/little-heros-dungeon-asobiai": {
+      "title": "Little Hero's Dungeon: Roguelike Made with Claude Code",
+      "description": "Little Hero's Dungeon is a free browser roguelike made with Claude Code: explore grid dungeons, collect items and go deeper. Our play notes and score.",
+      "h1": "Little Hero's Dungeon",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/lucidity": {
+      "title": "Lucidity: 3D Dream-Portal Platformer Made with Claude",
+      "description": "Lucidity is a free browser 3D parkour game made with Claude: walk through six seamless portals to gather six crystals and wake up. Play notes inside.",
+      "h1": "Lucidity",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/melody-search": {
+      "title": "Melody Search: Find Hidden Tunes in a Game Made with AI",
+      "description": "Melody Search is a free browser puzzle made with ChatGPT and Claude: find familiar melodies hidden in a strip of numbers. Our notes after all nine songs.",
+      "h1": "Melody Search",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/minimal-rogue": {
+      "title": "Minimal Rogue: Text Roguelike Made with Claude Code",
+      "description": "Minimal Rogue is a free browser roguelike made with Claude Code, drawn in text and symbols. What the author says and what players think, with links.",
+      "h1": "Minimal Rogue",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/monkyupe": {
+      "title": "Monkyupe: Monster Raising RPG Made with Claude Code",
+      "description": "Monkyupe is a free browser monster-raising RPG made with Claude Code: farm, train your team and clear dungeons. Our play notes and score.",
+      "h1": "Monkyupe",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/nandemo-cannon-asobiai": {
+      "title": "Nandemo Cannon: Furniture-Stacking Physics Cannon Game",
+      "description": "Nandemo Cannon is a free Japanese physics game made with ChatGPT, Codex and Godot. Launch 15 household items into the target zone to stack a high score.",
+      "h1": "Nandemo Cannon",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/neko-hado-exodus": {
+      "title": "Neko-Hado Exodus: Cyberpunk Cat Card Roguelike (Claude)",
+      "description": "Neko-Hado Exodus is a free bilingual browser cat card roguelike made with Claude Code: climb 10 branching floors with 98 cards and five-type matchups.",
+      "h1": "Neko-Hado Exodus",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/neon-pinball-hide": {
+      "title": "NEON PINBALL: Browser Pinball Game Made with Claude Code",
+      "description": "NEON PINBALL is a free browser pinball game made with Claude Code: complete missions, build combos and rank up. Our play notes and score.",
+      "h1": "NEON PINBALL",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/neuro-market": {
+      "title": "Neuro-Market: Cyberpunk Dream Stall Sim Made with Claude",
+      "description": "Neuro-Market is a free Redot browser sim built with Claude Code and ChatGPT where you clean and sell dream cartridges while keeping corporate Heat below 100.",
+      "h1": "Neuro-Market",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/onigiri-clicker": {
+      "title": "Onigiri Clicker: Rice Ball Idle Game Made with Claude",
+      "description": "Onigiri Clicker is a free browser idle clicker made with Claude where you shape rice balls, watch market prices, and grow your shop. Play notes & ratings.",
+      "h1": "Onigiri Clicker",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/oracle-isle": {
+      "title": "ORACLE_ISLE: Myst-Like Ruin Survey Puzzle (ChatGPT / Muse)",
+      "description": "ORACLE_ISLE is a free JA/EN Myst-like browser puzzle by Kacchyan (ChatGPT/Muse): scout six ruins, consult RouteNet, and collect cores. Play notes inside.",
+      "h1": "ORACLE_ISLE",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/pipknot": {
+      "title": "Pipknot: Dice Number Puzzle Game Made with Claude",
+      "description": "Pipknot is a free browser puzzle made with Claude: link dotted balls to match the dice target and build combos. What the author and players say.",
+      "h1": "Pipknot",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/pop-it-to-the-moon": {
+      "title": "Pop it to the Moon!: One-Button Popcorn Game by Claude",
+      "description": "Pop it to the Moon! is a free browser incremental game made with Claude: one button heats the pan, catches popcorn and picks upgrades. Play notes and ratings.",
+      "h1": "Pop it to the Moon!",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/prism-tower-yamamu": {
+      "title": "PRISM TOWER: Colour Tower Defense Made with Claude",
+      "description": "PRISM TOWER is a free browser tower defense game made with Claude: place four colours of towers and exploit weak colours. Our play notes and score.",
+      "h1": "PRISM TOWER",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/prompt-panic": {
+      "title": "Prompt Panic: Play the AI in a Game Made with Claude",
+      "description": "Prompt Panic is a free browser game made with Claude where you play the AI: build pictures and poems from requests and refuse the bad ones.",
+      "h1": "Prompt Panic",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/pumpkin-by-midnight": {
+      "title": "Pumpkin by Midnight: Fairytale Runner Made with Claude",
+      "description": "Pumpkin by Midnight is a free one-button browser runner made with Claude Code: leap obstacles before midnight as your carriage flickers into a pumpkin.",
+      "h1": "Pumpkin by Midnight",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/pumpoko": {
+      "title": "PUMPOKO: Minimalist Pumpkin Physics Game (ChatGPT)",
+      "description": "PUMPOKO is a free portrait browser physics game by SukimaStock using ChatGPT: no jump button, five stages, pumpkin-to-rutabaga swaps, and mobile-ready controls.",
+      "h1": "PUMPOKO",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/ritsu-first-mix": {
+      "title": "RITSU: FIRST MIX: Music Auto-Chess Browser Game",
+      "description": "RITSU: FIRST MIX is a free browser music auto-chess by こぐわらのAIゲーム開発部 where recruiting DJ units builds a live track. Includes our play notes and ratings.",
+      "h1": "RITSU: FIRST MIX",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/santa-escape": {
+      "title": "SANTA ESCAPE: Pixel Horror Escape Made with Claude Code",
+      "description": "SANTA ESCAPE is a free browser horror escape game made with Claude Code where Santa searches a dark house for clues. Play notes and ratings.",
+      "h1": "SANTA ESCAPE",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/shifter": {
+      "title": "Shifter: Toy Digger Sandbox Puzzle Made with Claude Code",
+      "description": "Shifter is a free browser puzzle made with Claude Code: dig and push sand with toy diggers across 19 scenarios. What the author says and what players think.",
+      "h1": "Shifter",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/sketching-fish": {
+      "title": "Sketching Fish: Crayon Rhythm Fishing Game Made with Claude",
+      "description": "Sketching Fish is a free browser rhythm fishing game made with Claude and Gemini. Reel in stationery fish on a crayon lake. Our play notes and ratings.",
+      "h1": "Sketching Fish",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/skybird": {
+      "title": "SKYBIRD: Cloud-Climbing Browser Jump Game Made with Gemini",
+      "description": "SKYBIRD is a free browser jump game by JAPAN_NINJA (TinCLE, Gemini) where a chick climbs drifting clouds across three stages with coin upgrades.",
+      "h1": "SKYBIRD",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/sleepless-sheep": {
+      "title": "Sleepless Sheep: Rhythm Sheep Game Made with Claude",
+      "description": "Sleepless Sheep is a free browser rhythm game built with Claude as an AI assistant where you drum 4-beat commands to lead sheep against nightmares.",
+      "h1": "Sleepless Sheep",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/sleepwalk-stage": {
+      "title": "Sleepwalk Stage: Pixel Theater Puzzle Game Made with Claude",
+      "description": "Sleepwalk Stage is a free browser puzzle game made with Claude. Use trapdoors, screens, and stage lifts to guide a sleepwalking actor to bed.",
+      "h1": "Sleepwalk Stage",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/snip": {
+      "title": "SNIP: Paper Cutting Puzzle Game Made with Claude Code",
+      "description": "SNIP is a free browser paper-cutting puzzle made with Claude Code: fold, cut and unfold to match the pattern. What the author says and what players think.",
+      "h1": "SNIP",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/snow-mountain-escape-dipper": {
+      "title": "Escape from the Snowy Mountain: Pixel Escape Game",
+      "description": "Escape from the Snowy Mountain is a free browser escape game made with Claude: solve lantern puzzles and avoid the yamauba. Our play notes and score.",
+      "h1": "Escape from the Snowy Mountain",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/splice-the-night": {
+      "title": "Splice the Night: Dream Office Game Made with Claude",
+      "description": "Splice the Night is a free pixel-art browser puzzle made with Claude Code where you edit Mira's dreams at a night desk. Includes our play notes and ratings.",
+      "h1": "Splice the Night",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/stockroom": {
+      "title": "Stockroom: Sorting and Shop Game Made with Claude",
+      "description": "Stockroom is a free browser game made with Claude: sort expedition loot, sell at the market and prepare the next team. Our play notes and score.",
+      "h1": "Stockroom",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/swingverse": {
+      "title": "Swingverse Game: 3D Swinging Parkour Made with GPT-6.3 Astra",
+      "description": "Swingverse browser game review: Jake Fitzgerald's open-world 3D city swinging game made with GPT-6.3 Astra. Controls, maps, racing tips and AI play notes.",
+      "h1": "Swingverse: A 3D City Swinging Browser Game Made with GPT-6.3 Astra",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/tamagolabo": {
+      "title": "Tamagolabo: Creature Hatching Game Made with Claude Code",
+      "description": "Tamagolabo is a free browser game made with Claude Code: hatch strange creatures, upgrade your lab and send teams exploring. Our play notes and score.",
+      "h1": "Tamagolabo",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/the-director-never-sleeps": {
+      "title": "The Director Never Sleeps: Theatre Dream Platformer (Claude)",
+      "description": "The Director Never Sleeps is a free Claude Code browser platformer where you switch between an empty stage and three play dreams under tracking spotlights.",
+      "h1": "The Director Never Sleeps",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/trick-or-logic": {
+      "title": "trick or logic!: Nonogram Meets Minesweeper",
+      "description": "trick or logic! is a free Japanese/English browser puzzle by readmaster combining Nonogram clues with Minesweeper pumpkin traps. Play notes and scores inside.",
+      "h1": "trick or logic!",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/trick-or-rutabaga": {
+      "title": "TRICK OR RUTABAGA: Halloween Anomaly Puzzle (ChatGPT)",
+      "description": "TRICK OR RUTABAGA is a free four-language browser puzzle by こぐわらのAIゲーム開発部: check 8 kids against the guide, spot 37 anomalies, and drag treats.",
+      "h1": "TRICK OR RUTABAGA",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/wardian": {
+      "title": "Wardian: Worlds Under Glass — 3D Terrarium (Claude)",
+      "description": "Wardian: Worlds Under Glass is a free 3D terrarium idle game made with Claude Code and Codex: wake 17 worlds under glass, gather life, and invite fairies.",
+      "h1": "Wardian: Worlds Under Glass",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/we-are-car-carriers": {
+      "title": "We Are Car Carriers: Car Loading Sim Made with Claude Code",
+      "description": "We Are Car Carriers is a free browser simulator made with Claude Code: load and secure cars on a carrier truck step by step. Our notes and score.",
+      "h1": "We Are Car Carriers",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/wobbly-cup-yamamu": {
+      "title": "WOBBLY CUP: Physics Football Game Made with Claude",
+      "description": "WOBBLY CUP is a free browser physics football game made with Claude: one-on-one matches with floppy players. Our play notes after four matches.",
+      "h1": "WOBBLY CUP",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/wool-done": {
+      "title": "Wool done!: Counting-Sheep Sleep Game (Claude & Gemini)",
+      "description": "Wool done! is a free counting-sheep browser game made with Claude and hand-cleaned Gemini art: breed sheep, unlock 54 sleep facts. Includes play notes.",
+      "h1": "Wool done! (a counting sheep game)",
+      "canonical": null,
+      "noindex": false
+    },
+    "/games/yurei-no-iru-heya": {
+      "title": "The Room Where the Ghost Is: Japanese Escape Puzzle Made with Claude & Gemini",
+      "description": "The Room Where the Ghost Is (幽霊のいる部屋) is a free browser point-and-click escape puzzle built with Gemini, ElevenLabs, Suno, and Claude, featuring a lip-synced ghost guide and two endings. Includes our play notes and ratings.",
+      "h1": "幽霊のいる部屋 The Room Where the Ghost Is",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/zero-charge": {
+      "title": "Zero Charge: Cyberpunk 3D Battery Runner Made with Claude Opus 5",
+      "description": "Zero Charge is a free 3D browser cyberpunk runner coded with Claude Opus 5. Ride a dead city on one battery and smash barriers with OVERCHARGE. Includes our play notes and ratings.",
+      "h1": "Zero Charge",
+      "canonical": null,
+      "noindex": true
+    },
+    "/games/zestville": {
+      "title": "Zestville: Lemonade Stand Game Made with Claude",
+      "description": "Zestville is a free browser lemonade stand game made with Claude: buy stock for the weather, set prices and grow the stand over 14 days. Our notes and score.",
+      "h1": "Zestville",
+      "canonical": null,
+      "noindex": false
+    },
+    "/gpt-6-3-astra-games": {
+      "title": "GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade",
+      "description": "Browser games made with GPT-6.3 Astra, picked from the authors' own posts, with links to play on their pages. Not affiliated with OpenAI.",
+      "h1": "Games Made with GPT-6.3 Astra",
+      "canonical": null,
+      "noindex": false
+    },
+    "/how-we-rate": {
+      "title": "How We Pick and Rate AI Games | Neko Arcade",
+      "description": "How Neko Arcade picks AI browser games, plays them, and scores fun, polish, phone play, and AI use.",
+      "h1": "How We Pick and Rate Games",
+      "canonical": null,
+      "noindex": false
+    },
+    "/": {
+      "title": "Play AI Browser Games | Neko Arcade",
+      "description": "Play AI browser games made with Claude and other models. Checked to load, scored only after we play.",
+      "h1": "AI Browser Games",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja": {
+      "title": "AIゲーム｜ブラウザで遊べるAI製ゲーム - Neko Arcade",
+      "description": "Claudeなどで作られたAIゲームをブラウザで遊べるサイト。インストール不要・無料で、遊んだ作品だけ点をつけています。",
+      "h1": "AIゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/best": {
+      "title": "おすすめAIゲームランキング - Neko Arcade",
+      "description": "実際に遊んだAIゲームの高評価ランキング。おもしろさ、完成度、スマホ、AIの使い方の4項目で採点しています。",
+      "h1": "おすすめAIゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/claude-games": {
+      "title": "Claudeで作ったAIゲーム - Neko Arcade",
+      "description": "Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。",
+      "h1": "Claudeで作ったゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/claude-games/page/2": {
+      "title": "Claudeで作ったAIゲーム – 2ページ目 - Neko Arcade",
+      "description": "Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。 – 2ページ目",
+      "h1": "Claudeで作ったゲーム",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/claude-games/page/3": {
+      "title": "Claudeで作ったAIゲーム – 3ページ目 - Neko Arcade",
+      "description": "Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。 – 3ページ目",
+      "h1": "Claudeで作ったゲーム",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/contact": {
+      "title": "掲載・削除の依頼とお問い合わせ - Neko Arcade",
+      "description": "AIゲームの紹介、不具合の報告、掲載停止の依頼はこちら。作者からの削除依頼はその日のうちに対応します。",
+      "h1": "ゲームの紹介・掲載停止の依頼",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/copyright": {
+      "title": "著作権と掲載停止の依頼 - Neko Arcade",
+      "description": "ご自身のゲーム・画像・文章をNeko Arcadeから外したいときの依頼方法。確認できた依頼はその日のうちに対応します。",
+      "h1": "著作権と掲載停止の依頼",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/aftershock": {
+      "title": "Aftershock｜GPT-6.3 Astraで作った3D都市破壊ブラウザゲーム - Neko Arcade",
+      "description": "AftershockはMatt ShumerさんがGPT-6.3 Astraで作り、Spawnで公開している3D都市破壊ゲーム。ブラウザで遊べます。操作方法、武器、モード、AIによる試遊レビューをまとめました。",
+      "h1": "Aftershock：GPT-6.3 Astra製の3D都市破壊ブラウザゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/bee-positive": {
+      "title": "Bee Positive｜ミツバチの花粉配達ゲーム - Neko Arcade",
+      "description": "Bee PositiveはClaudeで作られた無料のブラウザゲーム。ミツバチになって花粉を届け、ダジャレで雨雲を虹に変えます。試遊メモと評価つき。",
+      "h1": "Bee Positive ─ ミツバチの花粉配達ゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/by-the-way": {
+      "title": "By the way.｜16×16極小ワンボタンミニゲーム集 - Neko Arcade",
+      "description": "By the way.はSukimaStockがChatGPTで制作した無料ブラウザゲーム。16×16ドットの画面に説明なしのワンボタンミニゲーム10本を収録。試遊メモと評価つき。",
+      "h1": "By the way. ─ 16×16ドットのワンボタン短編集",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/change-calibur-dream": {
+      "title": "Change Calibur Dream｜聖剣3Dアクション - Neko Arcade",
+      "description": "Change Calibur DreamはKacchyan作の無料3Dブラウザアクション。意思を持つ聖剣として騎士の身体で戦い、契約で身体を切り替えます。試遊メモと評価つき。",
+      "h1": "Change Calibur Dream ─ 聖剣が身体を借りて戦う3Dアクション",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/chemipath": {
+      "title": "ChemiPath｜分子合成の化学工場パズル - Neko Arcade",
+      "description": "ChemiPathはreadmasterが主にCodex（一部はOpusの可能性）で制作した無料の化学工場パズル。全10面で鉱脈から元素を運び分子を合成します。試遊メモと評価つき。",
+      "h1": "ChemiPath ─ 化学工場オートメーションパズル",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/cinderwatch": {
+      "title": "Cinderwatch｜Claude Fable 5.2で作ったタワーディフェンス - Neko Arcade",
+      "description": "CinderwatchはClaude Fable 5.2で作られた無料のブラウザ用タワーディフェンス。弓兵や大砲、嵐の塔でのろしを守ります。プレイメモと評価をまとめました。",
+      "h1": "Cinderwatch",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/claude-code-quest": {
+      "title": "Claude Code Quest｜コマンドで戦うターミナルRPG - Neko Arcade",
+      "description": "Claude Code QuestはClaude Codeで作られた無料のブラウザRPG。ターミナルにコマンドを打って戦います。全章クリアしたプレイメモです。",
+      "h1": "Claude Code Quest",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/coat-on-the-door": {
+      "title": "Coat on the Door｜懐中電灯の3時寝室ホラー - Neko Arcade",
+      "description": "Coat on the DoorはClaudeで作られた無料のブラウザホラー。午前3時の霧の寝室で手回し懐中電灯を当て、巨大な影を元の服へ戻します。試遊メモと評価つき。",
+      "h1": "Coat on the Door ─ 午前3時の懐中電灯ホラー",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/cola-break-shake-shot": {
+      "title": "COLA BREAK:SHAKE ＆ SHOT｜コーラを振って撃つ防衛シューティング - Neko Arcade",
+      "description": "COLA BREAK:SHAKE ＆ SHOTはAntigravityやGemini 3.1 Flash Image、Stable Diffusion、Sunoなどで制作された無料のブラウザ防衛シューティング。マウスを振って圧力をため泡で敵を倒します。試遊メモと評価つき。",
+      "h1": "COLA BREAK:SHAKE ＆ SHOT",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/counting-sheep-of-splorr": {
+      "title": "Counting Sheep of SPLORR!!｜カード羊数え放置 - Neko Arcade",
+      "description": "Counting Sheep of SPLORR!!はClaude Codeで作られた無料のピクセルゲーム。トランプ柄の羊を四目並べの柵へ投げクリベッジで得点します。試遊メモと評価つき。",
+      "h1": "Counting Sheep of SPLORR!! ─ カード羊の四目並べ放置",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/dream-flora": {
+      "title": "DREAM FLORA｜10世代の細菌進化ローグライク - Neko Arcade",
+      "description": "DREAM FLORAはClaudeで作られた無料の単一ファイル進化ローグライク。細菌を10世代育てて個体数300以上を目指し、20種以上の最終形態のどれか1つに進化します。試遊メモと評価つき。",
+      "h1": "DREAM FLORA ─ 10世代の細菌進化ローグライク",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/dream-guardian": {
+      "title": "Dream Guardian｜テディベア騎士の悪夢防衛 - Neko Arcade",
+      "description": "Dream GuardianはClaudeで作られた無料のGodotアクション。テディベア騎士をWASDとスペースで操り、悪夢だけ追い払って子どもの眠りを守ります。試遊メモと評価つき。",
+      "h1": "Dream Guardian ─ テディベア騎士の悪夢防衛アクション",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/dreamofdeadman": {
+      "title": "DreamOfDeadMan｜帽子と選択を奪い合う物語 - Neko Arcade",
+      "description": "DreamOfDeadManはClaude Codeで組まれた無料のピクセル叙事ゲーム。28の選択と11の結末を、意見を押し通す帽子との綱引きで進めます。試遊メモと評価つき。",
+      "h1": "DreamOfDeadMan ─ 帽子と選択を奪い合うゴシック物語",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/dreamstravaganza": {
+      "title": "Dreamstravaganza - 夢想天外｜影絵と夢の探索ゲーム - Neko Arcade",
+      "description": "SukimaStock作の無料ブラウザゲーム。赤い幕に映る3つの影をドラッグで変えると、時計塔や街並みとなって夢の世界に現れます。試遊メモと評価つき。",
+      "h1": "Dreamstravaganza - 夢想天外",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/due-shift": {
+      "title": "Due Shift｜Claude Codeで作った家計シミュレーション - Neko Arcade",
+      "description": "Due ShiftはClaude Codeで作られた無料のブラウザゲーム。30日間の支払い、貯金、カードの買い物を組み立てて、締め日で借金がどう変わるかを体験できます。",
+      "h1": "Due Shift",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/dwarf-breaks-out": {
+      "title": "Dwarf Breaks Out｜ドワーフのローグライト崩し - Neko Arcade",
+      "description": "Dwarf Breaks OutはClaudeとNanogram製の無料ローグライト・ブロック崩し。盾でツルハシを弾き祝福や遺物を集めて13体のボスに挑みます。試遊メモと評価つき。",
+      "h1": "Dwarf Breaks Out ─ 矮人ローグライト・ブロック崩し",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/echo-noein-battlefront": {
+      "title": "ECHO NOEIN: 残響戦線｜ドット絵メカのローグライトシューター - Neko Arcade",
+      "description": "ECHO NOEIN: 残響戦線はnoanoa氏がClaude AIで約3時間かけて制作した無料ブラウザ向けメカローグライト。8機体や僚機援護、恒久強化ガレージを搭載。試遊メモと評価つき。",
+      "h1": "ECHO NOEIN: 残響戦線",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/escape-the-everyday-rooms": {
+      "title": "Escape the Everyday Rooms｜3Dブラウザ脱出ゲーム - Neko Arcade",
+      "description": "Escape the Everyday RoomsはClaude Opus 5.5とThree.jsで作られた無料の3Dブラウザ脱出ゲーム（日英対応）。部屋を調べて謎を解きます。試遊メモと評価つき。",
+      "h1": "Escape the Everyday Rooms（ありふれた部屋からの脱出）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/fernfind": {
+      "title": "Fernfind｜手帳風の単語探しパズル - Neko Arcade",
+      "description": "FernfindはClaudeで作られた無料の単語探しブラウザゲーム。手帳風の盤面で言葉を見つけ、余った文字の隠し文を解きます。試遊メモと評価つき。",
+      "h1": "Fernfind ─ 手帳風の単語探しパズル",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/fill-to-the-line": {
+      "title": "Fill to the Line｜ワンボタンお茶注ぎゲーム - Neko Arcade",
+      "description": "Fill to the LineはClaude Code制作の無料ワンボタンブラウザゲーム。流れるカップの2本の点線の間へお茶を注ぎます。試遊メモと評価つき。",
+      "h1": "Fill to the Line ─ ワンボタンのお茶注ぎゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/gal-reversi-twilight": {
+      "title": "ギャルリバ☆トワイライト｜3Dリバーシ×ホラー - Neko Arcade",
+      "description": "ギャルリバ☆トワイライトはClaude等で作られた無料3Dリバーシ。ノーマルとホラーをワンタップ切替でき適応型AIや4,600局面の定石を搭載。試遊メモと評価つき。",
+      "h1": "ギャルリバ☆トワイライト ─ 3Dリバーシ＆ホラー切替",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/galatea-neptune-vi": {
+      "title": "Galatea — Neptune VI｜海王星の衛星探索ゲーム - Neko Arcade",
+      "description": "Galatea — Neptune VIはClaude Codeで作られた無料の宇宙探索ブラウザゲーム。海王星の衛星をバギーやジェットパックで巡ります。試遊メモと評価つき。",
+      "h1": "Galatea — Neptune VI ─ 海王星の氷衛星探索",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/glyphstrike": {
+      "title": "Glyphstrike｜一筆書き3D魔法陣取り対戦 - Neko Arcade",
+      "description": "GlyphstrikeはClaudeで作られた無料の3D魔法対戦ブラウザゲーム。一筆書きで呪文を放ち陣地を奪い合います。試遊メモと評価つき。",
+      "h1": "Glyphstrike ─ 一筆書き3D魔法対戦",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/grandmas-tech-support": {
+      "title": "Grandma's Tech Support｜おばあちゃんのパソコン相談 - Neko Arcade",
+      "description": "Grandma's Tech SupportはClaude Codeで作られた無料のブラウザパズル。おばあちゃんから届く6件のパソコン相談を解決します。プレイメモと評価です。",
+      "h1": "Grandma's Tech Support",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/gravy-quest": {
+      "title": "Quest for Gravy｜猫が忍び込むレトロ風ゲーム - Neko Arcade",
+      "description": "Quest for Gravy IはClaudeとChatGPTで作られた無料のレトロ風ブラウザゲーム。猫がロボットを避けてグレイビーを狙います。作者とプレイヤーの声です。",
+      "h1": "Quest for Gravy I: So You Want to Be a Thief",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/groveyard": {
+      "title": "Groveyard｜苗木を連れて森を進むドット絵アドベンチャー - Neko Arcade",
+      "description": "GroveyardはClaude Code、ChatGPT、Geminiで作られた無料のブラウザアドベンチャー。作者の説明とプレイヤーの感想をリンク付きでまとめました。",
+      "h1": "Groveyard",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/growblocks-gp": {
+      "title": "GROWBLOCKS GP｜Claude Codeで作ったブラウザレースゲーム - Neko Arcade",
+      "description": "GROWBLOCKS GPはClaude Codeで作られた無料のブラウザ用アーケードレース。氷河から火星までのコースを走ります。作者とプレイヤーの声です。",
+      "h1": "GROWBLOCKS GP",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/happy-birthday-the-earth": {
+      "title": "HAPPY BIRTHDAY THE EARTH!!!｜地球史を辿るろうそく消しクリッカー - Neko Arcade",
+      "description": "HAPPY BIRTHDAY THE EARTH!!!はryokucha-yunomi氏がKIROとGeminiで制作した無料ブラウザクリッカー。冥王代から現代までのろうそくを吹き消しながら地球史を辿れます。試遊メモと評価つき。",
+      "h1": "HAPPY BIRTHDAY THE EARTH!!!",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/heir-guitar": {
+      "title": "HEIR GUITAR｜世代をつなぐロック放置ゲーム - Neko Arcade",
+      "description": "HEIR GUITARはClaudeとGeminiで作られた無料のブラウザ放置ゲーム。世代ごとにロッカーを育ててギターを受け継ぎます。プレイメモと評価です。",
+      "h1": "HEIR GUITAR",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/humanoid-zero": {
+      "title": "HUMANOID ZERO｜30体ボス連戦3Dアクション - Neko Arcade",
+      "description": "HUMANOID ZEROはnekodamanがCodexとClaude Codeで制作した無料3Dボス連戦アクション。30体のボス、無敵ダッシュと見切り、練習モード搭載。試遊メモと評価つき。",
+      "h1": "HUMANOID ZERO ─ 30体の暴走機と戦う3Dボスラッシュ",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/ikuta-73": {
+      "title": "Ikuta '73｜1973年夏の庭歩き・草刈りシム - Neko Arcade",
+      "description": "Ikuta '73はClaude Code (Opus 5)とGrok Buildで制作された無料のブラウザ一人称シム。1973年夏の川崎で日差しと体力をやりくりします。試遊メモと評価つき。",
+      "h1": "Ikuta '73 ─ 1973年夏の多摩区シム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/im-a-white-wagtail": {
+      "title": "I’m a White Wagtail｜白セキレイの3D飛行探索 - Neko Arcade",
+      "description": "I’m a White WagtailはreadmasterがWebsim（Codex）で制作した無料の3D飛行探索ゲーム。ゲームオーバーなしで河原をのんびり飛べます。試遊メモと評価つき。",
+      "h1": "I’m a White Wagtail ─ ハクセキレイの3D飛行探索",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/jack-o-lantern-drop": {
+      "title": "Jack-o’-Lantern Drop｜カボチャ＆ルタバガ合成 - Neko Arcade",
+      "description": "Jack-o’-Lantern DropはnekodamanがClaude Codeのみで制作した無料物理合成パズル。カボチャとルタバガの2系統を育ててランタンを灯します。試遊メモと評価つき。",
+      "h1": "Jack-o’-Lantern Drop ─ カボチャとルタバガの物理合成パズル",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/jinsei-builder": {
+      "title": "人生ビルダー｜Claude Codeで作った人生シミュレーション - Neko Arcade",
+      "description": "人生ビルダーはClaude Codeで作られた無料のブラウザ人生シミュレーション。成長し、仕事を選び、投資してマイホームを買います。プレイメモと評価です。",
+      "h1": "人生ビルダー",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/lantern-inn-demo": {
+      "title": "Lantern Inn（体験版）｜Claude Codeで作った宿屋経営ゲーム - Neko Arcade",
+      "description": "Lantern InnはClaude Codeで作られた無料のブラウザ体験版。ランタン祭りの1週間、客を案内して料理を出す宿屋経営ゲームのプレイメモと評価です。",
+      "h1": "Lantern Inn（体験版）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/little-dreamer": {
+      "title": "Little Dreamer｜おもちゃ目線の3D寝室探索 - Neko Arcade",
+      "description": "Little DreamerはClaude Opus 5.5で作られた無料の3Dブラウザゲーム。おもちゃサイズに縮んで自室を探検し21個の星を集めます。試遊メモと評価つき。",
+      "h1": "Little Dreamer ─ おもちゃ目線の3D寝室サンドボックス",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/little-heros-dungeon-asobiai": {
+      "title": "ちいさな勇者のダンジョン｜ターン制ローグライク - Neko Arcade",
+      "description": "ちいさな勇者のダンジョンはClaude Codeで作られた無料のブラウザローグライク。マス目のダンジョンを探索し、アイテムを集めて深く潜ります。プレイメモと評価です。",
+      "h1": "ちいさな勇者のダンジョン",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/lucidity": {
+      "title": "Lucidity｜6つの夢アーチを巡る3D跳躍ゲーム - Neko Arcade",
+      "description": "LucidityはClaudeで作られた無料の3Dブラウザ跳躍ゲーム。6つの透過アーチをくぐり各夢世界のクリスタルを集めて目覚めを目指します。試遊メモと評価つき。",
+      "h1": "Lucidity ─ 6つの夢アーチを巡る3Dアスレチック",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/melody-search": {
+      "title": "Melody Search｜数字の列からメロディーを探す謎解き - Neko Arcade",
+      "description": "Melody SearchはChatGPTとClaudeで作られた無料のブラウザパズル。数字の列に隠れた有名なメロディーを探します。全9曲を見つけたプレイメモです。",
+      "h1": "Melody Search",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/minimal-rogue": {
+      "title": "Minimal Rogue｜文字で遊ぶローグライク - Neko Arcade",
+      "description": "Minimal RogueはClaude Codeで作られた、文字と記号で描かれる無料のブラウザローグライク。作者の説明とプレイヤーの声をまとめました。",
+      "h1": "Minimal Rogue",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/monkyupe": {
+      "title": "モンキュペ｜Claude Codeで作ったモンスター育成RPG - Neko Arcade",
+      "description": "モンキュペはClaude Codeで作られた無料のブラウザ育成RPG。畑で作物を育て、モンスターを鍛えてダンジョンに挑みます。プレイメモと評価です。",
+      "h1": "モンキュペ",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/nandemo-cannon-asobiai": {
+      "title": "なんでもキャノン｜家電も家具も撃ち込む物理積み上げゲーム - Neko Arcade",
+      "description": "なんでもキャノンはChatGPT・Codex・Godotで作られた無料のブラウザ物理ゲーム。15個の家具や家電を大砲で枠内に積んで得点を競います。試遊メモと評価つき。",
+      "h1": "なんでもキャノン",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/neko-hado-exodus": {
+      "title": "Neko-Hado Exodus｜猫のローグライクカード - Neko Arcade",
+      "description": "Neko-Hado ExodusはClaude Code等で作られた無料の日英対応猫カードローグライク。98種のカードと5属性相性で10階層に挑みます。試遊メモと評価つき。",
+      "h1": "Neko-Hado Exodus（猫波動エクソダス）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/neon-pinball-hide": {
+      "title": "NEON PINBALL｜Claude Codeで作ったブラウザピンボール - Neko Arcade",
+      "description": "NEON PINBALLはClaude Codeで作られた無料のブラウザピンボール。ミッションをこなし、コンボをつないでランクアップします。プレイメモと評価です。",
+      "h1": "NEON PINBALL",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/neuro-market": {
+      "title": "Neuro-Market｜サイバーパンク夢露店シム - Neko Arcade",
+      "description": "Neuro-MarketはClaude CodeとChatGPTで制作された無料のRedot製サイバーパンク経営ブラウザゲーム。夢カセットを洗浄して売り、取締りの熱度を100未満に抑えます。試遊メモと評価つき。",
+      "h1": "Neuro-Market ─ サイバーパンク夢カセット露店シム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/onigiri-clicker": {
+      "title": "おにぎりクリッカー｜和風おにぎり店放置ゲーム - Neko Arcade",
+      "description": "おにぎりクリッカーはClaudeで作られた無料のブラウザ放置ゲーム。おにぎりを握って相場を見て売り、店を育てます。試遊メモと評価つき。",
+      "h1": "おにぎりクリッカー ─ 和風おにぎり店クリッカー",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/oracle-isle": {
+      "title": "ORACLE_ISLE｜Myst風の遺跡調査アドベンチャー - Neko Arcade",
+      "description": "ORACLE_ISLEはKacchyanがChatGPTとMuseで制作した日英対応のMyst風探索パズル。6遺跡を調べオラクルの助言でコアを集めます。試遊メモと評価つき。",
+      "h1": "ORACLE_ISLE ─ オラクル島の調査録",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/pipknot": {
+      "title": "Pipknot｜サイコロの目を作るつなげパズル - Neko Arcade",
+      "description": "PipknotはClaudeで作られた無料のブラウザパズル。点の描かれた玉をつないでサイコロの目を作り、連鎖を狙います。作者とプレイヤーの声をまとめました。",
+      "h1": "Pipknot",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/pop-it-to-the-moon": {
+      "title": "Pop it to the Moon!｜ワンボタンのポップコーン育成ゲーム - Neko Arcade",
+      "description": "Pop it to the Moon!はClaudeで制作された無料のワンボタン・ブラウザゲーム。長押しでポップコーンを弾けさせ、街や月まで埋め尽くします。試遊メモと評価つき。",
+      "h1": "Pop it to the Moon! ─ ワンボタンのポップコーン育成",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/prism-tower-yamamu": {
+      "title": "PRISM TOWER｜色で守るタワーディフェンス - Neko Arcade",
+      "description": "PRISM TOWERはClaudeで作られた無料のブラウザ用タワーディフェンス。4色の塔で敵の弱点を突きます。プレイメモと評価をまとめました。",
+      "h1": "PRISM TOWER ─ 光の防衛戦",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/prompt-panic": {
+      "title": "Prompt Panic｜AIになって注文をさばくゲーム - Neko Arcade",
+      "description": "Prompt PanicはClaudeで作られた無料のブラウザゲーム。AIになって絵や詩の注文に応え、まずい依頼は断ります。プレイメモと評価をまとめました。",
+      "h1": "Prompt Panic",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/pumpkin-by-midnight": {
+      "title": "Pumpkin by Midnight｜シンデレラ風ランナー - Neko Arcade",
+      "description": "Pumpkin by MidnightはClaude Code製の無料ワンボタンブラウザゲーム。真夜中までに魔法のカボチャ馬車で王宮を目指します。試遊メモと評価つき。",
+      "h1": "Pumpkin by Midnight ─ 真夜中のカボチャ馬車ランナー",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/pumpoko": {
+      "title": "PUMPOKO｜かぼちゃ転がし物理アクション - Neko Arcade",
+      "description": "PUMPOKOはSukimaStockがChatGPTで制作した縦画面の無料物理アクション。ジャンプボタンなし、左右操作だけで全5面を進みます。試遊メモと評価つき。",
+      "h1": "PUMPOKO ─ かぼちゃとルタバガの極簡物理旅",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/ritsu-first-mix": {
+      "title": "RITSU: FIRST MIX｜音楽×オートチェス - Neko Arcade",
+      "description": "RITSU: FIRST MIXはこぐわらのAIゲーム開発部による無料の音楽×オートチェス。ユニット編成で曲を作りDJバトルに挑みます。試遊メモと評価つき。",
+      "h1": "RITSU: FIRST MIX ─ 編成がそのまま曲になるDJオートチェス",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/santa-escape": {
+      "title": "SANTA ESCAPE — サンタは かえれない｜ドット絵ホラー脱出 - Neko Arcade",
+      "description": "SANTA ESCAPE — サンタは かえれないはClaude Codeで作られた無料のドット絵ホラー脱出。停電した家からサンタが脱出を図ります。試遊メモと評価つき。",
+      "h1": "SANTA ESCAPE — サンタは かえれない",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/shifter": {
+      "title": "Shifter｜おもちゃの重機で砂場を作り変えるパズル - Neko Arcade",
+      "description": "ShifterはClaude Codeで作られた無料のブラウザパズル。おもちゃの重機で砂を掘って押し、19のステージに挑みます。作者の説明とプレイヤーの声です。",
+      "h1": "Shifter",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/sketching-fish": {
+      "title": "Sketching Fish｜クレヨン画のリズム釣りゲーム - Neko Arcade",
+      "description": "Sketching FishはClaudeとGoogle Geminiで制作された無料のブラウザ釣りゲーム。コード描きのクレヨン湖でリズムに合わせて魚を釣ります。試遊メモと評価つき。",
+      "h1": "Sketching Fish ─ クレヨン画のリズム釣り",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/skybird": {
+      "title": "SKYBIRD｜雲を登る小鳥の縦ジャンプゲーム - Neko Arcade",
+      "description": "SKYBIRDはJAPAN_NINJAがTinCLEとGeminiで制作した無料ブラウザジャンプアクション。コインで強化しながら全3ステージの雲を登ります。試遊メモと評価つき。",
+      "h1": "SKYBIRD ─ 雲を登る小鳥の縦スクロールアクション",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/sleepless-sheep": {
+      "title": "Sleepless Sheep｜リズム羊指揮ゲーム - Neko Arcade",
+      "description": "Sleepless SheepはClaudeの支援で制作された無料リズム戦略ブラウザゲーム。4拍子のドラムで羊部隊を指揮し悪夢を追い払います。試遊メモと評価つき。",
+      "h1": "Sleepless Sheep ─ ドラムで導く眠りの羊部隊",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/sleepwalk-stage": {
+      "title": "Sleepwalk Stage｜舞台装置を操る夢遊パズルゲーム - Neko Arcade",
+      "description": "Sleepwalk StageはClaudeを相棒に制作された無料のブラウザパズル。落とし戸や衝立、昇降台を操作して夢遊状態の俳優をベッドへ導きます。試遊メモと評価つき。",
+      "h1": "Sleepwalk Stage ─ 舞台装置の夢遊パズル",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/snip": {
+      "title": "SNIP｜折って切って広げる切り紙パズル - Neko Arcade",
+      "description": "SNIPはClaude Codeで作られた無料のブラウザ切り紙パズル。折って切って広げ、お手本の模様を作ります。作者の説明とプレイヤーの声をまとめました。",
+      "h1": "SNIP",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/snow-mountain-escape-dipper": {
+      "title": "雪山からの脱出｜Claudeで作ったドット絵脱出ゲーム - Neko Arcade",
+      "description": "雪山からの脱出はClaudeで作られた無料のブラウザ脱出ゲーム。灯ろうの謎を解き、山姥から逃げます。プレイメモと評価をまとめました。",
+      "h1": "雪山からの脱出",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/splice-the-night": {
+      "title": "Splice the Night｜夢の編集窓口ゲーム - Neko Arcade",
+      "description": "Splice the NightはClaude Code制作の無料ピクセルアート夢編集ゲーム。手がかりを読んで来客を選び、5夜の夢を紡ぎます。試遊メモと評価つき。",
+      "h1": "Splice the Night ─ 夢の窓口で夜を繋ぐパズル",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/stockroom": {
+      "title": "Stockroom｜Claudeで作った倉庫整理ゲーム - Neko Arcade",
+      "description": "StockroomはClaudeで作られた無料のブラウザゲーム。探検隊の戦利品を仕分けて市場で売り、次の隊の準備をします。プレイメモと評価です。",
+      "h1": "Stockroom",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/swingverse": {
+      "title": "Swingverse｜GPT-6.3 Astraで作った3Dスイングブラウザゲーム - Neko Arcade",
+      "description": "SwingverseはJake FitzgeraldさんがGPT-6.3 Astraで作った、街をスイングで飛び回る3Dブラウザゲーム。操作方法、マップ、レースのコツ、AIによる試遊レビューをまとめました。",
+      "h1": "Swingverse：GPT-6.3 Astra製、街を飛び回る3Dスイングブラウザゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/tamagolabo": {
+      "title": "タマゴラボ｜Claude Codeで作ったふしぎ生物の育成ゲーム - Neko Arcade",
+      "description": "タマゴラボはClaude Codeで作られた無料のブラウザ育成ゲーム。ふしぎな生き物をかえし、研究所を強化して探索へ。プレイメモと評価をまとめました。",
+      "h1": "タマゴラボ ～ふしぎ生物研究所～",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/the-director-never-sleeps": {
+      "title": "The Director Never Sleeps｜夢と現実の劇場アクション - Neko Arcade",
+      "description": "The Director Never SleepsはClaude Code製の無料ブラウザパズルアクション。スポットライトの下で現実と夢を行き来し3つの演目から脱出を目指します。試遊メモと評価つき。",
+      "h1": "The Director Never Sleeps ─ 追光灯の劇場パズルアクション",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/trick-or-logic": {
+      "title": "trick or logic!｜お絵かきロジック×地雷推理 - Neko Arcade",
+      "description": "trick or logic!はreadmaster制作の無料日英対応パズル。外枠のロジック数字とマス内の地雷数字を組み合わせてカボチャ罠を避けます。試遊メモと評価つき。",
+      "h1": "trick or logic! ─ ノノグラム×マインスイーパー",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/trick-or-rutabaga": {
+      "title": "TRICK OR RUTABAGA｜ハロウィン玄関の異変探し - Neko Arcade",
+      "description": "TRICK OR RUTABAGAはこぐわらのAIゲーム開発部による無料4言語対応パズル。8人の子供と37種の異変を回覧板で見分けます。試遊メモと評価つき。",
+      "h1": "TRICK OR RUTABAGA ─ ハロウィン玄関の異変探しパズル",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/wardian": {
+      "title": "Wardian: Worlds Under Glass｜瓶の3D箱庭 - Neko Arcade",
+      "description": "Wardian: Worlds Under GlassはClaude CodeとCodex製の無料3D箱庭クリッカー。17のガラス容器に命を吹き込み妖精を招きます。試遊メモと評価つき。",
+      "h1": "Wardian: Worlds Under Glass ─ ガラス瓶の3Dミニチュア箱庭",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/we-are-car-carriers": {
+      "title": "We Are Car Carriers｜キャリアカー積み込みシミュレーター - Neko Arcade",
+      "description": "We Are Car CarriersはClaude Codeで作られた無料のブラウザシミュレーター。キャリアカーに車を一台ずつ積んで固定します。プレイメモと評価です。",
+      "h1": "We Are Car Carriers",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/wobbly-cup-yamamu": {
+      "title": "WOBBLY CUP｜ドタバタ物理サッカー - Neko Arcade",
+      "description": "WOBBLY CUPはClaudeで作られた無料のブラウザ物理サッカー。ふにゃふにゃの選手で1対1の試合をします。4試合遊んだプレイメモです。",
+      "h1": "WOBBLY CUP ─ ドタバタ物理サッカー",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/wool-done": {
+      "title": "Wool done!｜睡眠段階を巡る羊数えドット絵ゲーム - Neko Arcade",
+      "description": "Wool done! (a counting sheep game)はClaudeのコードとGemini原案＋手描きドット絵で制作された無料ブラウザゲーム。羊を育て悪い考えを追い払い、54の睡眠豆知識を集めます。試遊メモと評価つき。",
+      "h1": "Wool done! ─ 睡眠段階の羊数えゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/games/yurei-no-iru-heya": {
+      "title": "幽霊のいる部屋｜雨夜の茶の間で謎を解く脱出ゲーム - Neko Arcade",
+      "description": "幽霊のいる部屋 The Room Where the Ghost IsはGemini・ElevenLabs・Suno・Claudeで制作された無料ブラウザ脱出ゲーム。フルボイスの幽霊と会話しながら謎を解きます。試遊メモと評価つき。",
+      "h1": "幽霊のいる部屋 The Room Where the Ghost Is",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/zero-charge": {
+      "title": "Zero Charge｜バッテリーが光になる3Dサイバーバイク走 - Neko Arcade",
+      "description": "Zero ChargeはClaude Opus 5でコード制作された無料の3Dブラウザランナー。停電都市をバッテリー一つで疾走し、過充電で壁を突破します。試遊メモと評価つき。",
+      "h1": "Zero Charge ─ 停電都市の3Dサイバーバイク走",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/games/zestville": {
+      "title": "Zestville｜Claudeで作ったレモネード屋台経営 - Neko Arcade",
+      "description": "ZestvilleはClaudeで作られた無料のブラウザゲーム。天気に合わせて仕入れ、値段を決めて、14日間でレモネード屋台を育てます。プレイメモと評価です。",
+      "h1": "Zestville",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/gpt-6-3-astra-games": {
+      "title": "GPT-6.3 Astra ゲーム｜ブラウザで遊べる作品 - Neko Arcade",
+      "description": "GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。作者の公開ページで遊べます。OpenAIとは関係のない非公式サイトです。",
+      "h1": "GPT-6.3 Astraで作られたゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/how-we-rate": {
+      "title": "収録と評価の方法 - Neko Arcade",
+      "description": "Neko ArcadeのAIゲームの選び方、4項目の採点基準、紹介文の書き方、作者のページで遊ぶ作品について。",
+      "h1": "収録と評価の方法",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/new": {
+      "title": "新着AIゲーム - Neko Arcade",
+      "description": "Neko Arcadeに追加した最新のAIゲーム一覧。起動できる作品だけを、新しい順に並べて載せています。",
+      "h1": "新着AIゲーム",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/new/page/2": {
+      "title": "新着AIゲーム – 2ページ目 - Neko Arcade",
+      "description": "Neko Arcadeに追加した最新のAIゲーム一覧。起動できる作品だけを、新しい順に並べて載せています。 – 2ページ目",
+      "h1": "新着AIゲーム",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/new/page/3": {
+      "title": "新着AIゲーム – 3ページ目 - Neko Arcade",
+      "description": "Neko Arcadeに追加した最新のAIゲーム一覧。起動できる作品だけを、新しい順に並べて載せています。 – 3ページ目",
+      "h1": "新着AIゲーム",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/page/2": {
+      "title": "AIゲーム｜ブラウザで遊べるAI製ゲーム – 2ページ目 - Neko Arcade",
+      "description": "Claudeなどで作られたAIゲームをブラウザで遊べるサイト。インストール不要・無料で、遊んだ作品だけ点をつけています。 – 2ページ目",
+      "h1": "AIゲーム",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/page/3": {
+      "title": "AIゲーム｜ブラウザで遊べるAI製ゲーム – 3ページ目 - Neko Arcade",
+      "description": "Claudeなどで作られたAIゲームをブラウザで遊べるサイト。インストール不要・無料で、遊んだ作品だけ点をつけています。 – 3ページ目",
+      "h1": "AIゲーム",
+      "canonical": null,
+      "noindex": true
+    },
+    "/ja/privacy": {
+      "title": "プライバシーポリシー - Neko Arcade",
+      "description": "Neko Arcadeで記録する情報、評価やコメントの扱い、外部ゲームサイトの読み込み、データ削除の依頼方法について。",
+      "h1": "プライバシーポリシー",
+      "canonical": null,
+      "noindex": false
+    },
+    "/ja/terms": {
+      "title": "利用規約 - Neko Arcade",
+      "description": "Neko Arcadeの利用規約。ゲームの権利は作者にあること、コメント・評価のルール、免責事項について。",
+      "h1": "利用規約",
+      "canonical": null,
+      "noindex": false
+    },
+    "/new": {
+      "title": "New AI Browser Games | Neko Arcade",
+      "description": "Latest AI browser games added to Neko Arcade, newest first. Every game is checked to load.",
+      "h1": "New AI Games",
+      "canonical": null,
+      "noindex": false
+    },
+    "/new/page/2": {
+      "title": "New AI Browser Games – Page 2 | Neko Arcade",
+      "description": "Latest AI browser games added to Neko Arcade, newest first. Every game is checked to load. – Page 2",
+      "h1": "New AI Games",
+      "canonical": null,
+      "noindex": true
+    },
+    "/new/page/3": {
+      "title": "New AI Browser Games – Page 3 | Neko Arcade",
+      "description": "Latest AI browser games added to Neko Arcade, newest first. Every game is checked to load. – Page 3",
+      "h1": "New AI Games",
+      "canonical": null,
+      "noindex": true
+    },
+    "/page/2": {
+      "title": "Play AI Browser Games – Page 2 | Neko Arcade",
+      "description": "Play AI browser games made with Claude and other models. Checked to load, scored only after we play. – Page 2",
+      "h1": "AI Browser Games",
+      "canonical": null,
+      "noindex": true
+    },
+    "/page/3": {
+      "title": "Play AI Browser Games – Page 3 | Neko Arcade",
+      "description": "Play AI browser games made with Claude and other models. Checked to load, scored only after we play. – Page 3",
+      "h1": "AI Browser Games",
+      "canonical": null,
+      "noindex": true
+    },
+    "/privacy": {
+      "title": "Privacy Policy | Neko Arcade",
+      "description": "What Neko Arcade logs when you browse, rate, or comment, plus third-party game embeds and data deletion.",
+      "h1": "Privacy Policy",
+      "canonical": null,
+      "noindex": false
+    },
+    "/terms": {
+      "title": "Terms of Use | Neko Arcade",
+      "description": "Terms for using Neko Arcade: game ownership, comment and rating rules, and site limits.",
+      "h1": "Terms of Use",
+      "canonical": null,
+      "noindex": false
+    },
+    "/zh": {
+      "title": "AI 网页游戏 - Neko Arcade",
+      "description": "在浏览器里直接玩 Claude 等 AI 做的网页游戏，免费、不用下载。我们玩过的游戏才打分，没玩过的只放介绍。",
+      "h1": "AI 网页游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/best": {
+      "title": "AI 游戏推荐榜 - Neko Arcade",
+      "description": "我们玩过的 AI 网页游戏评分榜，按好玩、完成度、手机上好不好玩和 AI 用得巧不巧四项打分排序，好玩算两倍。",
+      "h1": "AI 游戏推荐榜",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/claude-games": {
+      "title": "Claude 做的游戏 - Neko Arcade",
+      "description": "用 Claude、Claude Code、Claude Fable 5.2 做的网页游戏，玩过的有我们的评分。",
+      "h1": "Claude 做的游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/claude-games/page/2": {
+      "title": "Claude 做的游戏 – 第 2 页 - Neko Arcade",
+      "description": "用 Claude、Claude Code、Claude Fable 5.2 做的网页游戏，玩过的有我们的评分。 – 第 2 页",
+      "h1": "Claude 做的游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/claude-games/page/3": {
+      "title": "Claude 做的游戏 – 第 3 页 - Neko Arcade",
+      "description": "用 Claude、Claude Code、Claude Fable 5.2 做的网页游戏，玩过的有我们的评分。 – 第 3 页",
+      "h1": "Claude 做的游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/contact": {
+      "title": "推荐游戏 / 申请下架 - Neko Arcade",
+      "description": "推荐 AI 网页游戏、反馈玩不了或写错的地方，或者申请下架作品。作者申请下架的，我们收到当天就处理。",
+      "h1": "推荐游戏、报错或下架",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/copyright": {
+      "title": "版权说明和下架申请 - Neko Arcade",
+      "description": "想撤下你在 Neko Arcade 上的游戏、封面图或文字，按本页说明提交页面地址和权属证明，当天处理。",
+      "h1": "版权说明和下架申请",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/aftershock": {
+      "title": "Aftershock：用 GPT-6.3 Astra 做的 3D 城市破坏网页游戏 - Neko Arcade",
+      "description": "Aftershock 是 Matt Shumer 用 GPT-6.3 Astra 做、发布在 Spawn 上的 3D 城市拆楼网页游戏。这里有操作键位、武器、模式和我们的 AI 试玩评测。",
+      "h1": "Aftershock：GPT-6.3 Astra 做的 3D 城市拆楼网页游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/bee-positive": {
+      "title": "Bee Positive：治愈系小蜜蜂送花粉游戏 - Neko Arcade",
+      "description": "Bee Positive 是用 Claude 做的免费网页游戏：化身小蜜蜂送花粉、用双关语把阴云变彩虹。附试玩记录和评分。",
+      "h1": "Bee Positive（小蜜蜂送花粉）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/by-the-way": {
+      "title": "By the way.：16×16 极简单键迷你游戏合集 - Neko Arcade",
+      "description": "By the way. 是 SukimaStock 用 ChatGPT 做的免费网页小游戏合集：在 16×16 像素框里靠单键摸索十款迷你游戏。附试玩记录和评分。",
+      "h1": "By the way.（16×16 极简单键合集）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/change-calibur-dream": {
+      "title": "Change Calibur Dream：圣剑附身 3D 动作游戏 - Neko Arcade",
+      "description": "Change Calibur Dream 是 Kacchyan 制作的免费 3D 网页动作游戏：扮演圣剑附身骑士闯荡教堂并结契切换身体。附试玩记录和评分。",
+      "h1": "Change Calibur Dream（圣剑换身 3D 动作）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/chemipath": {
+      "title": "ChemiPath：化学工厂分子合成解谜游戏 - Neko Arcade",
+      "description": "ChemiPath 是 readmaster 主要用 Codex、部分可能用过 Opus 做的免费化工厂解谜网页游戏：十关逐步解锁元素与配方合成分子。附试玩记录和评分。",
+      "h1": "ChemiPath（化学路径）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/cinderwatch": {
+      "title": "Cinderwatch：用 Claude Fable 5.2 做的塔防游戏 - Neko Arcade",
+      "description": "Cinderwatch 是用 Claude Fable 5.2 做的免费网页塔防：摆放弓手、火炮和风暴塔，守住烽火。附试玩记录和评分。",
+      "h1": "Cinderwatch",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/claude-code-quest": {
+      "title": "Claude Code Quest：敲命令打怪的终端 RPG - Neko Arcade",
+      "description": "Claude Code Quest 是用 Claude Code 做的免费网页 RPG：在终端里敲命令战斗。附我们通关全部章节后的记录。",
+      "h1": "Claude Code Quest",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/coat-on-the-door": {
+      "title": "Coat on the Door：手摇手电筒卧室恐怖游戏 - Neko Arcade",
+      "description": "Coat on the Door 是用 Claude 做的免费网页恐怖游戏：凌晨三点在迷雾卧室里用手摇手电把高大黑影照回衣物。附试玩记录和评分。",
+      "h1": "Coat on the Door（门上的大衣）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/cola-break-shake-shot": {
+      "title": "COLA BREAK:SHAKE ＆ SHOT：摇晃可乐喷射防守射击游戏 - Neko Arcade",
+      "description": "COLA BREAK:SHAKE ＆ SHOT 是用 Antigravity、Gemini 3.1 Flash Image、Stable Diffusion、Suno 等工具做的免费网页防守射击：摇鼠标给可乐加压、喷射泡泡退敌。附试玩记录和评分。",
+      "h1": "COLA BREAK:SHAKE ＆ SHOT（可乐摇摇射）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/counting-sheep-of-splorr": {
+      "title": "Counting Sheep of SPLORR!!：扑克数羊增量游戏 - Neko Arcade",
+      "description": "Counting Sheep of SPLORR!! 是用 Claude Code 做的免费像素网页游戏：抱扑克小羊抛进四子棋羊圈按克里比奇计分。附试玩记录和评分。",
+      "h1": "Counting Sheep of SPLORR!!（斯普洛尔数羊）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/dream-flora": {
+      "title": "DREAM FLORA：十世代细菌进化肉鸽游戏 - Neko Arcade",
+      "description": "DREAM FLORA 是用 Claude 做的免费单文件网页进化肉鸽游戏：引导细菌闯过十世代、最后种群至少 300，进化成二十多种结局生物中的一种。附试玩记录和评分。",
+      "h1": "DREAM FLORA（梦境菌群）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/dream-guardian": {
+      "title": "Dream Guardian：泰迪熊骑士守护梦境 - Neko Arcade",
+      "description": "Dream Guardian 是用 Claude 做的免费 Godot 网页动作守护游戏：用 WASD 和空格操控泰迪熊骑士驱逐噩梦、放行美梦。附试玩记录和评分。",
+      "h1": "Dream Guardian（梦境守护熊）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/dreamofdeadman": {
+      "title": "DreamOfDeadMan：与猎人帽拔河的像素叙事 - Neko Arcade",
+      "description": "DreamOfDeadMan 是用 Claude Code 开发的免费像素叙事游戏：28 个抉择、11 种结局，每次都要和猎人帽拔河抢选择权。附试玩记录和评分。",
+      "h1": "DreamOfDeadMan（逝者之梦）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/dreamstravaganza": {
+      "title": "Dreamstravaganza - 夢想天外：幕布影子梦境探索 - Neko Arcade",
+      "description": "Dreamstravaganza 是 SukimaStock 制作的免费超现实网页探索游戏：亲手拖动红幕上投映的影子会化作后续梦境建筑与风景。附试玩记录。",
+      "h1": "Dreamstravaganza - 夢想天外",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/due-shift": {
+      "title": "Due Shift：用 Claude Code 做的信用卡账单模拟游戏 - Neko Arcade",
+      "description": "Due Shift 是用 Claude Code 做的免费网页游戏：在 30 天里安排账单、存款和刷卡，看账单日怎样改变欠款。",
+      "h1": "Due Shift",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/dwarf-breaks-out": {
+      "title": "Dwarf Breaks Out：矮人肉鸽打砖块 - Neko Arcade",
+      "description": "Dwarf Breaks Out 是用 Claude 和 Nanogram 做的免费肉鸽打砖块网页游戏：盾弹镐子、叠祝福遗物战 13 位头目。附试玩记录和评分。",
+      "h1": "Dwarf Breaks Out（矮人突围打砖块）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/echo-noein-battlefront": {
+      "title": "ECHO NOEIN: 残響戦線：像素机甲肉鸽射击网页游戏 - Neko Arcade",
+      "description": "ECHO NOEIN: 残響戦線 是日本作者 noanoa 用 Claude AI 在约 3 小时内做的免费像素机甲肉鸽射击网页游戏，含 8 台机体与机库永久强化。附试玩记录和评分。",
+      "h1": "ECHO NOEIN: 残響戦線（残响战线）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/escape-the-everyday-rooms": {
+      "title": "Escape the Everyday Rooms：日式 3D 网页密室逃脱 - Neko Arcade",
+      "description": "Escape the Everyday Rooms 是用 Claude Opus 5.5 和 Three.js 做的免费日英双语 3D 网页密室逃脱。附试玩记录和评分。",
+      "h1": "Escape the Everyday Rooms（日常房间逃脱）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/fernfind": {
+      "title": "Fernfind：手账风找词解谜游戏 - Neko Arcade",
+      "description": "Fernfind 是用 Claude 做的免费网页找词游戏：在手账风字母格里找单词，用剩余字母拼出隐藏短语。附试玩记录和评分。",
+      "h1": "Fernfind（手账风找词游戏）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/fill-to-the-line": {
+      "title": "Fill to the Line：单键传送带倒茶游戏 - Neko Arcade",
+      "description": "Fill to the Line 是用 Claude Code 做的免费单键网页游戏：把茶倒进传送带上杯子的两条虚线之间。附试玩记录和评分。",
+      "h1": "Fill to the Line（倒茶到虚线）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/gal-reversi-twilight": {
+      "title": "ギャルリバ☆トワイライト：3D辣妹黑白棋 - Neko Arcade",
+      "description": "ギャルリバ☆トワイライト 是用 Claude 和 ChatGPT 做的免费 3D 黑白棋：一键切普通/恐怖模式、搭档技能与自适应 AI。附试玩记录和评分。",
+      "h1": "ギャルリバ☆トワイライト（辣妹黑白棋：黄昏）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/galatea-neptune-vi": {
+      "title": "Galatea — Neptune VI：海王星卫星探索游戏 - Neko Arcade",
+      "description": "Galatea — Neptune VI 是用 Claude Code 做的免费网页太空探索游戏：在海王星冰卫星开月球车、重启中继塔并升级装备。附试玩记录和评分。",
+      "h1": "Galatea — Neptune VI（海王星冰卫星探索）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/glyphstrike": {
+      "title": "Glyphstrike：一笔画符 3D 法师对决 - Neko Arcade",
+      "description": "Glyphstrike 是用 Claude 做的免费 3D 网页法师对决游戏：用鼠标一笔画符施法、抢占地盘。附试玩记录和评分。",
+      "h1": "Glyphstrike（一笔画符法师对决）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/grandmas-tech-support": {
+      "title": "Grandma's Tech Support：帮奶奶修电脑的解谜游戏 - Neko Arcade",
+      "description": "Grandma's Tech Support 是用 Claude Code 做的免费网页解谜游戏：解决奶奶发来的六张电脑求助单。附试玩记录和评分。",
+      "h1": "Grandma's Tech Support",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/gravy-quest": {
+      "title": "Quest for Gravy：猫咪潜行的复古风小游戏 - Neko Arcade",
+      "description": "Quest for Gravy I 是用 Claude 和 ChatGPT 做的免费复古网页游戏：让猫躲开机器人去偷肉汁。整理了作者和玩家的说法。",
+      "h1": "Quest for Gravy I: So You Want to Be a Thief",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/groveyard": {
+      "title": "Groveyard：带幼苗穿越森林的像素冒险 - Neko Arcade",
+      "description": "Groveyard 是用 Claude Code、ChatGPT 和 Gemini 做的免费网页冒险游戏。整理了作者的介绍和玩家的看法，附链接。",
+      "h1": "Groveyard",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/growblocks-gp": {
+      "title": "GROWBLOCKS GP：用 Claude Code 做的网页赛车游戏 - Neko Arcade",
+      "description": "GROWBLOCKS GP 是用 Claude Code 做的免费网页街机赛车，赛道从冰川到火星。整理了作者和玩家的说法。",
+      "h1": "GROWBLOCKS GP",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/happy-birthday-the-earth": {
+      "title": "HAPPY BIRTHDAY THE EARTH!!!：地球地质史吹蜡烛点击游戏 - Neko Arcade",
+      "description": "HAPPY BIRTHDAY THE EARTH!!! 是日本作者 ryokucha-yunomi 用 KIRO 和 Gemini 做的免费科普点击网页游戏：帮地球从冥王代一路吹灭生日蜡烛到现代。附试玩记录和评分。",
+      "h1": "HAPPY BIRTHDAY THE EARTH!!!（地球生日快乐）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/heir-guitar": {
+      "title": "HEIR GUITAR：一代代传吉他的摇滚放置游戏 - Neko Arcade",
+      "description": "HEIR GUITAR 是用 Claude 和 Gemini 做的免费网页放置游戏：培养一代代摇滚乐手，把吉他传下去。附试玩记录和评分。",
+      "h1": "HEIR GUITAR",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/humanoid-zero": {
+      "title": "HUMANOID ZERO：30 台 Boss 3D 连战动作 - Neko Arcade",
+      "description": "HUMANOID ZERO 是 nekodaman 用 Codex 和 Claude Code 做的免费 3D Boss 连战网页动作游戏：30 台 Boss、无敌冲刺见切与练习模式。附试玩记录和评分。",
+      "h1": "HUMANOID ZERO（人形零号）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/ikuta-73": {
+      "title": "Ikuta '73：1973 年昭和夏日庭院生活模拟 - Neko Arcade",
+      "description": "Ikuta '73 是用 Claude Code (Opus 5) 和 Grok Build 做的免费网页第一人称生活模拟：在 1973 年夏天的川崎庭院体验日晒与树荫体力。附试玩记录和评分。",
+      "h1": "Ikuta '73（生田 73）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/im-a-white-wagtail": {
+      "title": "I’m a White Wagtail：白鹡鸰 3D 飞行探索 - Neko Arcade",
+      "description": "I’m a White Wagtail 是 readmaster 用 Websim/Codex 做的免费 3D 小鸟飞行网页游戏，无倒计时和失败惩罚。附试玩记录和评分。",
+      "h1": "I’m a White Wagtail（我是一只白鹡鸰）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/jack-o-lantern-drop": {
+      "title": "Jack-o’-Lantern Drop：南瓜杂交合成解谜 - Neko Arcade",
+      "description": "Jack-o’-Lantern Drop 是 nekodaman 仅用 Claude Code 做的免费物理合成解谜游戏：双线培养南瓜与芜菁甘蓝点亮杰克灯笼。附试玩记录和评分。",
+      "h1": "Jack-o’-Lantern Drop（杰克灯笼下落合成）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/jinsei-builder": {
+      "title": "人生ビルダー：用 Claude Code 做的人生模拟游戏 - Neko Arcade",
+      "description": "人生ビルダー 是用 Claude Code 做的免费网页人生模拟：长大、选职业、投资、买房。附试玩记录和评分。",
+      "h1": "人生ビルダー（人生建造者）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/lantern-inn-demo": {
+      "title": "Lantern Inn 试玩版：用 Claude Code 做的旅店经营游戏 - Neko Arcade",
+      "description": "Lantern Inn 是用 Claude Code 做的免费网页试玩版：在灯笼节这一周接待客人、做饭上菜。附我们的试玩记录和评分。",
+      "h1": "Lantern Inn（试玩版）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/little-dreamer": {
+      "title": "Little Dreamer：微缩 3D 卧室探索游戏 - Neko Arcade",
+      "description": "Little Dreamer 是用 Claude Opus 5.5 做的免费 3D 网页游戏：缩小成玩具大小在自家卧室探索并收集 21 颗星。附试玩记录和评分。",
+      "h1": "Little Dreamer（小小筑梦者）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/little-heros-dungeon-asobiai": {
+      "title": "ちいさな勇者のダンジョン：回合制肉鸽地牢 - Neko Arcade",
+      "description": "ちいさな勇者のダンジョン 是用 Claude Code 做的免费网页肉鸽游戏：探索格子地牢、收集道具、越走越深。附试玩记录和评分。",
+      "h1": "小勇者的地牢（ちいさな勇者のダンジョン）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/lucidity": {
+      "title": "Lucidity：六座梦境传送门 3D 跳台游戏 - Neko Arcade",
+      "description": "Lucidity 是用 Claude 做的免费 3D 网页跳台游戏：穿过六座无缝透明石拱门收集六颗梦境水晶醒来。附试玩记录和评分。",
+      "h1": "Lucidity（清醒梦跳台）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/melody-search": {
+      "title": "Melody Search：在数字里找旋律的解谜游戏 - Neko Arcade",
+      "description": "Melody Search 是用 ChatGPT 和 Claude 做的免费网页解谜游戏：在一串数字里找出熟悉的旋律。附我们找齐九首后的记录。",
+      "h1": "Melody Search",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/minimal-rogue": {
+      "title": "Minimal Rogue：用字符画的肉鸽地牢 - Neko Arcade",
+      "description": "Minimal Rogue 是用 Claude Code 做的免费网页肉鸽游戏，地图由字符和符号组成。整理了作者介绍和玩家看法。",
+      "h1": "Minimal Rogue",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/monkyupe": {
+      "title": "モンキュペ：用 Claude Code 做的怪物养成 RPG - Neko Arcade",
+      "description": "モンキュペ 是用 Claude Code 做的免费网页怪物养成 RPG：种田、练队伍、通关地牢。附试玩记录和评分。",
+      "h1": "モンキュペ",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/nandemo-cannon-asobiai": {
+      "title": "なんでもキャノン：万物大炮物理叠罗汉游戏 - Neko Arcade",
+      "description": "なんでもキャノン 是用 ChatGPT、Codex 和 Godot 做的免费网页物理大炮叠罗汉游戏：连射 15 件家居杂物堆高分。附试玩记录和评分。",
+      "h1": "なんでもキャノン（万物大炮）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/neko-hado-exodus": {
+      "title": "Neko-Hado Exodus：赛博猫咪肉鸽卡牌 - Neko Arcade",
+      "description": "Neko-Hado Exodus 是用 Claude Code 等做的免费日英猫咪肉鸽卡牌网页游戏：98 张卡牌、五属性相克闯 10 层路线。附试玩记录和评分。",
+      "h1": "Neko-Hado Exodus（猫波动出埃及记）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/neon-pinball-hide": {
+      "title": "NEON PINBALL：用 Claude Code 做的网页弹珠台 - Neko Arcade",
+      "description": "NEON PINBALL 是用 Claude Code 做的免费网页弹珠台：完成任务、打连击、升级军衔。附试玩记录和评分。",
+      "h1": "NEON PINBALL",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/neuro-market": {
+      "title": "Neuro-Market：赛博朋克黑市梦境摊位经营 - Neko Arcade",
+      "description": "Neuro-Market 是用 Claude Code 与 ChatGPT 做的免费 Redot 赛博朋克经营网页游戏：清洗梦境卡带、把热度压在 100 以下熬过三个夜班。附试玩记录和评分。",
+      "h1": "Neuro-Market（神经黑市）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/onigiri-clicker": {
+      "title": "おにぎりクリッカー：和风饭团店点击游戏 - Neko Arcade",
+      "description": "おにぎりクリッカー 是用 Claude 做的免费网页放置点击游戏：捏饭团、看行情出售并扩建小店。附试玩记录和评分。",
+      "h1": "おにぎりクリッカー（饭团点击器）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/oracle-isle": {
+      "title": "ORACLE_ISLE：Myst 风孤岛遗迹解谜 - Neko Arcade",
+      "description": "ORACLE_ISLE 是 Kacchyan 用 ChatGPT 与 Muse 做的免费日英双语 Myst 风解谜网页游戏：勘察六处遗迹、问询占卜机收集核心。附试玩记录和评分。",
+      "h1": "ORACLE_ISLE（神谕岛调查录）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/pipknot": {
+      "title": "Pipknot：凑骰子点数的连线解谜游戏 - Neko Arcade",
+      "description": "Pipknot 是用 Claude 做的免费网页解谜游戏：连起点数球凑出骰子目标，打出连击。整理了作者和玩家的说法。",
+      "h1": "Pipknot",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/pop-it-to-the-moon": {
+      "title": "Pop it to the Moon!：单键爆米花增量网页游戏 - Neko Arcade",
+      "description": "Pop it to the Moon! 是用 Claude 做的免费单键爆米花增量网页游戏：按住加热、松手接住爆米花一路堆向月球。附试玩记录和评分。",
+      "h1": "Pop it to the Moon!（爆米花堆上月球）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/prism-tower-yamamu": {
+      "title": "PRISM TOWER：靠颜色克制的塔防游戏 - Neko Arcade",
+      "description": "PRISM TOWER 是用 Claude 做的免费网页塔防：用四种颜色的塔针对敌人弱点。附试玩记录和评分。",
+      "h1": "PRISM TOWER（光之防卫战）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/prompt-panic": {
+      "title": "Prompt Panic：扮演 AI 接单的小游戏 - Neko Arcade",
+      "description": "Prompt Panic 是用 Claude 做的免费网页游戏：你扮演 AI，按要求拼出图和诗，还要拒绝不该接的请求。附试玩记录和评分。",
+      "h1": "Prompt Panic",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/pumpkin-by-midnight": {
+      "title": "Pumpkin by Midnight：单键童话南瓜跑酷 - Neko Arcade",
+      "description": "Pumpkin by Midnight 是用 Claude Code 做的免费单键网页跑酷：赶在午夜前驾南瓜马车闯关，每刻钟变回普通南瓜。附试玩记录和评分。",
+      "h1": "Pumpkin by Midnight（午夜南瓜车）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/pumpoko": {
+      "title": "PUMPOKO：极简南瓜滚坡物理闯关 - Neko Arcade",
+      "description": "PUMPOKO 是 SukimaStock 用 ChatGPT 做的免费竖屏物理闯关游戏：没有跳跃键、五道关卡、南瓜与芜菁甘蓝接力且原生适配手机。附试玩记录和评分。",
+      "h1": "PUMPOKO（滚滚南瓜物理旅）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/ritsu-first-mix": {
+      "title": "RITSU: FIRST MIX：音乐编曲自走棋网页游戏 - Neko Arcade",
+      "description": "RITSU: FIRST MIX 是由日本作者打造的免费音乐自走棋网页游戏：买角色排阵实时混音并自动打 DJ 对决。附试玩记录和评分。",
+      "h1": "RITSU: FIRST MIX（音乐编曲自走棋）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/santa-escape": {
+      "title": "SANTA ESCAPE — サンタは かえれない：像素恐怖逃脱游戏 - Neko Arcade",
+      "description": "SANTA ESCAPE — サンタは かえれない 是用 Claude Code 做的免费像素恐怖逃脱网页游戏：扮演被反锁的圣诞老人找线索逃生。附试玩记录和评分。",
+      "h1": "SANTA ESCAPE — サンタは かえれない（像素恐怖逃脱）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/shifter": {
+      "title": "Shifter：用玩具挖掘机改造沙盘的解谜游戏 - Neko Arcade",
+      "description": "Shifter 是用 Claude Code 做的免费网页解谜游戏：用玩具挖掘机挖沙推沙，挑战 19 个情景。整理了作者介绍和玩家看法。",
+      "h1": "Shifter",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/sketching-fish": {
+      "title": "Sketching Fish：蜡笔素描本单键节奏钓鱼游戏 - Neko Arcade",
+      "description": "Sketching Fish 是用 Claude 和 Google Gemini 做的免费网页节奏钓鱼游戏：在纯代码绘制的蜡笔湖泊里踩点钓文具鱼。附试玩记录和评分。",
+      "h1": "Sketching Fish（素描本钓鱼）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/skybird": {
+      "title": "SKYBIRD：小鸟踩云纵版跳跃网页游戏 - Neko Arcade",
+      "description": "SKYBIRD 是 JAPAN_NINJA 用 TinCLE 与 Gemini 做的免费纵版跳跃网页游戏：操控小鸟踩云闯三关并攒金币买强化。附试玩记录和评分。",
+      "h1": "SKYBIRD（天空小鸟）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/sleepless-sheep": {
+      "title": "Sleepless Sheep：节奏打鼓指挥羊群 - Neko Arcade",
+      "description": "Sleepless Sheep 是在 Claude 协助下制作的免费节奏策略网页游戏：按四拍敲鼓指挥绵羊行军、发射和举盾赶走梦魇。附试玩记录。",
+      "h1": "Sleepless Sheep（失眠羊群节奏指挥）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/sleepwalk-stage": {
+      "title": "Sleepwalk Stage：剧场舞台机关像素解谜游戏 - Neko Arcade",
+      "description": "Sleepwalk Stage 是用 Claude 做的免费剧场像素解谜网页游戏：操控活板门、折屏与升降台护送梦游主演安全上床。附试玩记录和评分。",
+      "h1": "Sleepwalk Stage（梦游舞台）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/snip": {
+      "title": "SNIP：折纸剪纸解谜游戏 - Neko Arcade",
+      "description": "SNIP 是用 Claude Code 做的免费网页剪纸解谜：折、剪、展开，拼出目标图案。整理了作者介绍和玩家看法。",
+      "h1": "SNIP",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/snow-mountain-escape-dipper": {
+      "title": "雪山からの脱出：用 Claude 做的像素逃脱游戏 - Neko Arcade",
+      "description": "雪山からの脱出 是用 Claude 做的免费网页像素逃脱游戏：读日记、解灯笼谜题、躲开山姥。附我们的试玩记录和评分。",
+      "h1": "雪山逃脱（雪山からの脱出）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/splice-the-night": {
+      "title": "Splice the Night：梦境事务所窗口解谜 - Neko Arcade",
+      "description": "Splice the Night 是用 Claude Code 做的免费像素风梦境剪辑解谜网页游戏：审客、摇地点、识破伪装替主角编梦。附试玩记录和评分。",
+      "h1": "Splice the Night（梦境夜班剪辑室）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/stockroom": {
+      "title": "Stockroom：用 Claude 做的仓库整理经营游戏 - Neko Arcade",
+      "description": "Stockroom 是用 Claude 做的免费网页游戏：分拣探险队的战利品、拿去市集卖，再为下一队备货。附试玩记录和评分。",
+      "h1": "Stockroom",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/swingverse": {
+      "title": "Swingverse：用 GPT-6.3 Astra 做的 3D 城市荡绳跑酷网页游戏 - Neko Arcade",
+      "description": "Swingverse 是 Jake Fitzgerald 用 GPT-6.3 Astra 做的 3D 开放世界城市荡绳跑酷网页游戏。这里有操作对照、两张地图、竞速技巧和我们的 AI 试玩评测。",
+      "h1": "Swingverse：GPT-6.3 Astra 做的 3D 城市荡绳跑酷网页游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/tamagolabo": {
+      "title": "タマゴラボ：用 Claude Code 做的孵蛋养成游戏 - Neko Arcade",
+      "description": "タマゴラボ 是用 Claude Code 做的免费网页养成游戏：孵出奇妙生物、升级研究所、派队探险。附试玩记录和评分。",
+      "h1": "タマゴラボ（孵蛋养成）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/the-director-never-sleeps": {
+      "title": "The Director Never Sleeps：剧场梦境切换平台游戏 - Neko Arcade",
+      "description": "The Director Never Sleeps 是用 Claude Code 做的免费剧场平台解谜网页游戏：在追光灯下按 X 切换现实与梦境，走出三部剧目。附试玩记录和评分。",
+      "h1": "The Director Never Sleeps（不眠导演）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/trick-or-logic": {
+      "title": "trick or logic!：数织加扫雷万圣节解谜 - Neko Arcade",
+      "description": "trick or logic! 是 readmaster 做的免费日英解谜：结合数织外框数字和扫雷格内数字避开南瓜陷阱。附试玩记录和评分。",
+      "h1": "trick or logic!（捣蛋逻辑扫雷）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/trick-or-rutabaga": {
+      "title": "TRICK OR RUTABAGA：万圣夜门前找异变 - Neko Arcade",
+      "description": "TRICK OR RUTABAGA 是こぐわらのAIゲーム開発部做的免费四语找异变游戏：对照回覧板辨认 8 位孩子与 37 种异变。附试玩记录和评分。",
+      "h1": "TRICK OR RUTABAGA（不给糖就捣蛋：芜菁夜）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/wardian": {
+      "title": "Wardian: Worlds Under Glass：玻璃瓶3D箱庭 - Neko Arcade",
+      "description": "Wardian: Worlds Under Glass 是用 Claude Code 和 Codex 做的免费 3D 玻璃箱庭放置游戏：唤醒 17 座微缩世界、召精灵照料。附试玩记录和评分。",
+      "h1": "Wardian: Worlds Under Glass（玻璃瓶里的微缩世界）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/we-are-car-carriers": {
+      "title": "We Are Car Carriers：汽车运输车装车模拟 - Neko Arcade",
+      "description": "We Are Car Carriers 是用 Claude Code 做的免费网页模拟游戏：把汽车一辆辆装上运输车并固定好。附试玩记录和评分。",
+      "h1": "We Are Car Carriers",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/wobbly-cup-yamamu": {
+      "title": "WOBBLY CUP：手忙脚乱的物理足球游戏 - Neko Arcade",
+      "description": "WOBBLY CUP 是用 Claude 做的免费网页物理足球：软趴趴的球员一对一对决。附我们踢完四场后的记录。",
+      "h1": "WOBBLY CUP（手忙脚乱物理足球）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/wool-done": {
+      "title": "Wool done!：睡眠阶段像素风数羊增量游戏 - Neko Arcade",
+      "description": "Wool done! (a counting sheep game) 是用 Claude 写代码、Gemini 出草图再手修像素的免费网页数羊增量游戏。附试玩记录和评分。",
+      "h1": "Wool done!（数羊入睡）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/yurei-no-iru-heya": {
+      "title": "幽霊のいる部屋：雨夜和室点击脱出解谜游戏 - Neko Arcade",
+      "description": "幽霊のいる部屋（有幽灵的房间）是用 Gemini、ElevenLabs、Suno 和 Claude 做的免费和室点击脱出解谜游戏，含口型动画与全配音。附试玩记录和评分。",
+      "h1": "幽霊のいる部屋（有幽灵的房间）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/zero-charge": {
+      "title": "Zero Charge：霓虹电池 3D 摩托跑酷游戏 - Neko Arcade",
+      "description": "Zero Charge 是用 Claude Opus 5 编写玩法的免费 3D 赛博摩托网页跑酷：在停电都市靠唯一电池照明冲刺、过载撞障。附试玩记录和评分。",
+      "h1": "Zero Charge（零电量冲刺）",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/games/zestville": {
+      "title": "Zestville：用 Claude 做的柠檬水摊经营游戏 - Neko Arcade",
+      "description": "Zestville 是用 Claude 做的免费网页游戏：按天气进货、定价，在 14 天里把柠檬水摊做大。附试玩记录和评分。",
+      "h1": "Zestville",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/gpt-6-3-astra-games": {
+      "title": "GPT-6.3 Astra 做的游戏 - Neko Arcade",
+      "description": "用 GPT-6.3 Astra 做的网页游戏，按作者本人的帖子收录，可到作者的公开页面里玩。本站是非官方站点，和 OpenAI 无关。",
+      "h1": "GPT-6.3 Astra 做的游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/how-we-rate": {
+      "title": "我们怎么收录和评分 - Neko Arcade",
+      "description": "Neko Arcade 怎么选 AI 网页游戏、怎么试玩、四项评分的标准，以及哪些游戏在作者页面玩。",
+      "h1": "我们怎么收录和评分",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/new": {
+      "title": "新收录的 AI 游戏 - Neko Arcade",
+      "description": "Neko Arcade 最新收录的 AI 网页游戏，按收录时间从新到旧排，每款都确认能打开才放上来。",
+      "h1": "新收录的 AI 游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/new/page/2": {
+      "title": "新收录的 AI 游戏 – 第 2 页 - Neko Arcade",
+      "description": "Neko Arcade 最新收录的 AI 网页游戏，按收录时间从新到旧排，每款都确认能打开才放上来。 – 第 2 页",
+      "h1": "新收录的 AI 游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/new/page/3": {
+      "title": "新收录的 AI 游戏 – 第 3 页 - Neko Arcade",
+      "description": "Neko Arcade 最新收录的 AI 网页游戏，按收录时间从新到旧排，每款都确认能打开才放上来。 – 第 3 页",
+      "h1": "新收录的 AI 游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/page/2": {
+      "title": "AI 网页游戏 – 第 2 页 - Neko Arcade",
+      "description": "在浏览器里直接玩 Claude 等 AI 做的网页游戏，免费、不用下载。我们玩过的游戏才打分，没玩过的只放介绍。 – 第 2 页",
+      "h1": "AI 网页游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/page/3": {
+      "title": "AI 网页游戏 – 第 3 页 - Neko Arcade",
+      "description": "在浏览器里直接玩 Claude 等 AI 做的网页游戏，免费、不用下载。我们玩过的游戏才打分，没玩过的只放介绍。 – 第 3 页",
+      "h1": "AI 网页游戏",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/privacy": {
+      "title": "隐私政策 - Neko Arcade",
+      "description": "Neko Arcade 记录哪些信息、评分和评论怎么保存、会加载哪些第三方游戏站，以及如何要求删除数据。",
+      "h1": "隐私政策",
+      "canonical": null,
+      "noindex": true
+    },
+    "/zh/terms": {
+      "title": "服务条款 - Neko Arcade",
+      "description": "Neko Arcade 服务条款：游戏归作者所有、评论和评分的规则、本站不作保证的地方，以及条款怎么更新。",
+      "h1": "服务条款",
+      "canonical": null,
+      "noindex": true
+    }
+  },
+  "sitemap": {
+    "/best": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/best",
+        "ja": "/ja/best",
+        "x-default": "/best"
+      }
+    },
+    "/claude-games": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/claude-games",
+        "ja": "/ja/claude-games",
+        "x-default": "/claude-games"
+      }
+    },
+    "/contact": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/contact",
+        "ja": "/ja/contact",
+        "x-default": "/contact"
+      }
+    },
+    "/copyright": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/copyright",
+        "ja": "/ja/copyright",
+        "x-default": "/copyright"
+      }
+    },
+    "/games/aftershock": {
+      "lastmod": "2026-12-16",
+      "alternates": {
+        "en": "/games/aftershock",
+        "ja": "/ja/games/aftershock",
+        "x-default": "/games/aftershock"
+      }
+    },
+    "/games/bee-positive": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/bee-positive",
+        "ja": "/ja/games/bee-positive",
+        "x-default": "/games/bee-positive"
+      }
+    },
+    "/games/chemipath": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/chemipath",
+        "ja": "/ja/games/chemipath",
+        "x-default": "/games/chemipath"
+      }
+    },
+    "/games/cinderwatch": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/cinderwatch",
+        "ja": "/ja/games/cinderwatch",
+        "x-default": "/games/cinderwatch"
+      }
+    },
+    "/games/cola-break-shake-shot": {
+      "lastmod": "2026-12-08",
+      "alternates": {
+        "en": "/games/cola-break-shake-shot",
+        "ja": "/ja/games/cola-break-shake-shot",
+        "x-default": "/games/cola-break-shake-shot"
+      }
+    },
+    "/games/due-shift": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/due-shift",
+        "ja": "/ja/games/due-shift",
+        "x-default": "/games/due-shift"
+      }
+    },
+    "/games/fill-to-the-line": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/fill-to-the-line",
+        "ja": "/ja/games/fill-to-the-line",
+        "x-default": "/games/fill-to-the-line"
+      }
+    },
+    "/games/galatea-neptune-vi": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/galatea-neptune-vi",
+        "ja": "/ja/games/galatea-neptune-vi",
+        "x-default": "/games/galatea-neptune-vi"
+      }
+    },
+    "/games/grandmas-tech-support": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/grandmas-tech-support",
+        "ja": "/ja/games/grandmas-tech-support",
+        "x-default": "/games/grandmas-tech-support"
+      }
+    },
+    "/games/happy-birthday-the-earth": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/happy-birthday-the-earth",
+        "ja": "/ja/games/happy-birthday-the-earth",
+        "x-default": "/games/happy-birthday-the-earth"
+      }
+    },
+    "/games/heir-guitar": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/heir-guitar",
+        "ja": "/ja/games/heir-guitar",
+        "x-default": "/games/heir-guitar"
+      }
+    },
+    "/games/humanoid-zero": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/humanoid-zero",
+        "ja": "/ja/games/humanoid-zero",
+        "x-default": "/games/humanoid-zero"
+      }
+    },
+    "/games/ikuta-73": {
+      "lastmod": "2026-12-08",
+      "alternates": {
+        "en": "/games/ikuta-73",
+        "ja": "/ja/games/ikuta-73",
+        "x-default": "/games/ikuta-73"
+      }
+    },
+    "/games/jack-o-lantern-drop": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/jack-o-lantern-drop",
+        "ja": "/ja/games/jack-o-lantern-drop",
+        "x-default": "/games/jack-o-lantern-drop"
+      }
+    },
+    "/games/jinsei-builder": {
+      "lastmod": "2026-12-07",
+      "alternates": {
+        "en": "/games/jinsei-builder",
+        "ja": "/ja/games/jinsei-builder",
+        "x-default": "/games/jinsei-builder"
+      }
+    },
+    "/games/little-heros-dungeon-asobiai": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/little-heros-dungeon-asobiai",
+        "ja": "/ja/games/little-heros-dungeon-asobiai",
+        "x-default": "/games/little-heros-dungeon-asobiai"
+      }
+    },
+    "/games/monkyupe": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/monkyupe",
+        "ja": "/ja/games/monkyupe",
+        "x-default": "/games/monkyupe"
+      }
+    },
+    "/games/nandemo-cannon-asobiai": {
+      "lastmod": "2026-12-09",
+      "alternates": {
+        "en": "/games/nandemo-cannon-asobiai",
+        "ja": "/ja/games/nandemo-cannon-asobiai",
+        "x-default": "/games/nandemo-cannon-asobiai"
+      }
+    },
+    "/games/neon-pinball-hide": {
+      "lastmod": "2026-12-07",
+      "alternates": {
+        "en": "/games/neon-pinball-hide",
+        "ja": "/ja/games/neon-pinball-hide",
+        "x-default": "/games/neon-pinball-hide"
+      }
+    },
+    "/games/neuro-market": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/neuro-market",
+        "ja": "/ja/games/neuro-market",
+        "x-default": "/games/neuro-market"
+      }
+    },
+    "/games/pop-it-to-the-moon": {
+      "lastmod": "2026-12-09",
+      "alternates": {
+        "en": "/games/pop-it-to-the-moon",
+        "ja": "/ja/games/pop-it-to-the-moon",
+        "x-default": "/games/pop-it-to-the-moon"
+      }
+    },
+    "/games/prism-tower-yamamu": {
+      "lastmod": "2026-12-07",
+      "alternates": {
+        "en": "/games/prism-tower-yamamu",
+        "ja": "/ja/games/prism-tower-yamamu",
+        "x-default": "/games/prism-tower-yamamu"
+      }
+    },
+    "/games/prompt-panic": {
+      "lastmod": "2026-12-06",
+      "alternates": {
+        "en": "/games/prompt-panic",
+        "ja": "/ja/games/prompt-panic",
+        "x-default": "/games/prompt-panic"
+      }
+    },
+    "/games/ritsu-first-mix": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/ritsu-first-mix",
+        "ja": "/ja/games/ritsu-first-mix",
+        "x-default": "/games/ritsu-first-mix"
+      }
+    },
+    "/games/santa-escape": {
+      "lastmod": "2026-12-09",
+      "alternates": {
+        "en": "/games/santa-escape",
+        "ja": "/ja/games/santa-escape",
+        "x-default": "/games/santa-escape"
+      }
+    },
+    "/games/sketching-fish": {
+      "lastmod": "2026-12-08",
+      "alternates": {
+        "en": "/games/sketching-fish",
+        "ja": "/ja/games/sketching-fish",
+        "x-default": "/games/sketching-fish"
+      }
+    },
+    "/games/sleepwalk-stage": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/sleepwalk-stage",
+        "ja": "/ja/games/sleepwalk-stage",
+        "x-default": "/games/sleepwalk-stage"
+      }
+    },
+    "/games/snow-mountain-escape-dipper": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/snow-mountain-escape-dipper",
+        "ja": "/ja/games/snow-mountain-escape-dipper",
+        "x-default": "/games/snow-mountain-escape-dipper"
+      }
+    },
+    "/games/splice-the-night": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/splice-the-night",
+        "ja": "/ja/games/splice-the-night",
+        "x-default": "/games/splice-the-night"
+      }
+    },
+    "/games/swingverse": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/games/swingverse",
+        "ja": "/ja/games/swingverse",
+        "x-default": "/games/swingverse"
+      }
+    },
+    "/games/tamagolabo": {
+      "lastmod": "2026-12-06",
+      "alternates": {
+        "en": "/games/tamagolabo",
+        "ja": "/ja/games/tamagolabo",
+        "x-default": "/games/tamagolabo"
+      }
+    },
+    "/games/we-are-car-carriers": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/we-are-car-carriers",
+        "ja": "/ja/games/we-are-car-carriers",
+        "x-default": "/games/we-are-car-carriers"
+      }
+    },
+    "/games/wobbly-cup-yamamu": {
+      "lastmod": "2026-12-06",
+      "alternates": {
+        "en": "/games/wobbly-cup-yamamu",
+        "ja": "/ja/games/wobbly-cup-yamamu",
+        "x-default": "/games/wobbly-cup-yamamu"
+      }
+    },
+    "/games/wool-done": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/wool-done",
+        "ja": "/ja/games/wool-done",
+        "x-default": "/games/wool-done"
+      }
+    },
+    "/games/zestville": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/zestville",
+        "ja": "/ja/games/zestville",
+        "x-default": "/games/zestville"
+      }
+    },
+    "/gpt-6-3-astra-games": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/gpt-6-3-astra-games",
+        "ja": "/ja/gpt-6-3-astra-games",
+        "x-default": "/gpt-6-3-astra-games"
+      }
+    },
+    "/how-we-rate": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/how-we-rate",
+        "ja": "/ja/how-we-rate",
+        "x-default": "/how-we-rate"
+      }
+    },
+    "/": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/",
+        "ja": "/ja",
+        "x-default": "/"
+      }
+    },
+    "/ja": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/",
+        "ja": "/ja",
+        "x-default": "/"
+      }
+    },
+    "/ja/best": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/best",
+        "ja": "/ja/best",
+        "x-default": "/best"
+      }
+    },
+    "/ja/claude-games": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/claude-games",
+        "ja": "/ja/claude-games",
+        "x-default": "/claude-games"
+      }
+    },
+    "/ja/contact": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/contact",
+        "ja": "/ja/contact",
+        "x-default": "/contact"
+      }
+    },
+    "/ja/copyright": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/copyright",
+        "ja": "/ja/copyright",
+        "x-default": "/copyright"
+      }
+    },
+    "/ja/games/aftershock": {
+      "lastmod": "2026-12-16",
+      "alternates": {
+        "en": "/games/aftershock",
+        "ja": "/ja/games/aftershock",
+        "x-default": "/games/aftershock"
+      }
+    },
+    "/ja/games/bee-positive": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/bee-positive",
+        "ja": "/ja/games/bee-positive",
+        "x-default": "/games/bee-positive"
+      }
+    },
+    "/ja/games/chemipath": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/chemipath",
+        "ja": "/ja/games/chemipath",
+        "x-default": "/games/chemipath"
+      }
+    },
+    "/ja/games/cinderwatch": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/cinderwatch",
+        "ja": "/ja/games/cinderwatch",
+        "x-default": "/games/cinderwatch"
+      }
+    },
+    "/ja/games/cola-break-shake-shot": {
+      "lastmod": "2026-12-08",
+      "alternates": {
+        "en": "/games/cola-break-shake-shot",
+        "ja": "/ja/games/cola-break-shake-shot",
+        "x-default": "/games/cola-break-shake-shot"
+      }
+    },
+    "/ja/games/due-shift": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/due-shift",
+        "ja": "/ja/games/due-shift",
+        "x-default": "/games/due-shift"
+      }
+    },
+    "/ja/games/fill-to-the-line": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/fill-to-the-line",
+        "ja": "/ja/games/fill-to-the-line",
+        "x-default": "/games/fill-to-the-line"
+      }
+    },
+    "/ja/games/galatea-neptune-vi": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/galatea-neptune-vi",
+        "ja": "/ja/games/galatea-neptune-vi",
+        "x-default": "/games/galatea-neptune-vi"
+      }
+    },
+    "/ja/games/grandmas-tech-support": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/grandmas-tech-support",
+        "ja": "/ja/games/grandmas-tech-support",
+        "x-default": "/games/grandmas-tech-support"
+      }
+    },
+    "/ja/games/happy-birthday-the-earth": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/happy-birthday-the-earth",
+        "ja": "/ja/games/happy-birthday-the-earth",
+        "x-default": "/games/happy-birthday-the-earth"
+      }
+    },
+    "/ja/games/heir-guitar": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/heir-guitar",
+        "ja": "/ja/games/heir-guitar",
+        "x-default": "/games/heir-guitar"
+      }
+    },
+    "/ja/games/humanoid-zero": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/humanoid-zero",
+        "ja": "/ja/games/humanoid-zero",
+        "x-default": "/games/humanoid-zero"
+      }
+    },
+    "/ja/games/ikuta-73": {
+      "lastmod": "2026-12-08",
+      "alternates": {
+        "en": "/games/ikuta-73",
+        "ja": "/ja/games/ikuta-73",
+        "x-default": "/games/ikuta-73"
+      }
+    },
+    "/ja/games/jack-o-lantern-drop": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/jack-o-lantern-drop",
+        "ja": "/ja/games/jack-o-lantern-drop",
+        "x-default": "/games/jack-o-lantern-drop"
+      }
+    },
+    "/ja/games/jinsei-builder": {
+      "lastmod": "2026-12-07",
+      "alternates": {
+        "en": "/games/jinsei-builder",
+        "ja": "/ja/games/jinsei-builder",
+        "x-default": "/games/jinsei-builder"
+      }
+    },
+    "/ja/games/little-heros-dungeon-asobiai": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/little-heros-dungeon-asobiai",
+        "ja": "/ja/games/little-heros-dungeon-asobiai",
+        "x-default": "/games/little-heros-dungeon-asobiai"
+      }
+    },
+    "/ja/games/monkyupe": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/monkyupe",
+        "ja": "/ja/games/monkyupe",
+        "x-default": "/games/monkyupe"
+      }
+    },
+    "/ja/games/nandemo-cannon-asobiai": {
+      "lastmod": "2026-12-09",
+      "alternates": {
+        "en": "/games/nandemo-cannon-asobiai",
+        "ja": "/ja/games/nandemo-cannon-asobiai",
+        "x-default": "/games/nandemo-cannon-asobiai"
+      }
+    },
+    "/ja/games/neon-pinball-hide": {
+      "lastmod": "2026-12-07",
+      "alternates": {
+        "en": "/games/neon-pinball-hide",
+        "ja": "/ja/games/neon-pinball-hide",
+        "x-default": "/games/neon-pinball-hide"
+      }
+    },
+    "/ja/games/neuro-market": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/neuro-market",
+        "ja": "/ja/games/neuro-market",
+        "x-default": "/games/neuro-market"
+      }
+    },
+    "/ja/games/pop-it-to-the-moon": {
+      "lastmod": "2026-12-09",
+      "alternates": {
+        "en": "/games/pop-it-to-the-moon",
+        "ja": "/ja/games/pop-it-to-the-moon",
+        "x-default": "/games/pop-it-to-the-moon"
+      }
+    },
+    "/ja/games/prism-tower-yamamu": {
+      "lastmod": "2026-12-07",
+      "alternates": {
+        "en": "/games/prism-tower-yamamu",
+        "ja": "/ja/games/prism-tower-yamamu",
+        "x-default": "/games/prism-tower-yamamu"
+      }
+    },
+    "/ja/games/prompt-panic": {
+      "lastmod": "2026-12-06",
+      "alternates": {
+        "en": "/games/prompt-panic",
+        "ja": "/ja/games/prompt-panic",
+        "x-default": "/games/prompt-panic"
+      }
+    },
+    "/ja/games/ritsu-first-mix": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/ritsu-first-mix",
+        "ja": "/ja/games/ritsu-first-mix",
+        "x-default": "/games/ritsu-first-mix"
+      }
+    },
+    "/ja/games/santa-escape": {
+      "lastmod": "2026-12-09",
+      "alternates": {
+        "en": "/games/santa-escape",
+        "ja": "/ja/games/santa-escape",
+        "x-default": "/games/santa-escape"
+      }
+    },
+    "/ja/games/sketching-fish": {
+      "lastmod": "2026-12-08",
+      "alternates": {
+        "en": "/games/sketching-fish",
+        "ja": "/ja/games/sketching-fish",
+        "x-default": "/games/sketching-fish"
+      }
+    },
+    "/ja/games/sleepwalk-stage": {
+      "lastmod": "2026-12-13",
+      "alternates": {
+        "en": "/games/sleepwalk-stage",
+        "ja": "/ja/games/sleepwalk-stage",
+        "x-default": "/games/sleepwalk-stage"
+      }
+    },
+    "/ja/games/snow-mountain-escape-dipper": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/snow-mountain-escape-dipper",
+        "ja": "/ja/games/snow-mountain-escape-dipper",
+        "x-default": "/games/snow-mountain-escape-dipper"
+      }
+    },
+    "/ja/games/splice-the-night": {
+      "lastmod": "2026-12-11",
+      "alternates": {
+        "en": "/games/splice-the-night",
+        "ja": "/ja/games/splice-the-night",
+        "x-default": "/games/splice-the-night"
+      }
+    },
+    "/ja/games/swingverse": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/games/swingverse",
+        "ja": "/ja/games/swingverse",
+        "x-default": "/games/swingverse"
+      }
+    },
+    "/ja/games/tamagolabo": {
+      "lastmod": "2026-12-06",
+      "alternates": {
+        "en": "/games/tamagolabo",
+        "ja": "/ja/games/tamagolabo",
+        "x-default": "/games/tamagolabo"
+      }
+    },
+    "/ja/games/we-are-car-carriers": {
+      "lastmod": "2026-12-04",
+      "alternates": {
+        "en": "/games/we-are-car-carriers",
+        "ja": "/ja/games/we-are-car-carriers",
+        "x-default": "/games/we-are-car-carriers"
+      }
+    },
+    "/ja/games/wobbly-cup-yamamu": {
+      "lastmod": "2026-12-06",
+      "alternates": {
+        "en": "/games/wobbly-cup-yamamu",
+        "ja": "/ja/games/wobbly-cup-yamamu",
+        "x-default": "/games/wobbly-cup-yamamu"
+      }
+    },
+    "/ja/games/wool-done": {
+      "lastmod": "2026-12-12",
+      "alternates": {
+        "en": "/games/wool-done",
+        "ja": "/ja/games/wool-done",
+        "x-default": "/games/wool-done"
+      }
+    },
+    "/ja/games/zestville": {
+      "lastmod": "2026-12-10",
+      "alternates": {
+        "en": "/games/zestville",
+        "ja": "/ja/games/zestville",
+        "x-default": "/games/zestville"
+      }
+    },
+    "/ja/gpt-6-3-astra-games": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/gpt-6-3-astra-games",
+        "ja": "/ja/gpt-6-3-astra-games",
+        "x-default": "/gpt-6-3-astra-games"
+      }
+    },
+    "/ja/how-we-rate": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/how-we-rate",
+        "ja": "/ja/how-we-rate",
+        "x-default": "/how-we-rate"
+      }
+    },
+    "/ja/new": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/new",
+        "ja": "/ja/new",
+        "x-default": "/new"
+      }
+    },
+    "/ja/privacy": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/privacy",
+        "ja": "/ja/privacy",
+        "x-default": "/privacy"
+      }
+    },
+    "/ja/terms": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/terms",
+        "ja": "/ja/terms",
+        "x-default": "/terms"
+      }
+    },
+    "/new": {
+      "lastmod": "2026-12-17",
+      "alternates": {
+        "en": "/new",
+        "ja": "/ja/new",
+        "x-default": "/new"
+      }
+    },
+    "/privacy": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/privacy",
+        "ja": "/ja/privacy",
+        "x-default": "/privacy"
+      }
+    },
+    "/terms": {
+      "lastmod": "2026-12-15",
+      "alternates": {
+        "en": "/terms",
+        "ja": "/ja/terms",
+        "x-default": "/terms"
+      }
+    }
+  }
+}

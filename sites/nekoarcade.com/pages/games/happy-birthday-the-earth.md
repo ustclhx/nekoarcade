@@ -82,7 +82,6 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
-      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -97,6 +96,10 @@
     "tab": "",
     "h1": "HAPPY BIRTHDAY THE EARTH!!!",
     "lead": "Turning 4.6 billion years of Earth history into birthday torches—complete with an evolving planet face, era-themed candles, and a scholar tanuki.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of HAPPY BIRTHDAY THE EARTH!!!",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on ryokucha-yunomi's itch.io page. We link to the original instead of copying it.",
