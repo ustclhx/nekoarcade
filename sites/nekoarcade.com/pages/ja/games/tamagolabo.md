@@ -99,7 +99,7 @@
     "lead": "ゆるいペースのふしぎ生物研究所を途中のセーブから遊んでみたら、タマゴも探索もタイマーが回ったまま終わりました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

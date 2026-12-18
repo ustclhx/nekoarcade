@@ -99,7 +99,7 @@
     "lead": "ベッドで寝返りと目閉じを繰り返して夢に入り、おもちゃサイズで自分の寝室へ降り立って21個の星を探す3D探索ゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

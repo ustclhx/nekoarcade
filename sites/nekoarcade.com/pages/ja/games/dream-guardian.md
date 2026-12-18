@@ -99,7 +99,7 @@
     "lead": "青い円形ラグの上で剣と盾を手にしたテディベア騎士を操り、迫る悪夢「Shade」だけを斬り払って良い夢の「Sheep」を子どもへ届ける見下ろしアクションです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

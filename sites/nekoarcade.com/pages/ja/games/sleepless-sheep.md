@@ -99,7 +99,7 @@
     "lead": "1・2・3・4のビートに合わせてJ・K・Lキーを叩き、行進・羊カタパルト発射・ガードの4拍コマンドでREMボーナスを重ねるリズムゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

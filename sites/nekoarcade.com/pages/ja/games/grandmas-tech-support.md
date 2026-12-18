@@ -99,7 +99,7 @@
     "lead": "おばあちゃんのパソコンを6件ぶん直すパズルですが、本人の説明と画面の手がかりがわざとズレているのがいちばんのツボです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

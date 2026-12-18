@@ -99,7 +99,7 @@
     "lead": "午前3時に霧で巨大化した寝室で目覚め、手回し懐中電灯の光だけで迫る影をただのコートへ縮めて朝7時を目指す短編ホラーです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

@@ -99,7 +99,7 @@
     "lead": "架空OS風の出撃画面にピクセル夜景、僚機の援護射撃、12種の恒久強化ガレージまで備えた、約3時間のClaude制作メカシューターです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

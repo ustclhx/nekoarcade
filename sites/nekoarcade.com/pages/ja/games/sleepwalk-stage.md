@@ -99,7 +99,7 @@
     "lead": "満員の初日公演で主演がパジャマのまま夢遊状態に——落とし戸や衝立、昇降台を操ってシンバルに落ちる前にベッドへ送り届ける劇場パズルです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

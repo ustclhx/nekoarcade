@@ -99,7 +99,7 @@
     "lead": "谷を守るタワーディフェンスを2マップ遊んでみて、まず画面を引くのがいちばんのコツだと分かりました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

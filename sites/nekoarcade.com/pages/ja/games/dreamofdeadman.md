@@ -99,7 +99,7 @@
     "lead": "古い墓地の地下室へ落ちた主人公が死んだ吸血鬼ハンターの羽根帽子をかぶり、28の選択と11の結末を帽子と綱引きしながら辿る等角ピクセル物語です。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

@@ -99,7 +99,7 @@
     "lead": "Groveyardはまだ遊べていないので、作者の紹介とコメント欄の声をまとめました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

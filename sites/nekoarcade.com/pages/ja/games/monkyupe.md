@@ -99,7 +99,7 @@
     "lead": "畑仕事とモンスター育成がくっついたミニRPGで、レベル上げの手応えはばっちり、ただし2つ目のボスが急に強いです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

@@ -99,7 +99,7 @@
     "lead": "最後のプレゼントを置いた直後に閉じ込められる短編ドット絵ホラー、謎を解き終えた直後に廊下で捕まり2周目には番号直打ちの意地悪テストまで試しました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

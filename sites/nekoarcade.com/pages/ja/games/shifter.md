@@ -99,7 +99,7 @@
     "lead": "まだうちでは砂場に入れていないので、おもちゃ重機パズルについて作者の説明と初期コメントをまとめました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

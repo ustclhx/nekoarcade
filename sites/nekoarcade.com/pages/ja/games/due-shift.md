@@ -99,7 +99,7 @@
     "lead": "クレカの支払いタイミングを30日間でやりくりするシミュレーションで、ルールのシビアさまで確かめながら最後まで遊びました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

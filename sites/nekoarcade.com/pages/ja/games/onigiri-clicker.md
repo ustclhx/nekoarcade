@@ -99,7 +99,7 @@
     "lead": "おにぎりを握って相場を見ながら売り店を育てていく和風クリッカー、初代で10.6万個まで伸ばして最初のレシピ「鮭おにぎり Lv1」を開発しました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

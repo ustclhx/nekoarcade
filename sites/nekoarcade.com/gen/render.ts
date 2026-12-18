@@ -112,11 +112,18 @@ export function seoOf(html: string): PageSeo {
 // 站点地图对照表：刷新（--write）和冻结检查（test/seo-freeze.test.ts）都用这一个函数判断 sitemap.xml 对不对。
 // 写了日期的页（content.modified / published）lastmod 本机就能算出来，连同网址、多语言互指要和本机渲染逐字节一样；
 // 没写日期的页（r.undated），lastmod 是引擎记的内容变动时间，本机算不出来，只能取引擎快照（草稿预览或线上的 sitemap.xml）给的，
-// 而且必须有、必须是真实日期（YYYY-MM-DD，引擎自动日期只写到日）。不对返回原因，对返回 null
+// 而且必须有、必须是真实日期（YYYY-MM-DD，引擎自动日期只写到日）。
+// autoDated 是对照表留档的自动日期网址名单（auto-dated.json，刷新时按引擎快照确认过的）：先比名单，
+// 某页刚删掉固定日期、对照表里还是旧的固定日期时，名单对不上就报错，不会把旧日期当成引擎给的自动日期放过。不对返回原因，对返回 null
+const HOW_DATES = '做法：先把这一版推成引擎草稿，用引擎 MCP 的 preview（path 传 /sitemap.xml）取草稿的站点地图存成文件；或发布后下载 https://nekoarcade.com/sitemap.xml。' +
+  '再运行 node sites/nekoarcade.com/gen/render.ts --write --sitemap <文件>。也可以在 gen/pinned-dates.json 给这些页写死日期。';
 const URL_RE = /<url><loc>https:\/\/nekoarcade\.com([^<]*)<\/loc>(?:<lastmod>([^<]*)<\/lastmod>)?/g;
 const realDay = (d: string) => { const t = Date.parse(`${d}T00:00:00Z`); return /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(t) && new Date(t).toISOString().slice(0, 10) === d; };
-export function sitemapProblem(r: Rendered, xml: string): string | null {
-  const undated = new Set(r.undated);
+export function sitemapProblem(r: Rendered, xml: string, autoDated: string[]): string | null {
+  const undated = new Set(r.undated), listed = new Set(autoDated);
+  const joined = r.undated.filter((p) => !listed.has(p)), left = autoDated.filter((p) => !undated.has(p));
+  if (joined.length) return `这些页从固定日期转成了自动日期（没写 content.modified），对照表里还是旧日期，没经过引擎快照确认：${joined.join('、')}\n${HOW_DATES}`;
+  if (left.length) return `这些页在对照表里记为自动日期，现在又写了固定日期：${left.join('、')}\n站点地图 lastmod 会变，可收录页先过增长官，再运行 node sites/nekoarcade.com/gen/render.ts --write 刷新对照表`;
   const auto = new Map<string, string | undefined>();
   const strip = (x: string, keep: boolean) => x.replace(URL_RE, (all, p: string, lastmod?: string) => {
     if (!undated.has(p || '/')) return all;
@@ -134,17 +141,16 @@ export function sitemapProblem(r: Rendered, xml: string): string | null {
   return null;
 }
 
-const HOW_DATES = '做法：先把这一版推成引擎草稿，用引擎 MCP 的 preview（path 传 /sitemap.xml）取草稿的站点地图存成文件；或发布后下载 https://nekoarcade.com/sitemap.xml。' +
-  '再运行 node sites/nekoarcade.com/gen/render.ts --write --sitemap <文件>。也可以在 gen/pinned-dates.json 给这些页写死日期。';
 // 重写对照表。sitemap 是引擎快照给的 sitemap.xml 原文；不给就用本机渲染（只在每页都写了日期时能过）。
-// 先用 sitemapProblem 校验，不过就报错，对照表一个文件都不动
+// 先用 sitemapProblem 校验（名单就是这次没写日期的页，由这份快照确认），不过就报错，对照表一个文件都不动；过了连名单 auto-dated.json 一起写
 export function writeFixtures(r: Rendered, dir: string, sitemap = r.sitemap) {
-  const problem = sitemapProblem(r, sitemap);
+  const problem = sitemapProblem(r, sitemap, r.undated);
   if (problem) throw new Error(`不能重写站点地图对照表：${problem}\n${r.undated.length ? HOW_DATES : '确认这份站点地图是推送这一版草稿后取的'}`);
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'pages.json'), `${JSON.stringify(Object.fromEntries([...r.html].sort(([a], [b]) => a.localeCompare(b)).map(([p, h]) => [p, seoOf(h)])), null, 2)}\n`);
   writeFileSync(join(dir, 'sitemap.xml'), sitemap);
   writeFileSync(join(dir, 'llms.txt'), r.llms);
+  writeFileSync(join(dir, 'auto-dated.json'), `${JSON.stringify([...r.undated].sort(), null, 2)}\n`);
 }
 
 export const fixtureDir = join(repo, 'test/fixtures/seo-freeze');
@@ -152,5 +158,5 @@ if (process.argv[1] === import.meta.filename && process.argv.includes('--write')
   const r = await renderSite(join(repo, 'sites/nekoarcade.com'));
   const at = process.argv.indexOf('--sitemap');
   writeFixtures(r, fixtureDir, at > 0 ? readFileSync(process.argv[at + 1]!, 'utf8') : undefined);
-  console.log(`已用 ${engineDir} 重写 test/fixtures/seo-freeze/（pages.json、sitemap.xml、llms.txt）`);
+  console.log(`已用 ${engineDir} 重写 test/fixtures/seo-freeze/（pages.json、sitemap.xml、llms.txt、auto-dated.json）`);
 }

@@ -99,7 +99,7 @@
     "lead": "うちではまだ未プレイなので、グレイビーを狙うペルシャ猫について作者の説明とコメント欄の声をまとめました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

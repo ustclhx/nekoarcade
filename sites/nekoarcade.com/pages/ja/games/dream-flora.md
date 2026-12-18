@@ -99,7 +99,7 @@
     "lead": "10世代にわたり毎世代3択で進化カードを1枚選んで災害をしのぎ、ステージ10終了時に個体数300以上を目指す細菌進化ゲームです。最後はカニや女王蜂など、どの生物になるかが決まります。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

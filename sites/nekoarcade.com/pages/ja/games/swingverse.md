@@ -119,7 +119,7 @@
     "has_table": true,
     "crumb": {
       "href": "/ja/gpt-6-3-astra-games",
-      "text": "GPT-6.3 Astraで作ったゲーム"
+      "text": "Astra製ゲーム"
     },
     "related_more": {
       "href": "/ja/gpt-6-3-astra-games",

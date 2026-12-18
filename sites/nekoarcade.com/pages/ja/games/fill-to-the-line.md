@@ -99,7 +99,7 @@
     "lead": "にっこり笑う青い急須の下を流れるカップの2本の点線の間へお茶を注ぐゲーム。POURカップでは長押しで注ぎ、指を離すと止まります。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

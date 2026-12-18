@@ -99,7 +99,7 @@
     "lead": "1日目は1分ちょっとで仲間たちを笑顔にしてクリア、2日目はダジャレで雨雲を虹に変えながら飛び回った、ほっこり系のミツバチゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

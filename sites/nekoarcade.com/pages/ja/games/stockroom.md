@@ -99,7 +99,7 @@
     "lead": "探検に出る側ではなく裏方の倉庫を回すゲームで、カウンターを広げて8番目の隊の薬を用意するころには「売るか残すか」のジレンマにしっかりハマっていました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

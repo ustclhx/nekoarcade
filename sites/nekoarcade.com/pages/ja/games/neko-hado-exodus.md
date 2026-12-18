@@ -99,7 +99,7 @@
     "lead": "前衛ネコ1匹とベンチ2匹、毎ターン伸びるWPと「1ターン1行動」の制約で10階層の分岐マップに挑むサイバーパンク猫カードローグライク。タイトル画面から日本語と英語をいつでも切り替えられます。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

@@ -99,7 +99,7 @@
     "lead": "日報が親切なレモネード屋台シム、14日間まるっと経営してきました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

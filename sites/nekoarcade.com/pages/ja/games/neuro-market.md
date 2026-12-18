@@ -99,7 +99,7 @@
     "lead": "雨の下層デッキで夢カセットを装填し、クイック洗浄で純度を上げたりディープ洗浄で企業ICEを除去したりしながら熱度100未満で3分×3夜のノルマ達成を狙う経営シミュレーションです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

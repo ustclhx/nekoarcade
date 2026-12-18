@@ -99,7 +99,7 @@
     "lead": "画像素材を一切使わずコードだけで描かれたクレヨン画の中で、魚ごとのリズムをワンボタンで追いかける釣りゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

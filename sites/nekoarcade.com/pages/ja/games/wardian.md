@@ -99,7 +99,7 @@
     "lead": "書斎の棚に並ぶ17のガラス容器に触れてコード生成の3Dミニチュア世界を少しずつ蘇らせ、光る精霊から命を集めて妖精の守り人を招く静かなクリッカーです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

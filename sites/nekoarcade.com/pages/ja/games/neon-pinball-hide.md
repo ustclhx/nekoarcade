@@ -99,7 +99,7 @@
     "lead": "一度発射レーンで詰まる場面はあったものの、やり直してからはミッションを追ってCommanderランクまで夢中になり、スマホ操作も快適でした。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

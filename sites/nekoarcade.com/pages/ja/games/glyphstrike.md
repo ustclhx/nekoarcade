@@ -99,7 +99,7 @@
     "lead": "WASDで避けながら一筆書きで魔法を撃ち合う3D陣取り対戦、1面の炎の見習いTitoと3分間戦い抜き一度はHPを空にしたものの時間切れで敗れました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

@@ -99,7 +99,7 @@
     "lead": "夜の牧場でトランプ柄の羊を抱えて7列の四目並べ柵へ投げ入れ、クリベッジ役でZzzを稼いで強化していくピクセル放置ゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

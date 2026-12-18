@@ -99,7 +99,7 @@
     "lead": "テンポのいいマス目ローグライクで、1階で囲まれて倒れたあと、やり直して地下3階までたどり着けました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

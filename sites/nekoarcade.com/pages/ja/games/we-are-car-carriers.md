@@ -99,7 +99,7 @@
     "lead": "スポーツカー1台をキャリアカーに載せるだけで立派な作業体験になっていて、6か所のベルトを締め終えて2台目の支度に入るころにはすっかり夢中でした。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

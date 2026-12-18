@@ -3,6 +3,7 @@
 //   pages.json  每页网页里的 Title、描述、robots、canonical、hreflang、H1（事项 156 改动前 main a36df87 的渲染结果）
 //   sitemap.xml 改动前线上的 sitemap.xml 原文（含 90 条 lastmod），要逐字节一样
 //   llms.txt    改动前 main 的渲染结果（和当时线上一致），要逐字节一样
+//   auto-dated.json 刷新时经引擎快照确认、lastmod 用自动日期的网址名单（事项 156 为空）；先比名单再比 sitemap.xml
 // 检查内容在 test/seo-freeze-checks.ts。引擎代码在私有仓库，CI 没有读取权限时这几项跳过；固定日期的指纹约束在生成脚本里（gen/build.ts），CI 照样跑。
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';

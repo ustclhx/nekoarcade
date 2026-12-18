@@ -32,9 +32,9 @@ export const CHECKS: [string, Check][] = [
     }
   }],
 
-  // 和刷新对照表（render.ts --write）用同一个 sitemapProblem：写了日期的页逐字节比；没写日期的页 lastmod 用对照表里引擎快照给的自动日期，必须是有效日期
+  // 和刷新对照表（render.ts --write）用同一个 sitemapProblem：先比自动日期网址名单（auto-dated.json），再比 XML——写了日期的页逐字节比；没写日期的页 lastmod 用对照表里引擎快照给的自动日期，必须是有效日期
   ['sitemap.xml 和改动前线上的一致（网址、lastmod、多语言互指逐字节；没写日期的页用引擎快照给的日期）', (r, fixture) => {
-    const problem = sitemapProblem(r, fixture('sitemap.xml'));
+    const problem = sitemapProblem(r, fixture('sitemap.xml'), JSON.parse(fixture('auto-dated.json')) as string[]);
     assert.equal(problem, null, `sitemap.xml 对不上对照表：${problem}\nlastmod 来自每页的 content.modified：可收录的列表页、说明页在 gen/pinned-dates.json 写死，详情页按放开日（catalog/index-batches.json）。${HOW}`);
   }],
 

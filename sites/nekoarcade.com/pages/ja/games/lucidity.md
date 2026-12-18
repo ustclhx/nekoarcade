@@ -99,7 +99,7 @@
     "lead": "静かな草原の祭壇を囲む6つの透過アーチをロードなしでくぐり抜け、6つの夢世界のアスレチックからクリスタルを持ち帰る一人称3Dゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

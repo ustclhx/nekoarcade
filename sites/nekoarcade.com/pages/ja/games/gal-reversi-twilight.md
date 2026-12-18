@@ -99,7 +99,7 @@
     "lead": "Three.jsの3D盤でギャルたちと本格対局でき、放課後の「ノーマル」と燭台が揺れる「ホラー（黒百合の盤霊）」をワンタップで切り替えられるリバーシゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

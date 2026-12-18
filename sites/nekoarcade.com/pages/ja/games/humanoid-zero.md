@@ -99,7 +99,7 @@
     "lead": "救援機R-0が光刃1本で全30体からランダム選出される8連戦に挑み、約0.2秒の無敵ダッシュ「見切り」と過熱時の弱点露出を狙う本格3Dボスラッシュです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

@@ -99,7 +99,7 @@
     "lead": "私たちはまだ走っていないので、作者の紹介と50件ほどのコメントから中身をまとめました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

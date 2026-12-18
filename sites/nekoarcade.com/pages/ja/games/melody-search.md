@@ -99,7 +99,7 @@
     "lead": "音符で遊ぶ言葉探しみたいなパズルで、2周かけて全9曲を見つけましたが、ちょっとしたひっかけが効いていて楽しかったです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

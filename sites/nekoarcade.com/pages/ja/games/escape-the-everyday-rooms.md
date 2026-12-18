@@ -99,7 +99,7 @@
     "lead": "見やすい3D空間で物を調べ、意外なひっかけのある本棚パズルを解いていく王道の短編脱出ゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

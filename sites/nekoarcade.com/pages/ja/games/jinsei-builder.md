@@ -99,7 +99,7 @@
     "lead": "1年ずつ歳を重ねる人生シミュレーションで、同じデータを8歳から55歳まで、マイナス資産を経てマイホーム購入まで遊びました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

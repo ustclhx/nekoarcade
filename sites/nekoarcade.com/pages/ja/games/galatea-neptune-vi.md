@@ -99,7 +99,7 @@
     "lead": "巨大な海王星を見上げながら低重力の氷衛星を駆け回る開放感が抜群で、中継塔2基の復旧から装備Lv.1強化、夜のライト走行と夜明けまで一通り遊んできました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

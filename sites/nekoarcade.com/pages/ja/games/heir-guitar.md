@@ -99,7 +99,7 @@
     "lead": "ギターの腕と同じくらい「髪」を育てるのが大事な世代交代ロック放置ゲー、3代目から5代目まで回してみました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

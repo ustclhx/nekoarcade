@@ -99,7 +99,7 @@
     "lead": "依頼人の日記とファイルを手がかりに、窓口の来客とスロットで引いた場所を3コマのフィルムへ編集するパズルで、感情は高すぎても低すぎても裏目に出ます。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

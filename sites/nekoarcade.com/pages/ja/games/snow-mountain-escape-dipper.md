@@ -99,7 +99,7 @@
     "lead": "ちょっぴり不気味な雪山のドット絵脱出ゲーム、火種さえ見つかればという終盤手前まで進みました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

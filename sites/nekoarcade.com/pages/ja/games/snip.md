@@ -99,7 +99,7 @@
     "lead": "SNIPはまだ遊べていないので、全12ステージの切り紙パズルについて作者の説明と21件のコメントから見えてきた話をまとめました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

@@ -99,7 +99,7 @@
     "lead": "低重心で転がりにくいカボチャと、カブ×キャベツの交配で育つルタバガを同じ木箱で合成し、巨大カボチャへ灯を移す物理パズルです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

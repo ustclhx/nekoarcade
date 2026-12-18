@@ -99,7 +99,7 @@
     "lead": "私たちはまだ潜っていないので、作者のHirotaka Adachi（乙一）さんの説明とitch.ioのコメントをまとめました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

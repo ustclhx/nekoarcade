@@ -99,7 +99,7 @@
     "lead": "ワンボタンで魔法のカボチャ馬車を操り、12時の鐘までに王宮を目指す横スクロールランナー。15分ごとに普通のカボチャへ戻るので、紫の星火を3つ集めて馬車へ戻します。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

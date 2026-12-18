@@ -99,7 +99,7 @@
     "lead": "ツルハシをボールのように投げ頭上の盾で弾き返しながら、仲間ツルハシや祝福・遺物を組み合わせて全4幕の地下鉱山から地上を目指すローグライト・ブロック崩しです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

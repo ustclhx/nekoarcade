@@ -99,7 +99,7 @@
     "lead": "無人の暗い劇場で3本のスポットライトに追われながら、Xキーで眠りに落ちて壁や床、役者ごと舞台を作り替え、3つの演目からの脱出を目指す作品です。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

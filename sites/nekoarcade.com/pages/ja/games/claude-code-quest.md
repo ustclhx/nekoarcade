@@ -99,7 +99,7 @@
     "lead": "コマンドを打ってモンスターと戦い最終章まで遊び切りましたが、疑似ターミナルがたまに噛み合わなくてもネタとしては結構笑えます。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

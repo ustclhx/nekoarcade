@@ -99,7 +99,7 @@
     "lead": "お茶やスープを運ぶ小さな宿屋の体験版、3日分遊んだだけで忙しい時間のワタワタ感がしっかり味わえました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

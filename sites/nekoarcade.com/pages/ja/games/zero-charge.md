@@ -99,7 +99,7 @@
     "lead": "走るほど暗いビルの窓が灯り、シフト長押しのOVERCHARGEでピンクの光跡を引きながら障害物を突き破る爽快3Dランナーです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

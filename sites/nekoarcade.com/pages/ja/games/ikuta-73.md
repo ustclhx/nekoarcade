@@ -99,7 +99,7 @@
     "lead": "木陰や時計を気にしながら、1973年夏の住宅街の空気をゆっくり味わう一人称の生活シミュレーションです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

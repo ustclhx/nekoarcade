@@ -99,7 +99,7 @@
     "lead": "ドタバタ感がたまらない1対1の物理サッカー、CPU相手に4試合まるっと遊んで5試合目の途中まで蹴ってきました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

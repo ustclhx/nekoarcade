@@ -1,6 +1,7 @@
 // 冻结检查自己的回归用例（事项 156 审查第三轮）：
 //   1. 刷新对照表（render.ts --write）和冻结检查用同一个 sitemapProblem：没写日期的页用引擎快照给的自动日期，缺了或无效就拒绝、对照表不动；
 //      写了日期的页、网址、多语言互指逐字节比
+//      刷新时把引擎快照确认过的自动日期网址留档（auto-dated.json），冻结检查先比名单：删了固定日期却没按快照刷新，必须报错
 //   2. 网页标签按 HTML 标准解析：注释里的样式表不算，rel='style&#115;heet' 这类字符引用要解码后再查
 // 第 1 组要引擎代码（同 seo-freeze.test.ts），在临时目录里复制一份站点改，不碰仓库文件；第 2 组不要引擎
 import assert from 'node:assert/strict';
@@ -44,6 +45,18 @@ test('有效的引擎快照站点地图：刷新成功，刷新后的对照表�
   writeFixtures(local, dir, snapshot.sitemap);
   const fixture = (f: string) => readFileSync(join(dir, f), 'utf8');
   assert.ok(fixture('sitemap.xml').includes(`${CONTACT}<lastmod>2026-12-18</lastmod>`));
+  assert.deepEqual(JSON.parse(fixture('auto-dated.json')), ['/contact']);
+  for (const [name, check] of CHECKS) assert.doesNotThrow(() => check(local, fixture), name);
+});
+
+test('删掉固定日期、保留旧对照表：冻结检查报错（旧日期 2026-12-15 不能当成引擎给的自动日期）；按有效快照刷新后七项全过', { skip }, () => {
+  const dir = fixtureCopy();
+  const fixture = (f: string) => readFileSync(join(dir, f), 'utf8');
+  assert.ok(fixture('sitemap.xml').includes(`${CONTACT}<lastmod>2026-12-15</lastmod>`));
+  assert.deepEqual(JSON.parse(fixture('auto-dated.json')), []);
+  const sitemapCheck = CHECKS.find(([name]) => name.startsWith('sitemap.xml'))![1];
+  assert.throws(() => sitemapCheck(local, fixture), /从固定日期转成了自动日期[\s\S]*\/contact[\s\S]*--sitemap/);
+  writeFixtures(local, dir, snapshot.sitemap);
   for (const [name, check] of CHECKS) assert.doesNotThrow(() => check(local, fixture), name);
 });
 
@@ -60,9 +73,9 @@ test('缺日期或日期无效的站点地图：刷新被拒绝，对照表原�
     const before = snapshotOf(dir);
     assert.throws(() => writeFixtures(local, dir, xml), /\/contact/, why);
     assert.deepEqual(snapshotOf(dir), before, `${why}：被拒绝时对照表不能有改动`);
-    if (xml !== undefined) assert.ok(sitemapProblem(local, xml) !== null, why);
+    if (xml !== undefined) assert.ok(sitemapProblem(local, xml, ['/contact']) !== null, why);
   }
-  assert.ok(sitemapProblem(local, local.sitemap) !== null, '缺日期的站点地图写进对照表时，冻结检查要报错');
+  assert.ok(sitemapProblem(local, local.sitemap, ['/contact']) !== null, '缺日期的站点地图写进对照表时，冻结检查要报错');
 });
 
 test('改了固定日期、增删网址或改多语言互指：刷新和冻结检查都报错', { skip }, () => {
@@ -77,7 +90,7 @@ test('改了固定日期、增删网址或改多语言互指：刷新和冻结�
   };
   for (const [why, xml] of Object.entries(variants)) {
     assert.ok(xml !== good, `${why}：改动没生效，用例写错了`);
-    assert.ok(sitemapProblem(local, xml) !== null, why);
+    assert.ok(sitemapProblem(local, xml, ['/contact']) !== null, why);
     const dir = fixtureCopy();
     const before = snapshotOf(dir);
     assert.throws(() => writeFixtures(local, dir, xml), why);

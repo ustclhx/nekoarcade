@@ -99,7 +99,7 @@
     "lead": "敵の弱点カラーに4色の塔を合わせるタワーディフェンスで、私たちは9ウェーブ目の回復役に突破されるまで粘りました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

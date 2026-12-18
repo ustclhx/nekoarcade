@@ -99,7 +99,7 @@
     "lead": "板で塞がれた雨夜の昭和茶の間で、隅に正座する幽霊は敵ではなく唯一の頼り。調べた場所に応じて声付きでヒントを返してくれます。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

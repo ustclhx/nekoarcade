@@ -99,7 +99,7 @@
     "lead": "時間制限なしで落ち着いて遊べる手帳風の単語探しで、14語のデイリー「Cozy kitchen」と本編の最初2面を星3でクリアしてきました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

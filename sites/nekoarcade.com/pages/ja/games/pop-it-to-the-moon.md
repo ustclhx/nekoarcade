@@ -99,7 +99,7 @@
     "lead": "1秒長すぎれば焦げ、早すぎれば3倍価値の赤い粒を逃してしまう——加熱から強化選びまでボタンひとつで完結するポップコーンゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

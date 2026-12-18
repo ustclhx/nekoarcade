@@ -99,7 +99,7 @@
     "lead": "入眠N1・牧場N2・柵跳びカウントN3・夢のREMまで実際の睡眠段階をなぞり、合間に本物の睡眠豆知識も集まる温かなドット絵ゲームです。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",

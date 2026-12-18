@@ -99,7 +99,7 @@
     "lead": "注文に合わせて絵タイルや詩の言葉を選びつつ、途中の仕様変更までさばく忙しさがクセになり、4シフト連続で星3を取って5シフト目まで遊びました。",
     "crumb": {
       "href": "/ja/claude-games",
-      "text": "Claudeで作ったゲーム"
+      "text": "Claude製ゲーム"
     },
     "related_more": {
       "href": "/ja/claude-games",
