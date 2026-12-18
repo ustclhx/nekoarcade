@@ -382,7 +382,8 @@ input,textarea,select{font:16px/1.5 var(--body);color:var(--ink);background:var(
 /* 首页搜索和筛选工具条（事项 351）：手机一行 44 高，搜索框吃掉剩余宽度（390 宽 118、360 宽 88）；桌面 1100 起筛选项和专题链接并到同一行 */
 .tbs{padding-bottom:16px}
 .tb{display:flex;align-items:center;gap:8px}
-.tb-q{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:8px;position:relative}
+.tb-q{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:8px}
+.tb-in{flex:1;min-width:0;position:relative}
 .tb-q input{height:44px;padding:0 36px 0 12px;-webkit-appearance:none;appearance:none}
 .tb-q input::-webkit-search-cancel-button{display:none}
 .tb-x{position:absolute;right:2px;top:2px;width:40px;height:40px;border:0;background:none;color:var(--muted);font-size:22px;cursor:pointer}
