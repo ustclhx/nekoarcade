@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "We Are Car Carriers",
     "lead": "スポーツカー1台をキャリアカーに載せるだけで立派な作業体験になっていて、6か所のベルトを締め終えて2台目の支度に入るころにはすっかり夢中でした。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "We Are Car Carriersのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "itch.ioにあるワドメ堂@個人開発さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",

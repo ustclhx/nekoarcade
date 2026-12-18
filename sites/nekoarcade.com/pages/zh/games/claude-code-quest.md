@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Claude Code Quest",
     "lead": "我们一路敲命令打怪打到最终章，哪怕模拟终端偶尔自己绊自己一脚，这个点子还是挺好玩的。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Claude Code Quest 游戏画面",
     "play_label": "去 claude-code-quest.vercel.app 玩",
     "embed_note": "这款游戏在 吉川 聡史 / COMIXAI 的 claude-code-quest.vercel.app 页面玩，本站不搬运，只放链接。",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Glyphstrike（一笔画符法师对决）",
     "lead": "一边 WASD 走位、一边鼠标一笔画符放技能的 3D 夺地对决，我们在第 1 关和火焰学徒 Tito 打满三分钟，曾把他打到空血，最后还是时间到惜败。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Glyphstrike 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 GuilhermIIP 的 itch.io 页面玩，本站不搬运，只放链接。",

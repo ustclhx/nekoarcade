@@ -1,4 +1,4 @@
-<div class="wrap crumbs"><a href="{{ content.ui.home }}">{{ content.ui.tab_all }}</a> / <span>{{ content.g.title }}</span></div>
+<div class="wrap crumbs"><a href="{{ content.ui.home }}">{{ content.ui.tab_all }}</a> / {{#if content.crumb}}<a href="{{ content.crumb.href }}">{{ content.crumb.text }}</a> / {{/if}}<span>{{ content.g.title }}</span></div>
 <div class="wrap detail">
   <div class="d-main">
     <div class="d-head">

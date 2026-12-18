@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Lucidity",
     "lead": "Step through six see-through stone arches around a quiet grassy altar—no loading screens—to reach six themed parkour worlds and bring every crystal home.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Lucidity",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Toas-Tuh's itch.io page. We link to the original instead of copying it.",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "SNIP",
     "lead": "SNIP 我们还没亲自上手，这里先整理了作者对这 12 关剪纸解谜的介绍，以及 21 条玩家评论里都在聊什么。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "SNIP 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这里展示的是 QuantumWhisker 自己上传到 itch.io 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",

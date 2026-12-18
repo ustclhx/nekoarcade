@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Glyphstrike",
     "lead": "WASD dodging meets single-stroke spell casting in a slick 3D arena—we went a full three minutes against flame apprentice Tito and took him to empty HP once before losing on time.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Glyphstrike",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on GuilhermIIP's itch.io page. We link to the original instead of copying it.",

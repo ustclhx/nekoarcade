@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Fill to the Line（倒茶到虚线）",
     "lead": "杯子从笑眯眯的蓝茶壶下经过时，把茶倒进两条虚线之间：遇到 POUR 杯按住倒茶，松手就停。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Fill to the Line 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 plainrecordlabs 的 itch.io 页面玩，本站不搬运，只放链接。",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Fernfind（手账风找词游戏）",
     "lead": "没有倒计时的手账风找词小游戏，我们通了 14 个词的每日字谜 Cozy kitchen，又顺手把主线前两关打到三星。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Fernfind 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 SVProd 的 itch.io 页面玩，本站不搬运，只放链接。",

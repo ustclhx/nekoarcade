@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "GAL REVERSI TWILIGHT",
     "lead": "Play a full Three.js 3D Reversi match alongside anime gyaru partners, with an instant Normal/Horror toggle, a 4,600-position opening book, and an adaptive AI that punishes corner slips.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on haruka_apps's itch.io page. We link to the original instead of copying it.",

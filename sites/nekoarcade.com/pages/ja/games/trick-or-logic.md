@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "trick or logic! ─ ノノグラム×マインスイーパー",
     "lead": "外枠のノノグラム数字から安全なハロウィンお菓子の形を推理し、開けたマスの数字で周囲のイタズラかぼちゃに旗を立てていくハイブリッド論理パズルです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "trick or logic!のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのreadmasterさんのページで遊べます。コピーせずそのままリンクしています。",

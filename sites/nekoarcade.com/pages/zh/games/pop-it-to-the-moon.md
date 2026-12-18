@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Pop it to the Moon!（爆米花堆上月球）",
     "lead": "多按一秒就烤焦，松早了又错过抵三颗的红玉米粒——加热、接锅和挑升级全靠一个键搞定。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Pop it to the Moon! 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 NMNV 的 itch.io 页面玩，本站不搬运，只放链接。",

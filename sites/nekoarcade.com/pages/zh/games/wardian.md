@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Wardian: Worlds Under Glass（玻璃瓶里的微缩世界）",
     "lead": "轻触并长按书房架上 17 只沉睡玻璃容器里的生态节点，把纯代码生成的 3D 微缩世界一点点唤醒，收集光灵生命值并邀请精灵看守。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Wardian: Worlds Under Glass 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Atlas 的 itch.io 页面玩，本站不搬运，只放链接。",

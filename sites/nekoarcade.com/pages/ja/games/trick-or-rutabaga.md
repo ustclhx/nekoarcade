@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "TRICK OR RUTABAGA ─ ハロウィン玄関の異変探しパズル",
     "lead": "ハロウィンの玄関で扉を開け、町内会の回覧板に載る8人の子供と訪問者を見比べるパズル。異変は全部で37種類あり、見つけたらその訪問者を断ります。本物の子供8人全員にお菓子を配ればクリアです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "TRICK OR RUTABAGAのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのこぐわらのAIゲーム開発部さんのページで遊べます。コピーせずそのままリンクしています。",

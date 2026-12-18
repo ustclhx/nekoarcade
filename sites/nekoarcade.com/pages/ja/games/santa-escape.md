@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "SANTA ESCAPE — サンタは かえれない",
     "lead": "最後のプレゼントを置いた直後に閉じ込められる短編ドット絵ホラー、謎を解き終えた直後に廊下で捕まり2周目には番号直打ちの意地悪テストまで試しました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "SANTA ESCAPE — サンタは かえれないのゲーム画面",
     "play_label": "GitHub Pagesで遊ぶ",
     "embed_note": "このゲームはGitHub Pagesのkk-roさんのページで遊べます。コピーせずそのままリンクしています。",

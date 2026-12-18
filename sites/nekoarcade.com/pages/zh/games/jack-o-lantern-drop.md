@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Jack-o’-Lantern Drop（杰克灯笼下落合成）",
     "lead": "在月夜木框里一边合成低重心摇晃的南瓜，一边让芜菁与卷心菜杂交养出芜菁甘蓝灯笼，力争把火光传给巨型南瓜。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Jack-o’-Lantern Drop 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 nekodaman 的 itch.io 页面玩，本站不搬运，只放链接。",

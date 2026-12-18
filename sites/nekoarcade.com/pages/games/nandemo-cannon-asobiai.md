@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "Nandemo Cannon",
     "lead": "Aim the dotted arc, fire fifteen appliances and household knick-knacks into a narrow box, and pray your fridge-and-chair tower holds.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of なんでもキャノン",
     "play_label": "Play on asobiai.games",
     "embed_note": "Plays on だいこんだいこん's asobiai.games page. We link to the original instead of copying it.",

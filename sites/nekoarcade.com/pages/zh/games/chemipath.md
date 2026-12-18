@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "ChemiPath（化学路径）",
     "lead": "在元素矿脉放抽出机、拖拽自动定向传送带并串联反应炉，在十个递进关卡里合成 H₂、H₂O 等分子送入中央核心。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "ChemiPath 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 readmaster 的 itch.io 页面玩，本站不搬运，只放链接。",

@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "SKYBIRD ─ 雲を登る小鳥の縦スクロールアクション",
     "lead": "画面端ループとリトライ後も残るコインでの強化を活かし、左右に流れる雲を飛び継いで全3ステージ（50F・100F・125F）の頂を目指す縦ジャンプゲームです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "SKYBIRDのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのJAPAN_NINJAさんのページで遊べます。コピーせずそのままリンクしています。",

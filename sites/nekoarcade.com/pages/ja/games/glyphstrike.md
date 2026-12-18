@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Glyphstrike ─ 一筆書き3D魔法対戦",
     "lead": "WASDで避けながら一筆書きで魔法を撃ち合う3D陣取り対戦、1面の炎の見習いTitoと3分間戦い抜き一度はHPを空にしたものの時間切れで敗れました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Glyphstrikeのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのGuilhermIIPさんのページで遊べます。コピーせずそのままリンクしています。",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Bee Positive",
     "lead": "We buzzed through Day 1 cheering up Sunny, Dot, and Shelly in just over a minute, then spent Day 2 turning grumpy storm clouds into rainbows with puns.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Bee Positive",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Jiin Jeon (lutimize)'s itch.io page. We link to the original instead of copying it.",

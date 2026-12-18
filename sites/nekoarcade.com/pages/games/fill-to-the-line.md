@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Fill to the Line",
     "lead": "Pour tea between the two dashed lines as cups glide past a smiling blue kettle; on POUR cups you hold to pour and let go to stop.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Fill to the Line",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on plainrecordlabs's itch.io page. We link to the original instead of copying it.",

@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "PUMPOKO",
     "lead": "Pop the seeds on the cut pumpkin, press Enter to zoom seamlessly into its green rind as rolling hills, and clear five physics stages with no jump button.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of PUMPOKO",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on SukimaStock's itch.io page. We link to the original instead of copying it.",

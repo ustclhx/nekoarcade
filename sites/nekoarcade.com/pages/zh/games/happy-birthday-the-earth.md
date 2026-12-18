@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "HAPPY BIRTHDAY THE EARTH!!!（地球生日快乐）",
     "lead": "把地球 46 亿年地质史变成吹生日蜡烛，每进一个时代地球长相、蜡烛造型和博士狸猫的科普都会跟着变。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "HAPPY BIRTHDAY THE EARTH!!! 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 ryokucha-yunomi 的 itch.io 页面玩，本站不搬运，只放链接。",

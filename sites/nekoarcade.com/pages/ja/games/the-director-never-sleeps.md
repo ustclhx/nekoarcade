@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "The Director Never Sleeps ─ 追光灯の劇場パズルアクション",
     "lead": "無人の暗い劇場で3本のスポットライトに追われながら、Xキーで眠りに落ちて壁や床、役者ごと舞台を作り替え、3つの演目からの脱出を目指す作品です。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "The Director Never Sleepsのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのBeeblebuzzさんのページで遊べます。コピーせずそのままリンクしています。",

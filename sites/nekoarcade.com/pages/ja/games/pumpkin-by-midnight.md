@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Pumpkin by Midnight ─ 真夜中のカボチャ馬車ランナー",
     "lead": "ワンボタンで魔法のカボチャ馬車を操り、12時の鐘までに王宮を目指す横スクロールランナー。15分ごとに普通のカボチャへ戻るので、紫の星火を3つ集めて馬車へ戻します。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Pumpkin by Midnightのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのpixel-pineappleさんのページで遊べます。コピーせずそのままリンクしています。",

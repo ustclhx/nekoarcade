@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Pumpkin by Midnight",
     "lead": "Race an enchanted pumpkin carriage toward the castle before twelve with one button, rolling as a plain pumpkin every quarter hour until you grab three purple sparks.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Pumpkin by Midnight",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on pixel-pineapple's itch.io page. We link to the original instead of copying it.",

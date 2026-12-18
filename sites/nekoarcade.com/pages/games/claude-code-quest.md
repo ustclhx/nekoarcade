@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Claude Code Quest",
     "lead": "We played all the way to the finale by typing commands at monsters, and the gag mostly lands even when the fake terminal trips over itself.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Claude Code Quest",
     "play_label": "Play on claude-code-quest.vercel.app",
     "embed_note": "Plays on 吉川 聡史 / COMIXAI's claude-code-quest.vercel.app page. We link to the original instead of copying it.",

@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -117,6 +117,14 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "crumb": {
+      "href": "/ja/gpt-6-3-astra-games",
+      "text": "Astra製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/gpt-6-3-astra-games",
+      "text": "ほかのGPT-6.3 Astra製ゲームも見る"
+    },
     "cover_alt": "Swingverseのゲーム画面",
     "play_label": "swingverse.appで遊ぶ",
     "embed_note": "SwingverseはJake Fitzgeraldさん本人のサイトで遊べます。このページにはゲーム本体を置かず、リンクだけを載せています。",

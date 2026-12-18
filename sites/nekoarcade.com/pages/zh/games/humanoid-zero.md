@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "HUMANOID ZERO（人形零号）",
     "lead": "操控只带一把光刃的救援机体 R-0，在 30 台工业兵器中迎战每局随机抽取的 8 台 Boss，靠约 0.2 秒无敌冲刺「見切り」与过热露核反击纯拼操作。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "HUMANOID ZERO 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 nekodaman 的 itch.io 页面玩，本站不搬运，只放链接。",

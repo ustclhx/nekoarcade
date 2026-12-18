@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "DreamOfDeadMan（逝者之梦）",
     "lead": "坠入旧墓园墓室戴上死去吸血鬼猎人的羽毛帽，在等距像素画面里与不断发声抢选项的帽子拉扯，走向 28 个抉择与 11 种结局。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "DreamOfDeadMan 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 SatyrikaErga 的 itch.io 页面玩，本站不搬运，只放链接。",

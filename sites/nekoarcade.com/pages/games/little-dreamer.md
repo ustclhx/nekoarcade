@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Little Dreamer",
     "lead": "Roll over in bed until the bedroom shifts around you, shrink onto your own quilt, and turn toys, ramps, and a bean bag into a 21-star 3D playground.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Little Dreamer",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Atlas's itch.io page. We link to the original instead of copying it.",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "SANTA ESCAPE",
     "lead": "A short, tense pixel horror escape where Santa gets trapped right after his final present—we got caught once after working out the door code, then went back just to test skipping the clues.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of SANTA ESCAPE — サンタは かえれない",
     "play_label": "Play on GitHub Pages",
     "embed_note": "Plays on kk-ro's GitHub Pages page. We link to the original instead of copying it.",

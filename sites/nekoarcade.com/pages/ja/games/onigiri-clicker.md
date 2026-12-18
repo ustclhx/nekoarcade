@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "おにぎりクリッカー ─ 和風おにぎり店クリッカー",
     "lead": "おにぎりを握って相場を見ながら売り店を育てていく和風クリッカー、初代で10.6万個まで伸ばして最初のレシピ「鮭おにぎり Lv1」を開発しました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "おにぎりクリッカーのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのSuzuori17（鈴織）さんのページで遊べます。コピーせずそのままリンクしています。",

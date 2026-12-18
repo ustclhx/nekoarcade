@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "WOBBLY CUP ─ ドタバタ物理サッカー",
     "lead": "ドタバタ感がたまらない1対1の物理サッカー、CPU相手に4試合まるっと遊んで5試合目の途中まで蹴ってきました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "WOBBLY CUP ─ ドタバタ物理サッカーのゲーム画面",
     "play_label": "yamamu-youtube.jpで遊ぶ",
     "embed_note": "このゲームはyamamu-youtube.jpのやまむーさんのページで遊べます。コピーせずそのままリンクしています。",

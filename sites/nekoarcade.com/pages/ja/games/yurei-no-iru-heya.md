@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "幽霊のいる部屋 The Room Where the Ghost Is",
     "lead": "板で塞がれた雨夜の昭和茶の間で、隅に正座する幽霊は敵ではなく唯一の頼り。調べた場所に応じて声付きでヒントを返してくれます。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "幽霊のいる部屋 The Room Where the Ghost Isのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのKMさんのページで遊べます。コピーせずそのままリンクしています。",

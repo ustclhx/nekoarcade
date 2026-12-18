@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "By the way. ─ 16×16ドットのワンボタン短編集",
     "lead": "道端の1ドットのチラシから始まり、押す・長押し・離すのワンボタンだけで説明なしに3つの小さな物語を繋ぐ10本の16×16ミニゲームを読み解く小品集です。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "By the way.のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのSukimaStockさんのページで遊べます。コピーせずそのままリンクしています。",

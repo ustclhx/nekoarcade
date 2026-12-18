@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Coat on the Door ─ 午前3時の懐中電灯ホラー",
     "lead": "午前3時に霧で巨大化した寝室で目覚め、手回し懐中電灯の光だけで迫る影をただのコートへ縮めて朝7時を目指す短編ホラーです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Coat on the Doorのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのCocolitoCollectiveさんのページで遊べます。コピーせずそのままリンクしています。",

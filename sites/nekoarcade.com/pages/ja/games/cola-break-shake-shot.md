@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "COLA BREAK:SHAKE ＆ SHOT",
     "lead": "マウスを上下に振る動きをそのまま炭酸チャージに落とし込んだ、手触り抜群のゲームジャム優勝作です。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "COLA BREAK:SHAKE ＆ SHOTのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのこぐわらのAIゲーム開発部さんのページで遊べます。コピーせずそのままリンクしています。",

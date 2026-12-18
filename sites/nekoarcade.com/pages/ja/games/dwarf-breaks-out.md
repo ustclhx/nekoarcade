@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Dwarf Breaks Out ─ 矮人ローグライト・ブロック崩し",
     "lead": "ツルハシをボールのように投げ頭上の盾で弾き返しながら、仲間ツルハシや祝福・遺物を組み合わせて全4幕の地下鉱山から地上を目指すローグライト・ブロック崩しです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Dwarf Breaks Outのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのyukajiiさんのページで遊べます。コピーせずそのままリンクしています。",

@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "ChemiPath ─ 化学工場オートメーションパズル",
     "lead": "鉱脈に抽出機を置いてコンベアを繋ぎ、反応炉を直列に組んでH2やH2Oなどの分子を納品していく全10面の化学工場パズルです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "ChemiPathのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのreadmasterさんのページで遊べます。コピーせずそのままリンクしています。",

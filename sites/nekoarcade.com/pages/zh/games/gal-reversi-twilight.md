@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "ギャルリバ☆トワイライト（辣妹黑白棋：黄昏）",
     "lead": "在 Three.js 3D 棋盘上与动画风辣妹对弈黑白棋，一键即可在放学后「普通模式」与烛火怪谈「恐怖模式」间切换，内置 4,600 局面定石库与自适应 AI。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT) 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 haruka_apps 的 itch.io 页面玩，本站不搬运，只放链接。",

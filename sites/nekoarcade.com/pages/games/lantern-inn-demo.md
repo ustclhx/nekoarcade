@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Lantern Inn (Demo)",
     "lead": "A cosy little inn-serving demo where we played three days and quickly learned how fast a busy room snowballs.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Lantern Inn (Demo)",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from Lemon Porch's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

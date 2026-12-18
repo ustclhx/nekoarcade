@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "おにぎりクリッカー（饭团点击器）",
     "lead": "一款暖暖的和风饭团店放置点击游戏，我们初代就捏出 10.6 万个饭团，还攒出钱研发了首个图鉴配方「鮭おにぎり Lv1」。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "おにぎりクリッカー 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Suzuori17（鈴織） 的 itch.io 页面玩，本站不搬运，只放链接。",

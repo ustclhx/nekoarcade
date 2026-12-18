@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Cinderwatch",
     "lead": "这款山谷塔防我们玩了两张图，早点把地图缩小才是真正的保命技巧。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Cinderwatch 游戏画面",
     "play_label": "去 GitHub Pages 玩",
     "embed_note": "这款游戏在 Kevin Ngo 的 GitHub Pages 页面玩，本站不搬运，只放链接。",

@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "I’m a White Wagtail（我是一只白鹡鸰）",
     "lead": "在柔和低多边形的 3D 河岸上漫步、冲刺并用蓄力拍翅飞上蓝天，跟着领飞鹡鸰学完起降技巧后解锁高空编号光环挑战。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "I’m a White Wagtail 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 readmaster 的 itch.io 页面玩，本站不搬运，只放链接。",

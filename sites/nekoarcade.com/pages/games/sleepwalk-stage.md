@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Sleepwalk Stage",
     "lead": "Opening night is sold out and the star is sleepwalking in pajamas—so you click trapdoors, screens, and lifts to keep him off the orchestra cymbals.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Sleepwalk Stage",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on YAMA GAMING STUDIO's itch.io page. We link to the original instead of copying it.",

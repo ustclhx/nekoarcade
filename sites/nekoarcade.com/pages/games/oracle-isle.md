@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "ORACLE_ISLE",
     "lead": "Scout six twilight ruins, consult priestess Sera's learning Oracle terminal to pick a supply lane, and unlock island mechanisms to power the central tower.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of ORACLE_ISLE",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Kacchyan's itch.io page. We link to the original instead of copying it.",

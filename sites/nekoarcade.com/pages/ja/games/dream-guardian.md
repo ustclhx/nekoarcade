@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Dream Guardian ─ テディベア騎士の悪夢防衛アクション",
     "lead": "青い円形ラグの上で剣と盾を手にしたテディベア騎士を操り、迫る悪夢「Shade」だけを斬り払って良い夢の「Sheep」を子どもへ届ける見下ろしアクションです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Dream Guardianのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのz20kさんのページで遊べます。コピーせずそのままリンクしています。",

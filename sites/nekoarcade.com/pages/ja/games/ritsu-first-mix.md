@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "RITSU: FIRST MIX ─ 編成がそのまま曲になるDJオートチェス",
     "lead": "ドラムやベースなどの音楽ユニットを夢のステージへ並べるだけで曲が組み上がり、そのままDJバトルへ挑める新感覚の音楽×オートチェスです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "RITSU: FIRST MIXのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのこぐわらのAIゲーム開発部さんのページで遊べます。コピーせずそのままリンクしています。",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Stockroom",
     "lead": "你不带队出去探险，而是守在后方管仓库——扩完柜台、给第八队备好药之后，那种「卖掉还是留着」的拉扯感挺让人上头。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Stockroom 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这里展示的是 Raigh 自己上传到 itch.io 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",

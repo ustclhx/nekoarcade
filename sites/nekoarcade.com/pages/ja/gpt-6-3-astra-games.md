@@ -27,7 +27,7 @@
     ],
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -258,7 +258,8 @@
         "source": "https://x.com/DeryaTR_/status/2131476340490580220",
         "source_text": "出典：作者の投稿"
       }
-    ]
+    ],
+    "modified": "2026-12-17"
   },
   "noindex": false
 }

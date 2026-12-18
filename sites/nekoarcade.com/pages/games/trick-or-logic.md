@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "trick or logic!",
     "lead": "Read outer Nonogram numbers to uncover safe Halloween treats, then use the Minesweeper digits inside each tile to flag hidden pumpkins without losing your three lives.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of trick or logic!",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on readmaster's itch.io page. We link to the original instead of copying it.",

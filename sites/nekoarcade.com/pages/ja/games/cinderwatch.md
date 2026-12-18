@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Cinderwatch",
     "lead": "谷を守るタワーディフェンスを2マップ遊んでみて、まず画面を引くのがいちばんのコツだと分かりました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Cinderwatchのゲーム画面",
     "play_label": "GitHub Pagesで遊ぶ",
     "embed_note": "このゲームはGitHub PagesのKevin Ngoさんのページで遊べます。コピーせずそのままリンクしています。",

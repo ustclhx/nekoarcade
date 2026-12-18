@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Jack-o’-Lantern Drop",
     "lead": "Drop squat, bottom-heavy pumpkins alongside turnips and cabbages that crossbreed into rutabagas, trying to touch a Rutabaga Lantern to a Giant Pumpkin.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Jack-o’-Lantern Drop",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on nekodaman's itch.io page. We link to the original instead of copying it.",

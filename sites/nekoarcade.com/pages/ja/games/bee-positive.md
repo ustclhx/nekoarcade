@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Bee Positive ─ ミツバチの花粉配達ゲーム",
     "lead": "1日目は1分ちょっとで仲間たちを笑顔にしてクリア、2日目はダジャレで雨雲を虹に変えながら飛び回った、ほっこり系のミツバチゲームです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Bee Positiveのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのJiin Jeon (lutimize)さんのページで遊べます。コピーせずそのままリンクしています。",

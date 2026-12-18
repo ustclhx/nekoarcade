@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "trick or logic!（捣蛋逻辑扫雷）",
     "lead": "先靠外框数织数字找出安全糖果的形状，再凭翻开格子里的扫雷数字给隐藏捣蛋南瓜插旗，守住 3 点生命收齐所有糖果。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "trick or logic! 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 readmaster 的 itch.io 页面玩，本站不搬运，只放链接。",

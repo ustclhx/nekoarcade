@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Claude Code Quest",
     "lead": "コマンドを打ってモンスターと戦い最終章まで遊び切りましたが、疑似ターミナルがたまに噛み合わなくてもネタとしては結構笑えます。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Claude Code Questのゲーム画面",
     "play_label": "claude-code-quest.vercel.appで遊ぶ",
     "embed_note": "このゲームはclaude-code-quest.vercel.appの吉川 聡史 / COMIXAIさんのページで遊べます。コピーせずそのままリンクしています。",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "DREAM FLORA",
     "lead": "Pick one of three biological functions across ten generations to beat disasters, finish Stage 10 with a population of at least 300, and see which creature your bacterium becomes, such as a Crab or a Queen Bee.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of DREAM FLORA",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on tenten1217's itch.io page. We link to the original instead of copying it.",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Galatea — Neptune VI",
     "lead": "Cruising an icy moon in low gravity with giant Neptune hanging overhead feels great—we restarted two relay towers, bought our first gear upgrade, and drove from daylight through night into dawn.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Galatea — Neptune VI",
     "play_label": "Play on GitHub Pages",
     "embed_note": "Plays on @yangon (GitHub30)'s GitHub Pages page. We link to the original instead of copying it.",

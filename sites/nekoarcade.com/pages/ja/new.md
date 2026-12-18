@@ -11,7 +11,7 @@
     "grid_label": "新着ゲーム",
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -816,7 +816,8 @@
         "text": "次へ",
         "label": "次へ"
       }
-    }
+    },
+    "modified": "2026-12-17"
   },
   "noindex": false
 }

@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "Dreamstravaganza - 夢想天外",
     "lead": "Reshape three shadows projected on a red theater curtain, watch them reveal a clock tower, an orange, and a cityscape, then walk across the dream you sculpted.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of Dreamstravaganza - 夢想天外",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on SukimaStock's itch.io page. We link to the original instead of copying it.",

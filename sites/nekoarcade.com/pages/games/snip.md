@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "SNIP",
     "lead": "We haven't tried SNIP ourselves yet, so here's the gist from the maker and the 21 comments around this 12-level paper-cutting puzzle.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of SNIP",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from QuantumWhisker's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

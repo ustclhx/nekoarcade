@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "ギャルリバ☆トワイライト ─ 3Dリバーシ＆ホラー切替",
     "lead": "Three.jsの3D盤でギャルたちと本格対局でき、放課後の「ノーマル」と燭台が揺れる「ホラー（黒百合の盤霊）」をワンタップで切り替えられるリバーシゲームです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのharuka_appsさんのページで遊べます。コピーせずそのままリンクしています。",

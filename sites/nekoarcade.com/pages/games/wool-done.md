@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Wool done! (a counting sheep game)",
     "lead": "Every round walks through N1 dozing off, N2 pasture shearing, N3 fence-jumping counts, and REM dreams—peppered with real sleep science facts.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Wool done! (a counting sheep game)",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on GG Vibes Games's itch.io page. We link to the original instead of copying it.",

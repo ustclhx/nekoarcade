@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "PUMPOKO（滚滚南瓜物理旅）",
     "lead": "在标题页点南瓜切面震出瓜籽后，按回车镜头便无缝潜入化作山坡的绿瓜皮里，没有跳跃键、只靠左右借势闯过 5 个物理关卡。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "PUMPOKO 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 SukimaStock 的 itch.io 页面玩，本站不搬运，只放链接。",

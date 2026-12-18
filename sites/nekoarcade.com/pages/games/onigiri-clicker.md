@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Onigiri Clicker",
     "lead": "A warm Japanese clicker about shaping rice balls, timing market sales, and building out your shop—we racked up 106,000 onigiri and developed our first salmon recipe in our first generation.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of おにぎりクリッカー",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Suzuori17（鈴織）'s itch.io page. We link to the original instead of copying it.",

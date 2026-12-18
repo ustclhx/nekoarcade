@@ -8,7 +8,7 @@
     "h1": "収録と評価の方法",
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -93,7 +93,8 @@
       "retry": "もう一度試す",
       "prefix": "/ja",
       "home": "/ja"
-    }
+    },
+    "modified": "2026-12-15"
   },
   "noindex": false
 }

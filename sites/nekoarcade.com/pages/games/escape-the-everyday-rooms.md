@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Escape the Everyday Rooms",
     "lead": "A classic, uncluttered 3D room-escape puzzle where checking every book spine pays off better than assuming they sit in order.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Escape the Everyday Rooms",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on errguess40's itch.io page. We link to the original instead of copying it.",

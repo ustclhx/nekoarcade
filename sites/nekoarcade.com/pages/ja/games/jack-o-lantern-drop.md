@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Jack-o’-Lantern Drop ─ カボチャとルタバガの物理合成パズル",
     "lead": "低重心で転がりにくいカボチャと、カブ×キャベツの交配で育つルタバガを同じ木箱で合成し、巨大カボチャへ灯を移す物理パズルです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Jack-o’-Lantern Dropのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのnekodamanさんのページで遊べます。コピーせずそのままリンクしています。",

@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Sleepless Sheep ─ ドラムで導く眠りの羊部隊",
     "lead": "1・2・3・4のビートに合わせてJ・K・Lキーを叩き、行進・羊カタパルト発射・ガードの4拍コマンドでREMボーナスを重ねるリズムゲームです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Sleepless Sheepのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのvendatta77さんのページで遊べます。コピーせずそのままリンクしています。",

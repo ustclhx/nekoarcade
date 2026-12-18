@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Fill to the Line ─ ワンボタンのお茶注ぎゲーム",
     "lead": "にっこり笑う青い急須の下を流れるカップの2本の点線の間へお茶を注ぐゲーム。POURカップでは長押しで注ぎ、指を離すと止まります。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Fill to the Lineのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのplainrecordlabsさんのページで遊べます。コピーせずそのままリンクしています。",

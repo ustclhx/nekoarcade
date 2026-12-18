@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "HUMANOID ZERO ─ 30体の暴走機と戦う3Dボスラッシュ",
     "lead": "救援機R-0が光刃1本で全30体からランダム選出される8連戦に挑み、約0.2秒の無敵ダッシュ「見切り」と過熱時の弱点露出を狙う本格3Dボスラッシュです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "HUMANOID ZEROのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのnekodamanさんのページで遊べます。コピーせずそのままリンクしています。",

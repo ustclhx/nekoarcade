@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Splice the Night ─ 夢の窓口で夜を繋ぐパズル",
     "lead": "依頼人の日記とファイルを手がかりに、窓口の来客とスロットで引いた場所を3コマのフィルムへ編集するパズルで、感情は高すぎても低すぎても裏目に出ます。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Splice the Nightのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのpizza-pestoさんのページで遊べます。コピーせずそのままリンクしています。",

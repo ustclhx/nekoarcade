@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Dream Guardian（梦境守护熊）",
     "lead": "化身手持剑盾的泰迪熊骑士在圆形蓝地毯上巡逻，挥剑击退靠近小床的暗影噩梦，同时小心放行飘向熟睡孩子的美梦小羊。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Dream Guardian 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 z20k 的 itch.io 页面玩，本站不搬运，只放链接。",

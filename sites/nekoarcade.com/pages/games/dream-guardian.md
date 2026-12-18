@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Dream Guardian",
     "lead": "Patrol the blue bedroom rug as a sword-and-shield teddy bear knight, slashing creeping Shades while letting fluffy Sheep dreams reach the sleeping child.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Dream Guardian",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on z20k's itch.io page. We link to the original instead of copying it.",

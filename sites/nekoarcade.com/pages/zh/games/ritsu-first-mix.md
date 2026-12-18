@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "RITSU: FIRST MIX（音乐编曲自走棋）",
     "lead": "把鼓、贝斯等音乐角色买上梦境舞台，排阵的过程就是现场编曲，不用拼音游手速就能靠策略打响 DJ 对决。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "RITSU: FIRST MIX 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 こぐわらのAIゲーム開発部 的 itch.io 页面玩，本站不搬运，只放链接。",

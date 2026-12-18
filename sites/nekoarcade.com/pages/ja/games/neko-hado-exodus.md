@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Neko-Hado Exodus（猫波動エクソダス）",
     "lead": "前衛ネコ1匹とベンチ2匹、毎ターン伸びるWPと「1ターン1行動」の制約で10階層の分岐マップに挑むサイバーパンク猫カードローグライク。タイトル画面から日本語と英語をいつでも切り替えられます。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Neko-Hado Exodusのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのNeko-Hado Projectさんのページで遊べます。コピーせずそのままリンクしています。",

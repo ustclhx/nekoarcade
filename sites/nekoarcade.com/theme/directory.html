@@ -26,6 +26,12 @@
   <h1>{{#if content.h1_head}}<span class="h1-head">{{ content.h1_head }}</span>{{ content.h1_tail }}{{else}}{{ content.h1 }}{{/if}}</h1>
   <p class="lead">{{ content.lead }}</p>
 </section>{{/if}}
+{{#if content.models}}<section class="wrap models">
+  <h2>{{ content.models_h2 }}</h2>
+  <div class="model-row">
+    {{#each content.models as m}}<a class="model" href="{{ m.href }}"><span class="model-name">{{ m.name }}</span><span class="model-n">{{ m.count }}</span></a>{{/each}}
+  </div>
+</section>{{/if}}
 <section class="wrap" aria-labelledby="grid-h">
   <h2 class="sr" id="grid-h">{{ content.grid_label }}</h2>
   {{#if content.cards}}<div class="grid">
@@ -37,12 +43,6 @@
     {{#if content.pagination.next}}<a class="btn-line" href="{{ content.pagination.next.href }}" rel="next" aria-label="{{ content.pagination.next.label }}">{{ content.pagination.next.text }}</a>{{/if}}
   </nav>{{/if}}
 </section>
-{{#if content.models}}<section class="wrap models">
-  <h2>{{ content.models_h2 }}</h2>
-  <div class="model-row">
-    {{#each content.models as m}}<a class="model" href="{{ m.href }}"><span class="model-name">{{ m.name }}</span><span class="model-n">{{ m.count }}</span></a>{{/each}}
-  </div>
-</section>{{/if}}
 {{#if content.rules}}<section class="wrap rules">
   <h2><span class="idx">01</span>{{ content.rules_h2 }}</h2>
   <ol class="rule-list">

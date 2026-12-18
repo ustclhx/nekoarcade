@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "SKYBIRD（天空小鸟）",
     "lead": "借左右穿屏捷径在飘动云层间向上攀爬，跨局攒金币买强化，挑战三座天空关卡（50F、100F、125F）。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "SKYBIRD 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 JAPAN_NINJA 的 itch.io 页面玩，本站不搬运，只放链接。",

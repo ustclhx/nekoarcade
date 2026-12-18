@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Pipknot",
     "lead": "We haven't played Pipknot yet, so this is the rundown from its solo author and a lively pile of game jam comments.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Pipknot",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from lative's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

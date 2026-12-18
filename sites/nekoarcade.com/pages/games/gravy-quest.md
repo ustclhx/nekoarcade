@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Quest for Gravy I: So You Want to Be a Thief",
     "lead": "We haven't played this one yet, so here is what the author and itch.io commenters say about a Persian cat's midnight heist for gravy.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Quest for Gravy I: So You Want to Be a Thief",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from havocy28's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

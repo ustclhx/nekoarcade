@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Pop it to the Moon!",
     "lead": "Hold a second too long and the batch burns, let go early and you leave triple-value red kernels behind—all controlled by a single press.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Pop it to the Moon!",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on NMNV's itch.io page. We link to the original instead of copying it.",

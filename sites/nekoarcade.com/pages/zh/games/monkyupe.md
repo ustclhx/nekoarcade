@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "モンキュペ",
     "lead": "一款把种田和怪物养成绑在一起的日文小 RPG，刷级很有成就感，但第二张图的首领突然猛了一大截。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "モンキュペ 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这里展示的是 itamoko 自己上传到 itch.io 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",

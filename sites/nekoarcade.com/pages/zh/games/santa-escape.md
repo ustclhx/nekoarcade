@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "SANTA ESCAPE — サンタは かえれない（像素恐怖逃脱）",
     "lead": "一部氛围很紧绷的像素恐怖逃脱，我们好不容易推完密码却在走廊被抓，二周目不信邪直接输密码还撞出了隐藏反应。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "SANTA ESCAPE — サンタは かえれない 游戏画面",
     "play_label": "去 GitHub Pages 玩",
     "embed_note": "这款游戏在 kk-ro 的 GitHub Pages 页面玩，本站不搬运，只放链接。",

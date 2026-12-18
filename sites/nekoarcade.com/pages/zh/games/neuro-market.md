@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Neuro-Market（神经黑市）",
     "lead": "在雨夜下层甲板装入梦境卡带，快洗提纯、深洗清除企业 ICE，赶在巡逻热度破百前撑过三个三分钟夜班。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Neuro-Market 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Mallen 的 itch.io 页面玩，本站不搬运，只放链接。",

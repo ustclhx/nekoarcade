@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "ECHO NOEIN: 残響戦線",
     "lead": "A pseudo-OS sortie browser, pixel city skyline, shotgun wingman, and 12 permanent garage upgrades packed into a 3-hour Claude experiment.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of ECHO NOEIN: 残響戦線",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on noanoa's itch.io page. We link to the original instead of copying it.",

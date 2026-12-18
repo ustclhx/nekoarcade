@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "タマゴラボ ～ふしぎ生物研究所～",
     "lead": "ゆるいペースのふしぎ生物研究所を途中のセーブから遊んでみたら、タマゴも探索もタイマーが回ったまま終わりました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "タマゴラボ ～ふしぎ生物研究所～のゲーム画面",
     "play_label": "tamagolabo.vercel.appで遊ぶ",
     "embed_note": "このゲームはtamagolabo.vercel.appのAkinori Adachi / Norio Studioさんのページで遊べます。コピーせずそのままリンクしています。",

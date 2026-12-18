@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "We Are Car Carriers",
     "lead": "Loading a single sports car onto a carrier truck turns into a whole tactile ritual—by the time we cranked the sixth strap down and set up car two, we were completely into it.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of We Are Car Carriers",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from ワドメ堂@個人開発's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

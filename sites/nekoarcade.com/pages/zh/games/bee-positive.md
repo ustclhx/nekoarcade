@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Bee Positive（小蜜蜂送花粉）",
     "lead": "我们一分多钟就哄好了第一天的小伙伴，第二天则忙着一边送花粉一边用双关语把阴云轰成彩虹。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Bee Positive 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Jiin Jeon (lutimize) 的 itch.io 页面玩，本站不搬运，只放链接。",

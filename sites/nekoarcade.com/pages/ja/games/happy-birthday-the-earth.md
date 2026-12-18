@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "HAPPY BIRTHDAY THE EARTH!!!",
     "lead": "地球46億年の歴史を誕生日ろうそくに見立て、時代ごとに地球の表情やろうそくの姿、博士タヌキの解説が変わっていく癒やし系クリッカーです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "HAPPY BIRTHDAY THE EARTH!!!のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのryokucha-yunomiさんのページで遊べます。コピーせずそのままリンクしています。",

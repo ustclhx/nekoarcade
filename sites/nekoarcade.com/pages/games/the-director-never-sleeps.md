@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "The Director Never Sleeps",
     "lead": "Trapped alone on a dark stage under three tracking spotlights, you press X to fall asleep and reshape walls, floors, and cast members across three plays.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of The Director Never Sleeps",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Beeblebuzz's itch.io page. We link to the original instead of copying it.",

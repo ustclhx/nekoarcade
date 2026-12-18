@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Grandma's Tech Support",
     "lead": "Fixing Grandma's computer across six tickets is a great gag because what she tells you and what's actually on screen keep pulling in opposite directions.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Grandma's Tech Support",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from Kawalight Studio's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

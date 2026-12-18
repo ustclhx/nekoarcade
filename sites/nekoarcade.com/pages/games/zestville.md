@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Zestville",
     "lead": "A neat lemonade-stand sim we played through all 14 days, helpful daily reports and all.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Zestville",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from macappkit's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

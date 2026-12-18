@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Wardian: Worlds Under Glass ─ ガラス瓶の3Dミニチュア箱庭",
     "lead": "書斎の棚に並ぶ17のガラス容器に触れてコード生成の3Dミニチュア世界を少しずつ蘇らせ、光る精霊から命を集めて妖精の守り人を招く静かなクリッカーです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Wardian: Worlds Under Glassのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのAtlasさんのページで遊べます。コピーせずそのままリンクしています。",

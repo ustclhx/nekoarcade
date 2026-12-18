@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "タマゴラボ（孵蛋养成）",
     "lead": "这款节奏很慢的生物研究所放置游戏，我们接着旧存档玩了一轮，收手时蛋和探险都还在倒计时。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "タマゴラボ ～ふしぎ生物研究所～ 游戏画面",
     "play_label": "去 tamagolabo.vercel.app 玩",
     "embed_note": "这款游戏在 Akinori Adachi / Norio Studio 的 tamagolabo.vercel.app 页面玩，本站不搬运，只放链接。",

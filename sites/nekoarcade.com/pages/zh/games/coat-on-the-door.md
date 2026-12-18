@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Coat on the Door（门上的大衣）",
     "lead": "凌晨三点在被迷雾拉大的卧室醒来，只凭一支手摇手电筒向逼近的黑影打光，让噩梦缩回地毯上的普通外套并撑到七点。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Coat on the Door 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 CocolitoCollective 的 itch.io 页面玩，本站不搬运，只放链接。",

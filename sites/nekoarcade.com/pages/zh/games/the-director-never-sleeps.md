@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "The Director Never Sleeps（不眠导演）",
     "lead": "被困在空无一人的黑暗剧场里，三道追光灯紧盯每一步，唯有按 X 入睡切换梦境重塑墙壁、地板与演员阵容，才能走出三部剧目。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "The Director Never Sleeps 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Beeblebuzz 的 itch.io 页面玩，本站不搬运，只放链接。",

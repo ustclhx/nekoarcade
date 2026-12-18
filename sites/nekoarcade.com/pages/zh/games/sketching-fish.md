@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Sketching Fish（素描本钓鱼）",
     "lead": "全程没有一张图片素材，所有抖动的蜡笔线条都由代码实时画出，只用一个按键就能跟着不同鱼的节奏拉竿。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Sketching Fish 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 hf-doodle-studio 的 itch.io 页面玩，本站不搬运，只放链接。",

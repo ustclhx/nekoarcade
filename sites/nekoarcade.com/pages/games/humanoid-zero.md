@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "HUMANOID ZERO",
     "lead": "Wield a single beam blade as rescue unit R-0 against an 8-boss randomized gauntlet drawn from 30 war machines, relying on 0.2-second invulnerable dashes and exposed-core counters.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of HUMANOID ZERO",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on nekodaman's itch.io page. We link to the original instead of copying it.",

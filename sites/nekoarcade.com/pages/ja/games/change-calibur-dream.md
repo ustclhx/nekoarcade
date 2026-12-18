@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "Change Calibur Dream ─ 聖剣が身体を借りて戦う3Dアクション",
     "lead": "意思を持つ聖剣となって騎士の身体で目覚め、教会の敵15体を倒して中央の扉を開き、契約で別の身体にも切り替えられる3Dアクションです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "Change Calibur Dreamのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのKacchyanさんのページで遊べます。コピーせずそのままリンクしています。",

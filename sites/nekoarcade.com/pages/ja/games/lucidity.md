@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Lucidity ─ 6つの夢アーチを巡る3Dアスレチック",
     "lead": "静かな草原の祭壇を囲む6つの透過アーチをロードなしでくぐり抜け、6つの夢世界のアスレチックからクリスタルを持ち帰る一人称3Dゲームです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Lucidityのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのToas-Tuhさんのページで遊べます。コピーせずそのままリンクしています。",

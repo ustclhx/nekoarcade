@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Galatea — Neptune VI ─ 海王星の氷衛星探索",
     "lead": "巨大な海王星を見上げながら低重力の氷衛星を駆け回る開放感が抜群で、中継塔2基の復旧から装備Lv.1強化、夜のライト走行と夜明けまで一通り遊んできました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Galatea — Neptune VIのゲーム画面",
     "play_label": "GitHub Pagesで遊ぶ",
     "embed_note": "このゲームはGitHub Pagesの@yangon (GitHub30)さんのページで遊べます。コピーせずそのままリンクしています。",

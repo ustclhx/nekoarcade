@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Zero Charge（零电量冲刺）",
     "lead": "一块电池既管续航又照亮黑暗都市，长按 Shift 还能把尾迹烧成品红直接硬撞障壁。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Zero Charge 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Focaccai 的 itch.io 页面玩，本站不搬运，只放链接。",

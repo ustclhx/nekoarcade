@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Little Hero's Dungeon",
     "lead": "It's a snappy grid roguelike where we got swarmed on floor one, restarted, and made it down to B3F.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of ちいさな勇者のダンジョン",
     "play_label": "Play on asobiai.games",
     "embed_note": "Plays on Asobiai 公式's asobiai.games page. We link to the original instead of copying it.",

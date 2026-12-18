@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "Dreamstravaganza - 夢想天外",
     "lead": "赤い劇場の幕に映る3つの影をドラッグで変え、時計塔・ミカン・街並みへと正体が現れたあと、自分のつくった夢の街と雲の間を旅する実験作です。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "Dreamstravaganza - 夢想天外のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのSukimaStockさんのページで遊べます。コピーせずそのままリンクしています。",

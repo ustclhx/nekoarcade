@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "By the way.",
     "lead": "Starting from a single pixel flyer on a street, press, hold, and release one button to figure out ten wordless 16×16 minigames linking three tiny stories.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of By the way.",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on SukimaStock's itch.io page. We link to the original instead of copying it.",

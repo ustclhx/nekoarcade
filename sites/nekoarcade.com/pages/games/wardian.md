@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Wardian: Worlds Under Glass",
     "lead": "Touch and hold miniature habitats sealed inside 17 glass vessels to bring code-built 3D worlds to life, gather life from glowing spirits, and invite fairy keepers.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Wardian: Worlds Under Glass",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Atlas's itch.io page. We link to the original instead of copying it.",

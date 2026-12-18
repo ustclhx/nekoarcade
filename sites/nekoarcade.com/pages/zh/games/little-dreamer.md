@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Little Dreamer（小小筑梦者）",
     "lead": "在床上反复翻身闭眼进入梦乡，缩小站上自家拼布被褥，把整间卧室的玩具、赛道和豆袋椅变成 21 颗星的 3D 游乐场。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Little Dreamer 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Atlas 的 itch.io 页面玩，本站不搬运，只放链接。",

@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "Dreamstravaganza - 夢想天外",
     "lead": "拖动剧场红幕上投映的三个影子改变形状，等帷幕拉开化作钟楼、橘子和街景后，走进由自己亲手塑形而成的梦境城镇与云端。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "Dreamstravaganza - 夢想天外 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 SukimaStock 的 itch.io 页面玩，本站不搬运，只放链接。",

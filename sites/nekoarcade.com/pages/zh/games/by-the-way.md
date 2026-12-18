@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "By the way.（16×16 极简单键合集）",
     "lead": "从街头单像素传单开始，全程只用按下、长按与松手一个按键，在零文字说明下逐一摸索串联三段小故事的十款 16×16 迷你游戏。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "By the way. 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 SukimaStock 的 itch.io 页面玩，本站不搬运，只放链接。",

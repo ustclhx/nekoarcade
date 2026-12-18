@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Galatea — Neptune VI（海王星冰卫星探索）",
     "lead": "头顶巨大的海王星、在低重力冰原上开六轮车特别带感，我们重启了两座中继塔、把装备升到 1 级，还开着车灯一路跑到了第二天黎明。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Galatea — Neptune VI 游戏画面",
     "play_label": "去 GitHub Pages 玩",
     "embed_note": "这款游戏在 @yangon (GitHub30) 的 GitHub Pages 页面玩，本站不搬运，只放链接。",

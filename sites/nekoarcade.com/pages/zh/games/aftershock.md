@@ -119,6 +119,14 @@
     ],
     "prose_class": "keys",
     "single_play_link": true,
+    "crumb": {
+      "href": "/zh/gpt-6-3-astra-games",
+      "text": "Astra 做的"
+    },
+    "related_more": {
+      "href": "/zh/gpt-6-3-astra-games",
+      "text": "更多 GPT-6.3 Astra 做的游戏"
+    },
     "cover_alt": "Aftershock 游戏画面",
     "play_label": "去 Spawn 玩",
     "embed_note": "Aftershock 在 Matt Shumer 的 Spawn 页面上玩，本页只放链接，不放游戏本体。",

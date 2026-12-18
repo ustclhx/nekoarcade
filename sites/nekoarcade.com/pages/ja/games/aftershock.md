@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -119,6 +119,14 @@
     ],
     "prose_class": "keys",
     "single_play_link": true,
+    "crumb": {
+      "href": "/ja/gpt-6-3-astra-games",
+      "text": "Astra製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/gpt-6-3-astra-games",
+      "text": "ほかのGPT-6.3 Astra製ゲームも見る"
+    },
     "cover_alt": "Aftershockのゲーム画面",
     "play_label": "Spawnで遊ぶ",
     "embed_note": "AftershockはSpawnにあるMatt Shumerさんのページで遊べます。このページにはゲーム本体を置かず、リンクだけを載せています。",

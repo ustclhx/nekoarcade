@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "小勇者的地牢（ちいさな勇者のダンジョン）",
     "lead": "节奏很轻快的格子肉鸽，我们在一层被围住翻过一次车，重开后总算摸到了地下三层。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "ちいさな勇者のダンジョン 游戏画面",
     "play_label": "去 asobiai.games 玩",
     "embed_note": "这款游戏在 Asobiai 公式 的 asobiai.games 页面玩，本站不搬运，只放链接。",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Melody Search",
     "lead": "It feels like a word search made out of musical notes—we tracked down all nine tunes in two passes and kept grinning at the sneaky decoys.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Melody Search",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from Antal's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

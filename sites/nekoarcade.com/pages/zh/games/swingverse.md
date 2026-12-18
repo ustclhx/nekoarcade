@@ -113,6 +113,14 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "crumb": {
+      "href": "/zh/gpt-6-3-astra-games",
+      "text": "Astra 做的"
+    },
+    "related_more": {
+      "href": "/zh/gpt-6-3-astra-games",
+      "text": "更多 GPT-6.3 Astra 做的游戏"
+    },
     "cover_alt": "Swingverse 游戏画面",
     "play_label": "去 swingverse.app 玩",
     "embed_note": "Swingverse 在 Jake Fitzgerald 自己的网站上玩，本页只放链接，不放游戏本体。",

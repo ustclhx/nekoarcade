@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "NEON PINBALL",
     "lead": "重开绕过一次发球道卡球的小毛病后，这块霓虹弹珠台让我们一路做任务冲到了 Commander，而且手机上手感意外地好。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "NEON PINBALL 游戏画面",
     "play_label": "去 GitHub Pages 玩",
     "embed_note": "这款游戏在 hide 的 GitHub Pages 页面玩，本站不搬运，只放链接。",

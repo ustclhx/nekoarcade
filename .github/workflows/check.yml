@@ -6,6 +6,8 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      ENGINE_TOKEN: ${{ secrets.GEFEISITES_ENGINE_TOKEN }}
     steps:
       # 两个仓库检出成同级目录：生成脚本按 ../gefeisites-sites 读共用的页面格式和引擎接口
       - uses: actions/checkout@v4
@@ -15,6 +17,13 @@ jobs:
         with:
           repository: ustclhx/gefeisites-sites
           path: gefeisites-sites
+      # 引擎代码（私有仓库）：配了只读令牌 GEFEISITES_ENGINE_TOKEN 才检出，test/seo-freeze.test.ts 用它渲染网页、sitemap.xml、llms.txt 比对；没配时这几项跳过
+      - if: env.ENGINE_TOKEN != ''
+        uses: actions/checkout@v4
+        with:
+          repository: ustclhx/GeFeiSites
+          token: ${{ env.ENGINE_TOKEN }}
+          path: GeFeiSites
       - uses: actions/setup-node@v4
         with:
           node-version: 24

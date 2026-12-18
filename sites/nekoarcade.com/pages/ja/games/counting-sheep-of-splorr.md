@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Counting Sheep of SPLORR!! ─ カード羊の四目並べ放置",
     "lead": "夜の牧場でトランプ柄の羊を抱えて7列の四目並べ柵へ投げ入れ、クリベッジ役でZzzを稼いで強化していくピクセル放置ゲームです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Counting Sheep of SPLORR!!のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのThe Grumpy GameDevさんのページで遊べます。コピーせずそのままリンクしています。",

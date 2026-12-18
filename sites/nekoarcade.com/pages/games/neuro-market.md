@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Neuro-Market",
     "lead": "Load harvested dream cartridges, quick-wash for purity or deep-scrub corporate ICE, and keep Heat under 100 across three three-minute shifts on the rainy lower deck.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Neuro-Market",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Mallen's itch.io page. We link to the original instead of copying it.",

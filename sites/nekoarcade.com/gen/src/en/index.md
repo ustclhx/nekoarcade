@@ -56,9 +56,9 @@ Neko Arcade is an AI games website for people who want to play, not just read ab
 ## Using the list
 
 - **All games** lists every game on Neko Arcade, including ones we haven't scored yet.
-- **Made with Claude** collects games whose authors say they built them with Claude, including Claude Code and Claude Fable 5.2.
-- **New** shows the latest additions first.
-- **Best** is our pick from the games we have played and scored.
+- **[Made with Claude](/claude-games)** collects games whose authors say they built them with Claude, including Claude Code and Claude Fable 5.2.
+- **[New](/new)** shows the latest additions first.
+- **[Best](/best)** is our pick from the games we have played and scored.
 
 Cards with a ↗ go straight to the author's page. The others open a page here with a summary, player ratings and comments; most link out to play, and 17 show the author's own upload on the page.
 

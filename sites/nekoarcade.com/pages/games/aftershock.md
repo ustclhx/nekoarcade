@@ -108,6 +108,14 @@
     ],
     "prose_class": "keys",
     "single_play_link": true,
+    "crumb": {
+      "href": "/gpt-6-3-astra-games",
+      "text": "Astra games"
+    },
+    "related_more": {
+      "href": "/gpt-6-3-astra-games",
+      "text": "More games made with GPT-6.3 Astra"
+    },
     "cover_alt": "Screenshot of Aftershock",
     "play_label": "Play on Spawn",
     "embed_note": "You play Aftershock on Matt Shumer's Spawn page. This page links there and doesn't host the game.",

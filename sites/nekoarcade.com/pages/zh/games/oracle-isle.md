@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "ORACLE_ISLE（神谕岛调查录）",
     "lead": "受巫女塞拉录像指引登上黄昏孤岛，一边实地勘察六座遗迹、咨询会学习的占卜机选定资材体制，一边解开机关收集核心启动中央塔。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "ORACLE_ISLE 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Kacchyan 的 itch.io 页面玩，本站不搬运，只放链接。",

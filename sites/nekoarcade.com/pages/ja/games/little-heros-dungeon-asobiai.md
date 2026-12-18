@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "ちいさな勇者のダンジョン",
     "lead": "テンポのいいマス目ローグライクで、1階で囲まれて倒れたあと、やり直して地下3階までたどり着けました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "ちいさな勇者のダンジョンのゲーム画面",
     "play_label": "asobiai.gamesで遊ぶ",
     "embed_note": "このゲームはasobiai.gamesのAsobiai 公式さんのページで遊べます。コピーせずそのままリンクしています。",

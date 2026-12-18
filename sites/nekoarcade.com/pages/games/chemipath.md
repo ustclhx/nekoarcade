@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "ChemiPath",
     "lead": "Place extractors on element veins, drag auto-routing conveyors, and chain reactors to synthesize H2, H2O, and more across ten progressive delivery stages.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of ChemiPath",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on readmaster's itch.io page. We link to the original instead of copying it.",

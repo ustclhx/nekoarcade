@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "ECHO NOEIN: 残響戦線（残响战线）",
     "lead": "像素夜景标题配上伪操作系统出击界面、霰弹枪僚机和 12 项机库永久强化，很难相信这是作者用 Claude 三小时搭出的作品。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "ECHO NOEIN: 残響戦線 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 noanoa 的 itch.io 页面玩，本站不搬运，只放链接。",

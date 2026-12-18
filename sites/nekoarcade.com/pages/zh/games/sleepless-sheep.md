@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Sleepless Sheep（失眠羊群节奏指挥）",
     "lead": "跟着 1-2-3-4 拍号敲击 J/K/L 三音，用四拍指令指挥睡帽羊群行军、木制投石机发射绵羊和举盾，并叠加 REM 加成。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Sleepless Sheep 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 vendatta77 的 itch.io 页面玩，本站不搬运，只放链接。",

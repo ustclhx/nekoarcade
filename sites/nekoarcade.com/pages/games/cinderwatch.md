@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Cinderwatch",
     "lead": "We played two maps of this valley tower defense, and zooming out early turned out to be the real survival tip.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Cinderwatch",
     "play_label": "Play on GitHub Pages",
     "embed_note": "Plays on Kevin Ngo's GitHub Pages page. We link to the original instead of copying it.",

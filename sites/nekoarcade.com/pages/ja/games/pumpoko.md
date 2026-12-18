@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "PUMPOKO ─ かぼちゃとルタバガの極簡物理旅",
     "lead": "タイトル画面のカットかぼちゃで種を弾いたあとEnterを押すと緑の皮がそのまま丘の地形へ繋がり、ジャンプボタンなしの左右操作だけで全5面を進む極簡物理アクションです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "PUMPOKOのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのSukimaStockさんのページで遊べます。コピーせずそのままリンクしています。",

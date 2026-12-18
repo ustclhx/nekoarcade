@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Escape the Everyday Rooms（日常房间逃脱）",
     "lead": "一款界面清爽、谜题带点小反转的 3D 密室逃脱，连书架上的十本同款绿皮书都藏着真伪顺序的坑。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Escape the Everyday Rooms 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 errguess40 的 itch.io 页面玩，本站不搬运，只放链接。",

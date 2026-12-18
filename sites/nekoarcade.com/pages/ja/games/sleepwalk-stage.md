@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Sleepwalk Stage ─ 舞台装置の夢遊パズル",
     "lead": "満員の初日公演で主演がパジャマのまま夢遊状態に——落とし戸や衝立、昇降台を操ってシンバルに落ちる前にベッドへ送り届ける劇場パズルです。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "Sleepwalk Stageのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのYAMA GAMING STUDIOさんのページで遊べます。コピーせずそのままリンクしています。",

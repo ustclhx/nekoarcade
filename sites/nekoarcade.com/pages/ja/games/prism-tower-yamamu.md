@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "PRISM TOWER ─ 光の防衛戦",
     "lead": "敵の弱点カラーに4色の塔を合わせるタワーディフェンスで、私たちは9ウェーブ目の回復役に突破されるまで粘りました。",
+    "crumb": {
+      "href": "/ja/claude-games",
+      "text": "Claude製ゲーム"
+    },
+    "related_more": {
+      "href": "/ja/claude-games",
+      "text": "ほかのClaude製ゲームも見る"
+    },
     "cover_alt": "PRISM TOWER ─ 光の防衛戦のゲーム画面",
     "play_label": "yamamu-youtube.jpで遊ぶ",
     "embed_note": "このゲームはyamamu-youtube.jpのやまむーさんのページで遊べます。コピーせずそのままリンクしています。",

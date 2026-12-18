@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "SKYBIRD",
     "lead": "Leap across horizontally drifting clouds with screen-edge wrapping, bank persistent coins for upgrades, and climb three sky stages (50F, 100F, and 125F).",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of SKYBIRD",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on JAPAN_NINJA's itch.io page. We link to the original instead of copying it.",

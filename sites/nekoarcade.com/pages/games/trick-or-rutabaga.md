@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "TRICK OR RUTABAGA",
     "lead": "Answer the Halloween doorbell, check each visitor against the 8 kids in your neighborhood guide, drag candy to real kids, and turn away any of the 37 anomalies you spot to clear all 8.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of TRICK OR RUTABAGA",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on こぐわらのAIゲーム開発部's itch.io page. We link to the original instead of copying it.",

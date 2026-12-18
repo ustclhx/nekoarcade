@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Counting Sheep of SPLORR!!",
     "lead": "Scoop up playing-card sheep across a midnight pasture, toss them into a seven-column Connect Four fold to score cribbage hands, and spend Zzz at the nightstand.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Counting Sheep of SPLORR!!",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on The Grumpy GameDev's itch.io page. We link to the original instead of copying it.",

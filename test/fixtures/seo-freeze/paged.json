@@ -1,0 +1,74 @@
+{
+  "/new/page/2": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>How often we update</h2>\n<p>We add new AI games as we find and check them, usually a few every day. A game appears here on the day it is added. Know a new game worth a look? Send it through the contact page.</p>\n</div>\n</section>",
+    "faq": "",
+    "jsonld": []
+  },
+  "/new/page/3": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>How often we update</h2>\n<p>We add new AI games as we find and check them, usually a few every day. A game appears here on the day it is added. Know a new game worth a look? Send it through the contact page.</p>\n</div>\n</section>",
+    "faq": "",
+    "jsonld": []
+  },
+  "/claude-games/page/2": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>What people are building with Claude</h2>\n<p>Claude games range from finance simulators and tower defense to farming RPGs and rhythm toys. Many authors used Claude Code to write the whole game, then tuned the design by hand; others used Claude for the story, puzzles or level ideas. Each card shows the model as the author wrote it, and the game page links to the author&#39;s note.</p>\n<h2>Playing these games</h2>\n<p>Most of these games run in the browser on a computer and on a phone. Where touch controls are awkward, the game page says so. Cards with a ↗ take you to the author&#39;s page to play.</p>\n</div>\n</section>",
+    "faq": "<section class=\"wrap faq\">\n  <h2><span class=\"idx\">02</span>Questions</h2>\n  <details><summary>How do you know a game was made with Claude?</summary><p>The author says so on the game page, in the description or in a post we link to. We do not guess from how a game looks.</p></details><details><summary>Does Claude Fable 5.2 have its own page?</summary><p>Not yet. Games made with Claude Fable 5.2 are listed here with the full model name on their card.</p></details><details><summary>What if a game used Claude plus another AI?</summary><p>Yes, when the author names Claude as one of the tools. The card shows every model the author mentions.</p></details>\n</section>",
+    "jsonld": [
+      "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How do you know a game was made with Claude?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The author says so on the game page, in the description or in a post we link to. We do not guess from how a game looks.\"}},{\"@type\":\"Question\",\"name\":\"Does Claude Fable 5.2 have its own page?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not yet. Games made with Claude Fable 5.2 are listed here with the full model name on their card.\"}},{\"@type\":\"Question\",\"name\":\"What if a game used Claude plus another AI?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, when the author names Claude as one of the tools. The card shows every model the author mentions.\"}}]}</script>"
+    ]
+  },
+  "/claude-games/page/3": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>What people are building with Claude</h2>\n<p>Claude games range from finance simulators and tower defense to farming RPGs and rhythm toys. Many authors used Claude Code to write the whole game, then tuned the design by hand; others used Claude for the story, puzzles or level ideas. Each card shows the model as the author wrote it, and the game page links to the author&#39;s note.</p>\n<h2>Playing these games</h2>\n<p>Most of these games run in the browser on a computer and on a phone. Where touch controls are awkward, the game page says so. Cards with a ↗ take you to the author&#39;s page to play.</p>\n</div>\n</section>",
+    "faq": "<section class=\"wrap faq\">\n  <h2><span class=\"idx\">02</span>Questions</h2>\n  <details><summary>How do you know a game was made with Claude?</summary><p>The author says so on the game page, in the description or in a post we link to. We do not guess from how a game looks.</p></details><details><summary>Does Claude Fable 5.2 have its own page?</summary><p>Not yet. Games made with Claude Fable 5.2 are listed here with the full model name on their card.</p></details><details><summary>What if a game used Claude plus another AI?</summary><p>Yes, when the author names Claude as one of the tools. The card shows every model the author mentions.</p></details>\n</section>",
+    "jsonld": [
+      "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How do you know a game was made with Claude?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The author says so on the game page, in the description or in a post we link to. We do not guess from how a game looks.\"}},{\"@type\":\"Question\",\"name\":\"Does Claude Fable 5.2 have its own page?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not yet. Games made with Claude Fable 5.2 are listed here with the full model name on their card.\"}},{\"@type\":\"Question\",\"name\":\"What if a game used Claude plus another AI?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, when the author names Claude as one of the tools. The card shows every model the author mentions.\"}}]}</script>"
+    ]
+  },
+  "/ja/new/page/2": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>更新のペース</h2>\n<p>新しく見つけて起動を確かめた作品から順に追加していて、だいたい毎日数本ずつ増えます。追加した日にこのページに並びます。おすすめの新作があれば、お問い合わせページから教えてください。</p>\n</div>\n</section>",
+    "faq": "",
+    "jsonld": []
+  },
+  "/ja/new/page/3": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>更新のペース</h2>\n<p>新しく見つけて起動を確かめた作品から順に追加していて、だいたい毎日数本ずつ増えます。追加した日にこのページに並びます。おすすめの新作があれば、お問い合わせページから教えてください。</p>\n</div>\n</section>",
+    "faq": "",
+    "jsonld": []
+  },
+  "/ja/claude-games/page/2": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>Claudeで作られているゲーム</h2>\n<p>家計シミュレーター、タワーディフェンス、育成RPG、音ゲー風のミニゲームまで、Claudeで作られたゲームの幅は広いです。Claude Codeで全体のコードを書いてから手で調整した作品もあれば、シナリオやパズル、ステージのアイデアにClaudeを使った作品もあります。使用AIは作者の表記どおりに載せ、ゲームページから作者の説明ページに飛べます。</p>\n<h2>遊ぶときのポイント</h2>\n<p>ほとんどの作品はパソコンでもスマホでもブラウザで遊べます。タッチ操作がしにくいものはゲームページに書いています。↗ のついたカードは作者のページで遊べます。</p>\n</div>\n</section>",
+    "faq": "<section class=\"wrap faq\">\n  <h2><span class=\"idx\">02</span>よくある質問</h2>\n  <details><summary>Claudeで作ったとどうやって判断していますか？</summary><p>作者がゲームページの説明や投稿でそう書いている作品だけです。見た目で推測することはありません。</p></details><details><summary>Claude Fable 5.2 の作品はどこにありますか？</summary><p>このページにまとめて載せ、カードにはモデル名を正式名で書いています。</p></details><details><summary>ClaudeとほかのAIを一緒に使った作品も入りますか？</summary><p>はい。作者が使ったツールのひとつとしてClaudeを挙げていれば載せ、カードには作者が書いたモデルをすべて表示します。</p></details>\n</section>",
+    "jsonld": [
+      "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Claudeで作ったとどうやって判断していますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"作者がゲームページの説明や投稿でそう書いている作品だけです。見た目で推測することはありません。\"}},{\"@type\":\"Question\",\"name\":\"Claude Fable 5.2 の作品はどこにありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"このページにまとめて載せ、カードにはモデル名を正式名で書いています。\"}},{\"@type\":\"Question\",\"name\":\"ClaudeとほかのAIを一緒に使った作品も入りますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい。作者が使ったツールのひとつとしてClaudeを挙げていれば載せ、カードには作者が書いたモデルをすべて表示します。\"}}]}</script>"
+    ]
+  },
+  "/ja/claude-games/page/3": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>Claudeで作られているゲーム</h2>\n<p>家計シミュレーター、タワーディフェンス、育成RPG、音ゲー風のミニゲームまで、Claudeで作られたゲームの幅は広いです。Claude Codeで全体のコードを書いてから手で調整した作品もあれば、シナリオやパズル、ステージのアイデアにClaudeを使った作品もあります。使用AIは作者の表記どおりに載せ、ゲームページから作者の説明ページに飛べます。</p>\n<h2>遊ぶときのポイント</h2>\n<p>ほとんどの作品はパソコンでもスマホでもブラウザで遊べます。タッチ操作がしにくいものはゲームページに書いています。↗ のついたカードは作者のページで遊べます。</p>\n</div>\n</section>",
+    "faq": "<section class=\"wrap faq\">\n  <h2><span class=\"idx\">02</span>よくある質問</h2>\n  <details><summary>Claudeで作ったとどうやって判断していますか？</summary><p>作者がゲームページの説明や投稿でそう書いている作品だけです。見た目で推測することはありません。</p></details><details><summary>Claude Fable 5.2 の作品はどこにありますか？</summary><p>このページにまとめて載せ、カードにはモデル名を正式名で書いています。</p></details><details><summary>ClaudeとほかのAIを一緒に使った作品も入りますか？</summary><p>はい。作者が使ったツールのひとつとしてClaudeを挙げていれば載せ、カードには作者が書いたモデルをすべて表示します。</p></details>\n</section>",
+    "jsonld": [
+      "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Claudeで作ったとどうやって判断していますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"作者がゲームページの説明や投稿でそう書いている作品だけです。見た目で推測することはありません。\"}},{\"@type\":\"Question\",\"name\":\"Claude Fable 5.2 の作品はどこにありますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"このページにまとめて載せ、カードにはモデル名を正式名で書いています。\"}},{\"@type\":\"Question\",\"name\":\"ClaudeとほかのAIを一緒に使った作品も入りますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい。作者が使ったツールのひとつとしてClaudeを挙げていれば載せ、カードには作者が書いたモデルをすべて表示します。\"}}]}</script>"
+    ]
+  },
+  "/zh/new/page/2": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>多久更新一次</h2>\n<p>找到一款、确认能打开就加一款，一般每天加几款，收录当天出现在这一页。有值得一玩的新作，可以在联系页推荐给我们。</p>\n</div>\n</section>",
+    "faq": "",
+    "jsonld": []
+  },
+  "/zh/new/page/3": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>多久更新一次</h2>\n<p>找到一款、确认能打开就加一款，一般每天加几款，收录当天出现在这一页。有值得一玩的新作，可以在联系页推荐给我们。</p>\n</div>\n</section>",
+    "faq": "",
+    "jsonld": []
+  },
+  "/zh/claude-games/page/2": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>大家用 Claude 做了什么</h2>\n<p>从理财模拟、塔防，到种田 RPG、音乐小玩具，用 Claude 做的游戏五花八门。有的作者用 Claude Code 写完整个游戏再手动调；有的只用 Claude 写剧情、出谜题或想关卡。用的模型照作者原话写，游戏页能点到作者的说明。</p>\n<h2>玩的时候</h2>\n<p>大多数作品电脑和手机浏览器都能玩，触屏不好操作的在游戏页里写明了。带 ↗ 的卡片去作者页面玩。</p>\n</div>\n</section>",
+    "faq": "<section class=\"wrap faq\">\n  <h2><span class=\"idx\">02</span>常见问题</h2>\n  <details><summary>怎么判断是用 Claude 做的？</summary><p>只看作者自己在游戏页、简介或帖子里的说明，不凭画面猜。</p></details><details><summary>Claude Fable 5.2 做的游戏在哪？</summary><p>都放在这一页，卡片上写模型全称。</p></details><details><summary>同时用了 Claude 和别的模型的算吗？</summary><p>算。作者提到用了 Claude 就收，卡片上列出作者提到的所有模型。</p></details>\n</section>",
+    "jsonld": [
+      "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"怎么判断是用 Claude 做的？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"只看作者自己在游戏页、简介或帖子里的说明，不凭画面猜。\"}},{\"@type\":\"Question\",\"name\":\"Claude Fable 5.2 做的游戏在哪？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"都放在这一页，卡片上写模型全称。\"}},{\"@type\":\"Question\",\"name\":\"同时用了 Claude 和别的模型的算吗？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"算。作者提到用了 Claude 就收，卡片上列出作者提到的所有模型。\"}}]}</script>"
+    ]
+  },
+  "/zh/claude-games/page/3": {
+    "prose": "<section class=\"wrap prose-wrap\">\n  <div class=\"prose\"><h2>大家用 Claude 做了什么</h2>\n<p>从理财模拟、塔防，到种田 RPG、音乐小玩具，用 Claude 做的游戏五花八门。有的作者用 Claude Code 写完整个游戏再手动调；有的只用 Claude 写剧情、出谜题或想关卡。用的模型照作者原话写，游戏页能点到作者的说明。</p>\n<h2>玩的时候</h2>\n<p>大多数作品电脑和手机浏览器都能玩，触屏不好操作的在游戏页里写明了。带 ↗ 的卡片去作者页面玩。</p>\n</div>\n</section>",
+    "faq": "<section class=\"wrap faq\">\n  <h2><span class=\"idx\">02</span>常见问题</h2>\n  <details><summary>怎么判断是用 Claude 做的？</summary><p>只看作者自己在游戏页、简介或帖子里的说明，不凭画面猜。</p></details><details><summary>Claude Fable 5.2 做的游戏在哪？</summary><p>都放在这一页，卡片上写模型全称。</p></details><details><summary>同时用了 Claude 和别的模型的算吗？</summary><p>算。作者提到用了 Claude 就收，卡片上列出作者提到的所有模型。</p></details>\n</section>",
+    "jsonld": [
+      "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"怎么判断是用 Claude 做的？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"只看作者自己在游戏页、简介或帖子里的说明，不凭画面猜。\"}},{\"@type\":\"Question\",\"name\":\"Claude Fable 5.2 做的游戏在哪？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"都放在这一页，卡片上写模型全称。\"}},{\"@type\":\"Question\",\"name\":\"同时用了 Claude 和别的模型的算吗？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"算。作者提到用了 Claude 就收，卡片上列出作者提到的所有模型。\"}}]}</script>"
+    ]
+  }
+}

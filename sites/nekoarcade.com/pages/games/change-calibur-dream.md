@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "Change Calibur Dream",
     "lead": "Awaken as a living holy sword in a knight's body, clear all 15 church enemies to open the central door, and form pacts to swap bodies across three areas.",
+    "related_more": {
+      "href": "/",
+      "text": "See all AI browser games"
+    },
     "cover_alt": "Screenshot of Change Calibur Dream",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on Kacchyan's itch.io page. We link to the original instead of copying it.",

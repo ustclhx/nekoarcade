@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Tamagolabo",
     "lead": "We picked up from an existing save in this relaxed creature-lab idle game and left a fresh egg and expedition still ticking.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of タマゴラボ ～ふしぎ生物研究所～",
     "play_label": "Play on tamagolabo.vercel.app",
     "embed_note": "Plays on Akinori Adachi / Norio Studio's tamagolabo.vercel.app page. We link to the original instead of copying it.",

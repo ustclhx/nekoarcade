@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "WOBBLY CUP",
     "lead": "A chaotic one-on-one physics football game where we played four full matches and half a fifth against the computer.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of WOBBLY CUP ─ ドタバタ物理サッカー",
     "play_label": "Play on yamamu-youtube.jp",
     "embed_note": "Plays on やまむー's yamamu-youtube.jp page. We link to the original instead of copying it.",

@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Wool done!（数羊入睡）",
     "lead": "每一夜都按 N1 入睡、N2 牧场剪毛、N3 深睡跳栅栏计数和 REM 梦境展开，每段还穿插真实睡眠冷知识。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Wool done! (a counting sheep game) 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 GG Vibes Games 的 itch.io 页面玩，本站不搬运，只放链接。",

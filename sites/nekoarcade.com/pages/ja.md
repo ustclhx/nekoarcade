@@ -44,11 +44,15 @@
       {
         "q": "ゲームを紹介したい・掲載をやめてほしいときは？",
         "a": "お問い合わせページのフォームからご連絡ください。作者からの掲載停止の依頼は、その日のうちに対応します。"
+      },
+      {
+        "q": "ダウンロードやインストールは必要ですか？",
+        "a": "不要です。載せているのはブラウザで動くゲームだけなので、ページを開けばそのまま遊べます。一部の3D作品はWebGPUに対応したブラウザが必要で、その場合はゲームページに書いています。"
       }
     ],
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -136,7 +140,7 @@
     },
     "tab": "all",
     "sign": {
-      "count": "138本",
+      "count": "138本・ダウンロード不要",
       "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse",
       "random_first": "/ja/games/cinderwatch"
     },
@@ -915,7 +919,8 @@
         "text": "次へ",
         "label": "次へ"
       }
-    }
+    },
+    "modified": "2026-12-17"
   },
   "noindex": false
 }
@@ -927,11 +932,11 @@ Neko Arcadeは、AIで作られたゲームを記事で「読む」だけでな�
 ## 一覧の見かた
 
 - **すべて**：私たちがまだ評価していない作品も含め、掲載中のゲームをすべて見られます。
-- **Claudeで作ったゲーム**：作者がClaude（Claude Code、Claude Fable 5.2 を含む）で作ったと書いている作品です。
-- **新着**：新しく載せた順です。
-- **おすすめ**：実際に遊んで評価した作品の中から選んでいます。
+- **[Claudeで作ったゲーム](/ja/claude-games)**：作者がClaude（Claude Code、Claude Fable 5.2 を含む）で作ったと書いている作品です。
+- **[新着](/ja/new)**：新しく載せた順です。
+- **[おすすめ](/ja/best)**：実際に遊んで評価した作品の中から選んでいます。
 
-↗ がついたカードはそのまま作者のページへ。それ以外のカードは、このサイト内のページで紹介文やプレイヤー評価、コメントが見られます。多くは作者のページで遊び、17作品は作者自身のアップロードをページ内で表示しています。
+どのゲームもダウンロード不要で、ブラウザからそのまま遊べます。↗ がついたカードはそのまま作者のページへ。それ以外のカードは、このサイト内のページで紹介文やプレイヤー評価、コメントが見られます。多くは作者のページで遊び、17作品は作者自身のアップロードをページ内で表示しています。
 
 ## ゲームの確かめ方
 

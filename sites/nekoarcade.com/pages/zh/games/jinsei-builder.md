@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "人生ビルダー（人生建造者）",
     "lead": "我们在这款按年推进的日文人生模拟里，把同一个角色从 8 岁一路玩到 55 岁，从负资产熬到了买房。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "人生ビルダー 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这里展示的是 lapu35 自己上传到 itch.io 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",

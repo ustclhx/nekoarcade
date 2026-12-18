@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "ORACLE_ISLE ─ オラクル島の調査録",
     "lead": "巫女セラの記録映像と学習する占い端末オラクルを頼りに6つの遺跡を調査し、仕掛けを解いて中央塔を目指すMyst風アドベンチャーです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "ORACLE_ISLEのゲーム画面",
     "play_label": "itch.ioで遊ぶ",
     "embed_note": "このゲームはitch.ioのKacchyanさんのページで遊べます。コピーせずそのままリンクしています。",

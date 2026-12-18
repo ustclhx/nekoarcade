@@ -8,7 +8,7 @@
   "content": {
     "ui": {
       "skip": "ゲーム一覧へ",
-      "tagline": "AIで作ったゲーム",
+      "tagline": "AIが作ったブラウザゲーム",
       "lang_label": "言語",
       "nav_label": "メニュー",
       "tab_all": "すべて",
@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "なんでもキャノン",
     "lead": "点線の弾道を見ながら家電や雑貨を15連発で枠内へぶち込み、ぐらつく山で高得点を狙う痛快物理ゲームです。",
+    "related_more": {
+      "href": "/ja",
+      "text": "AIゲームをすべて見る"
+    },
     "cover_alt": "なんでもキャノンのゲーム画面",
     "play_label": "asobiai.gamesで遊ぶ",
     "embed_note": "このゲームはasobiai.gamesのだいこんだいこんさんのページで遊べます。コピーせずそのままリンクしています。",

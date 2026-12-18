@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "We Are Car Carriers",
     "lead": "光把一辆跑车装上运输车就像一套讲究的机械仪式——等我们收紧六格绑带、开始摆弄第二辆车的桥板时，已经彻底玩进去了。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "We Are Car Carriers 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这里展示的是 ワドメ堂@個人開発 自己上传到 itch.io 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",

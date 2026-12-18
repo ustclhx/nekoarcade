@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Dwarf Breaks Out",
     "lead": "Throw your pickaxe like a ball, catch it on your dwarf's overhead shield, and draft crew picks, boons, and relics across four subterranean acts toward daylight.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Dwarf Breaks Out",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on yukajii's itch.io page. We link to the original instead of copying it.",

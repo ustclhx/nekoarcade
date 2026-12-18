@@ -92,11 +92,16 @@
     "empty_list": "No games here yet.",
     "load_fail": "The game didn't load. Check your connection.",
     "retry": "Try again",
-    "webgpu_tip": "Needs a browser with WebGPU (desktop Firefox can't run it yet). It's most comfortable on a computer with a big screen."
+    "webgpu_tip": "Needs a browser with WebGPU (desktop Firefox can't run it yet). It's most comfortable on a computer with a big screen.",
+    "crumb_claude": "Claude games",
+    "crumb_astra": "Astra games",
+    "more_claude": "More games made with Claude",
+    "more_astra": "More games made with GPT-6.3 Astra",
+    "more_all": "See all AI browser games"
   },
   "ja": {
     "skip": "ゲーム一覧へ",
-    "tagline": "AIで作ったゲーム",
+    "tagline": "AIが作ったブラウザゲーム",
     "lang_label": "言語",
     "nav_label": "メニュー",
     "tab_all": "すべて",
@@ -185,7 +190,13 @@
     "empty_list": "まだゲームがありません。",
     "load_fail": "ゲームを読み込めませんでした。通信状況を確認してください。",
     "retry": "もう一度試す",
-    "webgpu_tip": "WebGPUに対応したブラウザが必要です（パソコン版Firefoxは今のところ非対応）。画面の大きいパソコンがいちばん遊びやすいです。"
+    "webgpu_tip": "WebGPUに対応したブラウザが必要です（パソコン版Firefoxは今のところ非対応）。画面の大きいパソコンがいちばん遊びやすいです。",
+    "crumb_claude": "Claude製ゲーム",
+    "crumb_astra": "Astra製ゲーム",
+    "more_claude": "ほかのClaude製ゲームも見る",
+    "more_astra": "ほかのGPT-6.3 Astra製ゲームも見る",
+    "more_all": "AIゲームをすべて見る",
+    "sign_note": "ダウンロード不要"
   },
   "zh": {
     "skip": "跳到游戏列表",
@@ -278,6 +289,11 @@
     "empty_list": "这里还没有游戏。",
     "load_fail": "游戏没加载出来，检查一下网络。",
     "retry": "重试",
-    "webgpu_tip": "需要支持 WebGPU 的浏览器，电脑版 Firefox 暂时不行；用大屏幕的电脑玩最舒服。"
+    "webgpu_tip": "需要支持 WebGPU 的浏览器，电脑版 Firefox 暂时不行；用大屏幕的电脑玩最舒服。",
+    "crumb_claude": "Claude 做的",
+    "crumb_astra": "Astra 做的",
+    "more_claude": "更多 Claude 做的游戏",
+    "more_astra": "更多 GPT-6.3 Astra 做的游戏",
+    "more_all": "查看全部 AI 游戏"
   }
 }

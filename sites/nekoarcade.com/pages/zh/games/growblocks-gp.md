@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "GROWBLOCKS GP",
     "lead": "我们还没亲自上车跑过，这一页整理的是作者介绍和大约 50 条玩家评论里的说法。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "GROWBLOCKS GP 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 GrowBlocks Labs 的 itch.io 页面玩，本站不搬运，只放链接。",

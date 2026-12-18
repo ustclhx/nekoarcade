@@ -97,6 +97,10 @@
     "tab": "",
     "h1": "Change Calibur Dream（圣剑换身 3D 动作）",
     "lead": "化身有意志的圣剑借用骑士身体苏醒，清完教堂 15 只杂鱼打开中央大门，还能击败目标结契切换不同身体。",
+    "related_more": {
+      "href": "/zh",
+      "text": "查看全部 AI 游戏"
+    },
     "cover_alt": "Change Calibur Dream 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Kacchyan 的 itch.io 页面玩，本站不搬运，只放链接。",

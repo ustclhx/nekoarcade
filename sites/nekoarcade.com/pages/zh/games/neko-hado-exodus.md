@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Neko-Hado Exodus（猫波动出埃及记）",
     "lead": "带上 1 名上场猫与 2 名替补席闯荡 10 层分支路线，靠每回合增长的波动点与「每回合一次行动」取舍展开策略对决，标题页可随时切换日英界面。",
+    "crumb": {
+      "href": "/zh/claude-games",
+      "text": "Claude 做的"
+    },
+    "related_more": {
+      "href": "/zh/claude-games",
+      "text": "更多 Claude 做的游戏"
+    },
     "cover_alt": "Neko-Hado Exodus 游戏画面",
     "play_label": "去 itch.io 玩",
     "embed_note": "这款游戏在 Neko-Hado Project 的 itch.io 页面玩，本站不搬运，只放链接。",

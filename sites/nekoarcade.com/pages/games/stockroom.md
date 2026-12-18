@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Stockroom",
     "lead": "Instead of leading the expedition, you run the storeroom behind it—and after expanding the counter and packing medicine for our eighth team, the sell-or-stash pull really clicked.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Stockroom",
     "play_label": "Play on itch.io",
     "embed_note": "Loaded from Raigh's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",

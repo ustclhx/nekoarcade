@@ -1,0 +1,99 @@
+# Neko Arcade
+
+> Play AI browser games made with Claude and other models. Checked to load, scored only after we play.
+
+## Pages
+
+- [Play AI Browser Games | Neko Arcade](https://nekoarcade.com/): Play AI browser games made with Claude and other models. Checked to load, scored only after we play.
+- [Best AI Browser Games | Neko Arcade](https://nekoarcade.com/best): Top-rated AI browser games we've played, ranked by fun, polish, phone play, and AI use. Fun counts double.
+- [Browser Games Made with Claude | Neko Arcade](https://nekoarcade.com/claude-games): Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play.
+- [Submit or Remove a Game | Neko Arcade](https://nekoarcade.com/contact): Submit an AI browser game, report a broken link, or ask us to remove your game (handled the same day).
+- [Aftershock Game: 3D City Destruction Made with GPT-6.3 Astra](https://nekoarcade.com/games/aftershock): Aftershock browser game review: Matt Shumer's 3D city destruction sandbox made with GPT-6.3 Astra on Spawn. Controls, weapons, modes and our play notes.
+- [Bee Positive: Cozy Bee Delivery Game Made with Claude](https://nekoarcade.com/games/bee-positive): Bee Positive is a free browser game made with Claude where you deliver colored pollen and zap storm clouds with puns. Includes our play notes and ratings.
+- [ChemiPath: Chemical Factory Automation Puzzle (Codex)](https://nekoarcade.com/games/chemipath): ChemiPath is a free browser factory puzzle by readmaster (mostly Codex, possibly some Opus) where you mine elements and synthesize molecules across 10 stages.
+- [Cinderwatch: Tower Defense Made with Claude Fable 5.2](https://nekoarcade.com/games/cinderwatch): Cinderwatch is a free browser tower defense game made with Claude Fable 5.2. Place archers, cannons and storm towers to keep the beacon lit.
+- [COLA BREAK: Shake & Shot – Cola Defense Shooter Made with AI](https://nekoarcade.com/games/cola-break-shake-shot): COLA BREAK:SHAKE & SHOT is a free browser defense shooter made with AI tools. Shake the mouse to build cola pressure and blast enemies. Play notes and ratings.
+- [Due Shift: A Credit Card Due Date Game Made with Claude](https://nekoarcade.com/games/due-shift): Due Shift is a free browser game made with Claude Code: plan bills, savings and card purchases over 30 days and learn how statement dates move your debt.
+- [Fill to the Line: One-Button Tea Game Made with Claude](https://nekoarcade.com/games/fill-to-the-line): Fill to the Line is a free browser one-button game made with Claude Code where you pour tea between two dashed lines on moving cups. Includes play notes.
+- [Galatea — Neptune VI: Moon Explorer Made with Claude Code](https://nekoarcade.com/games/galatea-neptune-vi): Galatea — Neptune VI is a free browser exploration game made with Claude Code: drive a rover across Neptune's icy moon and upgrade gear. Play notes & ratings.
+- [Grandma's Tech Support: Puzzle Game Made with Claude Code](https://nekoarcade.com/games/grandmas-tech-support): Grandma's Tech Support is a free browser puzzle game made with Claude Code: solve six tech support tickets from Grandma. Our play notes and score.
+- [HAPPY BIRTHDAY THE EARTH!!!: Geological History Clicker](https://nekoarcade.com/games/happy-birthday-the-earth): HAPPY BIRTHDAY THE EARTH!!! is a free browser clicker (KIRO & Gemini): blow out birthday candles from the Hadean eon to today. Includes play notes & ratings.
+- [HEIR GUITAR: Generational Rock Idle Game Made with AI](https://nekoarcade.com/games/heir-guitar): HEIR GUITAR is a free browser idle game made with Claude and Gemini: train each generation of rockers and pass the guitar on. Our play notes and score.
+- [HUMANOID ZERO: 3D Boss-Rush Action (Codex & Claude Code)](https://nekoarcade.com/games/humanoid-zero): HUMANOID ZERO is a free 3D boss-rush browser action game by nekodaman using Codex and Claude Code: 30 bosses, dash i-frames, and Practice mode.
+- [Ikuta '73: 1973 Summer Lawn-Mowing Sim Made with Claude Code](https://nekoarcade.com/games/ikuta-73): Ikuta '73 is a free first-person browser sim built with Claude Code and Grok Build. Manage sun and stamina in 1973 Kawasaki. Our play notes and ratings.
+- [Jack-o’-Lantern Drop: Pumpkin Merge Puzzle (Claude Code)](https://nekoarcade.com/games/jack-o-lantern-drop): Jack-o’-Lantern Drop is a free physics merge puzzle made with Claude Code by nekodaman: crossbreed turnips and cabbages, grow pumpkins, and light lanterns.
+- [Jinsei Builder: Life Simulator Game Made with Claude Code](https://nekoarcade.com/games/jinsei-builder): Jinsei Builder is a free browser life simulator made with Claude Code: grow up, choose a career, invest and buy a home. Our play notes and score.
+- [Little Hero's Dungeon: Roguelike Made with Claude Code](https://nekoarcade.com/games/little-heros-dungeon-asobiai): Little Hero's Dungeon is a free browser roguelike made with Claude Code: explore grid dungeons, collect items and go deeper. Our play notes and score.
+- [Monkyupe: Monster Raising RPG Made with Claude Code](https://nekoarcade.com/games/monkyupe): Monkyupe is a free browser monster-raising RPG made with Claude Code: farm, train your team and clear dungeons. Our play notes and score.
+- [Nandemo Cannon: Furniture-Stacking Physics Cannon Game](https://nekoarcade.com/games/nandemo-cannon-asobiai): Nandemo Cannon is a free Japanese physics game made with ChatGPT, Codex and Godot. Launch 15 household items into the target zone to stack a high score.
+- [NEON PINBALL: Browser Pinball Game Made with Claude Code](https://nekoarcade.com/games/neon-pinball-hide): NEON PINBALL is a free browser pinball game made with Claude Code: complete missions, build combos and rank up. Our play notes and score.
+- [Neuro-Market: Cyberpunk Dream Stall Sim Made with Claude](https://nekoarcade.com/games/neuro-market): Neuro-Market is a free Redot browser sim built with Claude Code and ChatGPT where you clean and sell dream cartridges while keeping corporate Heat below 100.
+- [Pop it to the Moon!: One-Button Popcorn Game by Claude](https://nekoarcade.com/games/pop-it-to-the-moon): Pop it to the Moon! is a free browser incremental game made with Claude: one button heats the pan, catches popcorn and picks upgrades. Play notes and ratings.
+- [PRISM TOWER: Colour Tower Defense Made with Claude](https://nekoarcade.com/games/prism-tower-yamamu): PRISM TOWER is a free browser tower defense game made with Claude: place four colours of towers and exploit weak colours. Our play notes and score.
+- [Prompt Panic: Play the AI in a Game Made with Claude](https://nekoarcade.com/games/prompt-panic): Prompt Panic is a free browser game made with Claude where you play the AI: build pictures and poems from requests and refuse the bad ones.
+- [RITSU: FIRST MIX: Music Auto-Chess Browser Game](https://nekoarcade.com/games/ritsu-first-mix): RITSU: FIRST MIX is a free browser music auto-chess by こぐわらのAIゲーム開発部 where recruiting DJ units builds a live track. Includes our play notes and ratings.
+- [SANTA ESCAPE: Pixel Horror Escape Made with Claude Code](https://nekoarcade.com/games/santa-escape): SANTA ESCAPE is a free browser horror escape game made with Claude Code where Santa searches a dark house for clues. Play notes and ratings.
+- [Sketching Fish: Crayon Rhythm Fishing Game Made with Claude](https://nekoarcade.com/games/sketching-fish): Sketching Fish is a free browser rhythm fishing game made with Claude and Gemini. Reel in stationery fish on a crayon lake. Our play notes and ratings.
+- [Sleepwalk Stage: Pixel Theater Puzzle Game Made with Claude](https://nekoarcade.com/games/sleepwalk-stage): Sleepwalk Stage is a free browser puzzle game made with Claude. Use trapdoors, screens, and stage lifts to guide a sleepwalking actor to bed.
+- [Escape from the Snowy Mountain: Pixel Escape Game](https://nekoarcade.com/games/snow-mountain-escape-dipper): Escape from the Snowy Mountain is a free browser escape game made with Claude: solve lantern puzzles and avoid the yamauba. Our play notes and score.
+- [Splice the Night: Dream Office Game Made with Claude](https://nekoarcade.com/games/splice-the-night): Splice the Night is a free pixel-art browser puzzle made with Claude Code where you edit Mira's dreams at a night desk. Includes our play notes and ratings.
+- [Swingverse Game: 3D Swinging Parkour Made with GPT-6.3 Astra](https://nekoarcade.com/games/swingverse): Swingverse browser game review: Jake Fitzgerald's open-world 3D city swinging game made with GPT-6.3 Astra. Controls, maps, racing tips and AI play notes.
+- [Tamagolabo: Creature Hatching Game Made with Claude Code](https://nekoarcade.com/games/tamagolabo): Tamagolabo is a free browser game made with Claude Code: hatch strange creatures, upgrade your lab and send teams exploring. Our play notes and score.
+- [We Are Car Carriers: Car Loading Sim Made with Claude Code](https://nekoarcade.com/games/we-are-car-carriers): We Are Car Carriers is a free browser simulator made with Claude Code: load and secure cars on a carrier truck step by step. Our notes and score.
+- [WOBBLY CUP: Physics Football Game Made with Claude](https://nekoarcade.com/games/wobbly-cup-yamamu): WOBBLY CUP is a free browser physics football game made with Claude: one-on-one matches with floppy players. Our play notes after four matches.
+- [Wool done!: Counting-Sheep Sleep Game (Claude & Gemini)](https://nekoarcade.com/games/wool-done): Wool done! is a free counting-sheep browser game made with Claude and hand-cleaned Gemini art: breed sheep, unlock 54 sleep facts. Includes play notes.
+- [Zestville: Lemonade Stand Game Made with Claude](https://nekoarcade.com/games/zestville): Zestville is a free browser lemonade stand game made with Claude: buy stock for the weather, set prices and grow the stand over 14 days. Our notes and score.
+- [GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade](https://nekoarcade.com/gpt-6-3-astra-games): Browser games made with GPT-6.3 Astra, picked from the authors' own posts, with links to play on their pages. Not affiliated with OpenAI.
+- [How We Pick and Rate AI Games | Neko Arcade](https://nekoarcade.com/how-we-rate): How Neko Arcade picks AI browser games, plays them, and scores fun, polish, phone play, and AI use.
+- [AIゲーム｜ブラウザで遊べるAI製ゲーム - Neko Arcade](https://nekoarcade.com/ja): Claudeなどで作られたAIゲームをブラウザで遊べるサイト。インストール不要・無料で、遊んだ作品だけ点をつけています。
+- [おすすめAIゲームランキング - Neko Arcade](https://nekoarcade.com/ja/best): 実際に遊んだAIゲームの高評価ランキング。おもしろさ、完成度、スマホ、AIの使い方の4項目で採点しています。
+- [Claudeで作ったAIゲーム - Neko Arcade](https://nekoarcade.com/ja/claude-games): Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。
+- [掲載・削除の依頼とお問い合わせ - Neko Arcade](https://nekoarcade.com/ja/contact): AIゲームの紹介、不具合の報告、掲載停止の依頼はこちら。作者からの削除依頼はその日のうちに対応します。
+- [Aftershock｜GPT-6.3 Astraで作った3D都市破壊ブラウザゲーム - Neko Arcade](https://nekoarcade.com/ja/games/aftershock): AftershockはMatt ShumerさんがGPT-6.3 Astraで作り、Spawnで公開している3D都市破壊ゲーム。ブラウザで遊べます。操作方法、武器、モード、AIによる試遊レビューをまとめました。
+- [Bee Positive｜ミツバチの花粉配達ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/bee-positive): Bee PositiveはClaudeで作られた無料のブラウザゲーム。ミツバチになって花粉を届け、ダジャレで雨雲を虹に変えます。試遊メモと評価つき。
+- [ChemiPath｜分子合成の化学工場パズル - Neko Arcade](https://nekoarcade.com/ja/games/chemipath): ChemiPathはreadmasterが主にCodex（一部はOpusの可能性）で制作した無料の化学工場パズル。全10面で鉱脈から元素を運び分子を合成します。試遊メモと評価つき。
+- [Cinderwatch｜Claude Fable 5.2で作ったタワーディフェンス - Neko Arcade](https://nekoarcade.com/ja/games/cinderwatch): CinderwatchはClaude Fable 5.2で作られた無料のブラウザ用タワーディフェンス。弓兵や大砲、嵐の塔でのろしを守ります。プレイメモと評価をまとめました。
+- [COLA BREAK:SHAKE ＆ SHOT｜コーラを振って撃つ防衛シューティング - Neko Arcade](https://nekoarcade.com/ja/games/cola-break-shake-shot): COLA BREAK:SHAKE ＆ SHOTはAntigravityやGemini 3.1 Flash Image、Stable Diffusion、Sunoなどで制作された無料のブラウザ防衛シューティング。マウスを振って圧力をため泡で敵を倒します。試遊メモと評価つき。
+- [Due Shift｜Claude Codeで作った家計シミュレーション - Neko Arcade](https://nekoarcade.com/ja/games/due-shift): Due ShiftはClaude Codeで作られた無料のブラウザゲーム。30日間の支払い、貯金、カードの買い物を組み立てて、締め日で借金がどう変わるかを体験できます。
+- [Fill to the Line｜ワンボタンお茶注ぎゲーム - Neko Arcade](https://nekoarcade.com/ja/games/fill-to-the-line): Fill to the LineはClaude Code制作の無料ワンボタンブラウザゲーム。流れるカップの2本の点線の間へお茶を注ぎます。試遊メモと評価つき。
+- [Galatea — Neptune VI｜海王星の衛星探索ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/galatea-neptune-vi): Galatea — Neptune VIはClaude Codeで作られた無料の宇宙探索ブラウザゲーム。海王星の衛星をバギーやジェットパックで巡ります。試遊メモと評価つき。
+- [Grandma's Tech Support｜おばあちゃんのパソコン相談 - Neko Arcade](https://nekoarcade.com/ja/games/grandmas-tech-support): Grandma's Tech SupportはClaude Codeで作られた無料のブラウザパズル。おばあちゃんから届く6件のパソコン相談を解決します。プレイメモと評価です。
+- [HAPPY BIRTHDAY THE EARTH!!!｜地球史を辿るろうそく消しクリッカー - Neko Arcade](https://nekoarcade.com/ja/games/happy-birthday-the-earth): HAPPY BIRTHDAY THE EARTH!!!はryokucha-yunomi氏がKIROとGeminiで制作した無料ブラウザクリッカー。冥王代から現代までのろうそくを吹き消しながら地球史を辿れます。試遊メモと評価つき。
+- [HEIR GUITAR｜世代をつなぐロック放置ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/heir-guitar): HEIR GUITARはClaudeとGeminiで作られた無料のブラウザ放置ゲーム。世代ごとにロッカーを育ててギターを受け継ぎます。プレイメモと評価です。
+- [HUMANOID ZERO｜30体ボス連戦3Dアクション - Neko Arcade](https://nekoarcade.com/ja/games/humanoid-zero): HUMANOID ZEROはnekodamanがCodexとClaude Codeで制作した無料3Dボス連戦アクション。30体のボス、無敵ダッシュと見切り、練習モード搭載。試遊メモと評価つき。
+- [Ikuta '73｜1973年夏の庭歩き・草刈りシム - Neko Arcade](https://nekoarcade.com/ja/games/ikuta-73): Ikuta '73はClaude Code (Opus 5)とGrok Buildで制作された無料のブラウザ一人称シム。1973年夏の川崎で日差しと体力をやりくりします。試遊メモと評価つき。
+- [Jack-o’-Lantern Drop｜カボチャ＆ルタバガ合成 - Neko Arcade](https://nekoarcade.com/ja/games/jack-o-lantern-drop): Jack-o’-Lantern DropはnekodamanがClaude Codeのみで制作した無料物理合成パズル。カボチャとルタバガの2系統を育ててランタンを灯します。試遊メモと評価つき。
+- [人生ビルダー｜Claude Codeで作った人生シミュレーション - Neko Arcade](https://nekoarcade.com/ja/games/jinsei-builder): 人生ビルダーはClaude Codeで作られた無料のブラウザ人生シミュレーション。成長し、仕事を選び、投資してマイホームを買います。プレイメモと評価です。
+- [ちいさな勇者のダンジョン｜ターン制ローグライク - Neko Arcade](https://nekoarcade.com/ja/games/little-heros-dungeon-asobiai): ちいさな勇者のダンジョンはClaude Codeで作られた無料のブラウザローグライク。マス目のダンジョンを探索し、アイテムを集めて深く潜ります。プレイメモと評価です。
+- [モンキュペ｜Claude Codeで作ったモンスター育成RPG - Neko Arcade](https://nekoarcade.com/ja/games/monkyupe): モンキュペはClaude Codeで作られた無料のブラウザ育成RPG。畑で作物を育て、モンスターを鍛えてダンジョンに挑みます。プレイメモと評価です。
+- [なんでもキャノン｜家電も家具も撃ち込む物理積み上げゲーム - Neko Arcade](https://nekoarcade.com/ja/games/nandemo-cannon-asobiai): なんでもキャノンはChatGPT・Codex・Godotで作られた無料のブラウザ物理ゲーム。15個の家具や家電を大砲で枠内に積んで得点を競います。試遊メモと評価つき。
+- [NEON PINBALL｜Claude Codeで作ったブラウザピンボール - Neko Arcade](https://nekoarcade.com/ja/games/neon-pinball-hide): NEON PINBALLはClaude Codeで作られた無料のブラウザピンボール。ミッションをこなし、コンボをつないでランクアップします。プレイメモと評価です。
+- [Neuro-Market｜サイバーパンク夢露店シム - Neko Arcade](https://nekoarcade.com/ja/games/neuro-market): Neuro-MarketはClaude CodeとChatGPTで制作された無料のRedot製サイバーパンク経営ブラウザゲーム。夢カセットを洗浄して売り、取締りの熱度を100未満に抑えます。試遊メモと評価つき。
+- [Pop it to the Moon!｜ワンボタンのポップコーン育成ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/pop-it-to-the-moon): Pop it to the Moon!はClaudeで制作された無料のワンボタン・ブラウザゲーム。長押しでポップコーンを弾けさせ、街や月まで埋め尽くします。試遊メモと評価つき。
+- [PRISM TOWER｜色で守るタワーディフェンス - Neko Arcade](https://nekoarcade.com/ja/games/prism-tower-yamamu): PRISM TOWERはClaudeで作られた無料のブラウザ用タワーディフェンス。4色の塔で敵の弱点を突きます。プレイメモと評価をまとめました。
+- [Prompt Panic｜AIになって注文をさばくゲーム - Neko Arcade](https://nekoarcade.com/ja/games/prompt-panic): Prompt PanicはClaudeで作られた無料のブラウザゲーム。AIになって絵や詩の注文に応え、まずい依頼は断ります。プレイメモと評価をまとめました。
+- [RITSU: FIRST MIX｜音楽×オートチェス - Neko Arcade](https://nekoarcade.com/ja/games/ritsu-first-mix): RITSU: FIRST MIXはこぐわらのAIゲーム開発部による無料の音楽×オートチェス。ユニット編成で曲を作りDJバトルに挑みます。試遊メモと評価つき。
+- [SANTA ESCAPE — サンタは かえれない｜ドット絵ホラー脱出 - Neko Arcade](https://nekoarcade.com/ja/games/santa-escape): SANTA ESCAPE — サンタは かえれないはClaude Codeで作られた無料のドット絵ホラー脱出。停電した家からサンタが脱出を図ります。試遊メモと評価つき。
+- [Sketching Fish｜クレヨン画のリズム釣りゲーム - Neko Arcade](https://nekoarcade.com/ja/games/sketching-fish): Sketching FishはClaudeとGoogle Geminiで制作された無料のブラウザ釣りゲーム。コード描きのクレヨン湖でリズムに合わせて魚を釣ります。試遊メモと評価つき。
+- [Sleepwalk Stage｜舞台装置を操る夢遊パズルゲーム - Neko Arcade](https://nekoarcade.com/ja/games/sleepwalk-stage): Sleepwalk StageはClaudeを相棒に制作された無料のブラウザパズル。落とし戸や衝立、昇降台を操作して夢遊状態の俳優をベッドへ導きます。試遊メモと評価つき。
+- [雪山からの脱出｜Claudeで作ったドット絵脱出ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/snow-mountain-escape-dipper): 雪山からの脱出はClaudeで作られた無料のブラウザ脱出ゲーム。灯ろうの謎を解き、山姥から逃げます。プレイメモと評価をまとめました。
+- [Splice the Night｜夢の編集窓口ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/splice-the-night): Splice the NightはClaude Code制作の無料ピクセルアート夢編集ゲーム。手がかりを読んで来客を選び、5夜の夢を紡ぎます。試遊メモと評価つき。
+- [Swingverse｜GPT-6.3 Astraで作った3Dスイングブラウザゲーム - Neko Arcade](https://nekoarcade.com/ja/games/swingverse): SwingverseはJake FitzgeraldさんがGPT-6.3 Astraで作った、街をスイングで飛び回る3Dブラウザゲーム。操作方法、マップ、レースのコツ、AIによる試遊レビューをまとめました。
+- [タマゴラボ｜Claude Codeで作ったふしぎ生物の育成ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/tamagolabo): タマゴラボはClaude Codeで作られた無料のブラウザ育成ゲーム。ふしぎな生き物をかえし、研究所を強化して探索へ。プレイメモと評価をまとめました。
+- [We Are Car Carriers｜キャリアカー積み込みシミュレーター - Neko Arcade](https://nekoarcade.com/ja/games/we-are-car-carriers): We Are Car CarriersはClaude Codeで作られた無料のブラウザシミュレーター。キャリアカーに車を一台ずつ積んで固定します。プレイメモと評価です。
+- [WOBBLY CUP｜ドタバタ物理サッカー - Neko Arcade](https://nekoarcade.com/ja/games/wobbly-cup-yamamu): WOBBLY CUPはClaudeで作られた無料のブラウザ物理サッカー。ふにゃふにゃの選手で1対1の試合をします。4試合遊んだプレイメモです。
+- [Wool done!｜睡眠段階を巡る羊数えドット絵ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/wool-done): Wool done! (a counting sheep game)はClaudeのコードとGemini原案＋手描きドット絵で制作された無料ブラウザゲーム。羊を育て悪い考えを追い払い、54の睡眠豆知識を集めます。試遊メモと評価つき。
+- [Zestville｜Claudeで作ったレモネード屋台経営 - Neko Arcade](https://nekoarcade.com/ja/games/zestville): ZestvilleはClaudeで作られた無料のブラウザゲーム。天気に合わせて仕入れ、値段を決めて、14日間でレモネード屋台を育てます。プレイメモと評価です。
+- [GPT-6.3 Astra ゲーム｜ブラウザで遊べる作品 - Neko Arcade](https://nekoarcade.com/ja/gpt-6-3-astra-games): GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。作者の公開ページで遊べます。OpenAIとは関係のない非公式サイトです。
+- [収録と評価の方法 - Neko Arcade](https://nekoarcade.com/ja/how-we-rate): Neko ArcadeのAIゲームの選び方、4項目の採点基準、紹介文の書き方、作者のページで遊ぶ作品について。
+- [新着AIゲーム - Neko Arcade](https://nekoarcade.com/ja/new): Neko Arcadeに追加した最新のAIゲーム一覧。起動できる作品だけを、新しい順に並べて載せています。
+- [New AI Browser Games | Neko Arcade](https://nekoarcade.com/new): Latest AI browser games added to Neko Arcade, newest first. Every game is checked to load.
+
+## About
+
+- [Copyright and Removal Requests | Neko Arcade](https://nekoarcade.com/copyright): Ask Neko Arcade to remove a game, screenshot, or text you own. Valid requests are handled the same day.
+- [著作権と掲載停止の依頼 - Neko Arcade](https://nekoarcade.com/ja/copyright): ご自身のゲーム・画像・文章をNeko Arcadeから外したいときの依頼方法。確認できた依頼はその日のうちに対応します。
+- [プライバシーポリシー - Neko Arcade](https://nekoarcade.com/ja/privacy): Neko Arcadeで記録する情報、評価やコメントの扱い、外部ゲームサイトの読み込み、データ削除の依頼方法について。
+- [利用規約 - Neko Arcade](https://nekoarcade.com/ja/terms): Neko Arcadeの利用規約。ゲームの権利は作者にあること、コメント・評価のルール、免責事項について。
+- [Privacy Policy | Neko Arcade](https://nekoarcade.com/privacy): What Neko Arcade logs when you browse, rate, or comment, plus third-party game embeds and data deletion.
+- [Terms of Use | Neko Arcade](https://nekoarcade.com/terms): Terms for using Neko Arcade: game ownership, comment and rating rules, and site limits.

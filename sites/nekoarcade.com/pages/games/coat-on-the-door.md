@@ -97,6 +97,14 @@
     "tab": "",
     "h1": "Coat on the Door",
     "lead": "Wake at 3 AM in a fog-stretched bedroom with only a wind-up torch, pulsing light at looming figures until they shrink back into a coat on the carpet.",
+    "crumb": {
+      "href": "/claude-games",
+      "text": "Claude games"
+    },
+    "related_more": {
+      "href": "/claude-games",
+      "text": "More games made with Claude"
+    },
     "cover_alt": "Screenshot of Coat on the Door",
     "play_label": "Play on itch.io",
     "embed_note": "Plays on CocolitoCollective's itch.io page. We link to the original instead of copying it.",
