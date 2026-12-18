@@ -406,3 +406,10 @@ test('页头 Vibe coded 入口：不运行脚本时，非当前页默认收起�
     win.close();
   }
 });
+
+test('赞助区 <details class="sp">：去掉全局 details 的外框（收起时不出现双层框），表单自带边框和内边距，展开后保留收起按钮', () => {
+  const tpl = read(join(site, 'theme/submit.html'));
+  assert.match(tpl, /\.sub \.sp\{[^}]*border:0/, 'submit.html 的 .sub .sp 要去掉全局 details 的边框');
+  assert.match(tpl, /\.sub \.sp>form\{[^}]*padding:16px/, 'submit.html 的赞助表单要有内边距');
+  assert.doesNotMatch(tpl, /\.sp\[open\]>summary\{display:none/, '展开后要保留收起按钮');
+});
