@@ -62,7 +62,9 @@ var NK = (function () {
 // 收藏和最近打开（事项 351 第 1B 批，英日；中文页没有抽屉模板，这段不跑）：只存在这个浏览器的 localStorage，不发请求、不进网址。
 // 只记「点开始玩站内游戏」和「点外链去玩」（带 data-go 的按钮和链接），单纯打开详情页不记；外站游戏只说「打开过」。
 // 两份都最多 50 条、去重；读出来先去重限长（坏 JSON、旧格式当空或取 id），索引读到后只留索引里还在的游戏。
-// 写不进去（隐私模式、空间满）就提示，不假装存好；收藏满了先提示，不挤掉旧的；最近打开满了挤掉最旧的一条并提示
+// 索引按 ID 查用无原型对象（constructor、toString 这类名字不会被当成游戏）；读写本机存储只走 raw / put，浏览器拒绝访问时当空列表。
+// 写不进去（隐私模式、空间满）就提示，不假装存好；收藏满了先提示，不挤掉旧的；
+// 最近打开要挤掉一条之前先按索引去掉已下架的（没读过就读一次），真满了才挤掉最旧的一条并提示
 (function () {
   var d = document, tpl = d.querySelector('template[data-sv]');
   if (!tpl) return;
@@ -70,31 +72,28 @@ var NK = (function () {
   var T = function (k) { return tpl.getAttribute('data-t-' + k) || ''; };
   var opener = d.querySelector('[data-sv-open]'), BM = opener.querySelector('svg').outerHTML, esc = NK.esc;
   var dlg = null, tab = 0, rows = null, src = tpl.getAttribute('data-src'), toast = null, tt = 0;
+  function raw(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function get(k) {
     var v = [], out = [];
-    try { v = JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) {}
+    try { v = JSON.parse(raw(k) || '[]'); } catch (e) {}
     (Array.isArray(v) ? v : []).forEach(function (x) {
       var id = x && typeof x === 'object' ? x.id : x;
       if (typeof id === 'string' && id && out.indexOf(id) < 0 && (!rows || rows[id])) out.push(id);
     });
     return out.slice(0, MAX);
   }
-  function index(r) { rows = {}; r.forEach(function (g) { rows[g.id] = g; }); }
+  function index(r) { rows = Object.create(null); r.forEach(function (g) { if (g && typeof g.id === 'string') rows[g.id] = g; }); }
   function put(k, v) { try { var s = JSON.stringify(v); localStorage.setItem(k, s); return localStorage.getItem(k) === s; } catch (e) { return false; } }
-  // 提示条：几秒后收起；去外站玩时（新标签页打开）等访客回到这一页再开始计时，回来能看到
+  // 提示条：页面看得见时显示 6 秒后收起；页面转到后台（去外站玩开了新标签页）就停表，回到这一页重新完整显示 6 秒
+  function later() { clearTimeout(tt); if (!d.hidden) tt = setTimeout(function () { toast.textContent = ''; }, 6000); }
   function say(t) {
     if (dlg && dlg.open) { q('[data-sv-msg]').textContent = t; return; }
-    if (!toast) { toast = d.createElement('p'); toast.className = 'sv-toast'; toast.setAttribute('role', 'status'); d.body.appendChild(toast); }
+    if (!toast) {
+      toast = d.createElement('p'); toast.className = 'sv-toast'; toast.setAttribute('role', 'status'); d.body.appendChild(toast);
+      d.addEventListener('visibilitychange', function () { if (toast.textContent) later(); });
+    }
     toast.textContent = t;
-    clearTimeout(tt);
-    tt = setTimeout(function () {
-      if (!d.hidden) { toast.textContent = ''; return; }
-      d.addEventListener('visibilitychange', function back() {
-        if (d.hidden) return;
-        d.removeEventListener('visibilitychange', back);
-        tt = setTimeout(function () { toast.textContent = ''; }, 6000);
-      });
-    }, 6000);
+    later();
   }
   function paint() {
     var s = get(KS), n = opener.querySelector('[data-sv-n]');
@@ -121,6 +120,12 @@ var NK = (function () {
     return false;
   }
   function record(id) {
+    var r = get(KR);
+    // 要挤掉一条之前，先按索引去掉已下架的再算（没读过索引就读一次；读不到按现有的算）
+    if (!rows && r.indexOf(id) < 0 && r.length >= MAX) { NK.load(src).then(function (x) { index(x); write(id); }, function () { write(id); }); return; }
+    write(id);
+  }
+  function write(id) {
     var r = get(KR), full = r.indexOf(id) < 0 && r.length >= MAX;
     if (!put(KR, [id].concat(r.filter(function (x) { return x !== id; })).slice(0, MAX))) say(T('rfail'));
     else if (full) say(T('rfull').replace('{n}', MAX));
@@ -158,7 +163,7 @@ var NK = (function () {
   function render() {
     var ids = get(tab ? KR : KS), ns = get(KS).length, panel = dlg.querySelectorAll('[role=tabpanel]')[tab];
     // 读到索引后把已下架、重复的从存储里清掉（数量、空状态、剩余名额都按清理后的算）
-    if (rows) [KS, KR].forEach(function (k) { var c = get(k); if (localStorage.getItem(k) != null && JSON.stringify(c) !== localStorage.getItem(k)) put(k, c); });
+    if (rows) [KS, KR].forEach(function (k) { var c = get(k), v = raw(k); if (v != null && JSON.stringify(c) !== v) put(k, c); });
     if (rows) paint();
     var list = panel.querySelector('[data-sv-list]'), load = q('[data-sv-load]'), err = q('[data-sv-err]');
     q('[data-sv-c]').textContent = ns ? ' (' + ns + ')' : '';
@@ -554,7 +559,8 @@ var NK = (function () {
     Array.prototype.forEach.call(bk.querySelectorAll('[data-code]'), function (c) { codes[c.getAttribute('data-code')] = c; c.hidden = true; });
     Array.prototype.forEach.call(bk.querySelectorAll('[data-copy]'), function (b) {
       var code = codes[b.getAttribute('data-copy')], ta = code.querySelector('textarea'), msg = b.nextElementSibling, t = 0;
-      function fail() { clearTimeout(t); msg.textContent = ''; bad.textContent = bk.getAttribute('data-fail'); bad.hidden = false; code.hidden = false; ta.focus(); ta.select(); }
+      // 失败时两个按钮旁的「已复制」都清掉（先复制 HTML 成功、再复制 Markdown 失败，不留 HTML 那条）
+      function fail() { clearTimeout(t); Array.prototype.forEach.call(bk.querySelectorAll('[data-copy]'), function (x) { x.nextElementSibling.textContent = ''; }); bad.textContent = bk.getAttribute('data-fail'); bad.hidden = false; code.hidden = false; ta.focus(); ta.select(); }
       function ok() { bad.hidden = true; msg.textContent = bk.getAttribute('data-ok'); clearTimeout(t); t = setTimeout(function () { msg.textContent = ''; }, 4000); }
       b.addEventListener('click', function () {
         if (!navigator.clipboard) return fail();
