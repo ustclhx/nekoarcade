@@ -64,12 +64,12 @@
   if (!row) return;
   var placed = false;
   function fadeOnly() { row.classList.toggle('tabs-fade', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }
-  // Vibe coded 入口：页头一行放不下时先收起（按实际宽度量，字体加载后、窗口变化时重量）；正在看这一页时不收
+  // Vibe coded 入口：样式里默认收起，这里按实际宽度量过、放得下才显示（字体加载后、窗口变化时重量）；正在看这一页时一直显示
   var vibe = row.querySelector('.tab-vibe:not([aria-current])');
   function fit() {
     if (!vibe) return;
-    vibe.hidden = false;
-    if (row.scrollWidth > row.clientWidth + 1) vibe.hidden = true;
+    vibe.classList.add('tab-fit');
+    if (row.scrollWidth > row.clientWidth + 1) vibe.classList.remove('tab-fit');
   }
   function update() {
     fit();

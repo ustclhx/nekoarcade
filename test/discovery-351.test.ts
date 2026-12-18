@@ -391,3 +391,18 @@ test('专题链接：全名的后半段（带前导空格）不能直接放在 f
     }
   }
 });
+
+test('页头 Vibe coded 入口：不运行脚本时，非当前页默认收起（脚本量过宽度才显示），当前页照常显示', { skip }, () => {
+  const css = read(join(site, 'theme/style.css'));
+  for (const p of ['/', '/ja', '/new', '/ja/games/due-shift', '/vibe-coded-games', '/ja/vibe-coded-games']) {
+    // 引擎把 style.css 内联进网页；按访客浏览器不跑脚本时的样子算样式
+    const html = rendered!.html.get(p)!;
+    const win = new JSDOM(html.includes(css.slice(0, 200)) ? html : html.replace('</head>', `<style>${css}</style></head>`), { pretendToBeVisual: true }).window;
+    const a = win.document.querySelector('.tabs a.tab-vibe')!;
+    assert.ok(a, `${p} 页头没有 Vibe coded 入口`);
+    const current = a.hasAttribute('aria-current');
+    assert.equal(current, /vibe-coded-games$/.test(p), p);
+    assert.equal(win.getComputedStyle(a).display === 'none', !current, `${p}：Vibe coded 入口${current ? '是当前页，要照常显示' : '不是当前页，脚本量过宽度之前要收起（style.css 的 .tab-vibe:not(.tab-fit)）'}`);
+    win.close();
+  }
+});

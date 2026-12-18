@@ -64,6 +64,8 @@ h3{font-size:18px;font-weight:700}
   .h1-head{display:block}
 }
 .tabs a[aria-current]{border-bottom-color:var(--accent);color:var(--accent)}
+/* Vibe coded 入口默认收起：主题脚本量过宽度、放得下才加 .tab-fit 显示；脚本没跑时首屏不会露出半截。当前页不收 */
+.tabs a.tab-vibe:not([aria-current]):not(.tab-fit){display:none}
 
 /* intro */
 .intro{padding-top:32px;padding-bottom:24px}
