@@ -396,7 +396,7 @@ input,textarea,select{font:16px/1.5 var(--body);color:var(--ink);background:var(
 .tb.searching .tb-t,.tb.searching .tb-fb{display:none}.tb.searching .tb-done{display:inline-flex;align-items:center}
 .tb-p{display:none}
 .tb-p.open{display:grid;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:21;max-height:85dvh;overflow:auto;background:var(--panel);border-top:2px solid var(--line);padding:8px 16px calc(16px + env(safe-area-inset-bottom))}
-.tb-bd{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45)}
+.tb-bd{position:fixed;inset:0;z-index:20;background:#000;opacity:.45}
 .tb-ph{display:flex;align-items:center;justify-content:space-between;margin:0;font-family:var(--head);font-size:20px}
 .tb-c{width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:26px;cursor:pointer}
 .tb-p label{display:grid;gap:4px;font-size:14px;font-weight:600}
@@ -427,7 +427,7 @@ input,textarea,select{font:16px/1.5 var(--body);color:var(--ink);background:var(
 
 /* 掲載徽章：预览只换衬底，徽章本身不透明 */
 .bk{display:grid;gap:12px;justify-items:start}
-.bk-prev{padding:16px 24px;background:#fff;border:2px solid var(--line);border-radius:var(--r)}
+.bk-prev{padding:16px 24px;background:#ffffff;border:2px solid var(--line);border-radius:var(--r)}
 .bk-prev[data-bg=dark]{background:#0b1020}
 .bk-bg{display:flex;gap:8px;flex-wrap:wrap}
 .bk-code{display:grid;gap:4px;width:100%;font-size:14px;font-weight:600}

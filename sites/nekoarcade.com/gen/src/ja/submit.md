@@ -1,7 +1,7 @@
 ---
 {
   "title": "ゲームの掲載申請 - Neko Arcade",
-  "description": "AIで作った無料ブラウザゲームを募集しています。作者が使用したAIを公開している作品が対象です。",
+  "description": "AIで作った無料ブラウザゲームの掲載申請を受け付けています。作者が使用したAIを公開している作品が対象です。",
   "kind": "page",
   "status": "ready",
   "template": "submit.html",
