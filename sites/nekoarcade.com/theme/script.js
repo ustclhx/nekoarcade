@@ -142,7 +142,7 @@ var NK = (function () {
   });
   d.addEventListener('auxclick', function (e) { var g = e.button === 1 && e.target.closest && e.target.closest('[data-go]'); if (g) record(g.getAttribute('data-go')); });
   window.addEventListener('storage', function () { paint(); if (dlg && dlg.open) render(); });
-  // 站内游戏：播放器每次进入 loading（点开始、直接点全屏、重试）都算一次启动，不只认开始按钮
+  // 站内游戏：播放器进入 loading（点开始或直接点全屏）算一次启动，不只认开始按钮。页面上的重试按钮只重新加载详情页，下一次启动才记
   var stage = d.querySelector('[data-go-frame]'), was = '';
   if (stage && window.MutationObserver) new MutationObserver(function () {
     var now = stage.getAttribute('data-gf-state') || '';
