@@ -21,6 +21,7 @@ interface Play {
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
   played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
+  genres?: string[]; // 玩法：GENRES 里的 1～2 个，逐款人工判断（首页筛选用）
 }
 interface Review {
   added: string; // 收录日期 YYYY-MM-DD
@@ -49,6 +50,7 @@ for (const f of ['catalog-en.jsonl', 'catalog-ja.jsonl']) {
 // 每款一份：gen/reviews/<id>.json（卡片概括、收录日期、详情页文字）
 const reviews = Object.fromEntries(readdirSync(join(here, 'reviews')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(here, 'reviews', f), 'utf8'))])) as Record<string, Review>;
 const ui = JSON.parse(readFileSync(join(here, 'ui.json'), 'utf8')) as Record<Lang, Record<string, string>>;
+const badgeImg = JSON.parse(readFileSync(join(here, 'badges', 'badges.json'), 'utf8')) as Record<'en' | 'ja', string>;
 const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string; card?: string }>;
 // 卡片和详情页用的封面：本站存好的那份优先（gen/covers.ts），没有就空着走占位，不盗链
 const coverOf = (id: string) => covers[id]?.src ?? '';
@@ -73,6 +75,17 @@ const MODELS = [
   { group: 'astra', path: '/gpt-6-3-astra-games', name: 'GPT-6.3 Astra' },
 ];
 const groupOf = (r: Review, group: string) => r.group?.includes(group) ?? false;
+// 玩法固定 7 类（事项 351，saas总管 12-18 定）：每款 1～2 个，写在收录表 genres；显示名在 gen/ui.json 的 g_<值>
+const GENRES = ['action', 'puzzle', 'arcade', 'sim', 'casual', 'roguelike', 'escape'] as const;
+// 首页筛选的 AI 模型组：Claude、Astra 按短评 group；OpenAI 系、Gemini 按收录表 model（作者原话）
+const FILTER_MODELS = [
+  { v: 'claude', test: (e: Entry) => groupOf(e.r, 'claude') },
+  { v: 'openai', test: (e: Entry) => /ChatGPT|Codex|OpenAI|GPT(?!-6\.3 Astra)/.test(e.p.model) },
+  { v: 'gemini', test: (e: Entry) => /Gemini|Nano Banana|Antigravity/i.test(e.p.model) },
+  { v: 'astra', test: (e: Entry) => groupOf(e.r, 'astra') },
+];
+// 卡片小标、首页工具条、徽章只给英文和日文（中文页保持原样）
+const TAGGED = (l: Lang) => l !== 'zh';
 
 // score：只有试玩过（played: true）的才有编辑分，没试玩的是空字符串
 interface Entry { id: string; p: Play; r: Review; score: string; no: string; played: boolean; pop: number }
@@ -99,6 +112,9 @@ for (const [id, r] of Object.entries(reviews)) {
     if (isRecording(p.url)) throw new Error(`${id} 归在 astra 页，但游戏地址 ${p.url} 是录屏：只收能在浏览器直接玩的，把 url 换成可玩的游戏页，没有就别收`);
   }
   if (p.status !== 'ok') throw new Error(`${id} 收录状态是 ${p.status}，不能上卡片`);
+  const gs = p.genres ?? [];
+  if (gs.length < 1 || gs.length > 2 || new Set(gs).size !== gs.length || gs.some((g) => !(GENRES as readonly string[]).includes(g)))
+    throw new Error(`${id} 的 genres 写的是 ${JSON.stringify(p.genres)}：在收录表写 1～2 个，只能是 ${GENRES.join('、')}（逐款看标题、作者简介和试玩记录判断）`);
   const played = p.played === true && !!p.scores;
   if (!played && p.scores) throw new Error(`${id} 没标已试玩却有编辑分`);
   entries.push({ id, p, r, score: played ? overall(p.scores!) : '', no: '', played, pop: p.community?.rating_count ?? 0 });
@@ -124,7 +140,19 @@ const card = (e: Entry, l: Lang) => ({
   cover: cardCoverOf(e.id), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
   // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
   ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
+  ...(TAGGED(l) ? { tags: tagsOf(e, l) } : {}),
 });
+// 卡片小标：在哪里玩（只按 frameOf）+ 手机（只认 mobile=yes）。直接外跳的卡标题已有 ↗，外部小标不再带箭头
+function tagsOf(e: Entry, l: Lang) {
+  const t = ui[l];
+  const on = !!(e.r.detail && frameOf(e));
+  return {
+    // 站内玩、手机的小标文字本身就说清了；外部小标的 ↗ 读屏念不清，换成一句说明
+    // 有站内详情、最终去外站玩的：小标带 ↗，读屏念「在作者的网站上玩」（窄屏放不下时样式藏起箭头）。直接外跳的卡标题已有 ↗，小标只写「外部」
+    on, play: on ? t.tag_on : t.tag_off, ...(!on && e.r.detail ? { play_sr: t.tag_off_sr, arrow: true } : {}),
+    ...(e.p.mobile === 'yes' ? { phone: t.tag_phone } : {}),
+  };
+}
 // 试玩过的按编辑分排在前；没试玩的排在后面，按社区评分人数
 const byScore = (a: Entry, b: Entry) => Number(b.played) - Number(a.played) || (+b.score || 0) - (+a.score || 0) || b.pop - a.pop || a.no.localeCompare(b.no);
 const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || b.no.localeCompare(a.no);
@@ -195,7 +223,9 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
 const uiFor = (l: Lang) => {
   // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
   // 招牌补充语（日文「ダウンロード不要」）只写进首页第一页的招牌，面包屑和侧栏分类链接按游戏单独写进 content。
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...common } = ui[l];
+  // 卡片小标、首页工具条、徽章的文字（tag_、t_、g_、m_、b_ 开头）只写进用到的地方
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
+  const common = Object.fromEntries(Object.entries(rest).filter(([k]) => !/^(tag|t|g|m|b)_/.test(k)));
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -218,7 +248,14 @@ function pagination(path: string, l: Lang, current: number, count: number) {
 const srcDir = join(here, 'src');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const LIST: Record<string, (l: Lang) => Entry[]> = {
-  '': () => [...entries].sort((a, b) => Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)),
+  // 首页（事项 351）：已放开收录的详情页排最前（按分数），接着是没放开但能站内玩的，让站内玩的全落在第 1 页；其余按分数。
+  // 中文首页保持原来的顺序
+  '': (l) => {
+    const tier = (e: Entry) => (released.has(e.id) ? 0 : l !== 'zh' && e.r.detail && frameOf(e) ? 1 : 2);
+    return [...entries].sort((a, b) => tier(a) - tier(b) || byScore(a, b));
+  },
+  // 专题页：精选 12 款已放开收录、玩过并打分的
+  '/vibe-coded-games': () => entries.filter((e) => released.has(e.id) && e.played).sort(byScore).slice(0, 12),
   // 模型页：短评 pin 写了这一页的按名次排在最前（头牌），其余照常按分数
   ...Object.fromEntries(MODELS.map((m) => {
     const rank = (e: Entry) => e.r.pin?.[m.group] ?? Infinity;
@@ -228,7 +265,7 @@ const LIST: Record<string, (l: Lang) => Entry[]> = {
   '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
 };
 const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];
-const TAB: Record<string, string> = { '': 'all', ...Object.fromEntries(MODELS.map((m) => [m.path, m.group])), '/new': 'new', '/best': 'best' };
+const TAB: Record<string, string> = { '': 'all', ...Object.fromEntries(MODELS.map((m) => [m.path, m.group])), '/new': 'new', '/best': 'best', '/vibe-coded-games': 'vibe' };
 for (const l of LANGS) {
   for (const f of walk(join(srcDir, l))) {
     const rel = pagePath(relative(join(srcDir, l), f));
@@ -256,12 +293,19 @@ for (const l of LANGS) {
         });
         content.board_all = `${PREFIX[l]}/best`;
         const models = MODELS.map((m) => ({ name: m.name, count: entries.filter((e) => groupOf(e.r, m.group)).length, href: `${PREFIX[l]}${m.path}` })).filter((m) => m.count > 0);
-        if (models.length >= 2) content.models = models;
+        // 英文、日文首页：搜索和筛选工具条取代「按模型找」（专题链接放进工具条）；中文首页照旧
+        if (TAGGED(l)) content.tools = toolsOf(l, models);
+        else if (models.length >= 2) content.models = models;
       }
     }
     // 普通页和法务页的 H1 读 content.h1（不能用带站名后缀的 title）
     if (!list && !content.h1) throw new Error(`${path} 缺 content.h1：页面大标题不能用带「- Neko Arcade」后缀的 title`);
     if (String(content.h1 ?? '').includes('Neko Arcade')) throw new Error(`${path} 的 H1 带了站名`);
+    if (local === '/submit') {
+      content.badge = badgeOf(l, PREFIX[l] || '/');
+      content.genres = GENRES.map((g) => ({ v: g, label: ui[l][`g_${g}`] }));
+    }
+    if (local === '/vibe-coded-games') content.all_link = { href: PREFIX[l] || '/', text: ui[l].more_all };
     if (!list || local === '/best' || list.length <= PAGE_SIZE) {
       if (list) content.cards = list.map((e) => card(e, l));
       write(path, { ...meta, content }, body);
@@ -312,6 +356,8 @@ for (const l of LANGS) {
       // 收录表 needs_webgpu=true 的才有：要支持 WebGPU 的浏览器（出处记在 needs_webgpu_source / needs_webgpu_quote）
       ...(e.p.needs_webgpu ? { tip: ui[l].webgpu_tip } : {}),
       takedown: `${PREFIX[l]}/contact`,
+      // 作者自取徽章：只给已放开收录的英日详情页，回链这一页的规范网址
+      ...(TAGGED(l) && released.has(e.id) ? { badge: badgeOf(l, `${PREFIX[l]}/games/${e.id}`) } : {}),
       g: {
         id: e.id, no: e.no, title: e.p.title, author: e.p.author, author_url: e.p.author_url, url: e.p.url, platform: platformName(e.p),
         model: modelText(e.r.model ?? e.p.model, l), model_src: sourceOf(e.p),
@@ -333,6 +379,60 @@ for (const l of LANGS) {
     if (frame) meta.game_id = gameIds[e.id] ?? '';
     write(`${PREFIX[l]}/games/${e.id}`, meta, d.body[l]);
   }
+}
+
+// 首页搜索和筛选的轻量索引（事项 351）：data/catalog/<语言>.json，push.ts 推到引擎公共存储，访客第一次用搜索或筛选时才读 /_d/catalog/<语言>。
+// 顺序就是首页默认顺序；卡片字段和模板 partials/card.html 一一对应（theme/script.js 照这个画卡片）
+const dataDir = join(site, 'data', 'catalog');
+rmSync(dataDir, { recursive: true, force: true });
+mkdirSync(dataDir, { recursive: true });
+for (const l of LANGS.filter(TAGGED)) {
+  const rows = LIST['']!(l).map((e) => {
+    const c = card(e, l);
+    return {
+      id: e.id, no: c.no, t: c.title, a: c.author, m: c.model, s: c.score, bs: c.basis, c: c.cover, ...(c.cover_pos ? { cp: c.cover_pos } : {}),
+      h: c.href, ...(c.external ? { x: 1, ext: c.ext } : {}), b: c.blurb, ...(c.source ? { src: c.source, srt: c.source_text } : {}),
+      ...(c.tags?.on ? { on: 1 } : {}), ...(e.r.detail ? { dt: 1 } : {}), ...(c.tags?.phone ? { ph: 1 } : {}),
+      g: e.p.genres, mg: FILTER_MODELS.filter((m) => m.test(e)).map((m) => m.v), d: e.r.added, pp: e.pop, ...(e.played ? { pl: 1 } : {}),
+    };
+  });
+  writeFileSync(join(dataDir, `${l}.json`), `{"value":[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`);
+}
+
+// 首页工具条的文字和选项（只在英文、日文首页）
+// 专题链接：桌面一行里只显示短名（Claude →），筛选面板和读屏用全名（Claude games →）
+function topicText(short: string, full: string) {
+  if (!full.startsWith(short)) throw new Error(`gen/ui.json 的专题全名「${full}」要以短名「${short}」开头`);
+  return { short, rest: full.slice(short.length) };
+}
+function toolsOf(l: Lang, models: { name: string; href: string }[]) {
+  const t = ui[l];
+  const pick = (k: string) => t[`t_${k}`]!;
+  return {
+    ...Object.fromEntries(['search', 'search_label', 'clear', 'done', 'here', 'phone', 'filters', 'close', 'model', 'all_models', 'genre', 'all_genres', 'sort', 'default', 'top', 'new', 'show', 'reset', 'count', 'count_one', 'more', 'fail', 'retry', 'none', 'clear_all', 'loading'].map((k) => [k, pick(k)])),
+    tag_on: t.tag_on, tag_off: t.tag_off, tag_off_sr: t.tag_off_sr, tag_phone: t.tag_phone, score_title: t.score_title,
+    src: l === 'ja' ? '/_d/catalog/ja' : '/_d/catalog/en',
+    models: FILTER_MODELS.map((m) => ({ v: m.v, label: t[`m_${m.v}`] })),
+    genres: GENRES.map((g) => ({ v: g, label: t[`g_${g}`] })),
+    // 专题真链接（随页面输出，不靠索引）：只放已上线的模型页
+    topics: MODELS.filter((m) => models.some((x) => x.href === `${PREFIX[l]}${m.path}`)).map((m) => ({ href: `${PREFIX[l]}${m.path}`, ...topicText(t[`tab_${m.group}_short`], t[`crumb_${m.group}`]) })),
+  };
+}
+
+// 掲載徽章：自托管 SVG（gen/badges/，asset_put 传成站点素材，地址记在 badges.json），回链 target（规范网址的路径）
+function badgeOf(l: Lang, target: string) {
+  const t = ui[l];
+  const img = badgeImg[l as 'en' | 'ja'];
+  const url = `https://nekoarcade.com${target === '/' ? '/' : target}`;
+  // 复制用的代码原样写进 <textarea>（模板用 {{{ }}} 不再转义）：引擎「抹掉特征」会把网页里的 /_a/ 换成本站的新名字，
+  // 作者贴到外站的地址要一直用素材的原地址，所以 /_a/ 的下划线写成字符引用，浏览器显示和复制出来的仍是 /_a/
+  const raw = (code: string) => code.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/\/_a\//g, '/&#95;a/');
+  const html = `<a href="${url}"><img src="https://nekoarcade.com${img}" alt="${t.b_alt}" width="240" height="44"></a>`;
+  const md = `[![${t.b_alt}](https://nekoarcade.com${img})](${url})`;
+  return {
+    html_raw: raw(html), md_raw: raw(md),
+    img, alt: t.b_alt, summary: t.b_summary, note: t.b_note, copy_html: t.b_html, copy_md: t.b_md, copied: t.b_copied, copy_fail: t.b_copy_fail, light: t.b_light, dark: t.b_dark, target: url,
+  };
 }
 
 const games = entries.filter((e) => e.r.detail && frameOf(e)).map((e) => ({ ...(gameIds[e.id] ? { id: gameIds[e.id] } : {}), title: e.p.title, iframe_url: frameOf(e), cover_url: coverOf(e.id), source: `${e.p.author} (${platformName(e.p)})` }));

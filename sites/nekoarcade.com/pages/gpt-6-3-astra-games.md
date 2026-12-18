@@ -41,7 +41,7 @@
       "on_site": "on {p}",
       "faq_h2": "Questions",
       "how_link": "How we pick and rate games",
-      "contact_link": "Submit or remove a game",
+      "contact_link": "Contact or remove a game",
       "privacy_link": "Privacy",
       "terms_link": "Terms",
       "copyright_link": "Copyright",
@@ -108,6 +108,10 @@
       "empty_list": "No games here yet.",
       "load_fail": "The game didn't load. Check your connection.",
       "retry": "Try again",
+      "tab_vibe": "Vibe coded",
+      "vibe_link": "Vibe-coded games",
+      "submit_link": "Submit a game",
+      "sponsor_link": "Sponsorship",
       "prefix": "",
       "home": "/"
     },
@@ -125,7 +129,13 @@
         "external": false,
         "platform": "Spawn",
         "ext": "on Spawn",
-        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox."
+        "blurb": "We rocketed a seven-story hotel until it collapsed and flooded the street in this 3D city destruction sandbox.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        }
       },
       {
         "no": "138",
@@ -139,7 +149,14 @@
         "external": false,
         "platform": "swingverse.app",
         "ext": "on swingverse.app",
-        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints."
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        }
       },
       {
         "no": "129",
@@ -155,7 +172,11 @@
         "ext": "on agoeldi.com",
         "blurb": "Roam St. Gallen, Switzerland: stroll the cathedral square, chat with locals, and drive a rally car through seven missions.",
         "source": "https://x.com/agoeldi/status/2131809366533865654",
-        "source_text": "Source: author's post"
+        "source_text": "Source: author's post",
+        "tags": {
+          "on": false,
+          "play": "Off-site"
+        }
       },
       {
         "no": "131",
@@ -171,7 +192,11 @@
         "ext": "on blackrain-last-district-7gz.tokengremlin.chatgpt.site",
         "blurb": "Fight off the infected with a rifle on a rainy night street in Europe. A zombie FPS made with GPT-6.3 Astra in 50 minutes, using 80 Blender-scripted models.",
         "source": "https://x.com/TokenGremlin/status/2131546330287784256",
-        "source_text": "Source: author's post"
+        "source_text": "Source: author's post",
+        "tags": {
+          "on": false,
+          "play": "Off-site"
+        }
       },
       {
         "no": "132",
@@ -188,7 +213,11 @@
         "ext": "on 1956.litbase.hu",
         "blurb": "Defend Budapest's Corvin Passage in November 1956 in this first-person wave shooter, made in one shot with GPT-6.3 Astra. Leaderboards, a history page, and English/Hungarian included.",
         "source": "https://x.com/bella_artur/status/2131719671632306414",
-        "source_text": "Source: author's post"
+        "source_text": "Source: author's post",
+        "tags": {
+          "on": false,
+          "play": "Off-site"
+        }
       },
       {
         "no": "133",
@@ -204,7 +233,11 @@
         "ext": "on heisei-game-castle.pages.dev",
         "blurb": "Six Japanese retro mini-games made in about an hour with GPT-6.3 Astra: three Heisei-era 2D classics (needle threading, bike running, train running) and three 3D Reiwa remakes, with live leaderboards.",
         "source": "https://x.com/jigyodebug/status/2131909098488975433",
-        "source_text": "Source: author's post"
+        "source_text": "Source: author's post",
+        "tags": {
+          "on": false,
+          "play": "Off-site"
+        }
       },
       {
         "no": "134",
@@ -220,7 +253,11 @@
         "ext": "on bubbbly.com",
         "blurb": "Walk into a seaside 7-Eleven with ¥2,000 and switch between day and night. The scene and characters were made with Blender and GPT-6.3 Astra.",
         "source": "https://x.com/ann_nnng/status/2131697001763148184",
-        "source_text": "Source: author's post"
+        "source_text": "Source: author's post",
+        "tags": {
+          "on": false,
+          "play": "Off-site"
+        }
       },
       {
         "no": "135",
@@ -237,7 +274,11 @@
         "ext": "on games.tslop.org",
         "blurb": "Pilot a small submarine past glowing coral, giant whales, and seafloor rings in this 3D underwater game made with GPT-6.3 Astra.",
         "source": "https://x.com/theo/status/2131472985521607127",
-        "source_text": "Source: author's post"
+        "source_text": "Source: author's post",
+        "tags": {
+          "on": false,
+          "play": "Off-site"
+        }
       },
       {
         "no": "136",
@@ -254,10 +295,14 @@
         "ext": "on stillwater-aquarium.vercel.app",
         "blurb": "Set up your own 3D aquarium: arrange plants, feed fish, keep the water clean, and breed new fish in a separate nursery tank. Made with GPT-6.3 Astra.",
         "source": "https://x.com/DeryaTR_/status/2131476340490580220",
-        "source_text": "Source: author's post"
+        "source_text": "Source: author's post",
+        "tags": {
+          "on": false,
+          "play": "Off-site"
+        }
       }
     ],
-    "modified": "2026-12-17"
+    "modified": "2026-12-18"
   },
   "noindex": false
 }

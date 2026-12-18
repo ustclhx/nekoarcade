@@ -27,6 +27,7 @@
 | play_notes | 试玩记录：玩法一句话、做到了哪一步、亮点、毛病、有没有出错（照实写） |
 | shots | 截图文件名（2 张） |
 | scores | { fun, polish, mobile, ai_use } 各 1～5，按评分标准打 |
+| genres | 玩法，1～2 个，只能是 action / puzzle / arcade / sim / casual / roguelike / escape（逐款看标题、作者简介和试玩记录人工判断；上卡片的都要写，首页筛选用） |
 | status | ok（玩满 5 分钟、已评分） / short（没玩满 5 分钟，不评分） / broken（打不开、玩不了） / skipped（不符合收录条件，写原因） |
 
 ## 试玩过的和只收集的（12-04 主人改定）

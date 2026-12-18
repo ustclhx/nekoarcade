@@ -22,6 +22,8 @@
   }
 }
 ---
+To list a new game, use the [submit form](/submit) instead.
+
 Use this form to suggest a game, report a problem or ask for removal. Replies appear below the form the next time you open this page in the same browser.
 
 - **Suggesting a game**: send the link to the page where the author published it. We list games whose authors say they used AI, that are free to play and that we can actually play.

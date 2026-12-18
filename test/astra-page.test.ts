@@ -13,7 +13,7 @@ const ui = JSON.parse(read(join(site, 'gen/ui.json'))) as Record<string, Record<
 type Card = { href: string; score: string; external: boolean; basis: string; source?: string; source_text?: string };
 type Meta = {
   title: string; description: string; noindex: boolean;
-  content: { h1: string; tab: string; translation_of?: string; cards: Card[]; models?: { name: string; href: string }[]; pagination?: { pages: { href: string }[] } };
+  content: { h1: string; tab: string; translation_of?: string; cards: Card[]; models?: { name: string; href: string }[]; tools?: { topics: { href: string }[] }; pagination?: { pages: { href: string }[] } };
 };
 const page = (pages: string, path: string) => parsePage(read(join(pages, pageFile(path)))).meta as Meta;
 const LANGS = { en: '', ja: '/ja', zh: '/zh' } as const;
@@ -90,6 +90,8 @@ const fake = (n: number, change: Record<string, unknown> = {}) => Array.from({ l
   const id = `astra-fixture-${String(i + 1).padStart(2, '0')}`;
   return { play: { ...fixture.play, id, title: `Astra Fixture ${i + 1}`, url: `${fixture.play.url}/${id}`, ...change }, review: fixture.review };
 });
+// 首页的模型入口：英文、日文在搜索和筛选工具条里（专题链接），中文仍是「按模型找」
+const modelLinks = (meta: Meta) => (meta.content.tools ? meta.content.tools.topics : meta.content.models)?.map((m) => m.href);
 const SOURCE = /https?:\/\/\S+/.exec(fixture.play.model_evidence)![0];
 
 test('0 款 Astra 游戏：三语页照常生成、空列表、不分页；首页不出「按模型找」', () => {
@@ -100,7 +102,9 @@ test('0 款 Astra 游戏：三语页照常生成、空列表、不分页；首�
     assert.deepEqual(meta.content.cards, []);
     assert.equal(meta.content.pagination, undefined);
     assert.ok(!existsSync(join(pages, pageFile(`${prefix}${PATH}/page/2`))));
-    assert.equal(page(pages, prefix || '/').content.models, undefined, '只有一个模型有游戏时首页不显示按模型找');
+    const home = page(pages, prefix || '/');
+    if (prefix === '/zh') assert.equal(home.content.models, undefined, '只有一个模型有游戏时首页不显示按模型找');
+    else assert.deepEqual(modelLinks(home), [`${prefix}/claude-games`], '没有 Astra 游戏时工具条不放 Astra 专题链接');
   }
 });
 
@@ -114,7 +118,7 @@ test('1 款 Astra 游戏（没详情页、没试玩）：卡片外链作者页�
     assert.equal(cards.length, 1, path);
     assert.equal(pagination, undefined, `${path} 只有一页时不该有翻页导航`);
     assert.deepEqual(cards[0], { ...cards[0], href: games[0].play.url, external: true, score: '', basis: ui[lang].basis_author, source: SOURCE, source_text: ui[lang].source_post }, path);
-    assert.deepEqual(page(pages, prefix || '/').content.models?.map((m) => m.href), [`${prefix}/claude-games`, `${prefix}${PATH}`]);
+    assert.deepEqual(modelLinks(page(pages, prefix || '/')), [`${prefix}/claude-games`, `${prefix}${PATH}`]);
   }
   // 来源链接只给没试玩的 Astra 卡片，别的卡片不变
   assert.ok(page(pages, '/claude-games').content.cards.every((c) => c.source === undefined));
