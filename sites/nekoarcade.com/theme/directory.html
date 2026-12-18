@@ -39,7 +39,7 @@
       <label><span>{{ content.tools.model }}</span><select data-s="m"><option value="">{{ content.tools.all_models }}</option>{{#each content.tools.models as m}}<option value="{{ m.v }}">{{ m.label }}</option>{{/each}}</select></label>
       <label><span>{{ content.tools.genre }}</span><select data-s="g"><option value="">{{ content.tools.all_genres }}</option>{{#each content.tools.genres as g}}<option value="{{ g.v }}">{{ g.label }}</option>{{/each}}</select></label>
       <label><span>{{ content.tools.sort }}</span><select data-s="o"><option value="">{{ content.tools.default }}</option><option value="top">{{ content.tools.top }}</option><option value="new">{{ content.tools.new }}</option></select></label>
-      <p class="tb-links">{{#each content.tools.topics as m}}<a href="{{ m.href }}">{{ m.short }}<span class="tb-long">{{ m.rest }}</span><span class="tb-arr" aria-hidden="true">→</span></a>{{/each}}</p>
+      <p class="tb-links">{{#each content.tools.topics as m}}<a href="{{ m.href }}"><span>{{ m.short }}<span class="tb-long">{{ m.rest }}</span></span><span class="tb-arr" aria-hidden="true">→</span></a>{{/each}}</p>
       <p class="tb-pa"><button type="button" class="btn-line" data-preset>{{ content.tools.reset }}</button><button type="button" class="btn" data-apply>{{ content.tools.show }}</button></p>
     </div>
   </div>

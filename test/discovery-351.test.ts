@@ -380,3 +380,14 @@ test('投稿和赞助表单：用 POST、提交按钮先禁用并显示等待提
   // 站内别的表单（联系页工单、评论）也不能按浏览器默认的 GET 提交
   for (const [p] of rendered!.html) for (const f of all(dom(p), (e) => e.tagName === 'form')) assert.equal((attr(f, 'method') ?? '').toLowerCase(), 'post', `${p} 有表单没写 method="post"`);
 });
+
+test('专题链接：全名的后半段（带前导空格）不能直接放在 flex 的 <a> 里，否则空格被吞成「Claudegames」', { skip }, () => {
+  for (const p of ['/', '/ja']) {
+    const links = all(one(dom(p), (e) => hasClass(e, 'tb-links'))!, (e) => e.tagName === 'a');
+    assert.equal(links.length, 2, p);
+    for (const a of links) {
+      for (const c of a.childNodes ?? []) assert.ok(!(c.tagName && hasClass(c, 'tb-long')), `${p} 的 ${text(a)}：.tb-long 要包在 <a> 里面的一个 <span> 中`);
+      if (p === '/') assert.match(text(a), /^(Claude|Astra) games/, `${p} 专题链接全名要带空格`);
+    }
+  }
+});
