@@ -2,7 +2,7 @@
 /* Space Grotesk © 2020 The Space Grotesk Project Authors. SIL OFL 1.1 https://openfontlicense.org/open-font-license-official-text/ */
 @font-face{font-family:"Space Grotesk";src:url(/_a/space-grotesk-latin.a0d054c4af.woff2) format("woff2");font-weight:500 700;font-style:normal;font-display:swap}
 :root{
-  --bg:#eef0f3;--panel:#ffffff;--ink:#111318;--muted:#565d6b;--line:#111318;--soft:#d5d9e0;
+  --bg:#eef0f3;--panel:#ffffff;--ink:#111318;--muted:#565d6b;--line:#111318;--field:var(--line);--soft:#d5d9e0;
   --accent:#2448c9;--accent-ink:#ffffff;--accent-hover:#1a379f;--signal:#f2c200;--signal-ink:#111318;
   --hall:#0b1020;--px:"Silkscreen",monospace;
   --r:2px;--head:"Space Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -10,7 +10,7 @@
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#0e1014;--panel:#171a21;--ink:#eceef2;--muted:#a3aab8;--line:#4a5161;--soft:#2a2f3a;
+  --bg:#0e1014;--panel:#171a21;--ink:#eceef2;--muted:#a3aab8;--line:#4a5161;--field:var(--muted);--soft:#2a2f3a;
   --accent:#8ea8ff;--accent-ink:#0e1014;--accent-hover:#b3c4ff;
 }}
 *{box-sizing:border-box}
@@ -388,6 +388,8 @@ input,textarea,select{font:16px/1.5 var(--body);color:var(--ink);background:var(
 .tb-q{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:8px}
 .tb-in{flex:1;min-width:0;position:relative}
 .tb-q input{height:44px;padding:0 8px;-webkit-appearance:none;appearance:none}
+/* 输入控件边线用 --field：深色下取 --muted，对面板和页底都过 3:1；--line 留给卡片边框和分隔线 */
+.tb-q input,.tb-p select{border-color:var(--field)}
 .tb.searching .tb-q input{padding-right:40px}
 .tb-ico{display:none;position:absolute;left:11px;top:11px;color:var(--ink);pointer-events:none}
 .tb-q input::-webkit-search-cancel-button{display:none}
