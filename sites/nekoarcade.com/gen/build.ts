@@ -400,6 +400,11 @@ for (const l of LANGS.filter(TAGGED)) {
 }
 
 // 首页工具条的文字和选项（只在英文、日文首页）
+// 专题链接：桌面一行里只显示短名（Claude →），筛选面板和读屏用全名（Claude games →）
+function topicText(short: string, full: string) {
+  if (!full.startsWith(short)) throw new Error(`gen/ui.json 的专题全名「${full}」要以短名「${short}」开头`);
+  return { short, rest: full.slice(short.length) };
+}
 function toolsOf(l: Lang, models: { name: string; href: string }[]) {
   const t = ui[l];
   const pick = (k: string) => t[`t_${k}`]!;
@@ -410,7 +415,7 @@ function toolsOf(l: Lang, models: { name: string; href: string }[]) {
     models: FILTER_MODELS.map((m) => ({ v: m.v, label: t[`m_${m.v}`] })),
     genres: GENRES.map((g) => ({ v: g, label: t[`g_${g}`] })),
     // 专题真链接（随页面输出，不靠索引）：只放已上线的模型页
-    topics: MODELS.filter((m) => models.some((x) => x.href === `${PREFIX[l]}${m.path}`)).map((m) => ({ href: `${PREFIX[l]}${m.path}`, text: t[`tab_${m.group}_short`], label: t[`crumb_${m.group}`] })),
+    topics: MODELS.filter((m) => models.some((x) => x.href === `${PREFIX[l]}${m.path}`)).map((m) => ({ href: `${PREFIX[l]}${m.path}`, ...topicText(t[`tab_${m.group}_short`], t[`crumb_${m.group}`]) })),
   };
 }
 

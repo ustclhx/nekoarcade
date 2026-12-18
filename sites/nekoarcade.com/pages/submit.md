@@ -29,7 +29,8 @@
       "send": "Submit game",
       "sending": "Sending…",
       "ok": "Submission received.",
-      "again": "Submit another game"
+      "again": "Submit another game",
+      "wait": "The form is loading. If the button stays grayed out, reload the page."
     },
     "errors": {
       "required": "Fill in this field.",
@@ -60,7 +61,20 @@
       "email": "Contact email",
       "notes": "Notes (optional)",
       "send": "Send inquiry",
-      "ok": "Inquiry received."
+      "ok": "Inquiry received.",
+      "errors": {
+        "required": "Fill in this field.",
+        "url": "Enter a URL starting with https://",
+        "empty": "Fill in the product name and website.",
+        "too_long": "That's too long. Shorten your notes and try again.",
+        "bad_email": "Enter a valid email address so we can reply.",
+        "rate": "Inquiry limit reached. Try again later.",
+        "busy": "We're getting a lot of inquiries. Try again later.",
+        "challenge": "Couldn't confirm you're not a bot. Reload the page and try again.",
+        "network": "You seem to be offline. Check your connection and try again.",
+        "other": "Couldn’t send your inquiry. Try again."
+      },
+      "open": "Open inquiry form"
     },
     "ui": {
       "skip": "Skip to games",

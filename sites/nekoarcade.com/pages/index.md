@@ -290,13 +290,13 @@
       "topics": [
         {
           "href": "/claude-games",
-          "text": "Claude",
-          "label": "Claude games"
+          "short": "Claude",
+          "rest": " games"
         },
         {
           "href": "/gpt-6-3-astra-games",
-          "text": "Astra",
-          "label": "Astra games"
+          "short": "Astra",
+          "rest": " games"
         }
       ]
     },

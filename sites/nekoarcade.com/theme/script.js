@@ -110,15 +110,18 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function norm(s) { s = String(s || ''); try { s = s.normalize('NFKC'); } catch (e) {} return s.toLowerCase(); }
   // 和 partials/card.html 同一个结构
+  // 预览里页面在 /_preview/… 下面：引擎只改写了服务器渲染的地址，脚本拼的站内地址要自己过一遍（正式站没有这个函数，地址不变）
+  var U = typeof window.__gfPreviewUrl === 'function' ? window.__gfPreviewUrl : function (u) { return u; };
   function card(g) {
+    g = Object.assign({}, g, { h: g.x ? g.h : U(g.h), c: g.c && U(g.c) });
     var ext = g.x ? ' target="_blank" rel="noopener"' : '';
     return '<article class="card"><a class="card-shot" href="' + esc(g.h) + '"' + ext + ' tabindex="-1" aria-hidden="true">' +
       (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
       '</a><p class="no"><span class="px">No.' + esc(g.no) + '</span>' + (g.s ? '<b title="' + esc(T('score')) + '">' + esc(g.s) + '</b>' : '') + '</p>' +
       '<div class="card-no px">No.' + esc(g.no) + '</div>' +
       '<h3 class="card-title"><a href="' + esc(g.h) + '" title="' + esc(g.t) + '"' + ext + '><span>' + esc(g.t) + '</span>' + (g.x ? ' <span class="ext" aria-label="' + esc(g.ext) + '">↗</span>' : '') + '</a></h3>' +
-      '<p class="tags"><span class="tg' + (g.on ? ' tg-on">' + esc(T('on')) : g.dt ? '"><span aria-hidden="true">' + esc(T('off')) + '<i> ↗</i></span><span class="sr">' + esc(T('off-sr')) + '</span>' : '">' + esc(T('off'))) + '</span>' +
-      (g.ph ? '<span class="tg tg-ph">' + esc(T('phone')) + '</span>' : '') + '</p>' +
+      '<p class="tags"><span class="tg' + (g.on ? ' tg-on"><span class="tg-l">' + esc(T('on')) + '</span>' : g.dt ? '"><span class="tg-l" aria-hidden="true">' + esc(T('off')) + '<i> ↗</i></span><span class="sr">' + esc(T('off-sr')) + '</span>' : '"><span class="tg-l">' + esc(T('off')) + '</span>') + '</span>' +
+      (g.ph ? '<span class="tg tg-ph"><span class="tg-l">' + esc(T('phone')) + '</span></span>' : '') + '</p>' +
       '<div class="card-author">' + esc(g.a) + (g.x ? ' · ' + esc(g.ext) : '') + '</div><div class="card-model">' + esc(g.m) + '</div>' +
       '<div class="card-basis">' + (g.s ? PAW : '') + esc(g.bs) + '</div>' +
       (g.src ? '<p class="card-src"><a href="' + esc(g.src) + '" target="_blank" rel="noopener nofollow">' + esc(g.srt) + ' ↗</a></p>' : '') +
@@ -131,12 +134,29 @@
   var byScore = function (a, b) { return (b.pl ? 1 : 0) - (a.pl ? 1 : 0) || (+b.s || 0) - (+a.s || 0) || (b.pp || 0) - (a.pp || 0) || (a.no < b.no ? -1 : a.no > b.no ? 1 : 0); };
   var byNew = function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : a.no < b.no ? 1 : a.no > b.no ? -1 : 0; };
   function active() { return !!(state.q || state.on || state.ph || state.m || state.g || state.o); }
+  // 索引的每一行先校验，整份通过才用；不通过和请求失败一样：不缓存，界面保持静态卡片和分页，可以重试
+  var str = function (v) { return typeof v === 'string' && v !== ''; };
+  var opt = function (v) { return v == null || typeof v === 'string'; };
+  var site = function (v) { return typeof v === 'string' && /^\/(?![\/\\])/.test(v); };
+  var web = function (v) { return typeof v === 'string' && /^https?:\/\//.test(v); };
+  var tags = function (v) { return v == null || (Array.isArray(v) && v.every(str)); };
+  function valid(g) {
+    return !!g && typeof g === 'object' && str(g.id) && str(g.no) && str(g.t) && (g.x ? web(g.h) : site(g.h)) &&
+      (!g.c || site(g.c) || web(g.c)) && (!g.src || web(g.src)) && tags(g.g) && tags(g.mg) &&
+      opt(g.a) && opt(g.m) && opt(g.s) && opt(g.bs) && opt(g.b) && opt(g.cp) && opt(g.ext) && opt(g.srt) && opt(g.d);
+  }
   function load() {
     if (data) return Promise.resolve(data);
     if (!loading) {
       err.hidden = true;
       loading = fetch(src, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
-        .then(function (j) { data = Array.isArray(j) ? j : (j && j.value) || []; return data; }, function (e) { loading = null; throw e; });
+        .then(function (j) {
+          var rows = Array.isArray(j) ? j : j && j.value;
+          if (!Array.isArray(rows) || !rows.length || !rows.every(valid)) throw new Error('bad index');
+          data = rows;
+          return data;
+        })
+        .catch(function (e) { data = null; loading = null; throw e; });
     }
     return loading;
   }
@@ -197,7 +217,8 @@
   function update() {
     badge();
     if (!active()) { render(); return; }
-    load().then(render, function () { err.hidden = false; render(); });
+    var fail = function () { data = null; err.hidden = false; render(); };
+    load().then(function () { try { render(); } catch (e) { fail(); } }, fail);
   }
   function reset() {
     state = { q: '', on: false, ph: false, m: '', g: '', o: '' };
@@ -285,7 +306,7 @@
 // 掲載徽章：衬底切换、复制代码（复制不了就选中代码让人手动复制）
 (function () {
   Array.prototype.forEach.call(document.querySelectorAll('[data-badge]'), function (bk) {
-    var prev = bk.querySelector('.bk-prev'), msg = bk.querySelector('[data-copy-msg]'), t = 0;
+    var prev = bk.querySelector('.bk-prev');
     var bgs = bk.querySelectorAll('[data-bg-set]');
     Array.prototype.forEach.call(bgs, function (b) {
       b.addEventListener('click', function () {
@@ -293,10 +314,13 @@
         Array.prototype.forEach.call(bgs, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
       });
     });
-    function say(k) { msg.textContent = msg.getAttribute(k); clearTimeout(t); t = setTimeout(function () { msg.textContent = ''; }, 4000); }
+    // 代码框平时收起（没有脚本时一直露着，可以手动复制）；复制失败才展开对应的那个并选中。提示显示在被点的按钮旁边
+    var codes = {};
+    Array.prototype.forEach.call(bk.querySelectorAll('[data-code]'), function (c) { codes[c.getAttribute('data-code')] = c; c.hidden = true; });
     Array.prototype.forEach.call(bk.querySelectorAll('[data-copy]'), function (b) {
-      var ta = b.previousElementSibling.querySelector('textarea');
-      function fail() { ta.focus(); ta.select(); say('data-fail'); }
+      var code = codes[b.getAttribute('data-copy')], ta = code.querySelector('textarea'), msg = b.nextElementSibling, t = 0;
+      function say(k) { msg.textContent = bk.getAttribute(k); clearTimeout(t); if (k === 'data-ok') t = setTimeout(function () { msg.textContent = ''; }, 4000); }
+      function fail() { code.hidden = false; ta.focus(); ta.select(); say('data-fail'); }
       b.addEventListener('click', function () {
         if (!navigator.clipboard) return fail();
         navigator.clipboard.writeText(ta.value).then(function () { say('data-ok'); }, fail);
@@ -306,6 +330,7 @@
 })();
 // 投稿和赞助咨询：自己的表单调引擎工单（GF.ticket.send），提示按页面语言写在表单的 data-e-* 上
 (function () {
+  var d = document, ready = function () { return !!(window.GF && GF.ticket && typeof GF.ticket.send === 'function'); };
   Array.prototype.forEach.call(document.querySelectorAll('form[data-sub]'), function (f) {
     var kind = f.getAttribute('data-sub'), msg = f.querySelector('[data-msg]'), btn = f.querySelector('[type=submit]'), text = btn.textContent, busy = false;
     var done = document.querySelector('[data-done-for="' + kind + '"]');
@@ -365,7 +390,7 @@
         subject = '[Sponsor] ' + v('product');
         body = ['Type: ' + v('type'), 'Product: ' + v('product'), 'Website: ' + v('url'), 'Notes: ' + (v('notes') || '-'), 'Page: ' + location.pathname].join('\n');
       }
-      if (!window.GF || !GF.ticket) { msg.textContent = E('other'); return; }
+      if (!ready()) { msg.textContent = wait ? wait.textContent : E('other'); return; }
       busy = true;
       btn.disabled = true;
       btn.textContent = f.getAttribute('data-sending');
@@ -378,6 +403,24 @@
       }, function (x) {
         msg.textContent = E(x && x.code);
       }).then(function () { busy = false; btn.disabled = false; btn.textContent = text; });
+    });
+    // 工单脚本（引擎的 GF.ticket）装好之前按钮保持禁用、显示等待提示；没有脚本时表单也就提交不了，内容不会进地址栏
+    var wait = f.querySelector('[data-wait]');
+    function arm() {
+      if (!ready()) return false;
+      btn.disabled = false;
+      if (wait) wait.hidden = true;
+      return true;
+    }
+    if (!arm()) window.addEventListener('load', arm);
+    // 赞助：先只露说明和「打开咨询表单」，点开才出表单
+    var opener = d.querySelector('[data-sponsor-open][aria-controls="' + f.id + '"]');
+    if (opener) opener.addEventListener('click', function () {
+      f.hidden = false;
+      opener.setAttribute('aria-expanded', 'true');
+      opener.hidden = true;
+      var first = f.querySelector('select,input:not([name=website]),textarea');
+      if (first) first.focus();
     });
     var again = done && done.querySelector('[data-again]');
     if (again) again.addEventListener('click', function () { done.hidden = true; f.hidden = false; f.elements.title.focus(); });

@@ -1,9 +1,10 @@
-<div class="bk" data-badge>
+<div class="bk" data-badge data-ok="{{ content.badge.copied }}" data-fail="{{ content.badge.copy_fail }}">
   <div class="bk-prev" data-bg="light"><img src="{{ content.badge.img }}" alt="{{ content.badge.alt }}" width="240" height="44"></div>
   <div class="bk-bg"><button type="button" class="btn-line" aria-pressed="true" data-bg-set="light">{{ content.badge.light }}</button><button type="button" class="btn-line" aria-pressed="false" data-bg-set="dark">{{ content.badge.dark }}</button></div>
-  <label class="bk-code"><span>HTML</span><textarea readonly rows="3" spellcheck="false">{{{ content.badge.html_raw }}}</textarea></label>
-  <button type="button" class="btn-line" data-copy>{{ content.badge.copy_html }}</button>
-  <label class="bk-code"><span>Markdown</span><textarea readonly rows="2" spellcheck="false">{{{ content.badge.md_raw }}}</textarea></label>
-  <button type="button" class="btn-line" data-copy>{{ content.badge.copy_md }}</button>
-  <p class="bk-msg" role="status" data-copy-msg data-ok="{{ content.badge.copied }}" data-fail="{{ content.badge.copy_fail }}"></p>
+  <div class="bk-btns">
+    <div class="bk-one"><button type="button" class="btn-line" data-copy="html">{{ content.badge.copy_html }}</button><span class="bk-msg" role="status"></span></div>
+    <div class="bk-one"><button type="button" class="btn-line" data-copy="md">{{ content.badge.copy_md }}</button><span class="bk-msg" role="status"></span></div>
+  </div>
+  <label class="bk-code" data-code="html"><span>HTML</span><textarea readonly rows="5" spellcheck="false">{{{ content.badge.html_raw }}}</textarea></label>
+  <label class="bk-code" data-code="md"><span>Markdown</span><textarea readonly rows="4" spellcheck="false">{{{ content.badge.md_raw }}}</textarea></label>
 </div>

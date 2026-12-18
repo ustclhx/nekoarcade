@@ -1,7 +1,7 @@
 <article class="wrap doc">
   <h1>{{ content.h1 }}</h1>
   <div class="prose">{{{ page.html }}}</div>
-  {{#if content.ticket}}<form class="ticket" data-gf-ticket>
+  {{#if content.ticket}}<form class="ticket" method="post" action="#" data-gf-ticket>
     <label>{{ content.ticket.subject_label }}
       <select name="subject">{{#each content.ticket.subjects as s}}<option>{{ s }}</option>{{/each}}</select>
     </label>
