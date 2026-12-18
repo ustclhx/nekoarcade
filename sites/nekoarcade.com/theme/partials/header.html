@@ -1,7 +1,19 @@
 <header class="top">
   <div class="wrap top-row">
     <a class="brand" href="{{ content.ui.home }}">{{@icon}}<span class="brand-text"><span class="brand-name">Neko Arcade</span><span class="brand-tag">{{ content.ui.tagline }}</span></span></a>
-    {{#if page.languages}}<details class="langs">
+    {{#if content.ui.sv_open}}<button type="button" class="hb" data-sv-open aria-haspopup="dialog" aria-label="{{ content.ui.sv_open }}">{{> partials/bm}}<b data-sv-n hidden></b></button>
+    <template data-sv data-src="{{ content.ui.sv_src }}" data-max="{{ content.ui.sv_max }}" data-t-card="{{ content.ui.sv_card }}" data-t-remove="{{ content.ui.sv_remove }}" data-t-full="{{ content.ui.sv_full }}" data-t-fail="{{ content.ui.sv_fail }}" data-t-on="{{ content.ui.tag_on }}" data-t-off="{{ content.ui.tag_off }}" data-t-off-sr="{{ content.ui.tag_off_sr }}"><dialog class="sv" aria-labelledby="sv-h">
+      <div class="sv-hd"><p class="sv-h" id="sv-h">{{ content.ui.sv_open }}</p><button type="button" class="tb-c" data-sv-close aria-label="{{ content.ui.sv_close }}">×</button></div>
+      <div class="sv-tabs" role="tablist"><button type="button" role="tab" id="sv-t0" aria-controls="sv-p0" aria-selected="true">{{ content.ui.sv_saved }}<span data-sv-c></span></button><button type="button" role="tab" id="sv-t1" aria-controls="sv-p1" aria-selected="false" tabindex="-1">{{ content.ui.sv_recent }}</button></div>
+      <p class="sv-note">{{ content.ui.sv_local }}</p>
+      <p class="sv-m" role="status" data-sv-msg></p>
+      <div class="sv-b">
+        <div role="tabpanel" id="sv-p0" aria-labelledby="sv-t0"><ul data-sv-list></ul><div class="empty" data-sv-empty hidden><span class="cat" data-state="sleep"></span><p>{{ content.ui.sv_empty }}</p></div></div>
+        <div role="tabpanel" id="sv-p1" aria-labelledby="sv-t1" hidden><ul data-sv-list></ul><p class="sv-e" data-sv-empty hidden>{{ content.ui.sv_empty_recent }}</p><p class="sv-cl" data-sv-clr hidden><button type="button" class="tb-r" data-sv-clear>{{ content.ui.sv_clear }}</button></p><div class="sv-cf" data-sv-confirm hidden><p>{{ content.ui.sv_confirm }}</p><button type="button" class="btn" data-sv-yes>{{ content.ui.sv_yes }}</button><button type="button" class="btn-line" data-sv-no>{{ content.ui.sv_no }}</button></div></div>
+        <p class="tb-st" data-sv-load hidden>{{ content.ui.sv_loading }}</p>
+        <p class="tb-st" data-sv-err hidden><span>{{ content.ui.sv_load_fail }}</span><button type="button" class="tb-r" data-sv-retry>{{ content.ui.sv_retry }}</button></p>
+      </div>
+    </dialog></template>{{/if}}{{#if page.languages}}<details class="langs">
       <summary aria-label="{{ content.ui.lang_label }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>{{#each page.languages as l}}{{#if l.current}}<span>{{ l.label }}</span>{{/if}}{{/each}}</summary>
       <nav aria-label="{{ content.ui.lang_label }}">{{#each page.languages as l}}<a href="{{ l.url }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{{#if l.current}} aria-current="page"{{/if}}>{{ l.label }}</a>{{/each}}</nav>
     </details>{{/if}}

@@ -407,9 +407,23 @@ test('页头 Vibe coded 入口：不运行脚本时，非当前页默认收起�
   }
 });
 
-test('赞助区 <details class="sp">：去掉全局 details 的外框（收起时不出现双层框），表单自带边框和内边距，展开后保留收起按钮', () => {
-  const tpl = read(join(site, 'theme/submit.html'));
-  assert.match(tpl, /\.sub \.sp\{[^}]*border:0/, 'submit.html 的 .sub .sp 要去掉全局 details 的边框');
-  assert.match(tpl, /\.sub \.sp>form\{[^}]*padding:16px/, 'submit.html 的赞助表单要有内边距');
-  assert.doesNotMatch(tpl, /\.sp\[open\]>summary\{display:none/, '展开后要保留收起按钮');
+// 按访客看到的样式算（jsdom 按层叠算出计算样式），不按样式源码的写法匹配：带空格的选择器（.sp[open] > summary）也拦得住
+test('赞助区 <details class="sp">：收起时只有一层边框，展开后保留收起按钮、表单有边框和内边距（英日投稿页）', { skip }, () => {
+  const css = read(join(site, 'theme/style.css'));
+  for (const p of ['/submit', '/ja/submit']) {
+    const html = rendered!.html.get(p)!;
+    const win = new JSDOM(html.includes(css.slice(0, 200)) ? html : html.replace('</head>', `<style>${css}</style></head>`), { pretendToBeVisual: true }).window;
+    const sp = win.document.querySelector('details.sp') as HTMLDetailsElement;
+    const cs = (e: Element) => win.getComputedStyle(e);
+    assert.ok(sp && !sp.open, `${p} 赞助区默认收起`);
+    assert.equal(parseFloat(cs(sp).borderTopWidth) || 0, 0, `${p} 收起时赞助区 details 不能再带全局 details 的边框（按钮自己有框，否则是双层框）`);
+    const summary = sp.querySelector('summary')!;
+    assert.notEqual(cs(summary).display, 'none', `${p} 收起时要看得到打开按钮`);
+    sp.open = true;
+    assert.notEqual(cs(summary).display, 'none', `${p} 展开后要保留收起按钮`);
+    const form = sp.querySelector('form')!;
+    assert.ok(parseFloat(cs(form).paddingTop) >= 12 && parseFloat(cs(form).paddingLeft) >= 12, `${p} 展开后表单要有内边距`);
+    assert.ok(parseFloat(cs(form).borderTopWidth) >= 2, `${p} 展开后表单自带边框`);
+    win.close();
+  }
 });

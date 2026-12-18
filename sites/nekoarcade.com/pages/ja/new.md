@@ -98,8 +98,34 @@
       "vibe_link": "バイブコーディングのゲーム",
       "submit_link": "ゲームの掲載申請",
       "sponsor_link": "スポンサーのご相談",
+      "tag_on": "サイト内",
+      "tag_off": "外部",
+      "tag_off_sr": "作者のサイトで遊べます",
+      "tag_phone": "スマホOK",
+      "sv_open": "お気に入りと履歴",
+      "sv_saved": "お気に入り",
+      "sv_recent": "最近開いたゲーム",
+      "sv_local": "このブラウザにのみ保存されます",
+      "sv_empty": "お気に入りはまだありません",
+      "sv_empty_recent": "まだ開いたゲームはありません",
+      "sv_close": "閉じる",
+      "sv_card": "{t}をお気に入りに登録",
+      "sv_remove": "{t}をお気に入りから外す",
+      "sv_clear": "履歴を消去",
+      "sv_confirm": "最近開いたゲームの履歴をすべて消去しますか？",
+      "sv_yes": "消去する",
+      "sv_no": "キャンセル",
+      "sv_full": "お気に入りは{n}本までです。どれかを外してから登録してください。",
+      "sv_fail": "このブラウザに保存できませんでした。プライベートブラウズや空き容量不足で保存できないことがあります。",
+      "sv_loading": "読み込み中…",
+      "sv_load_fail": "ゲームを読み込めませんでした。",
+      "sv_retry": "再試行",
+      "sv_save": "お気に入り",
+      "sv_saved_btn": "登録済み",
       "prefix": "/ja",
-      "home": "/ja"
+      "home": "/ja",
+      "sv_src": "/_d/catalog/ja",
+      "sv_max": "50"
     },
     "tab": "new",
     "cards": [
@@ -122,7 +148,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "swingverse",
+        "save": "Swingverseをお気に入りに登録"
       },
       {
         "no": "137",
@@ -142,7 +170,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "aftershock",
+        "save": "Aftershockをお気に入りに登録"
       },
       {
         "no": "136",
@@ -163,7 +193,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "stillwater",
+        "save": "Stillwaterをお気に入りに登録",
+        "go": "stillwater"
       },
       {
         "no": "135",
@@ -184,7 +217,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "slopwater",
+        "save": "Slopwaterをお気に入りに登録",
+        "go": "slopwater"
       },
       {
         "no": "134",
@@ -204,7 +240,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "konbini-seaside",
+        "save": "Konbini · A seaside 7-Elevenをお気に入りに登録",
+        "go": "konbini-seaside"
       },
       {
         "no": "133",
@@ -224,7 +263,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "heisei-game-castle",
+        "save": "HEISEIゲームの城をお気に入りに登録",
+        "go": "heisei-game-castle"
       },
       {
         "no": "132",
@@ -245,7 +287,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "corvin-56",
+        "save": "Corvin ’56をお気に入りに登録",
+        "go": "corvin-56"
       },
       {
         "no": "131",
@@ -265,7 +310,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "black-rain-requiem",
+        "save": "BLACK RAIN | Requiemをお気に入りに登録",
+        "go": "black-rain-requiem"
       },
       {
         "no": "130",
@@ -283,7 +331,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "apex-formula",
+        "save": "APEX FORMULAをお気に入りに登録",
+        "go": "apex-formula"
       },
       {
         "no": "129",
@@ -303,7 +354,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "alpenrush",
+        "save": "Alpenrush • St. Gallenをお気に入りに登録",
+        "go": "alpenrush"
       },
       {
         "no": "128",
@@ -324,7 +378,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "wardian",
+        "save": "Wardian: Worlds Under Glassをお気に入りに登録"
       },
       {
         "no": "127",
@@ -344,7 +400,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "trick-or-logic",
+        "save": "trick or logic!をお気に入りに登録"
       },
       {
         "no": "126",
@@ -364,7 +422,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "pumpkin-by-midnight",
+        "save": "Pumpkin by Midnightをお気に入りに登録"
       },
       {
         "no": "125",
@@ -384,7 +444,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "neko-hado-exodus",
+        "save": "Neko-Hado Exodusをお気に入りに登録"
       },
       {
         "no": "124",
@@ -404,7 +466,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "gal-reversi-twilight",
+        "save": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)をお気に入りに登録"
       },
       {
         "no": "123",
@@ -424,7 +488,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "dwarf-breaks-out",
+        "save": "Dwarf Breaks Outをお気に入りに登録"
       },
       {
         "no": "122",
@@ -444,7 +510,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "trick-or-rutabaga",
+        "save": "TRICK OR RUTABAGAをお気に入りに登録"
       },
       {
         "no": "121",
@@ -465,7 +533,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "pumpoko",
+        "save": "PUMPOKOをお気に入りに登録"
       },
       {
         "no": "120",
@@ -485,7 +555,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "lucidity",
+        "save": "Lucidityをお気に入りに登録"
       },
       {
         "no": "119",
@@ -505,7 +577,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "humanoid-zero",
+        "save": "HUMANOID ZEROをお気に入りに登録"
       },
       {
         "no": "118",
@@ -525,7 +599,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "dreamofdeadman",
+        "save": "DreamOfDeadManをお気に入りに登録"
       },
       {
         "no": "117",
@@ -545,7 +621,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "dream-guardian",
+        "save": "Dream Guardianをお気に入りに登録"
       },
       {
         "no": "116",
@@ -565,7 +643,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "oracle-isle",
+        "save": "ORACLE_ISLEをお気に入りに登録"
       },
       {
         "no": "115",
@@ -585,7 +665,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "little-dreamer",
+        "save": "Little Dreamerをお気に入りに登録"
       },
       {
         "no": "114",
@@ -605,7 +687,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "jack-o-lantern-drop",
+        "save": "Jack-o’-Lantern Dropをお気に入りに登録"
       },
       {
         "no": "113",
@@ -625,7 +709,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "im-a-white-wagtail",
+        "save": "I’m a White Wagtailをお気に入りに登録"
       },
       {
         "no": "112",
@@ -645,7 +731,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "dream-flora",
+        "save": "DREAM FLORAをお気に入りに登録"
       },
       {
         "no": "111",
@@ -666,7 +754,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "counting-sheep-of-splorr",
+        "save": "Counting Sheep of SPLORR!!をお気に入りに登録"
       },
       {
         "no": "110",
@@ -686,7 +776,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "the-director-never-sleeps",
+        "save": "The Director Never Sleepsをお気に入りに登録"
       },
       {
         "no": "109",
@@ -706,7 +798,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "skybird",
+        "save": "SKYBIRDをお気に入りに登録"
       },
       {
         "no": "108",
@@ -726,7 +820,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "neuro-market",
+        "save": "Neuro-Marketをお気に入りに登録"
       },
       {
         "no": "107",
@@ -746,7 +842,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "coat-on-the-door",
+        "save": "Coat on the Doorをお気に入りに登録"
       },
       {
         "no": "106",
@@ -766,7 +864,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "chemipath",
+        "save": "ChemiPathをお気に入りに登録"
       },
       {
         "no": "105",
@@ -786,7 +886,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "by-the-way",
+        "save": "By the way.をお気に入りに登録"
       },
       {
         "no": "99",
@@ -806,7 +908,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "change-calibur-dream",
+        "save": "Change Calibur Dreamをお気に入りに登録"
       },
       {
         "no": "104",
@@ -826,7 +930,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "splice-the-night",
+        "save": "Splice the Nightをお気に入りに登録"
       },
       {
         "no": "103",
@@ -846,7 +952,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "sleepless-sheep",
+        "save": "Sleepless Sheepをお気に入りに登録"
       },
       {
         "no": "102",
@@ -866,7 +974,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "ritsu-first-mix",
+        "save": "RITSU: FIRST MIXをお気に入りに登録"
       },
       {
         "no": "101",
@@ -887,7 +997,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "fill-to-the-line",
+        "save": "Fill to the Lineをお気に入りに登録"
       },
       {
         "no": "100",
@@ -907,7 +1019,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "dreamstravaganza",
+        "save": "Dreamstravaganza - 夢想天外をお気に入りに登録"
       },
       {
         "no": "98",
@@ -927,7 +1041,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "yurei-no-iru-heya",
+        "save": "幽霊のいる部屋 The Room Where the Ghost Isをお気に入りに登録"
       },
       {
         "no": "97",
@@ -947,7 +1063,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "wool-done",
+        "save": "Wool done! (a counting sheep game)をお気に入りに登録"
       },
       {
         "no": "96",
@@ -967,7 +1085,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "sleepwalk-stage",
+        "save": "Sleepwalk Stageをお気に入りに登録"
       },
       {
         "no": "95",
@@ -987,7 +1107,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "pop-it-to-the-moon",
+        "save": "Pop it to the Moon!をお気に入りに登録"
       },
       {
         "no": "94",
@@ -1007,7 +1129,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "happy-birthday-the-earth",
+        "save": "HAPPY BIRTHDAY THE EARTH!!!をお気に入りに登録"
       },
       {
         "no": "93",
@@ -1027,7 +1151,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "echo-noein-battlefront",
+        "save": "ECHO NOEIN: 残響戦線をお気に入りに登録"
       },
       {
         "no": "92",
@@ -1047,7 +1173,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "zero-charge",
+        "save": "Zero Chargeをお気に入りに登録"
       },
       {
         "no": "91",
@@ -1067,7 +1195,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "sketching-fish",
+        "save": "Sketching Fishをお気に入りに登録"
       }
     ],
     "pagination": {

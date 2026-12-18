@@ -96,10 +96,36 @@
       "vibe_link": "Vibe-coded games",
       "submit_link": "Submit a game",
       "sponsor_link": "Sponsorship",
+      "tag_on": "On-site",
+      "tag_off": "Off-site",
+      "tag_off_sr": "Plays on the maker’s site",
+      "tag_phone": "Phone OK",
+      "sv_open": "Your games",
+      "sv_saved": "Saved",
+      "sv_recent": "Recently opened",
+      "sv_local": "Only in this browser",
+      "sv_empty": "No saved games yet",
+      "sv_empty_recent": "No games opened yet",
+      "sv_close": "Close",
+      "sv_card": "Save {t}",
+      "sv_remove": "Remove {t}",
+      "sv_clear": "Clear history",
+      "sv_confirm": "Clear all recently opened games?",
+      "sv_yes": "Clear",
+      "sv_no": "Cancel",
+      "sv_full": "Your saved list is full ({n} games). Remove one to save another.",
+      "sv_fail": "Couldn’t save in this browser. Private browsing or full storage can block saving.",
+      "sv_loading": "Loading games…",
+      "sv_load_fail": "Couldn’t load games.",
+      "sv_retry": "Retry",
+      "sv_save": "Save",
+      "sv_saved_btn": "Saved",
       "prefix": "",
-      "home": "/"
+      "home": "/",
+      "sv_src": "/_d/catalog/en",
+      "sv_max": "50"
     },
-    "modified": "2026-12-15"
+    "modified": "2026-12-18"
   },
   "noindex": false
 }
@@ -115,6 +141,7 @@ We count page views and visits to see which games people enjoy. The statistics r
 - **Ratings**: when you rate a game, the site stores your rating with an anonymous identifier kept in a cookie, so you can change your vote and are counted once.
 - **Comments**: the name (optional) and text you post are shown publicly on that game page. Comments with links are not accepted.
 - **Contact form**: we keep what you send, and your email if you give it, so we can reply and keep a record of removal requests.
+- **Saved games and recently opened games**: these lists are stored only in your own browser and are never sent to us. Clearing your browser data removes them.
 
 ## Games from other websites
 

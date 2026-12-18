@@ -140,7 +140,8 @@ const card = (e: Entry, l: Lang) => ({
   cover: cardCoverOf(e.id), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p), ext: ui[l].on_site.replace('{p}', platformName(e.p)), blurb: e.r.blurb[l],
   // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
   ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
-  ...(TAGGED(l) ? { tags: tagsOf(e, l) } : {}),
+  // 收藏按钮（事项 351 第 1B 批，英日）：id 给书签按钮；直接外跳的卡片点开就记进「最近开いた」（go）
+  ...(TAGGED(l) ? { tags: tagsOf(e, l), id: e.id, save: ui[l].sv_card!.replace('{t}', e.p.title), ...(!e.r.detail ? { go: e.id } : {}) } : {}),
 });
 // 卡片小标：在哪里玩（只按 frameOf）+ 手机（只认 mobile=yes）。直接外跳的卡标题已有 ↗，外部小标不再带箭头
 function tagsOf(e: Entry, l: Lang) {
@@ -223,13 +224,17 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
 const uiFor = (l: Lang) => {
   // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
   // 招牌补充语（日文「ダウンロード不要」）只写进首页第一页的招牌，面包屑和侧栏分类链接按游戏单独写进 content。
-  // 卡片小标、首页工具条、徽章的文字（tag_、t_、g_、m_、b_ 开头）只写进用到的地方
+  // 首页工具条、徽章、详情页分享的文字（t_、g_、m_、b_、sh_ 开头）只写进用到的地方；
+  // 卡片小标（tag_）和收藏抽屉（sv_）的文字页头抽屉要用，英日每页都带（中文没有这些字段，页面不变）
   const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
-  const common = Object.fromEntries(Object.entries(rest).filter(([k]) => !/^(tag|t|g|m|b)_/.test(k)));
-  return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
+  const common = Object.fromEntries(Object.entries(rest).filter(([k]) => !/^(t|g|m|b|sh)_/.test(k)));
+  // 收藏抽屉读首页同一份轻量索引（只在打开抽屉时读）
+  return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/', ...(TAGGED(l) ? { sv_src: `/_d/catalog/${l}`, sv_max: String(SAVED_MAX) } : {}) };
 };
 
 const PAGE_SIZE = 48;
+// 收藏上限（theme/script.js 读页头抽屉模板上的 data-max）
+const SAVED_MAX = 50;
 const pageLabel = (l: Lang, n: number) => ui[l].page_number.replace('{n}', String(n));
 function pagination(path: string, l: Lang, current: number, count: number) {
   const url = (n: number) => n === 1 ? path : `${path === '/' ? '' : path}/page/${n}`;
@@ -372,7 +377,9 @@ for (const l of LANGS) {
         // 收录表写了源码仓库的才有（作者公开源码，如 MIT）
         ...(e.p.source_url ? { source_url: e.p.source_url, source_text: ui[l].source_code.replace('{l}', e.p.license!) } : {}),
       },
-      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), href: href(x, l), external: !x.r.detail })),
+      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), href: href(x, l), external: !x.r.detail, ...(TAGGED(l) && !x.r.detail ? { go: x.id } : {}) })),
+      // 收藏和分享（英日）：中文详情页保持原来的点赞 + 分享
+      ...(TAGGED(l) ? { share: shareOf(e, l) } : {}),
     };
     if ('iframe' in d) throw new Error(`${e.id} 的详情页手写了 iframe：站内玩只按收录表（embed=yes）生成`);
     const meta: Record<string, unknown> = { title: d.title[l], description: d.description[l], kind: frame ? 'game' : 'page', status: 'ready', template: frame ? 'game.html' : 'detail.html', content };
@@ -416,6 +423,21 @@ function toolsOf(l: Lang, models: { name: string; href: string }[]) {
     genres: GENRES.map((g) => ({ v: g, label: t[`g_${g}`] })),
     // 专题真链接（随页面输出，不靠索引）：只放已上线的模型页
     topics: MODELS.filter((m) => models.some((x) => x.href === `${PREFIX[l]}${m.path}`)).map((m) => ({ href: `${PREFIX[l]}${m.path}`, ...topicText(t[`tab_${m.group}_short`], t[`crumb_${m.group}`]) })),
+  };
+}
+
+// 详情页分享（事项 351 第 1B 批）：X 用引擎的 data-gf-share="x"；LINE 只在日文页，手写官方分享链接；复制链接主题自己做。
+// 文案带本站分数，没评分的写游戏名和模型；规范链接只放一次（放在 url 参数里，文案里不再带）
+function shareOf(e: Entry, l: Lang) {
+  const t = ui[l];
+  const url = `https://nekoarcade.com${PREFIX[l]}/games/${e.id}`;
+  const text = (e.score ? t.sh_scored! : t.sh_unscored!).replace('{t}', e.p.title).replace('{s}', e.score).replace('{m}', modelText(e.r.model ?? e.p.model, l));
+  return {
+    url, text, x: t.sh_x, copy: t.sh_copy, copied: t.sh_copied, copy_fail: t.sh_copy_fail, link: t.sh_link,
+    // LINE 官方分享链接：https://social-plugins.line.me/lineit/share?url=…&text=…
+    // 出处 https://developers.line.biz/en/docs/line-social-plugins/install-guide/using-line-share-buttons/（官方给的「用自己的图标做分享按钮」的链接写法，2026-12-18 核对）。
+    // 不用 line.me/R/share：官方写明 LINE 的网址方案只支持手机版，电脑上打不开
+    ...(l === 'ja' ? { line: t.sh_line, line_href: `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}` } : {}),
   };
 }
 

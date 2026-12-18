@@ -1,5 +1,10 @@
-<div class="social">
+{{#if content.share}}<style>.sh{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.sh-g{display:flex;gap:8px}.sh-g+.sh-g{margin-left:8px}.sh-f{flex-basis:100%;display:grid;gap:4px;margin:0;font-size:14px;font-weight:600}@media (max-width:639px){.sh-g{width:100%}.sh-g+.sh-g{margin-left:0}.sh-g>*{flex:1 1 auto;padding:0 8px}}@media (max-width:374px){.sh-g>*{padding:0 4px;font-size:13px}}</style><div class="sh">
+  <div class="sh-g"><button type="button" class="btn-line" data-gf-like>♥ <span data-gf-like-count></span></button><button type="button" class="btn-line" data-save="{{ content.g.id }}" aria-pressed="false" data-on="{{ content.ui.sv_saved_btn }}" data-off="{{ content.ui.sv_save }}">{{ content.ui.sv_save }}</button></div>
+  <div class="sh-g" role="group" aria-label="{{ content.ui.share }}"><button type="button" class="btn-line" data-gf-share="x" data-gf-share-url="{{ content.share.url }}" data-gf-share-text="{{ content.share.text }}">{{ content.share.x }}</button>{{#if content.share.line}}<a class="btn-line" href="{{ content.share.line_href }}" target="_blank" rel="noopener">{{ content.share.line }}</a>{{/if}}<button type="button" class="btn-line" data-copy-link="{{ content.share.url }}" data-ok="{{ content.share.copied }}">{{ content.share.copy }}</button></div>
+  <p class="sh-f" data-copy-fail hidden><span>{{ content.share.copy_fail }}</span><input readonly value="{{ content.share.url }}" aria-label="{{ content.share.link }}"></p>
+  <span class="sr" role="status" data-copy-msg></span>
+</div>{{else}}<div class="social">
   <button type="button" class="btn-line" data-gf-like>♥ <span data-gf-like-count></span></button>
   <button type="button" class="btn-line" data-gf-share>{{ content.ui.share }}</button>
   <span class="share-msg" data-gf-share-msg></span>
-</div>
+</div>{{/if}}

@@ -95,8 +95,34 @@
       "vibe_link": "Vibe-coded games",
       "submit_link": "Submit a game",
       "sponsor_link": "Sponsorship",
+      "tag_on": "On-site",
+      "tag_off": "Off-site",
+      "tag_off_sr": "Plays on the maker’s site",
+      "tag_phone": "Phone OK",
+      "sv_open": "Your games",
+      "sv_saved": "Saved",
+      "sv_recent": "Recently opened",
+      "sv_local": "Only in this browser",
+      "sv_empty": "No saved games yet",
+      "sv_empty_recent": "No games opened yet",
+      "sv_close": "Close",
+      "sv_card": "Save {t}",
+      "sv_remove": "Remove {t}",
+      "sv_clear": "Clear history",
+      "sv_confirm": "Clear all recently opened games?",
+      "sv_yes": "Clear",
+      "sv_no": "Cancel",
+      "sv_full": "Your saved list is full ({n} games). Remove one to save another.",
+      "sv_fail": "Couldn’t save in this browser. Private browsing or full storage can block saving.",
+      "sv_loading": "Loading games…",
+      "sv_load_fail": "Couldn’t load games.",
+      "sv_retry": "Retry",
+      "sv_save": "Save",
+      "sv_saved_btn": "Saved",
       "prefix": "",
-      "home": "/"
+      "home": "/",
+      "sv_src": "/_d/catalog/en",
+      "sv_max": "50"
     },
     "tab": "",
     "h1": "HAPPY BIRTHDAY THE EARTH!!!",
@@ -250,6 +276,15 @@
         "external": false
       }
     ],
+    "share": {
+      "url": "https://nekoarcade.com/games/happy-birthday-the-earth",
+      "text": "HAPPY BIRTHDAY THE EARTH!!! · 3.6/5 on Neko Arcade",
+      "x": "Share on X",
+      "copy": "Copy link",
+      "copied": "Copied",
+      "copy_fail": "Couldn’t copy. Select the link and copy it.",
+      "link": "Link to this page"
+    },
     "modified": "2026-12-12"
   },
   "noindex": false

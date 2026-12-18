@@ -63,8 +63,10 @@ test('Swingverse 详情页：三语外链去 swingverse.app 玩、署名作者�
 test('去原页玩的链接新标签打开；带 noreferrer 的详情页是 rel="noopener noreferrer"，其他详情页不变', () => {
   const R = 'target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}"';
   const detail = read(join(site, 'theme/detail.html'));
-  assert.ok(detail.includes(`<a class="outshot" href="{{ content.g.url }}" ${R}>`), '封面主按钮');
-  assert.ok(detail.includes(`<a href="{{ content.g.url }}" ${R}>{{ content.play_label }}`), '作者框里的「去某某玩」');
+  // 英日详情页的去玩链接带 data-go（点了记进「最近开いたゲーム」，事项 351 第 1B 批）
+  const GO = '{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}';
+  assert.ok(detail.includes(`<a class="outshot" href="{{ content.g.url }}" ${R}${GO}>`), '封面主按钮');
+  assert.ok(detail.includes(`<a href="{{ content.g.url }}" ${R}${GO}>{{ content.play_label }}`), '作者框里的「去某某玩」');
   assert.ok(read(join(site, 'theme/partials/facts.html')).includes(`<a href="{{ content.g.url }}" ${R}>`), '信息栏的平台链接');
   // 模板渲染：把条件按 content.noreferrer 展开，主按钮就是这两种写法
   const render = (on: boolean) => R.replace(/\{\{#if content\.noreferrer\}\}(.*?)\{\{\/if\}\}/, on ? '$1' : '');

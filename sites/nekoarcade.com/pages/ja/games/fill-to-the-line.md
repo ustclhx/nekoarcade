@@ -95,8 +95,34 @@
       "vibe_link": "バイブコーディングのゲーム",
       "submit_link": "ゲームの掲載申請",
       "sponsor_link": "スポンサーのご相談",
+      "tag_on": "サイト内",
+      "tag_off": "外部",
+      "tag_off_sr": "作者のサイトで遊べます",
+      "tag_phone": "スマホOK",
+      "sv_open": "お気に入りと履歴",
+      "sv_saved": "お気に入り",
+      "sv_recent": "最近開いたゲーム",
+      "sv_local": "このブラウザにのみ保存されます",
+      "sv_empty": "お気に入りはまだありません",
+      "sv_empty_recent": "まだ開いたゲームはありません",
+      "sv_close": "閉じる",
+      "sv_card": "{t}をお気に入りに登録",
+      "sv_remove": "{t}をお気に入りから外す",
+      "sv_clear": "履歴を消去",
+      "sv_confirm": "最近開いたゲームの履歴をすべて消去しますか？",
+      "sv_yes": "消去する",
+      "sv_no": "キャンセル",
+      "sv_full": "お気に入りは{n}本までです。どれかを外してから登録してください。",
+      "sv_fail": "このブラウザに保存できませんでした。プライベートブラウズや空き容量不足で保存できないことがあります。",
+      "sv_loading": "読み込み中…",
+      "sv_load_fail": "ゲームを読み込めませんでした。",
+      "sv_retry": "再試行",
+      "sv_save": "お気に入り",
+      "sv_saved_btn": "登録済み",
       "prefix": "/ja",
-      "home": "/ja"
+      "home": "/ja",
+      "sv_src": "/_d/catalog/ja",
+      "sv_max": "50"
     },
     "tab": "",
     "h1": "Fill to the Line ─ ワンボタンのお茶注ぎゲーム",
@@ -254,6 +280,17 @@
         "external": false
       }
     ],
+    "share": {
+      "url": "https://nekoarcade.com/ja/games/fill-to-the-line",
+      "text": "『Fill to the Line』Neko Arcadeの評価 4.2/5",
+      "x": "Xでシェア",
+      "copy": "リンクをコピー",
+      "copied": "コピーしました",
+      "copy_fail": "コピーできませんでした。リンクを選んでコピーしてください。",
+      "link": "このページのリンク",
+      "line": "LINEで送る",
+      "line_href": "https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fnekoarcade.com%2Fja%2Fgames%2Ffill-to-the-line&text=%E3%80%8EFill%20to%20the%20Line%E3%80%8FNeko%20Arcade%E3%81%AE%E8%A9%95%E4%BE%A1%204.2%2F5"
+    },
     "modified": "2026-12-10"
   },
   "noindex": false

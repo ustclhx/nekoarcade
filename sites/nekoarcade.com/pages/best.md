@@ -98,8 +98,34 @@
       "vibe_link": "Vibe-coded games",
       "submit_link": "Submit a game",
       "sponsor_link": "Sponsorship",
+      "tag_on": "On-site",
+      "tag_off": "Off-site",
+      "tag_off_sr": "Plays on the maker’s site",
+      "tag_phone": "Phone OK",
+      "sv_open": "Your games",
+      "sv_saved": "Saved",
+      "sv_recent": "Recently opened",
+      "sv_local": "Only in this browser",
+      "sv_empty": "No saved games yet",
+      "sv_empty_recent": "No games opened yet",
+      "sv_close": "Close",
+      "sv_card": "Save {t}",
+      "sv_remove": "Remove {t}",
+      "sv_clear": "Clear history",
+      "sv_confirm": "Clear all recently opened games?",
+      "sv_yes": "Clear",
+      "sv_no": "Cancel",
+      "sv_full": "Your saved list is full ({n} games). Remove one to save another.",
+      "sv_fail": "Couldn’t save in this browser. Private browsing or full storage can block saving.",
+      "sv_loading": "Loading games…",
+      "sv_load_fail": "Couldn’t load games.",
+      "sv_retry": "Retry",
+      "sv_save": "Save",
+      "sv_saved_btn": "Saved",
       "prefix": "",
-      "home": "/"
+      "home": "/",
+      "sv_src": "/_d/catalog/en",
+      "sv_max": "50"
     },
     "tab": "best",
     "cards": [
@@ -121,7 +147,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "jack-o-lantern-drop",
+        "save": "Save Jack-o’-Lantern Drop"
       },
       {
         "no": "119",
@@ -141,7 +169,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "humanoid-zero",
+        "save": "Save HUMANOID ZERO"
       },
       {
         "no": "122",
@@ -161,7 +191,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "trick-or-rutabaga",
+        "save": "Save TRICK OR RUTABAGA"
       },
       {
         "no": "123",
@@ -181,7 +213,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "dwarf-breaks-out",
+        "save": "Save Dwarf Breaks Out"
       },
       {
         "no": "125",
@@ -201,7 +235,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "neko-hado-exodus",
+        "save": "Save Neko-Hado Exodus"
       },
       {
         "no": "138",
@@ -222,7 +258,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "swingverse",
+        "save": "Save Swingverse"
       },
       {
         "no": "128",
@@ -243,7 +281,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "wardian",
+        "save": "Save Wardian: Worlds Under Glass"
       },
       {
         "no": "101",
@@ -264,7 +304,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "fill-to-the-line",
+        "save": "Save Fill to the Line"
       },
       {
         "no": "104",
@@ -284,7 +326,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "splice-the-night",
+        "save": "Save Splice the Night"
       },
       {
         "no": "121",
@@ -305,7 +349,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "pumpoko",
+        "save": "Save PUMPOKO"
       },
       {
         "no": "09",
@@ -326,7 +372,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "cinderwatch",
+        "save": "Save Cinderwatch"
       },
       {
         "no": "108",
@@ -346,7 +394,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "neuro-market",
+        "save": "Save Neuro-Market"
       },
       {
         "no": "124",
@@ -366,7 +416,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "gal-reversi-twilight",
+        "save": "Save ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)"
       },
       {
         "no": "126",
@@ -386,7 +438,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "pumpkin-by-midnight",
+        "save": "Save Pumpkin by Midnight"
       },
       {
         "no": "17",
@@ -405,7 +459,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "due-shift",
+        "save": "Save Due Shift: 30 Days Between Swipe and Pay"
       },
       {
         "no": "102",
@@ -425,7 +481,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "ritsu-first-mix",
+        "save": "Save RITSU: FIRST MIX"
       },
       {
         "no": "127",
@@ -445,7 +503,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "trick-or-logic",
+        "save": "Save trick or logic!"
       },
       {
         "no": "95",
@@ -465,7 +525,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "pop-it-to-the-moon",
+        "save": "Save Pop it to the Moon!"
       },
       {
         "no": "24",
@@ -484,7 +546,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "heir-guitar",
+        "save": "Save HEIR GUITAR"
       },
       {
         "no": "33",
@@ -505,7 +569,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "little-heros-dungeon-asobiai",
+        "save": "Save ちいさな勇者のダンジョン"
       }
     ],
     "modified": "2026-12-18"

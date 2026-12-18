@@ -112,8 +112,34 @@
       "vibe_link": "Vibe-coded games",
       "submit_link": "Submit a game",
       "sponsor_link": "Sponsorship",
+      "tag_on": "On-site",
+      "tag_off": "Off-site",
+      "tag_off_sr": "Plays on the maker’s site",
+      "tag_phone": "Phone OK",
+      "sv_open": "Your games",
+      "sv_saved": "Saved",
+      "sv_recent": "Recently opened",
+      "sv_local": "Only in this browser",
+      "sv_empty": "No saved games yet",
+      "sv_empty_recent": "No games opened yet",
+      "sv_close": "Close",
+      "sv_card": "Save {t}",
+      "sv_remove": "Remove {t}",
+      "sv_clear": "Clear history",
+      "sv_confirm": "Clear all recently opened games?",
+      "sv_yes": "Clear",
+      "sv_no": "Cancel",
+      "sv_full": "Your saved list is full ({n} games). Remove one to save another.",
+      "sv_fail": "Couldn’t save in this browser. Private browsing or full storage can block saving.",
+      "sv_loading": "Loading games…",
+      "sv_load_fail": "Couldn’t load games.",
+      "sv_retry": "Retry",
+      "sv_save": "Save",
+      "sv_saved_btn": "Saved",
       "prefix": "",
-      "home": "/"
+      "home": "/",
+      "sv_src": "/_d/catalog/en",
+      "sv_max": "50"
     },
     "tab": "astra",
     "cards": [
@@ -135,7 +161,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "aftershock",
+        "save": "Save Aftershock"
       },
       {
         "no": "138",
@@ -156,7 +184,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "swingverse",
+        "save": "Save Swingverse"
       },
       {
         "no": "129",
@@ -176,7 +206,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "alpenrush",
+        "save": "Save Alpenrush • St. Gallen",
+        "go": "alpenrush"
       },
       {
         "no": "131",
@@ -196,7 +229,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "black-rain-requiem",
+        "save": "Save BLACK RAIN | Requiem",
+        "go": "black-rain-requiem"
       },
       {
         "no": "132",
@@ -217,7 +253,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "corvin-56",
+        "save": "Save Corvin ’56",
+        "go": "corvin-56"
       },
       {
         "no": "133",
@@ -237,7 +276,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "heisei-game-castle",
+        "save": "Save HEISEIゲームの城",
+        "go": "heisei-game-castle"
       },
       {
         "no": "134",
@@ -257,7 +299,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "konbini-seaside",
+        "save": "Save Konbini · A seaside 7-Eleven",
+        "go": "konbini-seaside"
       },
       {
         "no": "135",
@@ -278,7 +323,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "slopwater",
+        "save": "Save Slopwater",
+        "go": "slopwater"
       },
       {
         "no": "136",
@@ -299,7 +347,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "stillwater",
+        "save": "Save Stillwater",
+        "go": "stillwater"
       }
     ],
     "modified": "2026-12-18"
