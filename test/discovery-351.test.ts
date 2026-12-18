@@ -174,3 +174,11 @@ test('文案红线：不写人工实测、优先试玩、回信承诺，不出�
     assert.doesNotMatch(s, /ネコアーケード|人工|hand[- ]tested|human[- ]tested|priority|優先|we('ll| will) (reply|email|get back)|返信します|desktop and phone|PCとスマホで/i, where);
   }
 });
+
+test('主题颜色不超过引擎体检的 18 种（style.css 加模板里内联的 <style>）', { skip }, async () => {
+  const { designChecks } = await import(join(engineDir, 'src/core/design.ts'));
+  const theme = join(site, 'theme');
+  const templates = Object.fromEntries(readdirSync(theme, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.html')).map((f) => [f, read(join(theme, f))]));
+  const found = (designChecks({ css: read(join(theme, 'style.css')), templates }) as { code: string; message: string }[]).filter((f) => f.code === 'design_colors');
+  assert.deepEqual(found.map((f) => f.message), [], '新样式只用 style.css :root 里已有的颜色变量（var(--accent)、var(--signal) 等），不要新加颜色');
+});
