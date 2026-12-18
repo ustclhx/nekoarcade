@@ -14,6 +14,9 @@ const read = (f: string) => readFileSync(f, 'utf8');
 const SITE = 'https://nekoarcade.com';
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
 const rendered = engineAvailable ? await renderSite(site) : undefined;
+// 引擎的播放器脚本（网页里是 /_s/rt.*.js）：站内游戏的开始、全屏都走它的 start()
+const gameRuntime = engineAvailable ? ((await import(join(engineDir, 'src/types/game/runtime.ts'))) as { GAME_RUNTIME_JS: string }).GAME_RUNTIME_JS : '';
+const catalogIds = (JSON.parse(read(join(site, 'data/catalog/en.json'))).value as { id: string }[]).map((g) => g.id);
 const ui = JSON.parse(read(join(site, 'gen/ui.json'))) as Record<string, Record<string, string>>;
 const themeJs = read(join(site, 'theme/script.js'));
 const css = read(join(site, 'theme/style.css'));
@@ -25,11 +28,12 @@ const langOf = (p: string) => (p.startsWith('/ja') ? 'ja' : p.startsWith('/zh') 
 const canonicalOf = (p: string) => seoOf(rendered!.html.get(p)!).canonical[0];
 
 // 模拟浏览器：主题脚本换成本地这份（网页里是引擎打包的 /_s/local.js），引擎自己的脚本不加载；对话框补上 showModal/close
-async function run(p: string, opts: { answer?: (u: string) => Promise<Response>; before?: (w: any) => void } = {}) {
+async function run(p: string, opts: { answer?: (u: string) => Promise<Response>; before?: (w: any) => void; player?: boolean } = {}) {
   const requests: string[] = [], errors: string[] = [];
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => { if (!/navigation/i.test(String(e.message))) errors.push(String(e.message)); });
-  const html = rendered!.html.get(p)!.replace(/<script defer src="\/_s\/local\.js"><\/script>/, '').replace('</body>', `<script>${themeJs}</script></body>`);
+  // 本地渲染没有游戏地址（线上由游戏数据填）：要跑播放器时补一个，不然 start() 直接返回
+  const html = rendered!.html.get(p)!.replace('data-gf-src=""', opts.player ? 'data-gf-src="https://example.invalid/game/"' : 'data-gf-src=""').replace(/<script defer src="\/_s\/local\.js"><\/script>/, '').replace('</body>', `${opts.player ? `<script>${gameRuntime}</script>` : ''}<script>${themeJs}</script></body>`);
   const win = new JSDOM(html, {
     url: SITE + p, runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w: any) {
@@ -114,15 +118,24 @@ test('LINE 只在日文详情页；X 和 LINE 分享规范链接只放一次、�
 test('只记「点开始玩」和「点外链去玩」：打开详情页、点进详情页不记；书签点了不跳走', { skip }, async () => {
   const external = details.find((p) => p.startsWith('/games/') && metas.get(p)!.template === 'detail.html')!;
   const onsite = details.find((p) => p.startsWith('/ja/games/') && metas.get(p)!.template === 'game.html')!;
-  for (const [p, go] of [[external, '.outshot'], [onsite, '[data-gf-play]']] as const) {
-    const { win, doc, requests, errors } = await run(p);
+  for (const [p, go] of [[external, '.outshot'], [onsite, '[data-gf-play]'], [onsite, '[data-gf-fullscreen]']] as const) {
+    const { win, doc, requests, errors } = await run(p, { player: true });
     const id = p.split('/').pop()!;
     assert.deepEqual(recent(win), [], `${p}：只打开详情页不能记进最近打开`);
     (doc.querySelector('h1') as HTMLElement).click();
     (doc.querySelector('.crumbs a') as HTMLElement).click();
     assert.deepEqual(recent(win), [], `${p}：点详情页里的普通链接不记`);
     (doc.querySelector(go) as HTMLElement).click();
-    assert.deepEqual(recent(win), [id], `${p}：点 ${go} 要记进最近打开`);
+    await settle();
+    assert.deepEqual(recent(win), [id], `${p}：点 ${go} 要记进最近打开（站内游戏直接点全屏也会启动）`);
+    if (go !== '.outshot') {
+      assert.equal(doc.querySelector('[data-gf-frame]')!.getAttribute('data-gf-state'), 'loading', '引擎播放器已启动');
+      // 重复启动（再点开始、再点全屏）：不重复记
+      (doc.querySelector('[data-gf-play]') as HTMLElement).click();
+      (doc.querySelector('[data-gf-fullscreen]') as HTMLElement).click();
+      await settle();
+      assert.deepEqual(recent(win), [id], `${p}：重复启动只记一条`);
+    }
     assert.deepEqual(requests.filter(isIndex), [], `${p}：没打开抽屉就不读索引`);
     assert.deepEqual(errors, []);
     win.close();
@@ -155,10 +168,11 @@ test('收藏写不进去要提示、满了先提示，都不能显示成已收�
     assert.equal(blocked.doc.querySelector('.sv-toast')?.textContent, ui[l]!.sv_fail, `${p} 存不进去要提示`);
     assert.ok((blocked.doc.querySelector('[data-sv-n]') as HTMLElement).hidden);
     blocked.win.close();
-    const full = Array.from({ length: 50 }, (_, i) => `x${i}`);
+    const full = catalogIds.slice(-50); // 50 个有效且不同的游戏（首页第一张卡不在里面）
     const { win, doc } = await run(p, { before: (w) => w.localStorage.setItem('neko:saved', JSON.stringify(full)) });
     const b = doc.querySelector('.grid .bm') as HTMLButtonElement;
     b.click();
+    await settle(); // 满了先读索引核对有没有下架的，再决定
     assert.equal(b.getAttribute('aria-pressed'), 'false', `${p} 满了不能再收藏`);
     assert.deepEqual(saved(win), full, `${p} 满了不挤掉旧的`);
     assert.equal(doc.querySelector('.sv-toast')?.textContent, ui[l]!.sv_full!.replace('{n}', '50'));
@@ -273,6 +287,11 @@ test('复制失败的提示在按钮下方占一整行（徽章两个复制按�
     await settle();
     assert.ok(err.hidden, `${p} 复制成功后收起失败提示`);
     assert.equal(kit.querySelector('[data-copy=html] + .bk-msg')!.textContent, ui[l]!.b_copied, `${p} 成功提示在按钮旁`);
+    Object.defineProperty(win.navigator, 'clipboard', { value: { writeText: () => Promise.reject(new Error('denied')) }, configurable: true });
+    (kit.querySelector('[data-copy=html]') as HTMLButtonElement).click();
+    await settle();
+    assert.equal(kit.querySelector('[data-copy=html] + .bk-msg')!.textContent, '', `${p} 成功后马上又失败：按钮旁的「已复制」要清掉`);
+    assert.ok(!err.hidden);
     win.close();
   }
   for (const p of ['/games/due-shift', '/ja/games/due-shift']) {
@@ -291,6 +310,12 @@ test('复制失败的提示在按钮下方占一整行（徽章两个复制按�
     await settle();
     assert.ok(fail.hidden);
     assert.equal(b.textContent, ui[l]!.sh_copied, `${p} 复制成功就地显示`);
+    // 成功后 2.5 秒内再点、这次失败：按钮文字马上还原
+    Object.defineProperty(win.navigator, 'clipboard', { value: { writeText: () => Promise.reject(new Error('denied')) }, configurable: true });
+    b.click();
+    await settle();
+    assert.equal(b.textContent, ui[l]!.sh_copy, `${p} 失败时按钮不能还写着已复制`);
+    assert.ok(!fail.hidden);
     win.close();
   }
 });
@@ -322,5 +347,116 @@ test('卡片书签：在整卡链接上层（z-index），可见 32、点按 44�
     if (!cards.length) continue;
     const bms = doc.querySelectorAll('.grid .card > .bm[data-save]');
     assert.equal(bms.length, p.startsWith('/zh') ? 0 : cards.length, `${p}：英日每张卡一个书签，中文没有`);
+  }
+});
+
+test('最近打开：最多 50 条、去重，第 51 条挤掉最旧的并提示；写不进去要提示（外链和站内启动都算）', { skip }, async () => {
+  const p = '/ja/games/due-shift';
+  const others = catalogIds.filter((x) => x !== 'due-shift');
+  // 第 50 条：照常记，不提示
+  const a = await run(p, { player: true, before: (w) => w.localStorage.setItem('neko:recent', JSON.stringify(others.slice(0, 49))) });
+  (a.doc.querySelector('[data-gf-play]') as HTMLElement).click();
+  await settle();
+  assert.equal(recent(a.win).length, 50);
+  assert.equal(recent(a.win)[0], 'due-shift');
+  assert.ok(!a.doc.querySelector('.sv-toast')?.textContent, '第 50 条不提示');
+  a.win.close();
+  // 第 51 条：最新的在前，挤掉最旧的一条，并提示
+  const b = await run('/games/swingverse', { before: (w) => w.localStorage.setItem('neko:recent', JSON.stringify(others.filter((x) => x !== 'swingverse').slice(0, 50))) });
+  (b.doc.querySelector('.outshot') as HTMLElement).click();
+  const r = recent(b.win);
+  assert.equal(r.length, 50, '最多 50 条');
+  assert.equal(r[0], 'swingverse');
+  assert.ok(!r.includes(others.filter((x) => x !== 'swingverse')[49]!), '挤掉最旧的一条');
+  assert.equal(b.doc.querySelector('.sv-toast')?.textContent, ui.en!.sv_rfull!.replace('{n}', '50'), '满了要提示');
+  // 已经在里面的再打开：只挪到最前，不提示、不重复
+  b.doc.querySelector('.sv-toast')!.textContent = '';
+  (b.doc.querySelector('.outshot') as HTMLElement).click();
+  assert.equal(recent(b.win).filter((x) => x === 'swingverse').length, 1);
+  assert.ok(!b.doc.querySelector('.sv-toast')!.textContent);
+  b.win.close();
+  // 写不进去：外链和站内启动都提示，原页面留着提示
+  const quota = (w: any) => { const set = w.Storage.prototype.setItem; w.Storage.prototype.setItem = function (this: Storage, k: string, v: string) { if (k === 'neko:recent') throw new w.DOMException('full', 'QuotaExceededError'); return set.call(this, k, v); }; };
+  for (const [pp, go, l] of [['/games/swingverse', '.outshot', 'en'], [p, '[data-gf-play]', 'ja']] as const) {
+    const c = await run(pp, { player: true, before: quota });
+    (c.doc.querySelector(go) as HTMLElement).click();
+    await settle();
+    assert.deepEqual(recent(c.win), [], `${pp} 写不进去`);
+    assert.equal(c.doc.querySelector('.sv-toast')?.textContent, ui[l]!.sv_rfail, `${pp} 写不进去要提示`);
+    c.win.close();
+  }
+});
+
+test('重置筛选、恢复静态卡片后，书签按本机收藏重新显示（收藏、移除都对）', { skip }, async () => {
+  for (const p of ['/', '/ja']) {
+    const { doc, win } = await run(p);
+    const on = doc.querySelector('[data-f=on]') as HTMLButtonElement;
+    on.click();
+    await settle();
+    const first = doc.querySelector('.grid .bm') as HTMLButtonElement;
+    const id = first.getAttribute('data-save')!;
+    first.click();
+    assert.deepEqual(saved(win), [id]);
+    on.click(); // 关掉开关：恢复静态卡片
+    await settle();
+    const stat = () => doc.querySelector(`.grid .bm[data-save="${id}"]`) as HTMLButtonElement;
+    assert.equal(stat().getAttribute('aria-pressed'), 'true', `${p} 恢复静态卡片后已收藏的要显示实心`);
+    on.click();
+    await settle();
+    (doc.querySelector(`.grid .bm[data-save="${id}"]`) as HTMLButtonElement).click();
+    assert.deepEqual(saved(win), []);
+    (doc.querySelector('[data-reset]') as HTMLButtonElement).click();
+    await settle();
+    assert.equal(stat().getAttribute('aria-pressed'), 'false', `${p} 重置后移除过的要显示空心`);
+    win.close();
+  }
+});
+
+test('存储里的坏数据：坏 JSON、旧对象、重复 ID、已下架 ID 都清掉，数量、空状态、剩余名额按清理后的算', { skip }, async () => {
+  const bad = await run('/games/due-shift', { before: (w) => { w.localStorage.setItem('neko:saved', '{oops'); w.localStorage.setItem('neko:recent', '{"a":1}'); } });
+  assert.ok((bad.doc.querySelector('[data-sv-n]') as HTMLElement).hidden, '坏 JSON 当空');
+  (bad.doc.querySelector('.sh [data-save]') as HTMLButtonElement).click();
+  assert.deepEqual(saved(bad.win), ['due-shift'], '坏 JSON 之后照常收藏');
+  bad.win.close();
+  const mixed = [{ id: 'due-shift' }, { id: 'due-shift' }, 'swingverse', 'swingverse', 'retired-game', 7, null];
+  const { win, doc } = await run('/ja/games/due-shift', { before: (w) => { w.localStorage.setItem('neko:saved', JSON.stringify(mixed)); w.localStorage.setItem('neko:recent', JSON.stringify(['retired-game', 'retired-game'])); } });
+  assert.equal(doc.querySelector('[data-sv-n]')!.textContent, '3', '读的时候先去重（索引还没读，下架的还算着）');
+  (doc.querySelector('[data-sv-open]') as HTMLButtonElement).click();
+  await settle();
+  assert.deepEqual([...doc.querySelectorAll('#sv-p0 li')].map((li) => li.getAttribute('data-id')), ['due-shift', 'swingverse']);
+  assert.equal(doc.querySelector('[data-sv-c]')!.textContent, ' (2)', '标签上的数量按清理后的算');
+  assert.equal(doc.querySelector('[data-sv-n]')!.textContent, '2', '页头数量按清理后的算');
+  assert.deepEqual(saved(win), ['due-shift', 'swingverse'], '清理结果写回本机');
+  (doc.querySelector('#sv-t1') as HTMLButtonElement).click();
+  await settle();
+  assert.ok(!(doc.querySelector('#sv-p1 [data-sv-empty]') as HTMLElement).hidden, '历史里只有下架的游戏：显示空状态');
+  assert.ok((doc.querySelector('[data-sv-clr]') as HTMLElement).hidden);
+  assert.deepEqual(recent(win), []);
+  win.close();
+  // 50 个已下架的占着名额：收藏时先读索引清掉，再收进去
+  const ghosts = Array.from({ length: 50 }, (_, i) => `retired-${i}`);
+  const g = await run('/games/due-shift', { before: (w) => w.localStorage.setItem('neko:saved', JSON.stringify(ghosts)) });
+  (g.doc.querySelector('.sh [data-save]') as HTMLButtonElement).click();
+  await settle();
+  assert.deepEqual(saved(g.win), ['due-shift'], '下架的不占名额');
+  assert.ok(!g.doc.querySelector('.sv-toast')?.textContent, '不提示已满');
+  g.win.close();
+});
+
+test('抽屉里 Tab / Shift+Tab 在头尾循环，焦点不离开抽屉（空列表、有列表）', { skip }, async () => {
+  for (const list of [[], ['due-shift', 'swingverse']]) {
+    const { win, doc } = await run('/games/due-shift', { before: (w) => w.localStorage.setItem('neko:saved', JSON.stringify(list)) });
+    (doc.querySelector('[data-sv-open]') as HTMLButtonElement).click();
+    await settle();
+    const dlg = doc.querySelector('dialog.sv')!;
+    const f = [...dlg.querySelectorAll<HTMLElement>('button,a[href],input,[tabindex]')].filter((x) => x.tabIndex >= 0 && !x.closest('[hidden]'));
+    const tab = (shift: boolean) => { const e = new win.KeyboardEvent('keydown', { key: 'Tab', shiftKey: shift, bubbles: true, cancelable: true }); doc.activeElement!.dispatchEvent(e); return e.defaultPrevented; };
+    f[0]!.focus();
+    assert.ok(tab(true), `${list.length} 项：第一个上按 Shift+Tab 要拦下`);
+    assert.equal(doc.activeElement, f[f.length - 1], '回到最后一个');
+    assert.ok(tab(false));
+    assert.equal(doc.activeElement, f[0], '最后一个上按 Tab 回到第一个');
+    if (f.length > 2) { f[1]!.focus(); assert.ok(!tab(false), '中间的按浏览器默认走'); }
+    win.close();
   }
 });

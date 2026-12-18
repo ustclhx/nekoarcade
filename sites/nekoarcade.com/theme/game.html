@@ -7,10 +7,10 @@
       <p class="lead">{{ content.lead }}</p>
     </div>
     <div class="d-play">
-      <div class="stage" data-gf-frame data-gf-src="{{ game.iframe_url }}" data-gf-title="{{ game.title }}">
+      <div class="stage" data-gf-frame data-gf-src="{{ game.iframe_url }}" data-gf-title="{{ game.title }}"{{#if content.share}} data-go-frame="{{ content.g.id }}"{{/if}}>
         <div class="cover" data-gf-cover>
           {{#if game.cover_url}}<img src="{{ game.cover_url }}" alt="{{ content.cover_alt }}" width="630" height="500">{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
-          <button class="coin play" type="button" data-gf-play{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}><i aria-hidden="true"></i>{{ content.ui.play }}</button>
+          <button class="coin play" type="button" data-gf-play><i aria-hidden="true"></i>{{ content.ui.play }}</button>
         </div>
         <div class="loader" data-gf-loading role="status"><span class="cat" data-state="load">{{> partials/cat}}</span>{{ content.ui.loading }}</div>
         <div class="fail" data-fail hidden><span class="cat" data-state="error">{{> partials/cat}}</span><p role="alert">{{ content.ui.load_fail }}</p><button type="button" class="btn-line" data-retry>{{ content.ui.retry }}</button></div>

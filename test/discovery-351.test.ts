@@ -408,7 +408,7 @@ test('页头 Vibe coded 入口：不运行脚本时，非当前页默认收起�
 });
 
 // 按访客看到的样式算（jsdom 按层叠算出计算样式），不按样式源码的写法匹配：带空格的选择器（.sp[open] > summary）也拦得住
-test('赞助区 <details class="sp">：收起时只有一层边框，展开后保留收起按钮、表单有边框和内边距（英日投稿页）', { skip }, () => {
+test('赞助区 <details class="sp">：收起时只有一层边框（按钮自己的），展开、收起都看得到按钮，展开后表单有边框和内边距（英日投稿页）', { skip }, () => {
   const css = read(join(site, 'theme/style.css'));
   for (const p of ['/submit', '/ja/submit']) {
     const html = rendered!.html.get(p)!;
@@ -418,9 +418,28 @@ test('赞助区 <details class="sp">：收起时只有一层边框，展开后�
     assert.ok(sp && !sp.open, `${p} 赞助区默认收起`);
     assert.equal(parseFloat(cs(sp).borderTopWidth) || 0, 0, `${p} 收起时赞助区 details 不能再带全局 details 的边框（按钮自己有框，否则是双层框）`);
     const summary = sp.querySelector('summary')!;
-    assert.notEqual(cs(summary).display, 'none', `${p} 收起时要看得到打开按钮`);
+    // 看得见：display、visibility、opacity、尺寸都不能把按钮藏掉（改了任何一项，访客都找不到打开／收起的地方）
+    const visible = (state: string) => {
+      const c = cs(summary);
+      assert.notEqual(c.display, 'none', `${p} ${state}时打开／收起按钮被 display:none 藏了`);
+      assert.ok(!['hidden', 'collapse'].includes(c.visibility), `${p} ${state}时打开／收起按钮被 visibility:${c.visibility} 藏了`);
+      assert.ok(c.opacity === '' || parseFloat(c.opacity) > 0, `${p} ${state}时打开／收起按钮透明度是 0`);
+      for (const k of ['width', 'height', 'maxWidth', 'maxHeight'] as const) {
+        const v = (c as any)[k] as string;
+        assert.ok(!/^0(px|%|em|rem)?$/.test(v.trim()), `${p} ${state}时打开／收起按钮的 ${k} 是 ${v}，看不见`);
+      }
+    };
+    visible('收起');
+    // 收起时赞助区只剩这个按钮，外框由它自己画：四边都要有宽度、有线型、颜色不透明
+    const c0 = cs(summary);
+    for (const side of ['Top', 'Right', 'Bottom', 'Left']) {
+      const w = parseFloat(c0.getPropertyValue(`border-${side.toLowerCase()}-width`)) || 0;
+      const st = c0.getPropertyValue(`border-${side.toLowerCase()}-style`);
+      const col = c0.getPropertyValue(`border-${side.toLowerCase()}-color`);
+      assert.ok(w > 0 && st && !['none', 'hidden'].includes(st) && !/^transparent$|rgba\([^)]*,\s*0\)/.test(col), `${p} 收起时按钮的 ${side} 边框无效（${w}px ${st} ${col}）：赞助区就没有边框了`);
+    }
     sp.open = true;
-    assert.notEqual(cs(summary).display, 'none', `${p} 展开后要保留收起按钮`);
+    visible('展开');
     const form = sp.querySelector('form')!;
     assert.ok(parseFloat(cs(form).paddingTop) >= 12 && parseFloat(cs(form).paddingLeft) >= 12, `${p} 展开后表单要有内边距`);
     assert.ok(parseFloat(cs(form).borderTopWidth) >= 2, `${p} 展开后表单自带边框`);

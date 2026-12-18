@@ -61,22 +61,40 @@ var NK = (function () {
 })();
 // 收藏和最近打开（事项 351 第 1B 批，英日；中文页没有抽屉模板，这段不跑）：只存在这个浏览器的 localStorage，不发请求、不进网址。
 // 只记「点开始玩站内游戏」和「点外链去玩」（带 data-go 的按钮和链接），单纯打开详情页不记；外站游戏只说「打开过」。
-// 写不进去（隐私模式、空间满）就提示，不假装存好；收藏满了先提示，不挤掉旧的
+// 两份都最多 50 条、去重；读出来先去重限长（坏 JSON、旧格式当空或取 id），索引读到后只留索引里还在的游戏。
+// 写不进去（隐私模式、空间满）就提示，不假装存好；收藏满了先提示，不挤掉旧的；最近打开满了挤掉最旧的一条并提示
 (function () {
   var d = document, tpl = d.querySelector('template[data-sv]');
   if (!tpl) return;
-  var KS = 'neko:saved', KR = 'neko:recent', MAX = +tpl.getAttribute('data-max') || 50, MAXR = 20;
+  var KS = 'neko:saved', KR = 'neko:recent', MAX = +tpl.getAttribute('data-max') || 50;
   var T = function (k) { return tpl.getAttribute('data-t-' + k) || ''; };
   var opener = d.querySelector('[data-sv-open]'), BM = opener.querySelector('svg').outerHTML, esc = NK.esc;
   var dlg = null, tab = 0, rows = null, src = tpl.getAttribute('data-src'), toast = null, tt = 0;
-  function get(k) { try { var v = JSON.parse(localStorage.getItem(k) || '[]'); return Array.isArray(v) ? v.filter(function (x) { return typeof x === 'string' && x; }) : []; } catch (e) { return []; } }
+  function get(k) {
+    var v = [], out = [];
+    try { v = JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) {}
+    (Array.isArray(v) ? v : []).forEach(function (x) {
+      var id = x && typeof x === 'object' ? x.id : x;
+      if (typeof id === 'string' && id && out.indexOf(id) < 0 && (!rows || rows[id])) out.push(id);
+    });
+    return out.slice(0, MAX);
+  }
+  function index(r) { rows = {}; r.forEach(function (g) { rows[g.id] = g; }); }
   function put(k, v) { try { var s = JSON.stringify(v); localStorage.setItem(k, s); return localStorage.getItem(k) === s; } catch (e) { return false; } }
+  // 提示条：几秒后收起；去外站玩时（新标签页打开）等访客回到这一页再开始计时，回来能看到
   function say(t) {
     if (dlg && dlg.open) { q('[data-sv-msg]').textContent = t; return; }
     if (!toast) { toast = d.createElement('p'); toast.className = 'sv-toast'; toast.setAttribute('role', 'status'); d.body.appendChild(toast); }
     toast.textContent = t;
     clearTimeout(tt);
-    tt = setTimeout(function () { toast.textContent = ''; }, 5000);
+    tt = setTimeout(function () {
+      if (!d.hidden) { toast.textContent = ''; return; }
+      d.addEventListener('visibilitychange', function back() {
+        if (d.hidden) return;
+        d.removeEventListener('visibilitychange', back);
+        tt = setTimeout(function () { toast.textContent = ''; }, 6000);
+      });
+    }, 6000);
   }
   function paint() {
     var s = get(KS), n = opener.querySelector('[data-sv-n]');
@@ -88,19 +106,27 @@ var NK = (function () {
     n.hidden = !s.length;
     n.textContent = s.length ? String(s.length) : '';
   }
+  function save(s) { var ok = put(KS, s); if (!ok) say(T('fail')); paint(); return ok; }
   function toggle(id) {
     var s = get(KS), i = s.indexOf(id);
-    if (i < 0) {
-      if (s.length >= MAX) { say(T('full').replace('{n}', MAX)); return false; }
-      s.unshift(id);
-    } else s.splice(i, 1);
-    var ok = put(KS, s);
-    if (!ok) say(T('fail'));
-    paint();
-    return ok;
+    if (i >= 0) { s.splice(i, 1); return save(s); }
+    if (s.length < MAX) return save([id].concat(s));
+    // 满了：还没读过索引的先读一次，去掉已下架的再算名额
+    if (rows) { say(T('full').replace('{n}', MAX)); return false; }
+    NK.load(src).then(function (r) {
+      index(r);
+      var c = get(KS);
+      if (c.length >= MAX) { say(T('full').replace('{n}', MAX)); paint(); } else save([id].concat(c));
+    }, function () { say(T('full').replace('{n}', MAX)); });
+    return false;
   }
-  function record(id) { put(KR, [id].concat(get(KR).filter(function (x) { return x !== id; })).slice(0, MAXR)); }
+  function record(id) {
+    var r = get(KR), full = r.indexOf(id) < 0 && r.length >= MAX;
+    if (!put(KR, [id].concat(r.filter(function (x) { return x !== id; })).slice(0, MAX))) say(T('rfail'));
+    else if (full) say(T('rfull').replace('{n}', MAX));
+  }
   NK.has = function (id) { return get(KS).indexOf(id) >= 0; };
+  NK.paint = paint;
   NK.bm = function (g) { return '<button type="button" class="bm" data-save="' + esc(g.id) + '" aria-pressed="' + NK.has(g.id) + '" aria-label="' + esc(T('card').replace('{t}', g.t)) + '"><span>' + BM + '</span></button>'; };
   d.addEventListener('click', function (e) {
     var t = e.target.nodeType === 1 ? e.target : e.target.parentElement;
@@ -111,6 +137,13 @@ var NK = (function () {
   });
   d.addEventListener('auxclick', function (e) { var g = e.button === 1 && e.target.closest && e.target.closest('[data-go]'); if (g) record(g.getAttribute('data-go')); });
   window.addEventListener('storage', function () { paint(); if (dlg && dlg.open) render(); });
+  // 站内游戏：播放器每次进入 loading（点开始、直接点全屏、重试）都算一次启动，不只认开始按钮
+  var stage = d.querySelector('[data-go-frame]'), was = '';
+  if (stage && window.MutationObserver) new MutationObserver(function () {
+    var now = stage.getAttribute('data-gf-state') || '';
+    if (now === 'loading' && was !== 'loading') record(stage.getAttribute('data-go-frame'));
+    was = now;
+  }).observe(stage, { attributes: true, attributeFilter: ['data-gf-state'] });
   paint();
   // 抽屉：第一次打开才从模板生成；卡片信息读首页同一份轻量索引，只在打开抽屉、列表不空时才请求
   function q(s) { return dlg.querySelector(s); }
@@ -124,6 +157,9 @@ var NK = (function () {
   }
   function render() {
     var ids = get(tab ? KR : KS), ns = get(KS).length, panel = dlg.querySelectorAll('[role=tabpanel]')[tab];
+    // 读到索引后把已下架、重复的从存储里清掉（数量、空状态、剩余名额都按清理后的算）
+    if (rows) [KS, KR].forEach(function (k) { var c = get(k); if (localStorage.getItem(k) != null && JSON.stringify(c) !== localStorage.getItem(k)) put(k, c); });
+    if (rows) paint();
     var list = panel.querySelector('[data-sv-list]'), load = q('[data-sv-load]'), err = q('[data-sv-err]');
     q('[data-sv-c]').textContent = ns ? ' (' + ns + ')' : '';
     q('[data-sv-clr]').hidden = !ids.length || !tab || !q('[data-sv-confirm]').hidden;
@@ -133,10 +169,10 @@ var NK = (function () {
     if (!ids.length) { list.innerHTML = ''; return; }
     if (!rows) {
       load.hidden = false;
-      NK.load(src).then(function (r) { rows = {}; r.forEach(function (g) { rows[g.id] = g; }); render(); }, function () { load.hidden = true; err.hidden = false; });
+      NK.load(src).then(function (r) { index(r); render(); }, function () { load.hidden = true; err.hidden = false; });
       return;
     }
-    list.innerHTML = ids.filter(function (id) { return rows[id]; }).map(function (id) { return item(rows[id]); }).join('');
+    list.innerHTML = ids.map(function (id) { return item(rows[id]); }).join('');
   }
   function confirm(on) {
     q('[data-sv-confirm]').hidden = !on;
@@ -166,6 +202,13 @@ var NK = (function () {
       });
     });
     q('[data-sv-close]').addEventListener('click', function () { dlg.close(); });
+    // Tab / Shift+Tab 在抽屉的头尾循环，焦点不离开抽屉
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab') return;
+      var f = Array.prototype.filter.call(dlg.querySelectorAll('button,a[href],input,[tabindex]'), function (x) { return x.tabIndex >= 0 && !x.disabled && !x.closest('[hidden]'); });
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey ? d.activeElement === first || !dlg.contains(d.activeElement) : d.activeElement === last) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+    });
     // 点抽屉外面的遮罩关闭（按坐标判断，抽屉里的空白处不算）
     dlg.addEventListener('click', function (e) {
       if (e.target !== dlg) return;
@@ -381,7 +424,8 @@ var NK = (function () {
     st.hidden = !on || !data;
     if (pag) pag.hidden = on && !!data;
     if (moreP) { moreP.remove(); moreP = null; }
-    if (!on || !data) { if (grid.getAttribute('data-filtered')) { grid.innerHTML = orig; grid.removeAttribute('data-filtered'); } return; }
+    // 恢复静态卡片时按当前本机收藏重新画书签（静态卡片的 HTML 是页面打开时的状态）
+    if (!on || !data) { if (grid.getAttribute('data-filtered')) { grid.innerHTML = orig; grid.removeAttribute('data-filtered'); if (NK.paint) NK.paint(); } return; }
     list = compute();
     cnt.textContent = list.length === 1 ? T('count-one') : T('count').replace('{n}', list.length);
     grid.setAttribute('data-filtered', '1');
@@ -510,7 +554,7 @@ var NK = (function () {
     Array.prototype.forEach.call(bk.querySelectorAll('[data-code]'), function (c) { codes[c.getAttribute('data-code')] = c; c.hidden = true; });
     Array.prototype.forEach.call(bk.querySelectorAll('[data-copy]'), function (b) {
       var code = codes[b.getAttribute('data-copy')], ta = code.querySelector('textarea'), msg = b.nextElementSibling, t = 0;
-      function fail() { msg.textContent = ''; bad.textContent = bk.getAttribute('data-fail'); bad.hidden = false; code.hidden = false; ta.focus(); ta.select(); }
+      function fail() { clearTimeout(t); msg.textContent = ''; bad.textContent = bk.getAttribute('data-fail'); bad.hidden = false; code.hidden = false; ta.focus(); ta.select(); }
       function ok() { bad.hidden = true; msg.textContent = bk.getAttribute('data-ok'); clearTimeout(t); t = setTimeout(function () { msg.textContent = ''; }, 4000); }
       b.addEventListener('click', function () {
         if (!navigator.clipboard) return fail();
@@ -596,7 +640,7 @@ var NK = (function () {
   var b = document.querySelector('[data-copy-link]');
   if (!b) return;
   var box = b.closest('.sh'), bad = box.querySelector('[data-copy-fail]'), sr = box.querySelector('[data-copy-msg]'), text = b.textContent, t = 0;
-  function fail() { var i = bad.querySelector('input'); bad.hidden = false; sr.textContent = bad.querySelector('span').textContent; i.focus(); i.select(); }
+  function fail() { var i = bad.querySelector('input'); clearTimeout(t); b.textContent = text; bad.hidden = false; sr.textContent = bad.querySelector('span').textContent; i.focus(); i.select(); }
   b.addEventListener('click', function () {
     if (!navigator.clipboard) return fail();
     navigator.clipboard.writeText(b.getAttribute('data-copy-link')).then(function () {

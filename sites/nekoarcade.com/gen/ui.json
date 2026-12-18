@@ -178,7 +178,9 @@
     "sh_copy_fail": "Couldn’t copy. Select the link and copy it.",
     "sh_link": "Link to this page",
     "sh_scored": "{t} · {s}/5 on Neko Arcade",
-    "sh_unscored": "{t} · {m} · Neko Arcade"
+    "sh_unscored": "{t} · {m} · Neko Arcade",
+    "sv_rfull": "Recently opened keeps up to {n} games, so the oldest one was removed.",
+    "sv_rfail": "Couldn’t add this game to Recently opened. Private browsing or full storage can block saving."
   },
   "ja": {
     "skip": "ゲーム一覧へ",
@@ -359,7 +361,9 @@
     "sh_copy_fail": "コピーできませんでした。リンクを選んでコピーしてください。",
     "sh_link": "このページのリンク",
     "sh_scored": "『{t}』Neko Arcadeの評価 {s}/5",
-    "sh_unscored": "{t} · {m} · Neko Arcade"
+    "sh_unscored": "{t} · {m} · Neko Arcade",
+    "sv_rfull": "最近開いたゲームは{n}本まで記録します。いちばん古い記録を消しました。",
+    "sv_rfail": "最近開いたゲームに記録できませんでした。プライベートブラウズや空き容量不足で保存できないことがあります。"
   },
   "zh": {
     "skip": "跳到游戏列表",

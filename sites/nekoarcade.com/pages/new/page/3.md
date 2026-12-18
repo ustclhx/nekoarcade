@@ -122,6 +122,8 @@
       "sv_retry": "Retry",
       "sv_save": "Save",
       "sv_saved_btn": "Saved",
+      "sv_rfull": "Recently opened keeps up to {n} games, so the oldest one was removed.",
+      "sv_rfail": "Couldn’t add this game to Recently opened. Private browsing or full storage can block saving.",
       "prefix": "",
       "home": "/",
       "sv_src": "/_d/catalog/en",

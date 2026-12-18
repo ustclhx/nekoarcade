@@ -233,7 +233,7 @@ const uiFor = (l: Lang) => {
 };
 
 const PAGE_SIZE = 48;
-// 收藏上限（theme/script.js 读页头抽屉模板上的 data-max）
+// 收藏和最近打开各自的上限（theme/script.js 读页头抽屉模板上的 data-max）
 const SAVED_MAX = 50;
 const pageLabel = (l: Lang, n: number) => ui[l].page_number.replace('{n}', String(n));
 function pagination(path: string, l: Lang, current: number, count: number) {
