@@ -98,8 +98,36 @@
       "vibe_link": "バイブコーディングのゲーム",
       "submit_link": "ゲームの掲載申請",
       "sponsor_link": "スポンサーのご相談",
+      "tag_on": "サイト内",
+      "tag_off": "外部",
+      "tag_off_sr": "作者のサイトで遊べます",
+      "tag_phone": "スマホOK",
+      "sv_open": "お気に入りと履歴",
+      "sv_saved": "お気に入り",
+      "sv_recent": "最近開いたゲーム",
+      "sv_local": "このブラウザにのみ保存されます",
+      "sv_empty": "お気に入りはまだありません",
+      "sv_empty_recent": "まだ開いたゲームはありません",
+      "sv_close": "閉じる",
+      "sv_card": "{t}をお気に入りに登録",
+      "sv_remove": "{t}をお気に入りから外す",
+      "sv_clear": "履歴を消去",
+      "sv_confirm": "最近開いたゲームの履歴をすべて消去しますか？",
+      "sv_yes": "消去する",
+      "sv_no": "キャンセル",
+      "sv_full": "お気に入りは{n}本までです。どれかを外してから登録してください。",
+      "sv_fail": "このブラウザに保存できませんでした。プライベートブラウズや空き容量不足で保存できないことがあります。",
+      "sv_loading": "読み込み中…",
+      "sv_load_fail": "ゲームを読み込めませんでした。",
+      "sv_retry": "再試行",
+      "sv_save": "お気に入り",
+      "sv_saved_btn": "登録済み",
+      "sv_rfull": "最近開いたゲームは{n}本まで記録します。いちばん古い記録を消しました。",
+      "sv_rfail": "最近開いたゲームに記録できませんでした。プライベートブラウズや空き容量不足で保存できないことがあります。",
       "prefix": "/ja",
-      "home": "/ja"
+      "home": "/ja",
+      "sv_src": "/_d/catalog/ja",
+      "sv_max": "50"
     },
     "tab": "best",
     "cards": [
@@ -121,7 +149,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "jack-o-lantern-drop",
+        "save": "Jack-o’-Lantern Dropをお気に入りに登録"
       },
       {
         "no": "119",
@@ -141,7 +171,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "humanoid-zero",
+        "save": "HUMANOID ZEROをお気に入りに登録"
       },
       {
         "no": "122",
@@ -161,7 +193,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "trick-or-rutabaga",
+        "save": "TRICK OR RUTABAGAをお気に入りに登録"
       },
       {
         "no": "123",
@@ -181,7 +215,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "dwarf-breaks-out",
+        "save": "Dwarf Breaks Outをお気に入りに登録"
       },
       {
         "no": "125",
@@ -201,7 +237,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "neko-hado-exodus",
+        "save": "Neko-Hado Exodusをお気に入りに登録"
       },
       {
         "no": "138",
@@ -222,7 +260,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "swingverse",
+        "save": "Swingverseをお気に入りに登録"
       },
       {
         "no": "128",
@@ -243,7 +283,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "wardian",
+        "save": "Wardian: Worlds Under Glassをお気に入りに登録"
       },
       {
         "no": "101",
@@ -264,7 +306,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "fill-to-the-line",
+        "save": "Fill to the Lineをお気に入りに登録"
       },
       {
         "no": "104",
@@ -284,7 +328,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "splice-the-night",
+        "save": "Splice the Nightをお気に入りに登録"
       },
       {
         "no": "121",
@@ -305,7 +351,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "pumpoko",
+        "save": "PUMPOKOをお気に入りに登録"
       },
       {
         "no": "09",
@@ -326,7 +374,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "cinderwatch",
+        "save": "Cinderwatchをお気に入りに登録"
       },
       {
         "no": "108",
@@ -346,7 +396,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "neuro-market",
+        "save": "Neuro-Marketをお気に入りに登録"
       },
       {
         "no": "124",
@@ -366,7 +418,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "gal-reversi-twilight",
+        "save": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)をお気に入りに登録"
       },
       {
         "no": "126",
@@ -386,7 +440,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "pumpkin-by-midnight",
+        "save": "Pumpkin by Midnightをお気に入りに登録"
       },
       {
         "no": "17",
@@ -405,7 +461,9 @@
           "on": true,
           "play": "サイト内",
           "phone": "スマホOK"
-        }
+        },
+        "id": "due-shift",
+        "save": "Due Shift: 30 Days Between Swipe and Payをお気に入りに登録"
       },
       {
         "no": "102",
@@ -425,7 +483,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "ritsu-first-mix",
+        "save": "RITSU: FIRST MIXをお気に入りに登録"
       },
       {
         "no": "127",
@@ -445,7 +505,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "trick-or-logic",
+        "save": "trick or logic!をお気に入りに登録"
       },
       {
         "no": "95",
@@ -465,7 +527,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "pop-it-to-the-moon",
+        "save": "Pop it to the Moon!をお気に入りに登録"
       },
       {
         "no": "24",
@@ -484,7 +548,9 @@
           "on": true,
           "play": "サイト内",
           "phone": "スマホOK"
-        }
+        },
+        "id": "heir-guitar",
+        "save": "HEIR GUITARをお気に入りに登録"
       },
       {
         "no": "33",
@@ -505,7 +571,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "little-heros-dungeon-asobiai",
+        "save": "ちいさな勇者のダンジョンをお気に入りに登録"
       }
     ],
     "modified": "2026-12-18"

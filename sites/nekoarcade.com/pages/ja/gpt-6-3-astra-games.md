@@ -114,8 +114,36 @@
       "vibe_link": "バイブコーディングのゲーム",
       "submit_link": "ゲームの掲載申請",
       "sponsor_link": "スポンサーのご相談",
+      "tag_on": "サイト内",
+      "tag_off": "外部",
+      "tag_off_sr": "作者のサイトで遊べます",
+      "tag_phone": "スマホOK",
+      "sv_open": "お気に入りと履歴",
+      "sv_saved": "お気に入り",
+      "sv_recent": "最近開いたゲーム",
+      "sv_local": "このブラウザにのみ保存されます",
+      "sv_empty": "お気に入りはまだありません",
+      "sv_empty_recent": "まだ開いたゲームはありません",
+      "sv_close": "閉じる",
+      "sv_card": "{t}をお気に入りに登録",
+      "sv_remove": "{t}をお気に入りから外す",
+      "sv_clear": "履歴を消去",
+      "sv_confirm": "最近開いたゲームの履歴をすべて消去しますか？",
+      "sv_yes": "消去する",
+      "sv_no": "キャンセル",
+      "sv_full": "お気に入りは{n}本までです。どれかを外してから登録してください。",
+      "sv_fail": "このブラウザに保存できませんでした。プライベートブラウズや空き容量不足で保存できないことがあります。",
+      "sv_loading": "読み込み中…",
+      "sv_load_fail": "ゲームを読み込めませんでした。",
+      "sv_retry": "再試行",
+      "sv_save": "お気に入り",
+      "sv_saved_btn": "登録済み",
+      "sv_rfull": "最近開いたゲームは{n}本まで記録します。いちばん古い記録を消しました。",
+      "sv_rfail": "最近開いたゲームに記録できませんでした。プライベートブラウズや空き容量不足で保存できないことがあります。",
       "prefix": "/ja",
-      "home": "/ja"
+      "home": "/ja",
+      "sv_src": "/_d/catalog/ja",
+      "sv_max": "50"
     },
     "tab": "astra",
     "cards": [
@@ -137,7 +165,9 @@
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
           "arrow": true
-        }
+        },
+        "id": "aftershock",
+        "save": "Aftershockをお気に入りに登録"
       },
       {
         "no": "138",
@@ -158,7 +188,9 @@
           "play_sr": "作者のサイトで遊べます",
           "arrow": true,
           "phone": "スマホOK"
-        }
+        },
+        "id": "swingverse",
+        "save": "Swingverseをお気に入りに登録"
       },
       {
         "no": "129",
@@ -178,7 +210,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "alpenrush",
+        "save": "Alpenrush • St. Gallenをお気に入りに登録",
+        "go": "alpenrush"
       },
       {
         "no": "131",
@@ -198,7 +233,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "black-rain-requiem",
+        "save": "BLACK RAIN | Requiemをお気に入りに登録",
+        "go": "black-rain-requiem"
       },
       {
         "no": "132",
@@ -219,7 +257,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "corvin-56",
+        "save": "Corvin ’56をお気に入りに登録",
+        "go": "corvin-56"
       },
       {
         "no": "133",
@@ -239,7 +280,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "heisei-game-castle",
+        "save": "HEISEIゲームの城をお気に入りに登録",
+        "go": "heisei-game-castle"
       },
       {
         "no": "134",
@@ -259,7 +303,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "konbini-seaside",
+        "save": "Konbini · A seaside 7-Elevenをお気に入りに登録",
+        "go": "konbini-seaside"
       },
       {
         "no": "135",
@@ -280,7 +327,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "slopwater",
+        "save": "Slopwaterをお気に入りに登録",
+        "go": "slopwater"
       },
       {
         "no": "136",
@@ -301,7 +351,10 @@
         "tags": {
           "on": false,
           "play": "外部"
-        }
+        },
+        "id": "stillwater",
+        "save": "Stillwaterをお気に入りに登録",
+        "go": "stillwater"
       }
     ],
     "modified": "2026-12-18"

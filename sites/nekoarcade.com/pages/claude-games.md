@@ -112,8 +112,36 @@
       "vibe_link": "Vibe-coded games",
       "submit_link": "Submit a game",
       "sponsor_link": "Sponsorship",
+      "tag_on": "On-site",
+      "tag_off": "Off-site",
+      "tag_off_sr": "Plays on the maker’s site",
+      "tag_phone": "Phone OK",
+      "sv_open": "Your games",
+      "sv_saved": "Saved",
+      "sv_recent": "Recently opened",
+      "sv_local": "Only in this browser",
+      "sv_empty": "No saved games yet",
+      "sv_empty_recent": "No games opened yet",
+      "sv_close": "Close",
+      "sv_card": "Save {t}",
+      "sv_remove": "Remove {t}",
+      "sv_clear": "Clear history",
+      "sv_confirm": "Clear all recently opened games?",
+      "sv_yes": "Clear",
+      "sv_no": "Cancel",
+      "sv_full": "Your saved list is full ({n} games). Remove one to save another.",
+      "sv_fail": "Couldn’t save in this browser. Private browsing or full storage can block saving.",
+      "sv_loading": "Loading games…",
+      "sv_load_fail": "Couldn’t load games.",
+      "sv_retry": "Retry",
+      "sv_save": "Save",
+      "sv_saved_btn": "Saved",
+      "sv_rfull": "Recently opened keeps up to {n} games, so the oldest one was removed.",
+      "sv_rfail": "Couldn’t add this game to Recently opened. Private browsing or full storage can block saving.",
       "prefix": "",
-      "home": "/"
+      "home": "/",
+      "sv_src": "/_d/catalog/en",
+      "sv_max": "50"
     },
     "tab": "claude",
     "cards": [
@@ -135,7 +163,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "jack-o-lantern-drop",
+        "save": "Save Jack-o’-Lantern Drop"
       },
       {
         "no": "119",
@@ -155,7 +185,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "humanoid-zero",
+        "save": "Save HUMANOID ZERO"
       },
       {
         "no": "123",
@@ -175,7 +207,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "dwarf-breaks-out",
+        "save": "Save Dwarf Breaks Out"
       },
       {
         "no": "125",
@@ -195,7 +229,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "neko-hado-exodus",
+        "save": "Save Neko-Hado Exodus"
       },
       {
         "no": "128",
@@ -216,7 +252,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "wardian",
+        "save": "Save Wardian: Worlds Under Glass"
       },
       {
         "no": "101",
@@ -237,7 +275,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "fill-to-the-line",
+        "save": "Save Fill to the Line"
       },
       {
         "no": "104",
@@ -257,7 +297,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "splice-the-night",
+        "save": "Save Splice the Night"
       },
       {
         "no": "09",
@@ -278,7 +320,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "cinderwatch",
+        "save": "Save Cinderwatch"
       },
       {
         "no": "108",
@@ -298,7 +342,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "neuro-market",
+        "save": "Save Neuro-Market"
       },
       {
         "no": "124",
@@ -318,7 +364,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "gal-reversi-twilight",
+        "save": "Save ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)"
       },
       {
         "no": "126",
@@ -338,7 +386,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "pumpkin-by-midnight",
+        "save": "Save Pumpkin by Midnight"
       },
       {
         "no": "17",
@@ -357,7 +407,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "due-shift",
+        "save": "Save Due Shift: 30 Days Between Swipe and Pay"
       },
       {
         "no": "95",
@@ -377,7 +429,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "pop-it-to-the-moon",
+        "save": "Save Pop it to the Moon!"
       },
       {
         "no": "24",
@@ -396,7 +450,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "heir-guitar",
+        "save": "Save HEIR GUITAR"
       },
       {
         "no": "33",
@@ -417,7 +473,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "little-heros-dungeon-asobiai",
+        "save": "Save ちいさな勇者のダンジョン"
       },
       {
         "no": "51",
@@ -436,7 +494,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "prompt-panic",
+        "save": "Save Prompt Panic"
       },
       {
         "no": "71",
@@ -455,7 +515,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "we-are-car-carriers",
+        "save": "Save We Are Car Carriers"
       },
       {
         "no": "76",
@@ -476,7 +538,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "wobbly-cup-yamamu",
+        "save": "Save WOBBLY CUP ─ ドタバタ物理サッカー"
       },
       {
         "no": "91",
@@ -496,7 +560,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "sketching-fish",
+        "save": "Save Sketching Fish"
       },
       {
         "no": "97",
@@ -516,7 +582,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "wool-done",
+        "save": "Save Wool done! (a counting sheep game)"
       },
       {
         "no": "19",
@@ -534,7 +602,9 @@
         "tags": {
           "on": true,
           "play": "On-site"
-        }
+        },
+        "id": "grandmas-tech-support",
+        "save": "Save Grandma's Tech Support"
       },
       {
         "no": "30",
@@ -552,7 +622,9 @@
         "tags": {
           "on": true,
           "play": "On-site"
-        }
+        },
+        "id": "jinsei-builder",
+        "save": "Save 人生ビルダー"
       },
       {
         "no": "40",
@@ -570,7 +642,9 @@
         "tags": {
           "on": true,
           "play": "On-site"
-        }
+        },
+        "id": "monkyupe",
+        "save": "Save モンキュペ"
       },
       {
         "no": "43",
@@ -591,7 +665,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "neon-pinball-hide",
+        "save": "Save NEON PINBALL"
       },
       {
         "no": "50",
@@ -612,7 +688,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "prism-tower-yamamu",
+        "save": "Save PRISM TOWER ─ 光の防衛戦"
       },
       {
         "no": "65",
@@ -633,7 +711,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "tamagolabo",
+        "save": "Save タマゴラボ ～ふしぎ生物研究所～"
       },
       {
         "no": "80",
@@ -652,7 +732,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "zestville",
+        "save": "Save Zestville"
       },
       {
         "no": "81",
@@ -672,7 +754,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "bee-positive",
+        "save": "Save Bee Positive"
       },
       {
         "no": "83",
@@ -693,7 +777,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "galatea-neptune-vi",
+        "save": "Save Galatea — Neptune VI"
       },
       {
         "no": "86",
@@ -714,7 +800,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "santa-escape",
+        "save": "Save SANTA ESCAPE — サンタは かえれない"
       },
       {
         "no": "96",
@@ -734,7 +822,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "sleepwalk-stage",
+        "save": "Save Sleepwalk Stage"
       },
       {
         "no": "118",
@@ -754,7 +844,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "dreamofdeadman",
+        "save": "Save DreamOfDeadMan"
       },
       {
         "no": "92",
@@ -774,7 +866,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "zero-charge",
+        "save": "Save Zero Charge"
       },
       {
         "no": "98",
@@ -794,7 +888,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "yurei-no-iru-heya",
+        "save": "Save 幽霊のいる部屋 The Room Where the Ghost Is"
       },
       {
         "no": "103",
@@ -814,7 +910,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "sleepless-sheep",
+        "save": "Save Sleepless Sheep"
       },
       {
         "no": "16",
@@ -833,7 +931,10 @@
           "on": false,
           "play": "Off-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "dots-and-boxes-hide",
+        "save": "Save ドットアンドボックス",
+        "go": "dots-and-boxes-hide"
       },
       {
         "no": "26",
@@ -852,7 +953,10 @@
           "on": false,
           "play": "Off-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "hoshi-factory-asobiai",
+        "save": "Save ほし工場",
+        "go": "hoshi-factory-asobiai"
       },
       {
         "no": "32",
@@ -870,7 +974,9 @@
         "tags": {
           "on": true,
           "play": "On-site"
-        }
+        },
+        "id": "lantern-inn-demo",
+        "save": "Save Lantern Inn (Demo)"
       },
       {
         "no": "35",
@@ -889,7 +995,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "melody-search",
+        "save": "Save Melody Search"
       },
       {
         "no": "52",
@@ -907,7 +1015,10 @@
         "tags": {
           "on": false,
           "play": "Off-site"
-        }
+        },
+        "id": "pull-tab-pumpkin",
+        "save": "Save Pull-Tab Pumpkin",
+        "go": "pull-tab-pumpkin"
       },
       {
         "no": "60",
@@ -928,7 +1039,9 @@
           "play_sr": "Plays on the maker’s site",
           "arrow": true,
           "phone": "Phone OK"
-        }
+        },
+        "id": "snow-mountain-escape-dipper",
+        "save": "Save 雪山からの脱出"
       },
       {
         "no": "63",
@@ -947,7 +1060,9 @@
           "on": true,
           "play": "On-site",
           "phone": "Phone OK"
-        }
+        },
+        "id": "stockroom",
+        "save": "Save Stockroom"
       },
       {
         "no": "82",
@@ -967,7 +1082,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "fernfind",
+        "save": "Save Fernfind"
       },
       {
         "no": "84",
@@ -987,7 +1104,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "glyphstrike",
+        "save": "Save Glyphstrike"
       },
       {
         "no": "85",
@@ -1007,7 +1126,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "onigiri-clicker",
+        "save": "Save おにぎりクリッカー"
       },
       {
         "no": "88",
@@ -1027,7 +1148,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "escape-the-everyday-rooms",
+        "save": "Save Escape the Everyday Rooms"
       },
       {
         "no": "93",
@@ -1047,7 +1170,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "echo-noein-battlefront",
+        "save": "Save ECHO NOEIN: 残響戦線"
       },
       {
         "no": "120",
@@ -1067,7 +1192,9 @@
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
           "arrow": true
-        }
+        },
+        "id": "lucidity",
+        "save": "Save Lucidity"
       }
     ],
     "pagination": {

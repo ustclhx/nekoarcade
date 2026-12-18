@@ -1,3 +1,254 @@
+// 公共（事项 351）：轻量索引 /_d/catalog/<语言> 的读取和逐行校验（首页筛选和收藏抽屉共用，请求或校验失败不缓存，下次重新请求）、表单校验
+var NK = (function () {
+  var cache = {};
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  // 预览里页面在 /_preview/… 下面：引擎只改写了服务器渲染的地址，脚本拼的站内地址要自己过一遍（正式站没有这个函数，地址不变）
+  var U = typeof window.__gfPreviewUrl === 'function' ? window.__gfPreviewUrl : function (u) { return u; };
+  // 索引的每一行先校验，整份通过才用；不通过和请求失败一样
+  var str = function (v) { return typeof v === 'string' && v !== ''; };
+  var opt = function (v) { return v == null || typeof v === 'string'; };
+  var site = function (v) { return typeof v === 'string' && /^\/(?![\/\\])/.test(v); };
+  var web = function (v) { return typeof v === 'string' && /^https?:\/\//.test(v); };
+  var tags = function (v) { return v == null || (Array.isArray(v) && v.every(str)); };
+  // 排序和筛选要用的字段：数字的必须是有限数字，分数是能转成数字的字符串，日期是 YYYY-MM-DD
+  var num = function (v) { return v == null || (typeof v === 'number' && isFinite(v)); };
+  var score = function (v) { return v == null || v === '' || (typeof v === 'string' && isFinite(+v)); };
+  var day = function (v) { return v == null || (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v)); };
+  function valid(g) {
+    return !!g && typeof g === 'object' && str(g.id) && str(g.no) && str(g.t) && (g.x ? web(g.h) : site(g.h)) &&
+      (!g.c || site(g.c) || web(g.c)) && (!g.src || web(g.src)) && tags(g.g) && tags(g.mg) &&
+      opt(g.a) && opt(g.m) && score(g.s) && opt(g.bs) && opt(g.b) && opt(g.cp) && opt(g.ext) && opt(g.srt) && day(g.d) &&
+      num(g.pp) && num(g.pl) && num(g.on) && num(g.ph) && num(g.x) && num(g.dt);
+  }
+  function load(src) {
+    if (!cache[src]) {
+      var p = cache[src] = fetch(src, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+        .then(function (j) {
+          var rows = Array.isArray(j) ? j : j && j.value;
+          if (!Array.isArray(rows) || !rows.length || !rows.every(valid)) throw new Error('bad index');
+          return rows;
+        });
+      p.catch(function () { if (cache[src] === p) delete cache[src]; });
+    }
+    return cache[src];
+  }
+  // 表单校验（投稿、赞助、联系页）：报错贴在字段下面，保留输入，聚焦第一个错误；提示文字按页面语言写在表单的 data-e-* 上
+  function check(f, key) {
+    var E = function (c) { return f.getAttribute('data-e-' + c) || f.getAttribute('data-e-other'); }, bad = null;
+    Array.prototype.forEach.call(f.querySelectorAll('input:not([name=website]),select,textarea'), function (x) {
+      if (x.type === 'radio') return;
+      var val = String(x.value || '').trim(), t = '', old = x.parentNode.querySelector('.err');
+      if (x.closest('[hidden]')) val = '';
+      else if (x.required && !val) t = E('required');
+      else if (val && x.hasAttribute('data-https') && !/^https:\/\/[^\s/]+\.[^\s]+$/.test(val)) t = E('url');
+      else if (val && x.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) t = E('bad_email');
+      x.removeAttribute('aria-invalid');
+      if (old) old.remove();
+      if (!t) return;
+      var p = document.createElement('p');
+      p.className = 'err';
+      p.id = 'err-' + key + '-' + x.name;
+      p.textContent = t;
+      x.setAttribute('aria-invalid', 'true');
+      x.setAttribute('aria-describedby', p.id);
+      x.after(p);
+      if (!bad) bad = x;
+    });
+    if (bad) bad.focus();
+    return !bad;
+  }
+  return { load: load, drop: function (src) { delete cache[src]; }, esc: esc, U: U, check: check };
+})();
+// 收藏和最近打开（事项 351 第 1B 批，英日；中文页没有抽屉模板，这段不跑）：只存在这个浏览器的 localStorage，不发请求、不进网址。
+// 只记「点开始玩站内游戏」和「点外链去玩」（带 data-go 的按钮和链接），单纯打开详情页不记；外站游戏只说「打开过」。
+// 两份都最多 50 条、去重；读出来先去重限长（坏 JSON、旧格式当空或取 id），索引读到后只留索引里还在的游戏。
+// 索引按 ID 查用无原型对象（constructor、toString 这类名字不会被当成游戏）；读写本机存储只走 raw / put，浏览器拒绝访问时当空列表。
+// 写不进去（隐私模式、空间满）就提示，不假装存好；收藏满了先提示，不挤掉旧的；
+// 最近打开要挤掉一条之前先按索引去掉已下架的（没读过就读一次），真满了才挤掉最旧的一条并提示
+(function () {
+  var d = document, tpl = d.querySelector('template[data-sv]');
+  if (!tpl) return;
+  var KS = 'neko:saved', KR = 'neko:recent', MAX = +tpl.getAttribute('data-max') || 50;
+  var T = function (k) { return tpl.getAttribute('data-t-' + k) || ''; };
+  var opener = d.querySelector('[data-sv-open]'), BM = opener.querySelector('svg').outerHTML, esc = NK.esc;
+  var dlg = null, tab = 0, rows = null, src = tpl.getAttribute('data-src'), toast = null, tt = 0;
+  function raw(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function get(k) {
+    var v = [], out = [];
+    try { v = JSON.parse(raw(k) || '[]'); } catch (e) {}
+    (Array.isArray(v) ? v : []).forEach(function (x) {
+      var id = x && typeof x === 'object' ? x.id : x;
+      if (typeof id === 'string' && id && out.indexOf(id) < 0 && (!rows || rows[id])) out.push(id);
+    });
+    return out.slice(0, MAX);
+  }
+  function index(r) { rows = Object.create(null); r.forEach(function (g) { if (g && typeof g.id === 'string') rows[g.id] = g; }); }
+  function put(k, v) { try { var s = JSON.stringify(v); localStorage.setItem(k, s); return localStorage.getItem(k) === s; } catch (e) { return false; } }
+  // 提示条：页面看得见时显示 6 秒后收起；页面转到后台（去外站玩开了新标签页）就停表，回到这一页重新完整显示 6 秒
+  function later() { clearTimeout(tt); if (!d.hidden) tt = setTimeout(function () { toast.textContent = ''; }, 6000); }
+  function say(t) {
+    if (dlg && dlg.open) { q('[data-sv-msg]').textContent = t; return; }
+    if (!toast) {
+      toast = d.createElement('p'); toast.className = 'sv-toast'; toast.setAttribute('role', 'status'); d.body.appendChild(toast);
+      d.addEventListener('visibilitychange', function () { if (toast.textContent) later(); });
+    }
+    toast.textContent = t;
+    later();
+  }
+  function paint() {
+    var s = get(KS), n = opener.querySelector('[data-sv-n]');
+    Array.prototype.forEach.call(d.querySelectorAll('[data-save]'), function (b) {
+      var on = s.indexOf(b.getAttribute('data-save')) >= 0;
+      b.setAttribute('aria-pressed', String(on));
+      if (b.hasAttribute('data-on')) b.textContent = b.getAttribute(on ? 'data-on' : 'data-off');
+    });
+    n.hidden = !s.length;
+    n.textContent = s.length ? String(s.length) : '';
+  }
+  function save(s) { var ok = put(KS, s); if (!ok) say(T('fail')); paint(); return ok; }
+  function toggle(id) {
+    var s = get(KS), i = s.indexOf(id);
+    if (i >= 0) { s.splice(i, 1); return save(s); }
+    if (s.length < MAX) return save([id].concat(s));
+    // 满了：还没读过索引的先读一次，去掉已下架的再算名额
+    if (rows) { say(T('full').replace('{n}', MAX)); return false; }
+    NK.load(src).then(function (r) {
+      index(r);
+      var c = get(KS);
+      if (c.length >= MAX) { say(T('full').replace('{n}', MAX)); paint(); } else save([id].concat(c));
+    }, function () { say(T('full').replace('{n}', MAX)); });
+    return false;
+  }
+  function record(id) {
+    var r = get(KR);
+    // 要挤掉一条之前，先按索引去掉已下架的再算（没读过索引就读一次；读不到按现有的算）
+    if (!rows && r.indexOf(id) < 0 && r.length >= MAX) { NK.load(src).then(function (x) { index(x); write(id); }, function () { write(id); }); return; }
+    write(id);
+  }
+  function write(id) {
+    var r = get(KR), full = r.indexOf(id) < 0 && r.length >= MAX;
+    if (!put(KR, [id].concat(r.filter(function (x) { return x !== id; })).slice(0, MAX))) say(T('rfail'));
+    else if (full) say(T('rfull').replace('{n}', MAX));
+  }
+  NK.has = function (id) { return get(KS).indexOf(id) >= 0; };
+  NK.paint = paint;
+  NK.bm = function (g) { return '<button type="button" class="bm" data-save="' + esc(g.id) + '" aria-pressed="' + NK.has(g.id) + '" aria-label="' + esc(T('card').replace('{t}', g.t)) + '"><span>' + BM + '</span></button>'; };
+  d.addEventListener('click', function (e) {
+    var t = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    var b = t && t.closest('[data-save]');
+    if (b) { e.preventDefault(); toggle(b.getAttribute('data-save')); return; }
+    var g = t && t.closest('[data-go]');
+    if (g) record(g.getAttribute('data-go'));
+  });
+  d.addEventListener('auxclick', function (e) { var g = e.button === 1 && e.target.closest && e.target.closest('[data-go]'); if (g) record(g.getAttribute('data-go')); });
+  window.addEventListener('storage', function () { paint(); if (dlg && dlg.open) render(); });
+  // 站内游戏：播放器进入 loading（点开始或直接点全屏）算一次启动，不只认开始按钮。页面上的重试按钮只重新加载详情页，下一次启动才记
+  var stage = d.querySelector('[data-go-frame]'), was = '';
+  if (stage && window.MutationObserver) new MutationObserver(function () {
+    var now = stage.getAttribute('data-gf-state') || '';
+    if (now === 'loading' && was !== 'loading') record(stage.getAttribute('data-go-frame'));
+    was = now;
+  }).observe(stage, { attributes: true, attributeFilter: ['data-gf-state'] });
+  paint();
+  // 抽屉：第一次打开才从模板生成；卡片信息读首页同一份轻量索引，只在打开抽屉、列表不空时才请求
+  function q(s) { return dlg.querySelector(s); }
+  function tabs() { return dlg.querySelectorAll('[role=tab]'); }
+  function item(g) {
+    var ext = g.x ? ' target="_blank" rel="noopener" data-go="' + esc(g.id) + '"' : '', c = g.c && NK.U(g.c);
+    return '<li class="sv-i" data-id="' + esc(g.id) + '"><a class="sv-a" href="' + esc(g.x ? g.h : NK.U(g.h)) + '"' + ext + '>' +
+      (c ? '<img src="' + esc(c) + '" alt="" width="60" height="46" loading="lazy" decoding="async">' : '<span class="ph"></span>') +
+      '<span><b>' + esc(g.t) + '</b><small>' + esc(g.on ? T('on') : T('off') + ' ↗') + '</small></span></a>' +
+      (tab ? '' : '<button type="button" class="bm sv-rm" data-rm="' + esc(g.id) + '" aria-label="' + esc(T('remove').replace('{t}', g.t)) + '"><span>' + BM + '</span></button>') + '</li>';
+  }
+  function render() {
+    var ids = get(tab ? KR : KS), ns = get(KS).length, panel = dlg.querySelectorAll('[role=tabpanel]')[tab];
+    // 读到索引后把已下架、重复的从存储里清掉（数量、空状态、剩余名额都按清理后的算）
+    if (rows) [KS, KR].forEach(function (k) { var c = get(k), v = raw(k); if (v != null && JSON.stringify(c) !== v) put(k, c); });
+    if (rows) paint();
+    var list = panel.querySelector('[data-sv-list]'), load = q('[data-sv-load]'), err = q('[data-sv-err]');
+    q('[data-sv-c]').textContent = ns ? ' (' + ns + ')' : '';
+    q('[data-sv-clr]').hidden = !ids.length || !tab || !q('[data-sv-confirm]').hidden;
+    panel.querySelector('[data-sv-empty]').hidden = !!ids.length;
+    err.hidden = true;
+    load.hidden = true;
+    if (!ids.length) { list.innerHTML = ''; return; }
+    if (!rows) {
+      load.hidden = false;
+      NK.load(src).then(function (r) { index(r); render(); }, function () { load.hidden = true; err.hidden = false; });
+      return;
+    }
+    list.innerHTML = ids.map(function (id) { return item(rows[id]); }).join('');
+  }
+  function confirm(on) {
+    q('[data-sv-confirm]').hidden = !on;
+    q('[data-sv-clr]').hidden = on || !tab || !get(KR).length;
+    if (on) q('[data-sv-no]').focus();
+  }
+  function pick(i) {
+    tab = i;
+    Array.prototype.forEach.call(tabs(), function (b, j) { b.setAttribute('aria-selected', String(i === j)); b.tabIndex = i === j ? 0 : -1; });
+    Array.prototype.forEach.call(dlg.querySelectorAll('[role=tabpanel]'), function (p, j) { p.hidden = i !== j; });
+    confirm(false);
+    render();
+  }
+  function build() {
+    dlg = tpl.content.firstElementChild.cloneNode(true);
+    d.body.appendChild(dlg);
+    var cat = d.querySelector('.foot .cat');
+    if (cat) q('.empty .cat').innerHTML = cat.innerHTML;
+    Array.prototype.forEach.call(tabs(), function (b, i) {
+      b.addEventListener('click', function () { pick(i); });
+      b.addEventListener('keydown', function (e) {
+        var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!k) return;
+        e.preventDefault();
+        pick((i + k + 2) % 2);
+        tabs()[tab].focus();
+      });
+    });
+    q('[data-sv-close]').addEventListener('click', function () { dlg.close(); });
+    // Tab / Shift+Tab 在抽屉的头尾循环，焦点不离开抽屉
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab') return;
+      var f = Array.prototype.filter.call(dlg.querySelectorAll('button,a[href],input,[tabindex]'), function (x) { return x.tabIndex >= 0 && !x.disabled && !x.closest('[hidden]'); });
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey ? d.activeElement === first || !dlg.contains(d.activeElement) : d.activeElement === last) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+    });
+    // 点抽屉外面的遮罩关闭（按坐标判断，抽屉里的空白处不算）
+    dlg.addEventListener('click', function (e) {
+      if (e.target !== dlg) return;
+      var r = dlg.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+    });
+    dlg.addEventListener('close', function () { q('[data-sv-msg]').textContent = ''; opener.focus(); });
+    q('[data-sv-retry]').addEventListener('click', render);
+    q('[data-sv-clear]').addEventListener('click', function () { confirm(true); });
+    q('[data-sv-no]').addEventListener('click', function () { confirm(false); q('[data-sv-clear]').focus(); });
+    q('[data-sv-yes]').addEventListener('click', function () {
+      if (!put(KR, [])) { say(T('fail')); return; }
+      confirm(false);
+      render();
+      tabs()[1].focus();
+    });
+    // 从收藏里移除：焦点落到下一项的移除按钮，没有下一项就回到标签
+    dlg.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-rm]');
+      if (!b) return;
+      var next = b.closest('li').nextElementSibling, nid = next && next.getAttribute('data-id'), f = null;
+      if (!toggle(b.getAttribute('data-rm'))) return;
+      render();
+      Array.prototype.forEach.call(dlg.querySelectorAll('[data-rm]'), function (x) { if (x.getAttribute('data-rm') === nid) f = x; });
+      (f || tabs()[0]).focus();
+    });
+  }
+  opener.addEventListener('click', function () {
+    if (!dlg) build();
+    q('[data-sv-msg]').textContent = '';
+    pick(tab);
+    dlg.showModal();
+    tabs()[tab].focus();
+  });
+})();
 // 首页「随机玩一个」：从站内能玩的详情页里随机挑一个（没有脚本时去链接里写的那一个）
 (function () {
   var a = document.querySelector('[data-random]');
@@ -110,22 +361,20 @@
   var pag = sec.querySelector('.pagination'), orig = grid.innerHTML, moreP = null;
   var wide = window.matchMedia('(min-width:1100px)');
   var state = { q: '', on: false, ph: false, m: '', g: '', o: '' };
-  var data = null, loading = null, list = [], shown = 0, composing = false, timer = 0;
+  var data = null, list = [], shown = 0, composing = false, timer = 0;
   var T = function (k) { return box.getAttribute('data-t-' + k) || ''; };
   var pawEl = d.querySelector('.card .paw'), PAW = pawEl ? pawEl.outerHTML : '';
   var label = {};
   ['m', 'g'].forEach(function (k) { Array.prototype.forEach.call(sel[k].options, function (o) { if (o.value) label[o.value] = o.textContent; }); });
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  var esc = NK.esc, U = NK.U;
   function norm(s) { s = String(s || ''); try { s = s.normalize('NFKC'); } catch (e) {} return s.toLowerCase(); }
-  // 和 partials/card.html 同一个结构
-  // 预览里页面在 /_preview/… 下面：引擎只改写了服务器渲染的地址，脚本拼的站内地址要自己过一遍（正式站没有这个函数，地址不变）
-  var U = typeof window.__gfPreviewUrl === 'function' ? window.__gfPreviewUrl : function (u) { return u; };
+  // 和 partials/card.html 同一个结构（书签按钮 NK.bm，直接外跳的卡片带 data-go）
   function card(g) {
     g = Object.assign({}, g, { h: g.x ? g.h : U(g.h), c: g.c && U(g.c) });
-    var ext = g.x ? ' target="_blank" rel="noopener"' : '';
+    var ext = g.x ? ' target="_blank" rel="noopener" data-go="' + esc(g.id) + '"' : '';
     return '<article class="card"><a class="card-shot" href="' + esc(g.h) + '"' + ext + ' tabindex="-1" aria-hidden="true">' +
       (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
-      '</a><p class="no"><span class="px">No.' + esc(g.no) + '</span>' + (g.s ? '<b title="' + esc(T('score')) + '">' + esc(g.s) + '</b>' : '') + '</p>' +
+      '</a>' + (NK.bm ? NK.bm(g) : '') + '<p class="no"><span class="px">No.' + esc(g.no) + '</span>' + (g.s ? '<b title="' + esc(T('score')) + '">' + esc(g.s) + '</b>' : '') + '</p>' +
       '<div class="card-no px">No.' + esc(g.no) + '</div>' +
       '<h3 class="card-title"><a href="' + esc(g.h) + '" title="' + esc(g.t) + '"' + ext + '><span>' + esc(g.t) + '</span>' + (g.x ? ' <span class="ext" aria-label="' + esc(g.ext) + '">↗</span>' : '') + '</a></h3>' +
       '<p class="tags"><span class="tg' + (g.on ? ' tg-on"><span class="tg-l">' + esc(T('on')) + '</span>' : g.dt ? '"><span class="tg-l" aria-hidden="true">' + esc(T('off')) + '<i> ↗</i></span><span class="sr">' + esc(T('off-sr')) + '</span>' : '"><span class="tg-l">' + esc(T('off')) + '</span>') + '</span>' +
@@ -142,36 +391,10 @@
   var byScore = function (a, b) { return (b.pl ? 1 : 0) - (a.pl ? 1 : 0) || (+b.s || 0) - (+a.s || 0) || (b.pp || 0) - (a.pp || 0) || (a.no < b.no ? -1 : a.no > b.no ? 1 : 0); };
   var byNew = function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : a.no < b.no ? 1 : a.no > b.no ? -1 : 0; };
   function active() { return !!(state.q || state.on || state.ph || state.m || state.g || state.o); }
-  // 索引的每一行先校验，整份通过才用；不通过和请求失败一样：不缓存，界面保持静态卡片和分页，可以重试
-  var str = function (v) { return typeof v === 'string' && v !== ''; };
-  var opt = function (v) { return v == null || typeof v === 'string'; };
-  var site = function (v) { return typeof v === 'string' && /^\/(?![\/\\])/.test(v); };
-  var web = function (v) { return typeof v === 'string' && /^https?:\/\//.test(v); };
-  var tags = function (v) { return v == null || (Array.isArray(v) && v.every(str)); };
-  // 排序和筛选要用的字段：数字的必须是有限数字，分数是能转成数字的字符串，日期是 YYYY-MM-DD
-  var num = function (v) { return v == null || (typeof v === 'number' && isFinite(v)); };
-  var score = function (v) { return v == null || v === '' || (typeof v === 'string' && isFinite(+v)); };
-  var day = function (v) { return v == null || (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v)); };
-  function valid(g) {
-    return !!g && typeof g === 'object' && str(g.id) && str(g.no) && str(g.t) && (g.x ? web(g.h) : site(g.h)) &&
-      (!g.c || site(g.c) || web(g.c)) && (!g.src || web(g.src)) && tags(g.g) && tags(g.mg) &&
-      opt(g.a) && opt(g.m) && score(g.s) && opt(g.bs) && opt(g.b) && opt(g.cp) && opt(g.ext) && opt(g.srt) && day(g.d) &&
-      num(g.pp) && num(g.pl) && num(g.on) && num(g.ph) && num(g.x) && num(g.dt);
-  }
+  // 索引读取和校验在 NK.load：失败不缓存，界面保持静态卡片和分页，可以重试
   function load() {
     if (data) return Promise.resolve(data);
-    if (!loading) {
-      err.hidden = true;
-      loading = fetch(src, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
-        .then(function (j) {
-          var rows = Array.isArray(j) ? j : j && j.value;
-          if (!Array.isArray(rows) || !rows.length || !rows.every(valid)) throw new Error('bad index');
-          data = rows;
-          return data;
-        })
-        .catch(function (e) { data = null; loading = null; throw e; });
-    }
-    return loading;
+    return NK.load(src).then(function (rows) { data = rows; return rows; });
   }
   function compute() {
     var words = norm(state.q).split(/\s+/).filter(Boolean);
@@ -206,7 +429,8 @@
     st.hidden = !on || !data;
     if (pag) pag.hidden = on && !!data;
     if (moreP) { moreP.remove(); moreP = null; }
-    if (!on || !data) { if (grid.getAttribute('data-filtered')) { grid.innerHTML = orig; grid.removeAttribute('data-filtered'); } return; }
+    // 恢复静态卡片时按当前本机收藏重新画书签（静态卡片的 HTML 是页面打开时的状态）
+    if (!on || !data) { if (grid.getAttribute('data-filtered')) { grid.innerHTML = orig; grid.removeAttribute('data-filtered'); if (NK.paint) NK.paint(); } return; }
     list = compute();
     cnt.textContent = list.length === 1 ? T('count-one') : T('count').replace('{n}', list.length);
     grid.setAttribute('data-filtered', '1');
@@ -231,7 +455,8 @@
     badge();
     if (!active()) { render(); return; }
     // 请求失败和渲染失败一样：丢掉已完成的请求和数据，重试时重新请求
-    var fail = function () { data = null; loading = null; err.hidden = false; render(); };
+    var fail = function () { data = null; NK.drop(src); err.hidden = false; render(); };
+    err.hidden = true;
     load().then(function () { try { render(); } catch (e) { fail(); } }, fail);
   }
   function reset() {
@@ -328,16 +553,18 @@
         Array.prototype.forEach.call(bgs, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
       });
     });
-    // 代码框平时收起（没有脚本时一直露着，可以手动复制）；复制失败才展开对应的那个并选中。提示显示在被点的按钮旁边
-    var codes = {};
+    // 代码框平时收起（没有脚本时一直露着，可以手动复制）；复制失败才展开对应的那个并选中。
+    // 成功提示在被点的按钮旁边；失败提示在两个按钮下方占一整行（.bk-err）
+    var codes = {}, bad = bk.querySelector('[data-bk-err]');
     Array.prototype.forEach.call(bk.querySelectorAll('[data-code]'), function (c) { codes[c.getAttribute('data-code')] = c; c.hidden = true; });
     Array.prototype.forEach.call(bk.querySelectorAll('[data-copy]'), function (b) {
       var code = codes[b.getAttribute('data-copy')], ta = code.querySelector('textarea'), msg = b.nextElementSibling, t = 0;
-      function say(k) { msg.textContent = bk.getAttribute(k); clearTimeout(t); if (k === 'data-ok') t = setTimeout(function () { msg.textContent = ''; }, 4000); }
-      function fail() { code.hidden = false; ta.focus(); ta.select(); say('data-fail'); }
+      // 失败时两个按钮旁的「已复制」都清掉（先复制 HTML 成功、再复制 Markdown 失败，不留 HTML 那条）
+      function fail() { clearTimeout(t); Array.prototype.forEach.call(bk.querySelectorAll('[data-copy]'), function (x) { x.nextElementSibling.textContent = ''; }); bad.textContent = bk.getAttribute('data-fail'); bad.hidden = false; code.hidden = false; ta.focus(); ta.select(); }
+      function ok() { bad.hidden = true; msg.textContent = bk.getAttribute('data-ok'); clearTimeout(t); t = setTimeout(function () { msg.textContent = ''; }, 4000); }
       b.addEventListener('click', function () {
         if (!navigator.clipboard) return fail();
-        navigator.clipboard.writeText(ta.value).then(function () { say('data-ok'); }, fail);
+        navigator.clipboard.writeText(ta.value).then(ok, fail);
       });
     });
   });
@@ -363,36 +590,11 @@
       embedUrl.hidden = no || f.elements.embed.value !== 'yes';
     }
     if (yes) { f.elements.url.addEventListener('input', embedState); Array.prototype.forEach.call(f.elements.embed, function (r) { r.addEventListener('change', embedState); }); }
-    function clearErr(x) { x.removeAttribute('aria-invalid'); var p = x.parentNode.querySelector('.err'); if (p) p.remove(); }
-    function setErr(x, t) {
-      clearErr(x);
-      var p = document.createElement('p');
-      p.className = 'err';
-      p.id = 'err-' + kind + '-' + x.name;
-      p.textContent = t;
-      x.setAttribute('aria-invalid', 'true');
-      x.setAttribute('aria-describedby', p.id);
-      x.after(p);
-    }
-    function check() {
-      var bad = null;
-      Array.prototype.forEach.call(f.querySelectorAll('input:not([name=website]),select,textarea'), function (x) {
-        if (x.type === 'radio') return;
-        var val = String(x.value || '').trim(), t = '';
-        if (x.closest('[hidden]')) val = '';
-        else if (x.required && !val) t = E('required');
-        else if (val && x.hasAttribute('data-https') && !/^https:\/\/[^\s/]+\.[^\s]+$/.test(val)) t = E('url');
-        else if (val && x.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) t = E('bad_email');
-        if (t) { setErr(x, t); if (!bad) bad = x; } else clearErr(x);
-      });
-      if (bad) bad.focus();
-      return !bad;
-    }
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       if (busy) return;
       msg.textContent = '';
-      if (!check()) return;
+      if (!NK.check(f, kind)) return;
       var subject, body, name = '';
       if (kind === 'submit') {
         var allow = f.elements.embed.value === 'yes' && !yes.hidden;
@@ -439,3 +641,24 @@
     if (again) again.addEventListener('click', function () { done.hidden = true; f.hidden = false; f.elements.title.focus(); });
   });
 })();
+// 详情页「复制链接」（英日）：成功就地把按钮换成「已复制」，失败在按钮下方整行露出链接并选中，让人手动复制
+(function () {
+  var b = document.querySelector('[data-copy-link]');
+  if (!b) return;
+  var box = b.closest('.sh'), bad = box.querySelector('[data-copy-fail]'), sr = box.querySelector('[data-copy-msg]'), text = b.textContent, t = 0;
+  function fail() { var i = bad.querySelector('input'); clearTimeout(t); b.textContent = text; bad.hidden = false; sr.textContent = bad.querySelector('span').textContent; i.focus(); i.select(); }
+  b.addEventListener('click', function () {
+    if (!navigator.clipboard) return fail();
+    navigator.clipboard.writeText(b.getAttribute('data-copy-link')).then(function () {
+      bad.hidden = true;
+      b.textContent = sr.textContent = b.getAttribute('data-ok');
+      clearTimeout(t);
+      t = setTimeout(function () { b.textContent = text; sr.textContent = ''; }, 2500);
+    }, fail);
+  });
+})();
+// 联系页（英日，表单带 data-v）：留空和邮箱格式自己检查，提示按页面语言、贴在字段下面；没过就拦下，不交给引擎的工单脚本（它只有中英文提示）
+document.addEventListener('submit', function (e) {
+  var f = e.target;
+  if (f.matches && f.matches('form[data-gf-ticket][data-v]') && !NK.check(f, 'ticket')) { e.preventDefault(); e.stopImmediatePropagation(); }
+}, true);

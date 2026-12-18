@@ -16,7 +16,9 @@
       "text_label": "Message (include the game's link)",
       "email_label": "Email (optional, if you want a reply)",
       "send": "Send",
-      "mine_h2": "Your messages"
+      "mine_h2": "Your messages",
+      "required": "Fill in this field.",
+      "bad_email": "Enter a valid email address, or leave it blank."
     },
     "h1": "Submit a Game or Request Removal"
   }

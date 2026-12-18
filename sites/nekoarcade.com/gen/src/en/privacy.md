@@ -21,6 +21,7 @@ We count page views and visits to see which games people enjoy. The statistics r
 - **Ratings**: when you rate a game, the site stores your rating with an anonymous identifier kept in a cookie, so you can change your vote and are counted once.
 - **Comments**: the name (optional) and text you post are shown publicly on that game page. Comments with links are not accepted.
 - **Contact form**: we keep what you send, and your email if you give it, so we can reply and keep a record of removal requests.
+- **Saved games and recently opened games**: these lists are stored only in your own browser and are never sent to us. Clearing your browser data removes them.
 
 ## Games from other websites
 

@@ -7,7 +7,7 @@
       <p class="lead">{{ content.lead }}</p>
     </div>
     <div class="d-play">
-      <div class="stage" data-gf-frame data-gf-src="{{ game.iframe_url }}" data-gf-title="{{ game.title }}">
+      <div class="stage" data-gf-frame data-gf-src="{{ game.iframe_url }}" data-gf-title="{{ game.title }}"{{#if content.share}} data-go-frame="{{ content.g.id }}"{{/if}}>
         <div class="cover" data-gf-cover>
           {{#if game.cover_url}}<img src="{{ game.cover_url }}" alt="{{ content.cover_alt }}" width="630" height="500">{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
           <button class="coin play" type="button" data-gf-play><i aria-hidden="true"></i>{{ content.ui.play }}</button>
@@ -18,11 +18,11 @@
       </div>
       <div class="stage-bar">
         <button type="button" class="btn-line" data-gf-fullscreen>⤢ {{ content.ui.fullscreen }}</button>
-        <a class="btn-line" href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.ui.original }} ↗</a>
+        <a class="btn-line" href="{{ content.g.url }}" target="_blank" rel="noopener"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.ui.original }} ↗</a>
       </div>
       <div class="credit">
         <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>
-        <p class="credit-links"><a href="{{ content.g.url }}" target="_blank" rel="noopener">{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a></p>
+        <p class="credit-links"><a href="{{ content.g.url }}" target="_blank" rel="noopener"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a></p>
       </div>
       <p class="embed-note">{{ content.embed_note }}</p>
     </div>
