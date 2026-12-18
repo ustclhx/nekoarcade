@@ -3,6 +3,7 @@
 //       gen/ui.json（三语界面文字）、gen/src/**/*.md（手写页面，不含 content.ui）。
 // 输出：pages/**/*.md（每页带上这种语言的 content.ui；目录页带卡片；详情页带游戏信息），games/games.json（站内玩的游戏）。
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join, relative } from 'node:path';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
 
@@ -163,18 +164,38 @@ const releaseDateOf = (path: string) => (path.startsWith('/zh/') ? undefined : r
 // 页码页用引擎的 noindex：链接可跟随，不进站点地图和 IndexNow。默认规范链接就是当前页。
 const noindexOf = (path: string) => path === '/zh' || path.startsWith('/zh/') || /\/page\/\d+$/.test(path) ||
   (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!));
+// 固定日期（gen/pinned-dates.json）：引擎在没写 content.modified 时，把标题、描述、正文、content 最后变动那天当内容更新日期
+// （站点地图 lastmod、法务页上显示的日期）。只改导览、增长官要求日期不变的页，在这里写死原来的日期，
+// 并记下当时内容的指纹：内容真变了而日期没处理，生成直接失败。
+const pinned = JSON.parse(readFileSync(join(here, 'pinned-dates.json'), 'utf8')) as Record<string, { modified: string; fingerprint: string }>;
+const stable = (v: unknown): unknown => (Array.isArray(v) ? v.map(stable) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, stable((v as Record<string, unknown>)[k])])) : v);
+// 和引擎判断「内容变没变」同一口径：标题、描述、正文、content（content.modified 本身不算）
+const fingerprintOf = (meta: Record<string, unknown>, body: string) => {
+  const { modified, ...content } = (meta.content ?? {}) as Record<string, unknown>;
+  return createHash('sha256').update(JSON.stringify(stable({ title: meta.title, description: meta.description, body, content }))).digest('hex').slice(0, 16);
+};
+const pinsUsed = new Set<string>();
 const write = (path: string, meta: Record<string, unknown>, body: string) => {
   meta = { ...meta, noindex: noindexOf(path) };
+  body = body.endsWith('\n') ? body : `${body}\n`;
   const day = releaseDateOf(path);
   if (day) meta = { ...meta, content: { ...(meta.content as Record<string, unknown>), modified: day } };
+  const pin = pinned[path];
+  if (pin) {
+    if ((meta.content as Record<string, unknown>)?.modified !== undefined) throw new Error(`${path} 既有固定日期又自己写了 content.modified：两处只留一处`);
+    const fp = fingerprintOf(meta, body);
+    if (fp !== pin.fingerprint) throw new Error(`${path} 的内容变了（指纹 ${pin.fingerprint} → ${fp}），gen/pinned-dates.json 里还写死着 ${pin.modified}：内容真更新了就删掉这一条，让引擎记新的更新日期；要写死新日期就把 modified 改成新日期、fingerprint 改成 ${fp}。站点地图 lastmod 会跟着变，可收录页先过增长官，再刷新 test/fixtures/seo-freeze`);
+    meta = { ...meta, content: { ...(meta.content as Record<string, unknown>), modified: pin.modified } };
+    pinsUsed.add(path);
+  }
   const f = join(pagesDir, pageFile(path));
   mkdirSync(dirname(f), { recursive: true });
-  writeFileSync(f, serializePage(meta, body.endsWith('\n') ? body : `${body}\n`));
+  writeFileSync(f, serializePage(meta, body));
 };
 const uiFor = (l: Lang) => {
   // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
-  // 招牌数量行只在首页用（日文「ダウンロード不要」只许出现在首页招牌，test/seo-freeze.test.ts 管着），面包屑和侧栏分类链接按游戏单独写进 content。
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, count_games, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...common } = ui[l];
+  // 招牌补充语（日文「ダウンロード不要」）只写进首页第一页的招牌，面包屑和侧栏分类链接按游戏单独写进 content。
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...common } = ui[l];
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/' };
 };
 
@@ -216,12 +237,14 @@ for (const l of LANGS) {
     const { meta, body } = parsePage(readFileSync(f, 'utf8'));
     const content = { ...((meta.content as Record<string, unknown>) ?? {}), ui: uiFor(l) } as Record<string, unknown>;
     const list = LIST[local]?.(l);
+    let countText = '';
     if (list) {
       content.tab = TAB[local];
       if (local === '') {
         // 首页招牌、消息条、记分牌：数量、随机玩、最新收录、只排玩过并打分的前五名（手机上只显示前三）
         const inside = entries.filter((e) => e.r.detail).map((e) => href(e, l));
-        content.sign = { count: ui[l].count_games.replace('{n}', String(entries.length)), random: inside.join(' '), random_first: inside[0] ?? `${PREFIX[l]}/best` };
+        countText = ui[l].count_games.replace('{n}', String(entries.length));
+        content.sign = { count: ui[l].sign_note ? `${countText}・${ui[l].sign_note}` : countText, random: inside.join(' '), random_first: inside[0] ?? `${PREFIX[l]}/best` };
         const top = entries.filter((e) => e.played).sort(byScore);
         content.ticker = [
           ...[...entries].sort(byNew).slice(0, 2).map((e) => ({ label: ui[l].tick_new, title: e.p.title })),
@@ -250,10 +273,13 @@ for (const l of LANGS) {
       const suffix = n === 1 ? '' : ` – ${pageLabel(l, n)}`;
       const title = String(meta.title).replace(/ [|-] Neko Arcade$/, `${suffix}$&`);
       const cards = list.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE).map((e) => card(e, l));
+      // 翻页只换卡片：第一页的正文、常见问题和招牌补充语不带过去（事项 156 审查），招牌数量行用原来的写法
+      const { faq, sign, ...rest } = content as { faq?: unknown; sign?: Record<string, unknown> } & Record<string, unknown>;
+      const paged = n === 1 ? content : { ...rest, ...(sign ? { sign: { ...sign, count: countText } } : {}) };
       write(nav.pages[n - 1].href, {
         ...meta, title, description: `${meta.description}${suffix}`,
-        content: { ...content, cards, pagination: nav },
-      }, body);
+        content: { ...paged, cards, pagination: nav },
+      }, n === 1 ? body : '');
     }
   }
   // 详情页
@@ -314,4 +340,5 @@ console.log(`站内玩 ${games.length} 款；`);
 const noId = games.filter((g) => !g.id).length;
 if (noId) console.log(`有 ${noId} 款站内玩的游戏引擎还没给 id：先在 gefeisites-sites 推一次（引擎建游戏、把 id 写回 games.json），再 npm run build、再推一次，游戏页才会绑上游戏`);
 console.log(`卡片 ${entries.length} 张，详情页 ${entries.filter((e) => e.r.detail).length} 个 × 3 种语言`);
+for (const path of Object.keys(pinned)) if (!pinsUsed.has(path)) throw new Error(`gen/pinned-dates.json 里的 ${path} 没有生成：页面没了就删掉这一条`);
 for (const id of released) if (!entries.some((e) => e.id === id && e.r.detail)) throw new Error(`index-batches.json 里的 ${id} 没有详情页`);

@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-17",
     "h1": "おすすめAIゲーム",
     "lead": "遊んで評価したAIゲームの高得点順。おもしろさは配点2倍です。",
     "grid_label": "ランキング",
@@ -86,6 +85,7 @@
       "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
       "credit_by": "作者",
       "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
       "random_game": "ランダムで遊ぶ",
       "high_scores": "最高評価",
       "see_all": "すべて見る",
@@ -379,7 +379,8 @@
         "ext": "asobiai.games",
         "blurb": "1階で囲まれてやられたあと、やり直して地下3階まで潜れた、スマホでもすごく遊びやすいマス目ローグライク。"
       }
-    ]
+    ],
+    "modified": "2026-12-17"
   },
   "noindex": false
 }

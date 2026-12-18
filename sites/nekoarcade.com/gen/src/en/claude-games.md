@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-15",
     "h1": "Games Made with Claude",
     "lead": "Games built with Claude, Claude Code, or Claude Fable 5.2. Ones we've scored come first.",
     "grid_label": "Games made with Claude",

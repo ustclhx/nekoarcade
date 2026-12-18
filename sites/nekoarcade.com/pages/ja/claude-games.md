@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-15",
     "h1": "Claudeで作ったゲーム",
     "lead": "Claude・Claude Code・Claude Fable 5.2で作られたゲーム。評価済みが先頭です。",
     "grid_label": "Claudeで作ったゲーム",
@@ -100,6 +99,7 @@
       "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
       "credit_by": "作者",
       "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
       "random_game": "ランダムで遊ぶ",
       "high_scores": "最高評価",
       "see_all": "すべて見る",
@@ -813,7 +813,8 @@
         "text": "次へ",
         "label": "次へ"
       }
-    }
+    },
+    "modified": "2026-12-15"
   },
   "noindex": false
 }

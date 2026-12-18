@@ -66,6 +66,8 @@ function build(name: string, games: { play: Record<string, unknown>; review: Rec
   const gen = join(repo, 'sites/nekoarcade.com/gen');
   cpSync(join(root, 'catalog'), join(repo, 'catalog'), { recursive: true });
   cpSync(join(site, 'gen'), gen, { recursive: true });
+  // 这里换了一套假游戏，列表页内容必然变：固定日期管的是真实站点，这些场景不带
+  writeFileSync(join(gen, 'pinned-dates.json'), '{}\n');
   mkdirSync(join(repo, 'sites/nekoarcade.com/games'), { recursive: true });
   if (existsSync(join(site, 'games/games.json'))) cpSync(join(site, 'games/games.json'), join(repo, 'sites/nekoarcade.com/games/games.json'));
   const removed = new Set<string>();

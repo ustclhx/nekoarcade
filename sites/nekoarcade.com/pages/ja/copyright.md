@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "legal.html",
   "content": {
-    "modified": "2026-12-15",
     "h1": "著作権と掲載停止の依頼",
     "ui": {
       "skip": "ゲーム一覧へ",
@@ -84,6 +83,7 @@
       "owner_embed_note": "{p}にある{a}さん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
       "credit_by": "作者",
       "takedown": "掲載停止を依頼",
+      "count_games": "{n}本",
       "random_game": "ランダムで遊ぶ",
       "high_scores": "最高評価",
       "see_all": "すべて見る",
@@ -94,7 +94,8 @@
       "retry": "もう一度試す",
       "prefix": "/ja",
       "home": "/ja"
-    }
+    },
+    "modified": "2026-12-15"
   },
   "noindex": false
 }

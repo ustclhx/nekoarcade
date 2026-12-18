@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-17",
     "h1": "New AI Games",
     "lead": "Latest additions, newest first.",
     "grid_label": "Newest games"

@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-15",
     "h1": "Claudeで作ったゲーム",
     "lead": "Claude・Claude Code・Claude Fable 5.2で作られたゲーム。評価済みが先頭です。",
     "grid_label": "Claudeで作ったゲーム",

@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-17",
     "h1": "Best AI Browser Games",
     "lead": "Our highest-scored games so far. Fun counts double.",
     "grid_label": "Ranked games"

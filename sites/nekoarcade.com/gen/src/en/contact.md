@@ -5,7 +5,6 @@
   "kind": "page",
   "status": "ready",
   "content": {
-    "modified": "2026-12-15",
     "ticket": {
       "subject_label": "What's this about?",
       "subjects": [

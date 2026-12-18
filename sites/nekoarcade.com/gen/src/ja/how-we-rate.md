@@ -5,7 +5,6 @@
   "kind": "page",
   "status": "ready",
   "content": {
-    "modified": "2026-12-15",
     "h1": "収録と評価の方法"
   }
 }

@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-17",
     "h1": "AI Browser Games",
     "grid_label": "All games",
     "models_h2": "Browse by AI model",

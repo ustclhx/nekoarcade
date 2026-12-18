@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-15",
     "h1": "Games Made with Claude",
     "lead": "Games built with Claude, Claude Code, or Claude Fable 5.2. Ones we've scored come first.",
     "grid_label": "Games made with Claude",
@@ -100,6 +99,7 @@
       "owner_embed_note": "Loaded from {a}'s own upload on {p}, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
       "credit_by": "Game by",
       "takedown": "Request removal",
+      "count_games": "{n} games",
       "random_game": "Play a random game",
       "high_scores": "Top rated",
       "see_all": "See all",
@@ -813,7 +813,8 @@
         "text": "Next",
         "label": "Next page"
       }
-    }
+    },
+    "modified": "2026-12-15"
   },
   "noindex": false
 }

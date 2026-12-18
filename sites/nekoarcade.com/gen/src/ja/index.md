@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-17",
     "h1": "AIゲーム",
     "grid_label": "ゲーム一覧",
     "models_h2": "AIモデル別に探す",

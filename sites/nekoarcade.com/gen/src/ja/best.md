@@ -6,7 +6,6 @@
   "status": "ready",
   "template": "directory.html",
   "content": {
-    "modified": "2026-12-17",
     "h1": "おすすめAIゲーム",
     "lead": "遊んで評価したAIゲームの高得点順。おもしろさは配点2倍です。",
     "grid_label": "ランキング"
