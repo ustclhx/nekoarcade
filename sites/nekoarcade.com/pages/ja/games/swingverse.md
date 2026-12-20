@@ -251,6 +251,15 @@
     },
     "related": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "href": "/ja/games/strada-passo-sera",
+        "external": false
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "model": "Claude Code",
@@ -293,15 +302,6 @@
         "score": "4.6",
         "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
         "href": "/ja/games/neko-hado-exodus",
-        "external": false
-      },
-      {
-        "no": "128",
-        "title": "Wardian: Worlds Under Glass",
-        "model": "Claude Code / OpenAI Codex / Suno",
-        "score": "4.4",
-        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
-        "href": "/ja/games/wardian",
         "external": false
       }
     ],

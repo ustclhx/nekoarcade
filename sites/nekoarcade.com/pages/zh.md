@@ -136,27 +136,36 @@
     },
     "tab": "all",
     "sign": {
-      "count": "138 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock /zh/games/swingverse",
+      "count": "139 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock /zh/games/swingverse /zh/games/strada-passo-sera",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "Swingverse"
+        "title": "STRADA · Passo Sera"
       },
       {
         "label": "新收录",
-        "title": "Aftershock"
+        "title": "Swingverse"
       },
       {
         "label": "评分最高",
-        "title": "Jack-o’-Lantern Drop"
+        "title": "STRADA · Passo Sera"
       }
     ],
     "board": [
       {
         "rank": "1ST",
+        "title": "STRADA · Passo Sera",
+        "model": "GPT-6.3 Astra",
+        "model_px": true,
+        "score": "4.8",
+        "href": "/zh/games/strada-passo-sera",
+        "external": false
+      },
+      {
+        "rank": "2ND",
         "title": "Jack-o’-Lantern Drop",
         "model": "Claude Code",
         "model_px": true,
@@ -165,7 +174,7 @@
         "external": false
       },
       {
-        "rank": "2ND",
+        "rank": "3RD",
         "title": "HUMANOID ZERO",
         "model": "Codex / Claude Code",
         "model_px": true,
@@ -174,7 +183,7 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "4TH",
         "title": "TRICK OR RUTABAGA",
         "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
         "model_px": true,
@@ -183,21 +192,12 @@
         "external": false
       },
       {
-        "rank": "4TH",
+        "rank": "5TH",
         "title": "Dwarf Breaks Out",
         "model": "Claude / Nanogram",
         "model_px": true,
         "score": "4.6",
         "href": "/zh/games/dwarf-breaks-out",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Neko-Hado Exodus",
-        "model": "Claude Code / ChatGPT / Bing",
-        "model_px": true,
-        "score": "4.6",
-        "href": "/zh/games/neko-hado-exodus",
         "external": false
       }
     ],
@@ -210,11 +210,25 @@
       },
       {
         "name": "GPT-6.3 Astra",
-        "count": 9,
+        "count": 10,
         "href": "/zh/gpt-6-3-astra-games"
       }
     ],
     "cards": [
+      {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "href": "/zh/games/strada-passo-sera",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "开着三款跑车之一，沿 24 公里的意大利山路从高山湖开到海边，全程 6 段。"
+      },
       {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
@@ -872,20 +886,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
-      },
-      {
-        "no": "103",
-        "title": "Sleepless Sheep",
-        "author": "vendatta77",
-        "model": "Claude",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
-        "href": "/zh/games/sleepless-sheep",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
       }
     ],
     "pagination": {

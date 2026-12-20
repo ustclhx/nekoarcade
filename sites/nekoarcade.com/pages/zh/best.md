@@ -100,6 +100,20 @@
     "tab": "best",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "href": "/zh/games/strada-passo-sera",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "开着三款跑车之一，沿 24 公里的意大利山路从高山湖开到海边，全程 6 段。"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",
@@ -126,6 +140,20 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
+      },
+      {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/zh/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "在 swingverse.app",
+        "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
       },
       {
         "no": "122",
@@ -170,20 +198,6 @@
         "blurb": "日英双语赛博朋克猫咪肉鸽构筑卡牌对战游戏，1 上场 2 替补配五属性相克；我们以 16 比 0 HP 赢下教学战，并在正式ブースター战第 1 阶把主力猫叠到 ATK 12 激战至第 16 回合。"
       },
       {
-        "no": "138",
-        "title": "Swingverse",
-        "author": "Jake Fitzgerald",
-        "model": "GPT-6.3 Astra",
-        "score": "4.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
-        "href": "/zh/games/swingverse",
-        "external": false,
-        "platform": "swingverse.app",
-        "ext": "在 swingverse.app",
-        "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
-      },
-      {
         "no": "128",
         "title": "Wardian: Worlds Under Glass",
         "author": "Atlas",
@@ -226,20 +240,6 @@
         "blurb": "扮演梦境事务所夜班职员，把排队来客与地点拼成三格梦境胶片；第 1 晚我们把恐惧压得过低，结果主角跳过最后排练、讲到第 3 页忘词。"
       },
       {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "href": "/zh/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽后按回车潜入瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
-      },
-      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -266,6 +266,34 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "author": "coo001",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/zh/games/due-shift",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/zh/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽后按回车潜入瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
       },
       {
         "no": "124",
@@ -296,20 +324,6 @@
         "blurb": "无引擎纯 HTML5 打造的单键灰姑娘万圣节冲刺跑酷，我们在第 1 夜一路跑到 23:43 并收集 109 颗星火，亲历 23:15 变回普通南瓜和大头菜奶奶骑扫帚阻拦。"
       },
       {
-        "no": "17",
-        "title": "Due Shift: 30 Days Between Swipe and Pay",
-        "author": "coo001",
-        "model": "Claude Code",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-due-shift.460d7a813f.png",
-        "href": "/zh/games/due-shift",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
-      },
-      {
         "no": "102",
         "title": "RITSU: FIRST MIX",
         "author": "こぐわらのAIゲーム開発部",
@@ -322,20 +336,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "把实时混音和自走棋结合的 Jam 冠军作：每上场一名角色都会实时叠加音轨，我们派两名 EDM 角色领衔 3 人阵容在第 1 回合连占三阶段上风。"
-      },
-      {
-        "no": "127",
-        "title": "trick or logic!",
-        "author": "readmaster",
-        "model": "Codex (WebSim) / Gemini-Flash",
-        "score": "4.0",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
-        "href": "/zh/games/trick-or-logic",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "把数织与扫雷融为一体的万圣节双语逻辑解谜；我们在 NORMAL 模式下连过 STAGE 00 至 03（其中 01 与 03 无伤纯推理过关），并推进到了 6×6 的 STAGE 04。"
       },
       {
         "no": "95",

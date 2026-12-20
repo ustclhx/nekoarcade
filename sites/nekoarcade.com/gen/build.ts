@@ -307,7 +307,10 @@ const LIST: Record<string, (l: Lang) => Entry[]> = {
   // 模型页：短评 pin 写了这一页的按名次排在最前（头牌），其余照常按分数
   ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort((a, b) => pinnedFirst(m.group)(a, b) || byScore(a, b))])),
   '/new': () => [...entries].sort(byNew),
-  '/best': () => entries.filter((e) => e.played && +e.score >= 3.6).sort(byScore).slice(0, 20),
+  // 推荐：3.6 分以上按分数取前 20；同分时已放开收录的详情页排在没放开的前面（事项 364：新卡进来时，挤出去的只会是同分里没放开的）
+  '/best': () => entries.filter((e) => e.played && +e.score >= 3.6)
+    .sort((a, b) => (+b.score || 0) - (+a.score || 0) || Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)).slice(0, 20),
+
 };
 const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];
 const TAB: Record<string, string> = { '': 'all', ...Object.fromEntries(MODELS.map((m) => [m.path, m.group])), '/new': 'new', '/best': 'best', '/vibe-coded-games': 'vibe' };

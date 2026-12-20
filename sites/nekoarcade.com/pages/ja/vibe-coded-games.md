@@ -136,6 +136,27 @@
     },
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "href": "/ja/games/strada-passo-sera",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "アルプスの湖から海辺の岬まで、イタリアの峠道24kmを3台のスポーツカーで走る。全6区間のドライブゲーム。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "strada-passo-sera",
+        "save": "STRADA · Passo Seraをお気に入りに登録"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

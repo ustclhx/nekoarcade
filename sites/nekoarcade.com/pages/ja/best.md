@@ -132,6 +132,27 @@
     "tab": "best",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "href": "/ja/games/strada-passo-sera",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "アルプスの湖から海辺の岬まで、イタリアの峠道24kmを3台のスポーツカーで走る。全6区間のドライブゲーム。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "strada-passo-sera",
+        "save": "STRADA · Passo Seraをお気に入りに登録"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",
@@ -174,6 +195,29 @@
         },
         "id": "humanoid-zero",
         "save": "HUMANOID ZEROをお気に入りに登録"
+      },
+      {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/ja/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "swingverse.app",
+        "blurb": "ManhattanとSunset Cityの夕焼けの高層ビル街をスイング、急降下、ロープ加速で飛び回り、17個のリングを回るタイムアタックに挑む。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true,
+          "phone": "スマホOK"
+        },
+        "id": "swingverse",
+        "save": "Swingverseをお気に入りに登録"
       },
       {
         "no": "122",
@@ -240,29 +284,6 @@
         },
         "id": "neko-hado-exodus",
         "save": "Neko-Hado Exodusをお気に入りに登録"
-      },
-      {
-        "no": "138",
-        "title": "Swingverse",
-        "author": "Jake Fitzgerald",
-        "model": "GPT-6.3 Astra",
-        "score": "4.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
-        "href": "/ja/games/swingverse",
-        "external": false,
-        "platform": "swingverse.app",
-        "ext": "swingverse.app",
-        "blurb": "ManhattanとSunset Cityの夕焼けの高層ビル街をスイング、急降下、ロープ加速で飛び回り、17個のリングを回るタイムアタックに挑む。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true,
-          "phone": "スマホOK"
-        },
-        "id": "swingverse",
-        "save": "Swingverseをお気に入りに登録"
       },
       {
         "no": "128",
@@ -333,29 +354,6 @@
         "save": "Splice the Nightをお気に入りに登録"
       },
       {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "href": "/ja/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "ジャンプボタンなしの左右操作だけで進む極簡物理アクションで、種を弾いたあとEnterで丘陵ステージへ潜り込み、起伏を越えて断崖ジャンプ台から飛び出しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true,
-          "phone": "スマホOK"
-        },
-        "id": "pumpoko",
-        "save": "PUMPOKOをお気に入りに登録"
-      },
-      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -399,6 +397,50 @@
         },
         "id": "neuro-market",
         "save": "Neuro-Marketをお気に入りに登録"
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "author": "coo001",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/ja/games/due-shift",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "給料日前に支払いを組んで1ラウンド目で撃沈したけど、支払日と定期券をずらしたら星3つ取れたクレカやりくりゲーム。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "due-shift",
+        "save": "Due Shift: 30 Days Between Swipe and Payをお気に入りに登録"
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/ja/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "ジャンプボタンなしの左右操作だけで進む極簡物理アクションで、種を弾いたあとEnterで丘陵ステージへ潜り込み、起伏を越えて断崖ジャンプ台から飛び出しました。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true,
+          "phone": "スマホOK"
+        },
+        "id": "pumpoko",
+        "save": "PUMPOKOをお気に入りに登録"
       },
       {
         "no": "124",
@@ -445,27 +487,6 @@
         "save": "Pumpkin by Midnightをお気に入りに登録"
       },
       {
-        "no": "17",
-        "title": "Due Shift: 30 Days Between Swipe and Pay",
-        "author": "coo001",
-        "model": "Claude Code",
-        "score": "4.2",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-due-shift.460d7a813f.png",
-        "href": "/ja/games/due-shift",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "給料日前に支払いを組んで1ラウンド目で撃沈したけど、支払日と定期券をずらしたら星3つ取れたクレカやりくりゲーム。",
-        "tags": {
-          "on": true,
-          "play": "サイト内",
-          "phone": "スマホOK"
-        },
-        "id": "due-shift",
-        "save": "Due Shift: 30 Days Between Swipe and Payをお気に入りに登録"
-      },
-      {
         "no": "102",
         "title": "RITSU: FIRST MIX",
         "author": "こぐわらのAIゲーム開発部",
@@ -486,28 +507,6 @@
         },
         "id": "ritsu-first-mix",
         "save": "RITSU: FIRST MIXをお気に入りに登録"
-      },
-      {
-        "no": "127",
-        "title": "trick or logic!",
-        "author": "readmaster",
-        "model": "Codex (WebSim) / Gemini-Flash",
-        "score": "4.0",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
-        "href": "/ja/games/trick-or-logic",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "お絵かきロジックとマインスイーパーを融合させた日英対応ハロウィンパズルで、NORMAL難易度でSTAGE 00〜03を連続クリア（01と03は無傷）し6×6のSTAGE 04まで進めました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "trick-or-logic",
-        "save": "trick or logic!をお気に入りに登録"
       },
       {
         "no": "95",

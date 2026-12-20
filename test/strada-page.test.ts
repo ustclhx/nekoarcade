@@ -205,3 +205,18 @@ test('Vibe coded 页的 pin：只能给已放开收录并试玩过的；不认�
   assert.ok(!unknown.ok);
   assert.match(unknown.error, /pin 写了 home：只能是/);
 });
+
+// /best 规则（事项 364）：3.6 分以上按分数取前 20，同分时已放开收录的详情页排在没放开的前面——新卡进来时被挤出去的只会是同分里没放开的
+test('/best：20 张、按分数从高到低；同分里已放开的详情页排在没放开的前面', () => {
+  const released = new Set((JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[]).flatMap((b) => b.ids));
+  for (const prefix of Object.values(LANGS)) {
+    const cards = page(`${prefix}/best`).meta.content.cards as { href: string; score: string }[];
+    assert.equal(cards.length, 20, `${prefix}/best 固定 20 张`);
+    cards.forEach((c, i) => {
+      const n = cards[i + 1];
+      if (!n) return;
+      assert.ok(+c.score >= +n.score, `${prefix}/best 按分数从高到低：${c.href} ${c.score} 在 ${n.href} ${n.score} 前`);
+      if (c.score === n.score) assert.ok(released.has(c.href.split('/').pop()!) || !released.has(n.href.split('/').pop()!), `${prefix}/best 同分 ${c.score}：已放开的 ${n.href} 要排在没放开的 ${c.href} 前面`);
+    });
+  }
+});

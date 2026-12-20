@@ -228,6 +228,15 @@
     },
     "related": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "href": "/games/strada-passo-sera",
+        "external": false
+      },
+      {
         "no": "119",
         "title": "HUMANOID ZERO",
         "model": "Codex / Claude Code",
@@ -270,15 +279,6 @@
         "score": "4.6",
         "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
         "href": "/games/swingverse",
-        "external": false
-      },
-      {
-        "no": "128",
-        "title": "Wardian: Worlds Under Glass",
-        "model": "Claude Code / OpenAI Codex / Suno",
-        "score": "4.4",
-        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
-        "href": "/games/wardian",
         "external": false
       }
     ],
