@@ -3,7 +3,8 @@
   <div class="d-main">
     <div class="d-head">
       <div class="d-no px">No.{{ content.g.no }}</div>
-      <h1>{{#if content.h1_parts}}{{#each content.h1_parts as p}}{{#if p.keep}}<span class="nowrap">{{ p.text }}</span>{{else}}{{ p.text }}{{/if}}{{/each}}{{else}}{{ content.h1 }}{{/if}}</h1>
+      <h1>{{#if content.h1_parts}}{{#each content.h1_parts as p}}{{#if p.keep}}<span class="nowrap">{{ p.text }}</span>{{else}}{{ p.text }}{{/if}}{{/each}}{{else}}{{ content.h1 }}{{/if}}</h1>{{#if content.single_play_link}}
+      <p class="d-out"><a class="btn" href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.play_label }} ↗</a></p>{{/if}}
       <p class="lead">{{ content.lead }}</p>
     </div>
     <div class="d-play">
@@ -18,7 +19,7 @@
       </div>
       <div class="stage-bar">
         <button type="button" class="btn-line" data-gf-fullscreen>⤢ {{ content.ui.fullscreen }}</button>
-        {{#if content.single_play_link}}<a class="btn" href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.play_label }} ↗</a>{{else}}<a class="btn-line" href="{{ content.g.url }}" target="_blank" rel="noopener"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.ui.original }} ↗</a>{{/if}}
+        {{#if content.single_play_link}}{{else}}<a class="btn-line" href="{{ content.g.url }}" target="_blank" rel="noopener"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.ui.original }} ↗</a>{{/if}}
       </div>
       <div class="credit">
         <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>

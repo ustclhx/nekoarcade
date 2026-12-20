@@ -13,14 +13,14 @@ import { CHECKS, assertInlineStyles } from './seo-freeze-checks.ts';
 import { engineAvailable, engineDir, fixtureDir, renderSite, sitemapProblem, writeFixtures, type Rendered } from '../sites/nekoarcade.com/gen/render.ts';
 
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
-const PAGE = '<url><loc>https://nekoarcade.com/how-we-rate</loc>';
+const PAGE = '<url><loc>https://nekoarcade.com/terms</loc>';
 
-// 模拟增长官同意后改了 /how-we-rate（事项 351 起 /contact 已改成 12-18，这里换一页仍是 12-15 的）、又把它的固定日期拿掉：本机渲染不出它的 lastmod；引擎快照记着内容变动时间 2026-12-19
+// 模拟增长官同意后改了 /terms（事项 351 起 /contact 已改成 12-18、事项 364 起 /how-we-rate 已改成 12-20，这里换一页仍是 12-15 的）、又把它的固定日期拿掉：本机渲染不出它的 lastmod；引擎快照记着内容变动时间 2026-12-19
 let local: Rendered, snapshot: Rendered;
 if (engineAvailable) {
   const site = join(mkdtempSync(join(tmpdir(), 'neko-site-')), 'site');
   cpSync(join(import.meta.dirname, '../sites/nekoarcade.com'), site, { recursive: true });
-  const contact = join(site, 'pages/how-we-rate.md');
+  const contact = join(site, 'pages/terms.md');
   writeFileSync(contact, readFileSync(contact, 'utf8').replace(/,\n\s*"modified": "2026-12-15"/, ''));
   local = await renderSite(site);
   snapshot = await renderSite(site, { contentUpdatedAt: Date.UTC(2026, 11, 19, 9) });
@@ -34,8 +34,8 @@ const fixtureCopy = () => {
 };
 const snapshotOf = (dir: string) => Object.fromEntries(readdirSync(dir).map((f) => [f, readFileSync(join(dir, f), 'utf8')]));
 
-test('前提：/how-we-rate 没写日期，本机渲染的站点地图里它没有 lastmod，引擎快照里是 2026-12-19', { skip }, () => {
-  assert.deepEqual(local.undated, ['/how-we-rate']);
+test('前提：/terms 没写日期，本机渲染的站点地图里它没有 lastmod，引擎快照里是 2026-12-19', { skip }, () => {
+  assert.deepEqual(local.undated, ['/terms']);
   assert.ok(local.sitemap.includes(`${PAGE}<xhtml:link`));
   assert.ok(snapshot.sitemap.includes(`${PAGE}<lastmod>2026-12-19</lastmod>`));
 });
@@ -45,7 +45,7 @@ test('有效的引擎快照站点地图：刷新成功，刷新后的对照表�
   writeFixtures(local, dir, snapshot.sitemap);
   const fixture = (f: string) => readFileSync(join(dir, f), 'utf8');
   assert.ok(fixture('sitemap.xml').includes(`${PAGE}<lastmod>2026-12-19</lastmod>`));
-  assert.deepEqual(JSON.parse(fixture('auto-dated.json')), ['/how-we-rate']);
+  assert.deepEqual(JSON.parse(fixture('auto-dated.json')), ['/terms']);
   for (const [name, check] of CHECKS) assert.doesNotThrow(() => check(local, fixture), name);
 });
 
@@ -55,27 +55,27 @@ test('删掉固定日期、保留旧对照表：冻结检查报错（旧日期 2
   assert.ok(fixture('sitemap.xml').includes(`${PAGE}<lastmod>2026-12-15</lastmod>`));
   assert.deepEqual(JSON.parse(fixture('auto-dated.json')), []);
   const sitemapCheck = CHECKS.find(([name]) => name.startsWith('sitemap.xml'))![1];
-  assert.throws(() => sitemapCheck(local, fixture), /从固定日期转成了自动日期[\s\S]*\/how-we-rate[\s\S]*--sitemap/);
+  assert.throws(() => sitemapCheck(local, fixture), /从固定日期转成了自动日期[\s\S]*\/terms[\s\S]*--sitemap/);
   writeFixtures(local, dir, snapshot.sitemap);
   for (const [name, check] of CHECKS) assert.doesNotThrow(() => check(local, fixture), name);
 });
 
 test('缺日期或日期无效的站点地图：刷新被拒绝，对照表原样；冻结检查也不认', { skip }, () => {
   const bad = {
-    '不给文件（本机渲染，/how-we-rate 缺 lastmod）': undefined,
+    '不给文件（本机渲染，/terms 缺 lastmod）': undefined,
     '给的是本机渲染的站点地图': local.sitemap,
-    '/how-we-rate 的 lastmod 是空的': snapshot.sitemap.replace('<lastmod>2026-12-19</lastmod>', '<lastmod></lastmod>'),
-    '/how-we-rate 的 lastmod 不是真实日期': snapshot.sitemap.replace('<lastmod>2026-12-19</lastmod>', '<lastmod>2026-13-45</lastmod>'),
-    '/how-we-rate 的 lastmod 不是日期': snapshot.sitemap.replace('<lastmod>2026-12-19</lastmod>', '<lastmod>yesterday</lastmod>'),
+    '/terms 的 lastmod 是空的': snapshot.sitemap.replace('<lastmod>2026-12-19</lastmod>', '<lastmod></lastmod>'),
+    '/terms 的 lastmod 不是真实日期': snapshot.sitemap.replace('<lastmod>2026-12-19</lastmod>', '<lastmod>2026-13-45</lastmod>'),
+    '/terms 的 lastmod 不是日期': snapshot.sitemap.replace('<lastmod>2026-12-19</lastmod>', '<lastmod>yesterday</lastmod>'),
   };
   for (const [why, xml] of Object.entries(bad)) {
     const dir = fixtureCopy();
     const before = snapshotOf(dir);
-    assert.throws(() => writeFixtures(local, dir, xml), /\/how-we-rate/, why);
+    assert.throws(() => writeFixtures(local, dir, xml), /\/terms/, why);
     assert.deepEqual(snapshotOf(dir), before, `${why}：被拒绝时对照表不能有改动`);
-    if (xml !== undefined) assert.ok(sitemapProblem(local, xml, ['/how-we-rate']) !== null, why);
+    if (xml !== undefined) assert.ok(sitemapProblem(local, xml, ['/terms']) !== null, why);
   }
-  assert.ok(sitemapProblem(local, local.sitemap, ['/how-we-rate']) !== null, '缺日期的站点地图写进对照表时，冻结检查要报错');
+  assert.ok(sitemapProblem(local, local.sitemap, ['/terms']) !== null, '缺日期的站点地图写进对照表时，冻结检查要报错');
 });
 
 test('改了固定日期、增删网址或改多语言互指：刷新和冻结检查都报错', { skip }, () => {
@@ -85,12 +85,12 @@ test('改了固定日期、增删网址或改多语言互指：刷新和冻结�
     '改了固定日期（/best）': good.replace(/(<loc>https:\/\/nekoarcade\.com\/best<\/loc><lastmod>)[^<]+/, '$12020-01-01'),
     '多了一个网址': good.replace('</urlset>', '<url><loc>https://nekoarcade.com/extra</loc><lastmod>2026-12-19</lastmod></url></urlset>'),
     '少了一个网址': good.replace(first, ''),
-    '少了 /how-we-rate 这个没写日期的网址': good.replace(/<url><loc>https:\/\/nekoarcade\.com\/how-we-rate<\/loc>[\s\S]*?<\/url>/, ''),
+    '少了 /terms 这个没写日期的网址': good.replace(/<url><loc>https:\/\/nekoarcade\.com\/terms<\/loc>[\s\S]*?<\/url>/, ''),
     '改了多语言互指': good.replace('hreflang="ja"', 'hreflang="jp"'),
   };
   for (const [why, xml] of Object.entries(variants)) {
     assert.ok(xml !== good, `${why}：改动没生效，用例写错了`);
-    assert.ok(sitemapProblem(local, xml, ['/how-we-rate']) !== null, why);
+    assert.ok(sitemapProblem(local, xml, ['/terms']) !== null, why);
     const dir = fixtureCopy();
     const before = snapshotOf(dir);
     assert.throws(() => writeFixtures(local, dir, xml), why);

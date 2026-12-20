@@ -126,7 +126,7 @@
       "sv_src": "/_d/catalog/en",
       "sv_max": "50"
     },
-    "modified": "2026-12-15"
+    "modified": "2026-12-20"
   },
   "noindex": false
 }
@@ -168,7 +168,7 @@ We show the model only as the author names it, and link to where they said so. I
 
 ## Where you play
 
-Most games are played on their author's own page, and Neko Arcade only links there. For 17 games, the site owner decided game by game to show the author's own itch.io upload inside our page. Being able to load a game in a frame is not the same as permission: these authors have not explicitly allowed other sites to embed their games. So each of these pages shows the author's name, a link to the original page and a removal request link, and we switch a game back to a plain link the same day if its author or the platform objects. Covers are the author's own cover images where they have published one.
+Most games are played on their author's own page, and Neko Arcade only links there. For 18 games, the site owner decided game by game to show the author's own version inside our page: 17 uploads on itch.io and one game's official site. Being able to load a game in a frame is not the same as permission: these authors have not explicitly allowed other sites to embed their games. So each of these pages shows the author's name, a link to the original page and a removal request link, and we switch a game back to a plain link the same day if its author or the platform objects. Covers are the author's own cover images where they have published one.
 
 ## Removal
 

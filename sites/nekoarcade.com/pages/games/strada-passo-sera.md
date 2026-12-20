@@ -156,7 +156,7 @@
     },
     "cover_alt": "Screenshot of STRADA · Passo Sera",
     "play_label": "Play on Official Site",
-    "embed_note": "This game loads from Leon Lin's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a phone, turn it sideways or tap Fullscreen.",
+    "embed_note": "This game loads from Leon Lin's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a narrow screen held upright the game area is short, so turn it sideways or use Fullscreen.",
     "takedown": "/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/games/strada-passo-sera&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-en.ea52bd36f8.svg&quot; alt=&quot;Featured on Neko Arcade&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",
@@ -239,7 +239,7 @@
           ]
         }
       ],
-      "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+      "cover": "/_a/cover-strada-passo-sera.315b3950e5.jpg",
       "community": "",
       "community_src": "https://x.com/avia_chen/status/2132288423805292973",
       "source_url": "https://github.com/Leonxlnx/Strada",
@@ -312,7 +312,7 @@
     },
     "modified": "2026-12-20"
   },
-  "game_id": "",
+  "game_id": "g_532r556f2y0l47",
   "noindex": false
 }
 ---
@@ -331,7 +331,7 @@ All three are from the made-up Italian maker Verona, and each one sounds and han
 | Car | Engine | Power / weight / top speed | How it felt in our session |
 | --- | --- | --- | --- |
 | Corsa 6S (2025) | Twin-turbo flat six | 518 hp / 1,510 kg / 190 mph | Smooth, wide torque and the most stable in the wet lakeside bends. The easiest one to start with. |
-| Falco R (2026) | Naturally aspirated V10 | 702 hp / 1,430 kg / 208 mph | Fastest off the line and the most aggressive revs and shifts. There's less room for late braking, and we clipped the guardrail more often. |
+| Falco R (2026) | Naturally aspirated V10 | 702 hp / 1,430 kg / 208 mph | Fastest off the line and the most aggressive revs and shifts. There's less margin for braking late, and it's easier to clip the guardrail. |
 | Strale 82 (1982) | Turbocharged V6 | 362 hp / 1,150 kg / 173 mph | Lightest, with gentler acceleration. In Sport mode the tail gets lively and the handbrake swings it around easily. |
 
 Under **Customise** you can pick one of eight paint colours, a livery, a paint finish and wheels, and each car keeps its own setup.
@@ -384,7 +384,7 @@ We tested every keyboard key in the table on a desktop. For touch, we held the a
 
 On the official site, a simulated 390-pixel touch screen showed the full touch layout in both portrait and landscape: a steering slider on the left, handbrake, brake and accelerate pedals on the right, and camera, photo, sound and pause buttons along the top. Holding the accelerate pedal took us to about 42 MPH in portrait and 72 MPH in landscape, at around 60 FPS. In **Settings → Touch** you can swap the slider for two steer buttons and change the size, position and transparency of the controls. This was a simulated screen, not a real phone.
 
-On this page, the game box on a phone held upright is only a little over 200 pixels tall, so the controls get cramped. Turn your phone sideways or tap Fullscreen. In our simulated phone test with the game inside an embedded frame, the touch pedals didn't appear (the game shows them only on touch screens, and the simulation didn't pass that through to the embedded frame). If they don't show for you, use the Play on Official Site button.
+On this page, the game area is short on a narrow screen held upright, so turn your phone sideways or use Fullscreen. In our simulated phone test with the game inside an embedded frame, the touch pedals didn't appear (the game shows them only on touch screens, and the simulation didn't pass that through to the embedded frame). If they don't show for you, use the Play on Official Site button.
 
 ## What could be better
 

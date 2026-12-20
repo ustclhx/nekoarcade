@@ -4,8 +4,9 @@ import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { appendFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
-import { after, test } from 'node:test';
+import { test } from 'node:test';
 import { parse as parseHtml } from 'parse5';
 import { pageFile, parsePage } from '../../gefeisites-sites/scripts/lib/layout.ts';
 import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
@@ -104,29 +105,57 @@ const attr = (e: El, n: string) => e.attrs?.find((a) => a.name === n)?.value;
 function all(r: El, pick: (e: El) => boolean, out: El[] = []): El[] { for (const c of r.childNodes ?? []) { if (c.tagName && pick(c)) out.push(c); all(c, pick, out); } return out; }
 const text = (e: El): string => (e.nodeName === '#text' ? e.value ?? '' : (e.childNodes ?? []).map(text).join(''));
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
-test('渲染后：播放区下方是实心的去官网按钮（新标签、noopener noreferrer），全页去官网的链接都带 noreferrer；其他站内玩详情页仍是原来的描边「原页面」按钮', { skip }, async () => {
-  const r = await renderSite(site);
+const rendered = engineAvailable ? await renderSite(site) : undefined;
+test('渲染后：三语页绑上引擎游戏编号，播放器地址是名单里批准的官网地址，页面里没有手写的 iframe；标题下就是实心的去官网按钮（新标签、noopener noreferrer），其他站内玩详情页仍是原来的描边「原页面」按钮', { skip }, () => {
+  const approved = (JSON.parse(read(join(root, 'catalog/frame-urls.json'))).urls as { id: string; url: string }[]).find((f) => f.id === ID)!.url;
+  assert.equal(approved, OFFICIAL);
+  const rec = (JSON.parse(read(join(site, 'games/games.json'))) as { id?: string; title: string; iframe_url: string }[]).find((g) => g.title === row.title);
+  const gid = rec?.id ?? '';
+  assert.match(gid, /^g_[a-z0-9]+$/, 'games.json 里这一款要有引擎游戏编号：先在引擎推一次草稿，编号写回 games.json，再 npm run build');
+  // 播放器地址 = 页面 game_id 指向的引擎游戏的 iframe_url（game.html 里 data-gf-src="{{ game.iframe_url }}"）。
+  // 本机渲染（gen/render.ts）只装引擎核心、不装游戏模块，data-gf-src 渲染出来是空的（main 上的旧页也一样），所以沿这条链逐段核对
+  assert.equal(rec!.iframe_url, approved, 'games.json 里这一款的 iframe_url 要等于 catalog/frame-urls.json 批准的官网地址');
+  assert.match(read(join(site, 'theme/game.html')), /data-gf-src="\{\{ game\.iframe_url \}\}"/, 'game.html 的播放器地址要取引擎游戏的 iframe_url');
   for (const [l, prefix] of Object.entries(LANGS)) {
-    const doc = parseHtml(r.html.get(`${prefix}/games/${ID}`)!) as unknown as El;
-    const bar = all(doc, (e) => (attr(e, 'class') ?? '').split(/\s+/).includes('stage-bar'))[0]!;
-    const btn = all(bar, (e) => e.tagName === 'a')[0]!;
-    assert.equal(attr(btn, 'class'), 'btn', `${prefix}/games/${ID}：官网按钮用实心主按钮`);
+    const path = `${prefix}/games/${ID}`;
+    assert.equal(page(path).meta.game_id, gid, `${path} 的 game_id 要是引擎游戏编号`);
+    const html = rendered!.html.get(path)!;
+    assert.doesNotMatch(html, /<iframe/i, `${path}：游戏框由引擎脚本点击后创建，页面里不许有手写的 iframe`);
+    const doc = parseHtml(html) as unknown as El;
+    const srcs = all(doc, (e) => attr(e, 'data-gf-src') !== undefined).map((e) => attr(e, 'data-gf-src'));
+    assert.equal(srcs.length, 1, `${path}：页面里只有一个播放器（引擎点开后按 game_id 建框）`);
+    const out = all(doc, (e) => (attr(e, 'class') ?? '').split(/\s+/).includes('d-out'))[0];
+    assert.ok(out, `${path}：标题下要有去官网的按钮（game.html 的 .d-out）`);
+    const head = all(doc, (e) => (attr(e, 'class') ?? '').split(/\s+/).includes('d-head'))[0]!;
+    assert.ok(all(head, (e) => e === out).length === 1, `${path}：去官网的按钮放在标题区里，不用滚到播放区下面`);
+    const btn = all(out, (e) => e.tagName === 'a')[0]!;
+    assert.equal(attr(btn, 'class'), 'btn', `${path}：官网按钮用实心主按钮`);
     assert.equal(attr(btn, 'href'), OFFICIAL);
     assert.equal(attr(btn, 'target'), '_blank');
     assert.equal(attr(btn, 'rel'), 'noopener noreferrer');
     assert.equal(text(btn).trim(), `${ui[l]!.play_official} ↗`);
-    for (const a of all(doc, (e) => e.tagName === 'a' && attr(e, 'href') === OFFICIAL)) assert.equal(attr(a, 'rel'), 'noopener noreferrer', `${prefix}/games/${ID} 去官网的每个链接都带 noreferrer`);
-    const frame = all(doc, (e) => attr(e, 'data-gf-src') !== undefined)[0];
-    assert.ok(frame, `${prefix}/games/${ID} 要有站内播放区`);
+    for (const a of all(doc, (e) => e.tagName === 'a' && attr(e, 'href') === OFFICIAL)) assert.equal(attr(a, 'rel'), 'noopener noreferrer', `${path} 去官网的每个链接都带 noreferrer`);
   }
-  const other = parseHtml(r.html.get('/games/due-shift')!) as unknown as El;
+  const other = parseHtml(rendered!.html.get('/games/due-shift')!) as unknown as El;
   const bar = all(other, (e) => (attr(e, 'class') ?? '').split(/\s+/).includes('stage-bar'))[0]!;
   assert.equal(attr(all(bar, (e) => e.tagName === 'a')[0]!, 'class'), 'btn-line', '其他站内玩详情页的「原页面」按钮不变');
 });
 
+// 原有 17 款站内玩游戏的三语详情页：除了共用侧栏「更多游戏」（按分数取前 6，会随新卡变），网页输出和 main（b6e0e3d）逐字节一致。
+// 对照表 test/fixtures/onsite-detail-main.json 记的是去掉 <aside class="related"> 之后整页 HTML 的 sha256 前 16 位
+test('原有 17 款站内玩详情页：去掉「更多游戏」侧栏后，三语网页输出和 main 逐字节一致', { skip }, () => {
+  const want = JSON.parse(read(join(import.meta.dirname, 'fixtures/onsite-detail-main.json'))) as Record<string, string>;
+  assert.equal(Object.keys(want).length, 51);
+  for (const [path, hash] of Object.entries(want)) {
+    const html = rendered!.html.get(path)!.replace(/<aside class="related"[\s\S]*?<\/aside>/, '');
+    assert.equal(createHash('sha256').update(html).digest('hex').slice(0, 16), hash, `${path} 除「更多游戏」外的输出变了：站内玩详情页的模板（theme/game.html、partials）或数据改动影响了旧页面`);
+  }
+});
+
 // 隔离样例：复制收录表和生成器到临时目录，加一款假游戏再生成，不碰真实文件
 const tmp = mkdtempSync(join(tmpdir(), 'neko-strada-'));
-after(() => rmSync(tmp, { recursive: true, force: true }));
+// 本文件开头等引擎渲染（顶层 await），根级 after 会在隔离样例跑完前就触发，所以在进程退出时再清
+process.on('exit', () => rmSync(tmp, { recursive: true, force: true }));
 symlinkSync(join(root, '..', 'gefeisites-sites'), join(tmp, 'gefeisites-sites'));
 const LANG3 = (v: string) => ({ en: v, ja: v, zh: v });
 const fakeGame = (id: string, play: Record<string, unknown> = {}, review: Record<string, unknown> = {}) => ({
@@ -141,7 +170,8 @@ const fakeGame = (id: string, play: Record<string, unknown> = {}, review: Record
     detail: { title: LANG3('Fixture - Neko Arcade'), description: LANG3('Fixture.'), h1: LANG3('Fixture'), lead: LANG3('Fixture.'), body: LANG3('Fixture.') }, ...review,
   },
 });
-function build(name: string, games: ReturnType<typeof fakeGame>[], frames: Record<string, unknown>[] = []) {
+type Row = Record<string, unknown> & { id: string };
+function build(name: string, games: ReturnType<typeof fakeGame>[], frames: Record<string, unknown>[] = [], mutate?: (rows: Row[], list: { id: string; url: string }[]) => void) {
   const repo = join(tmp, name);
   const gen = join(repo, 'sites/nekoarcade.com/gen');
   cpSync(join(root, 'catalog'), join(repo, 'catalog'), { recursive: true });
@@ -155,36 +185,55 @@ function build(name: string, games: ReturnType<typeof fakeGame>[], frames: Recor
   }
   const ff = join(repo, 'catalog/frame-urls.json');
   const list = JSON.parse(read(ff)) as { urls: unknown[] };
-  writeFileSync(ff, JSON.stringify({ urls: [...list.urls, ...frames] }));
+  const urls = [...list.urls, ...frames] as { id: string; url: string }[];
+  const files = ['catalog-en.jsonl', 'catalog-ja.jsonl'].map((f) => join(repo, 'catalog', f));
+  const rows = files.map((f) => read(f).split('\n').filter(Boolean).map((l) => JSON.parse(l) as Row));
+  mutate?.(rows.flat(), urls);
+  files.forEach((f, i) => writeFileSync(f, `${rows[i]!.map((x) => JSON.stringify(x)).join('\n')}\n`));
+  writeFileSync(ff, JSON.stringify({ urls }));
+  // 上一版推荐页（/best 先保留其中的已放开详情页）
+  mkdirSync(join(repo, 'sites/nekoarcade.com/pages'), { recursive: true });
+  cpSync(join(pages, 'best.md'), join(repo, 'sites/nekoarcade.com/pages/best.md'));
   const r = spawnSync(process.execPath, [join(gen, 'build.ts')], { encoding: 'utf8' });
   const out = join(repo, 'sites/nekoarcade.com');
   return { ok: r.status === 0, error: r.stderr, pages: join(out, 'pages'), games: () => JSON.parse(read(join(out, 'games/games.json'))) as { title: string; iframe_url: string }[], rows: () => JSON.parse(read(join(out, 'data/catalog/en.json'))).value as { id: string; on?: 1 }[] };
 }
 const entry = (id: string, url = `https://example.org/${id}/`) => ({ id, url, approved: '主人批准事项 999：测试站内直玩', checked: '2026-12-20 curl -sIL：没有 X-Frame-Options，也没有 CSP frame-ancestors' });
 
-test('站内嵌入名单：名单里的官方地址出站内框（games.json、game.html、On-site 小标一致）；名单外的地址照旧外链', () => {
-  const inList = fakeGame('frame-in'), outList = fakeGame('frame-out'), otherId = fakeGame('frame-borrow');
-  // frame-borrow 的证据里写的是 frame-in 的地址：名单按 id 登记，借别人的地址也不出框
-  otherId.play.frame_loads_evidence = '2026-12-20 实测 https://example.org/frame-in/ 能加载';
-  const b = build('frames', [inList, outList, otherId], [entry('frame-in')]);
+test('站内嵌入名单：名单里的官方地址出站内框（games.json、game.html、On-site 小标一致）；embed=no 的照旧外链', () => {
+  const inList = fakeGame('frame-in'), off = fakeGame('frame-off', { embed: 'no', embed_basis: undefined, embed_quote: undefined, embed_source: undefined });
+  const b = build('frames', [inList, off], [entry('frame-in')]);
   assert.ok(b.ok, b.error);
   const frames = new Map(b.games().map((g) => [g.title, g.iframe_url]));
   assert.equal(frames.get('Frame Fixture frame-in'), 'https://example.org/frame-in/', '名单里的地址要进 games.json');
-  assert.ok(!frames.has('Frame Fixture frame-out'), '名单外的地址不能进 games.json');
-  assert.ok(!frames.has('Frame Fixture frame-borrow'), '名单按 id 登记：别的游戏写了同一个地址也不出框');
+  assert.ok(!frames.has('Frame Fixture frame-off'));
   assert.equal(pageIn(b.pages, '/games/frame-in').meta.template, 'game.html');
-  for (const id of ['frame-out', 'frame-borrow']) assert.equal(pageIn(b.pages, `/games/${id}`).meta.template, 'detail.html', `${id} 名单外，走外链详情页`);
+  assert.equal(pageIn(b.pages, '/games/frame-off').meta.template, 'detail.html');
   const on = new Set(b.rows().filter((r) => r.on).map((r) => r.id));
-  assert.ok(on.has('frame-in') && !on.has('frame-out') && !on.has('frame-borrow'), '首页索引的站内玩标记只按 frameOf');
+  assert.ok(on.has('frame-in') && !on.has('frame-off'), '首页索引的站内玩标记只按 frameOf');
   const cards = pageIn(b.pages, '/new').meta.content.cards as { href: string; tags?: { on: boolean } }[];
   assert.equal(cards.find((c) => c.href === '/games/frame-in')?.tags?.on, true);
-  assert.equal(cards.find((c) => c.href === '/games/frame-out')?.tags?.on, false);
+  assert.equal(cards.find((c) => c.href === '/games/frame-off')?.tags?.on, false);
+});
+
+test('embed=yes 却没有合格地址时生成报错（名单外、借别人的地址、依据写得再规整也不行），报错写明改回 no 或补齐批准和实测', () => {
+  const cases: [string, ReturnType<typeof fakeGame>[], Record<string, unknown>[]][] = [
+    ['not-listed', [fakeGame('frame-out')], []],
+    ['borrow', [fakeGame('frame-in'), fakeGame('frame-borrow', { frame_loads_evidence: '2026-12-20 实测 https://example.org/frame-in/ 能加载' })], [entry('frame-in')]],
+  ];
+  for (const [name, games, frames] of cases) {
+    const b = build(`noframe-${name}`, games, frames);
+    assert.ok(!b.ok, `${name} 应报错`);
+    assert.match(b.error, /写了 embed=yes，但没有合格的站内嵌入地址/, name);
+    assert.match(b.error, /改回 embed=no/, name);
+    assert.match(b.error, /主人批准原文和响应头实测/, name);
+  }
 });
 
 test('站内嵌入名单写错时生成报错：收录表没写这个地址、没写主人批准、没写响应头实测、embed 不是 yes', () => {
   const g = fakeGame('frame-bad');
   const cases: [string, ReturnType<typeof fakeGame>[], Record<string, unknown>, RegExp][] = [
-    ['not-in-evidence', [g], entry('frame-bad', 'https://example.org/elsewhere/'), /frame_loads_evidence 写着这个地址/],
+    ['not-in-evidence', [g], entry('frame-bad', 'https://example.org/elsewhere/'), /frame_loads_evidence 里要写着这个地址/],
     ['no-approval', [g], { ...entry('frame-bad'), approved: '同意' }, /approved 要照抄主人的批准记录/],
     ['no-headers', [g], { ...entry('frame-bad'), checked: '能加载' }, /checked 要写响应头实测/],
     ['embed-no', [fakeGame('frame-bad', { embed: 'no' })], entry('frame-bad'), /要 embed=yes/],
@@ -193,6 +242,33 @@ test('站内嵌入名单写错时生成报错：收录表没写这个地址、�
     const b = build(`bad-${name}`, games, [e]);
     assert.ok(!b.ok, `${name} 应报错`);
     assert.match(b.error, msg, name);
+  }
+});
+
+// 真实名单配置（STRADA 那一条）的变体：维护者把名单和收录表证据一起改成同一个写错的地址，也要被拦下
+test('真实名单的变体：大小写主机名、结尾的点、http、带用户名、相似域名，名单和证据一起写错也报错；Spawn、Swingverse 写 embed=yes 报错', () => {
+  const bad: [string, string, RegExp][] = [
+    ['upper', 'https://STRADA-passo-sera.lexn8.chatgpt.site/', /主机名要全小写/],
+    ['dot', 'https://strada-passo-sera.lexn8.chatgpt.site./', /不带结尾的点/],
+    ['http', 'http://strada-passo-sera.lexn8.chatgpt.site/', /要 https 开头/],
+    ['user', 'https://user@strada-passo-sera.lexn8.chatgpt.site/', /不能带用户名或密码/],
+    ['lookalike', 'https://strada-passo-sera.lexn8.chatgpt.site.example.com/', /同一个官网上/],
+  ];
+  for (const [name, url, msg] of bad) {
+    const b = build(`real-${name}`, [], [], (rows, list) => {
+      const r = rows.find((x) => x.id === ID)!;
+      r.frame_loads_evidence = String(r.frame_loads_evidence).split(OFFICIAL).join(url);
+      list.find((x) => x.id === ID)!.url = url;
+    });
+    assert.ok(!b.ok, `${name}：${url} 应报错`);
+    assert.match(b.error, msg, name);
+  }
+  for (const id of ['aftershock', 'swingverse']) {
+    const b = build(`banned-${id}`, [], [], (rows) => {
+      Object.assign(rows.find((x) => x.id === id)!, { embed: 'yes', embed_basis: 'owner_approved', embed_quote: '测试', embed_source: 'catalog/frame-urls.json' });
+    });
+    assert.ok(!b.ok, `${id} 写 embed=yes 应报错`);
+    assert.match(b.error, new RegExp(`${id} 写了 embed=yes，但原页或证据地址在 (spawn\\.co|swingverse\\.app)`));
   }
 });
 
@@ -219,4 +295,18 @@ test('/best：20 张、按分数从高到低；同分里已放开的详情页排
       if (c.score === n.score) assert.ok(released.has(c.href.split('/').pop()!) || !released.has(n.href.split('/').pop()!), `${prefix}/best 同分 ${c.score}：已放开的 ${n.href} 要排在没放开的 ${c.href} 前面`);
     });
   }
+});
+
+test('/best：分数更高的未放开游戏进来，也不会挤掉上一版推荐页里的已放开详情页；仍是 20 张', () => {
+  const before = new Set((page('/best').meta.content.cards as { href: string }[]).map((c) => c.href));
+  const released = new Set((JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[]).flatMap((b) => b.ids));
+  const keep = [...before].filter((h) => released.has(h.split('/').pop()!));
+  // trick-or-logic：试玩过、没放开收录，原来 4.0 分；改成满分后排第一
+  const b = build('best-higher', [], [], (rows) => { rows.find((x) => x.id === 'trick-or-logic')!.scores = { fun: 5, polish: 5, mobile: 5, ai_use: 5 }; });
+  assert.ok(b.ok, b.error);
+  const cards = pageIn(b.pages, '/best').meta.content.cards as { href: string }[];
+  assert.equal(cards.length, 20);
+  assert.equal(cards[0]!.href, '/games/trick-or-logic', '满分的未放开游戏排第一');
+  const now = new Set(cards.map((c) => c.href));
+  assert.deepEqual(keep.filter((h) => !now.has(h)), [], '上一版榜上的已放开详情页一张都不能掉');
 });

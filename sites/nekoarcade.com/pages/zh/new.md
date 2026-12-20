@@ -106,7 +106,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.8",
         "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
         "href": "/zh/games/strada-passo-sera",
         "external": false,
         "platform": "官网",

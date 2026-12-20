@@ -2,7 +2,7 @@
   "name": "Neko Arcade",
   "locale": "en",
   "type": "导航站",
-  "brief": "AI 做的网页游戏导航站，英文 /、日文 /ja、中文 /zh 同时上线。主词：英文首页 ai browser games（副词 ai games website / ai games online / ai web games）；模型页 claude games（Claude Fable 5.2 写全称归在这页）；模型页 astra 6.3 games / gpt 6.3 astra game（/gpt-6-3-astra-games，日文 GPT-6.3 Astra ゲーム）；new ai games；best ai browser games / best vibe coded games。日文首页 AIゲーム（副词 AIが作ったゲーム、AIゲーム サイト、AIゲーム ブラウザ）。搜的人要什么：直接找到能玩的、AI 做的好游戏，知道是哪个模型做的、好不好玩。可以先收后玩：确认能在浏览器打开、作者本人写明用了哪个 AI 就能收，卡片标明信息来自作者和玩家；只有 AI 代理按规矩在浏览器里实际试玩过的才打编辑分，短评由 AI 根据试玩记录写并核对（页面不说是真人编辑）。嵌入规矩：只有原作者本人上传、并明确开放嵌入的才站内玩，其余外链去原页面。每个详情页有申请下架入口，当天下掉。设计：冷灰底 + 墨黑 2px 线框 + 钴蓝，几乎直角，G3 门户式；标志是几何线条猫；和 Pawse「ネコアーケード」（粉紫、圆角、动漫猫）明显不同。",
+  "brief": "AI 做的网页游戏导航站，英文 /、日文 /ja、中文 /zh 同时上线。主词：英文首页 ai browser games（副词 ai games website / ai games online / ai web games）；模型页 claude games（Claude Fable 5.2 写全称归在这页）；模型页 astra 6.3 games / gpt 6.3 astra game（/gpt-6-3-astra-games，日文 GPT-6.3 Astra ゲーム）；new ai games；best ai browser games / best vibe coded games。日文首页 AIゲーム（副词 AIが作ったゲーム、AIゲーム サイト、AIゲーム ブラウザ）。搜的人要什么：直接找到能玩的、AI 做的好游戏，知道是哪个模型做的、好不好玩。可以先收后玩：确认能在浏览器打开、作者本人写明用了哪个 AI 就能收，卡片标明信息来自作者和玩家；只有 AI 代理按规矩在浏览器里实际试玩过的才打编辑分，短评由 AI 根据试玩记录写并核对（页面不说是真人编辑）。嵌入规矩：站内玩只用「允许站内嵌入的地址」名单（itch.io 作者本人上传的 embed-upload 地址，或主人逐款批准、做过响应头和浏览器实测的游戏官网地址，见 catalog/README.md），其余外链去原页面。每个详情页有申请下架入口，当天下掉。设计：冷灰底 + 墨黑 2px 线框 + 钴蓝，几乎直角，G3 门户式；标志是几何线条猫；和 Pawse「ネコアーケード」（粉紫、圆角、动漫猫）明显不同。",
   "settings": {
     "languages": [
       {

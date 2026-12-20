@@ -181,27 +181,69 @@ const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || Numb
 //   itch.io 作者本人上传的 embed-upload 地址；或 catalog/frame-urls.json 给这一款登记的官方地址（主人逐款批准、记了响应头实测，事项 364 起）。
 // 名单外的地址一律不出站内框，卡片小标「站内直玩」和 games.json 都只按这里判断
 const frameUrls = (JSON.parse(readFileSync(join(root, 'catalog', 'frame-urls.json'), 'utf8')) as { urls: { id: string; url: string; approved: string; checked: string }[] }).urls;
-const urlsIn = (text: string): string[] => text.match(/https:\/\/[^\s"'<>)）」”，。；]+/g) ?? [];
-const frameOf = (e: Entry) => {
-  if (e.p.embed !== 'yes') return '';
-  const evidence = e.p.frame_loads_evidence ?? '';
+// 证据里的网址：协议大小写都认（禁止嵌入的主机按解析后的主机名判断）
+const urlsIn = (text: string): string[] => text.match(/https?:\/\/[^\s"'<>)）」”，。；]+/gi) ?? [];
+const hostIs = (url: string, host: string) => {
+  try { const h = new URL(url).hostname.toLowerCase().replace(/\.+$/, ''); return h === host || h.endsWith(`.${host}`); } catch { return false; }
+};
+// 不许站内嵌入的平台：原页或证据里的地址在这些主机或子域上，embed=yes 直接报错
+const FRAME_BANNED = [
+  { host: 'spawn.co', why: 'Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）' },
+  { host: 'swingverse.app', why: '官网响应头 frame-ancestors 只许它自己和 x.com / twitter.com 嵌入（2026-12-17 curl -sIL 实测）' },
+];
+// 名单里的官方地址要是规范写法：完整 https、不带用户名密码、主机名小写且没有结尾的点、和浏览器解析后的写法一字不差
+function urlProblem(u: string): string {
+  let x: URL;
+  try { x = new URL(u); } catch { return '不是完整网址'; }
+  if (x.protocol !== 'https:') return '要 https 开头';
+  if (x.username || x.password || u.includes('@')) return '不能带用户名或密码（@）';
+  const raw = /^https:\/\/([^/?#]*)/.exec(u)?.[1] ?? '';
+  if (raw !== x.host || x.hostname.endsWith('.')) return '主机名要全小写、不带结尾的点';
+  if (x.href !== u) return `要写成规范写法 ${x.href}`;
+  return '';
+}
+// 欠账名单：apex-formula 的 embed=yes 依据是 MIT 许可证，但没测过外站框架加载（frame_loads_evidence「未测外站框架加载」），一直外链。
+// 补测后按名单流程登记，或改回 embed=no，再从这里删掉；不许往里加
+const EMBED_DEBT = ['apex-formula'];
+// 每款 embed=yes 的游戏在这里定下站内框地址，找不到合格地址就报错（不再悄悄退回外链）
+function frameCheck(p: Play): string {
+  if (p.embed !== 'yes') return '';
+  const evidence = p.frame_loads_evidence ?? '';
+  for (const b of FRAME_BANNED)
+    if ([p.url, ...urlsIn(evidence)].some((u) => hostIs(u, b.host))) throw new Error(`${p.id} 写了 embed=yes，但原页或证据地址在 ${b.host}：${b.why}。把 embed 改回 no`);
   const itch = /https:\/\/itch\.io\/embed-upload\/\d+/.exec(evidence);
   if (itch) return itch[0];
-  return frameUrls.find((f) => f.id === e.id && urlsIn(evidence).includes(f.url))?.url ?? '';
-};
+  // 欠账（事项 364 加这条检查时已有的，只许减少）：写了 embed=yes 却没有实测框架地址的，暂时照旧外链
+  if (EMBED_DEBT.includes(p.id)) return '';
+  const fix = '：改回 embed=no（外链去原页玩），或补齐 catalog/frame-urls.json 里这一款的主人批准原文和响应头实测，并在收录表 frame_loads_evidence 写上同一个地址的实测结果';
+  const f = frameUrls.find((x) => x.id === p.id);
+  if (!f) throw new Error(`${p.id} 写了 embed=yes，但没有合格的站内嵌入地址（证据里没有 itch.io embed-upload 地址，catalog/frame-urls.json 也没登记这一款）${fix}`);
+  const where = `catalog/frame-urls.json 里 ${f.id} 的 ${f.url}`;
+  const bad = urlProblem(f.url);
+  if (bad) throw new Error(`${where}：${bad}${fix}`);
+  for (const b of FRAME_BANNED) if (hostIs(f.url, b.host)) throw new Error(`${where}：${b.host} 不许站内嵌入（${b.why}）`);
+  if (urlProblem(p.url) || new URL(p.url).origin !== new URL(f.url).origin) throw new Error(`${where}：名单地址要在这款游戏收录表 url（${p.url}）的同一个官网上（同一个 https 主机）${fix}`);
+  if (!/主人批准事项 \d+/.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」）${fix}`);
+  if (!(f.checked ?? '').includes('frame-ancestors') || !(f.checked ?? '').includes('X-Frame-Options')) throw new Error(`${where}：checked 要写响应头实测（X-Frame-Options、CSP frame-ancestors 都查过）${fix}`);
+  if (!urlsIn(evidence).includes(f.url)) throw new Error(`${where}：收录表 frame_loads_evidence 里要写着这个地址（一字不差）的实测结果${fix}`);
+  return f.url;
+}
 {
   const seen = new Set<string>();
   for (const f of frameUrls) {
-    const where = `catalog/frame-urls.json 里 ${f.id} 的 ${f.url}`;
     if (seen.has(f.id)) throw new Error(`catalog/frame-urls.json 里 ${f.id} 登记了两次：一款只登记一个官方地址`);
     seen.add(f.id);
-    if (!/^https:\/\/[^\s/]+\/\S*$/.test(f.url)) throw new Error(`${where}：要写 https 开头的完整地址（带路径，如结尾的 /）`);
-    if (!/主人批准事项 \d+/.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」），没批准的不能站内嵌入`);
-    if (!(f.checked ?? '').includes('frame-ancestors') || !(f.checked ?? '').includes('X-Frame-Options')) throw new Error(`${where}：checked 要写响应头实测（X-Frame-Options、CSP frame-ancestors 都查过）`);
     const p = plays.get(f.id);
-    if (!p || p.embed !== 'yes' || !urlsIn(p.frame_loads_evidence ?? '').includes(f.url)) throw new Error(`${where}：收录表里这一款要 embed=yes，且 frame_loads_evidence 写着这个地址的实测结果；改回外链的游戏把这一条从名单删掉`);
+    if (!p || p.embed !== 'yes') throw new Error(`catalog/frame-urls.json 里 ${f.id} 的 ${f.url}：收录表里这一款要 embed=yes；改回外链的游戏把这一条从名单删掉`);
+    frameCheck(p);
   }
 }
+for (const id of EMBED_DEBT) {
+  const p = plays.get(id);
+  if (!p || p.embed !== 'yes' || /https:\/\/itch\.io\/embed-upload\/\d+/.test(p.frame_loads_evidence ?? '') || frameUrls.some((f) => f.id === id)) throw new Error(`gen/build.ts 的 EMBED_DEBT 里 ${id} 已经不欠账了（改成了 embed=no 或有了合格地址）：把它从欠账名单删掉`);
+}
+const frames = new Map(entries.map((e) => [e.id, frameCheck(e.p)] as const));
+const frameOf = (e: Entry) => frames.get(e.id) ?? '';
 const gamesFile = join(site, 'games', 'games.json');
 const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'utf8')) as { id?: string; title: string }[]) : [];
 const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
@@ -223,6 +265,13 @@ const h1Parts = (id: string, h1: string, keep: string[]) => {
 
 // 输出
 const pagesDir = join(site, 'pages');
+// 上一版推荐页里的游戏（生成前先读，/best 先保留其中的已放开详情页）
+const prevBest = new Set<string>((() => {
+  const f = join(pagesDir, 'best.md');
+  if (!existsSync(f)) return [];
+  const cards = ((parsePage(readFileSync(f, 'utf8')).meta.content as { cards?: { href: string }[] } | undefined)?.cards ?? []);
+  return cards.map((c) => /\/games\/([^/]+)$/.exec(c.href)?.[1] ?? '').filter(Boolean);
+})());
 rmSync(pagesDir, { recursive: true, force: true });
 // 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 catalog/index-batches.json 里列过的（英日成对），其余在线但不收录。
 // 每页都明确写 noindex（true / false）：引擎 page_upsert 省略的字段保留旧值，不写就改不回来。（batches、released 在文件前部读入）
@@ -307,9 +356,14 @@ const LIST: Record<string, (l: Lang) => Entry[]> = {
   // 模型页：短评 pin 写了这一页的按名次排在最前（头牌），其余照常按分数
   ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort((a, b) => pinnedFirst(m.group)(a, b) || byScore(a, b))])),
   '/new': () => [...entries].sort(byNew),
-  // 推荐：3.6 分以上按分数取前 20；同分时已放开收录的详情页排在没放开的前面（事项 364：新卡进来时，挤出去的只会是同分里没放开的）
-  '/best': () => entries.filter((e) => e.played && +e.score >= 3.6)
-    .sort((a, b) => (+b.score || 0) - (+a.score || 0) || Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b)).slice(0, 20),
+  // 推荐（事项 364）：3.6 分以上的试玩游戏取 20 张。先保留上一版推荐页（仓库里的 pages/best.md）里仍够格的已放开详情页，
+  // 再按分数补足 20 张（同分时已放开的排前），最后按同一顺序排——分数更高的新卡进来，也不会挤掉原来榜上的已放开页
+  '/best': () => {
+    const order = (a: Entry, b: Entry) => (+b.score || 0) - (+a.score || 0) || Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b);
+    const pool = entries.filter((e) => e.played && +e.score >= 3.6).sort(order);
+    const kept = pool.filter((e) => released.has(e.id) && prevBest.has(e.id)).slice(0, 20);
+    return [...kept, ...pool.filter((e) => !kept.includes(e)).slice(0, 20 - kept.length)].sort(order);
+  },
 
 };
 const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];

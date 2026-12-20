@@ -546,7 +546,8 @@
     "fit": "cover"
   },
   "strada-passo-sera": {
-    "src": "/_a/cover-strada-passo-sera.f4ae901cec.png",
-    "from": "https://strada-passo-sera.lexn8.chatgpt.site/strada.png"
+    "src": "/_a/cover-strada-passo-sera.315b3950e5.jpg",
+    "from": "https://strada-passo-sera.lexn8.chatgpt.site/strada.png",
+    "card": "/_a/card-strada-passo-sera.4789a079d9.jpg"
   }
 }

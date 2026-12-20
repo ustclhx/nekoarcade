@@ -256,7 +256,7 @@
         "title": "STRADA · Passo Sera",
         "model": "GPT-6.3 Astra",
         "score": "4.8",
-        "cover": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
         "href": "/ja/games/strada-passo-sera",
         "external": false
       },
