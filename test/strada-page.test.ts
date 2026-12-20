@@ -58,7 +58,9 @@ test('STRADA 详情页：三语站内直玩官网、首屏有去官网的按钮�
     assert.match(head, /STRADA · Passo Sera|Strada Passo Sera/i, `${path}：Title 和 H1 要有游戏名`);
     assert.match(c.h1, /STRADA · Passo Sera|Strada Passo Sera/i);
     assert.match(meta.title, /GPT-6\.3 Astra/, path);
-    assert.match(c.h1, /GPT-6\.3 Astra/, path);
+    // 设计师要求 H1 短：三语 H1 只留游戏名，模型和介绍在正文、信息卡和 <title>、描述里（搜索词靠 <title> 和描述保住）
+    assert.equal(c.h1, 'STRADA · Passo Sera', `${path}：H1 只写游戏名`);
+    assert.match(meta.description, /GPT-6\.3 Astra/, path);
     assert.doesNotMatch(head, /official|公式|官方|官网/i, `${path} 的标题不能写得像官方页面`);
     if (l !== 'zh') {
       assert.ok(meta.title.trim().length <= 60, `${path} 标题 ${meta.title.length}`);

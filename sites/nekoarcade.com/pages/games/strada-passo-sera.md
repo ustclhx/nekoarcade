@@ -127,18 +127,11 @@
       "sv_max": "50"
     },
     "tab": "",
-    "h1": "STRADA · Passo Sera: A 3D Mountain Road Driving Game Made with GPT-6.3 Astra",
+    "h1": "STRADA · Passo Sera",
     "lead": "STRADA · Passo Sera is a free 3D driving game in your browser: take one of three sports cars along a 24 km Italian mountain road, from an alpine lake to the coast. This page is based on about 10 minutes of AI play; the highlights are the light on wet roads, the detailed cockpits and crash damage that changes how the car drives.",
     "h1_parts": [
       {
         "text": "STRADA · Passo Sera",
-        "keep": true
-      },
-      {
-        "text": ": A 3D Mountain Road Driving Game Made with "
-      },
-      {
-        "text": "GPT-6.3 Astra",
         "keep": true
       }
     ],
@@ -146,6 +139,7 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/gpt-6-3-astra-games",
       "text": "Astra games"
@@ -367,16 +361,16 @@ There's also a two-player **Private Drive**, but on the public site you can only
 | --- | --- | --- | --- |
 | Accelerate | `W` or `↑` | Accelerate pedal, bottom right | Trigger |
 | Brake / reverse | `S` or `↓` | Brake or reverse pedal | Trigger |
-| Steer | `A` `D` or `←` `→` | Slide left and right, bottom left (or two steer buttons) | Left stick |
+| Steer | <span class="kg">`A` `D`</span> or <span class="kg">`←` `→`</span> | Slide left and right, bottom left (or two steer buttons) | Left stick |
 | Handbrake | `Space` | Handbrake button | `A` |
-| Shift down / up (Paddles mode) | `Z` / `X` | − / + buttons | `LB` / `RB` |
+| Shift down / up (Paddles mode) | <span class="kg">`Z`<i class="ks">/</i>`X`</span> | − / + buttons | <span class="kg">`LB`<i class="ks">/</i>`RB`</span> |
 | Recover and repair | `R` | — | `X` |
 | Camera | `C` | Camera button, top right | `Y` |
-| Look left / right / back | `Q` / `E` / `B` | — | Right stick (pull down to look back) |
+| Look left / right / back | <span class="kg">`Q`<i class="ks">/</i>`E`<i class="ks">/</i>`B`</span> | — | Right stick (pull down to look back) |
 | Cruise control | `V` | — | — |
 | Photo mode | `P` | Photo button, top right | — |
 | Toggle HUD | `H` | — | — |
-| Sound / next song | `M` / `N` | Sound button, top right | — |
+| Sound / next song | <span class="kg">`M`<i class="ks">/</i>`N`</span> | Sound button, top right | — |
 | Fullscreen | `F` | — | — |
 | Pause | `Esc` | Pause button, top right | `Menu` |
 

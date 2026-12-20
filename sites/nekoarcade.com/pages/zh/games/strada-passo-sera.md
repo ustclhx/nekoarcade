@@ -95,28 +95,19 @@
       "home": "/zh"
     },
     "tab": "",
-    "h1": "STRADA · Passo Sera：GPT-6.3 Astra 做的 3D 意大利山路驾驶游戏",
+    "h1": "STRADA · Passo Sera",
     "lead": "STRADA · Passo Sera 是一款免费的 3D 网页驾驶游戏：从三辆跑车里挑一辆，沿约 24 公里的意大利山路，从高山湖一路开到海边。本页基于约 10 分钟的 AI 试玩，亮点是湿路面上的光影、做得很细的驾驶舱，以及会影响操控的车损。",
     "h1_parts": [
       {
         "text": "STRADA · Passo Sera",
         "keep": true
-      },
-      {
-        "text": "："
-      },
-      {
-        "text": "GPT-6.3 Astra",
-        "keep": true
-      },
-      {
-        "text": " 做的 3D 意大利山路驾驶游戏"
       }
     ],
     "prose_class": "keys",
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/zh/gpt-6-3-astra-games",
       "text": "Astra 做的"
@@ -313,16 +304,16 @@
 | --- | --- | --- | --- |
 | 油门 | `W` 或 `↑` | 右下油门踏板 | 扳机键 |
 | 刹车／倒车 | `S` 或 `↓` | 刹车倒车踏板 | 扳机键 |
-| 转向 | `A` `D` 或 `←` `→` | 左下左右滑动（也可改成左右两个按钮） | 左摇杆 |
+| 转向 | <span class="kg">`A` `D`</span> 或 <span class="kg">`←` `→`</span> | 左下左右滑动（也可改成左右两个按钮） | 左摇杆 |
 | 手刹 | `Space` | 手刹按钮 | `A` |
-| 降挡／升挡（Paddles 模式） | `Z`／`X` | −／+ 按钮 | `LB`／`RB` |
+| 降挡／升挡（Paddles 模式） | <span class="kg">`Z`<i class="ks">／</i>`X`</span> | −／+ 按钮 | <span class="kg">`LB`<i class="ks">／</i>`RB`</span> |
 | 复位并修车 | `R` | — | `X` |
 | 切换视角 | `C` | 右上视角按钮 | `Y` |
-| 向左／右／后看 | `Q`／`E`／`B` | — | 右摇杆（往下拉看后方） |
+| 向左／右／后看 | <span class="kg">`Q`<i class="ks">／</i>`E`<i class="ks">／</i>`B`</span> | — | 右摇杆（往下拉看后方） |
 | 定速巡航 | `V` | — | — |
 | 拍照模式 | `P` | 右上拍照按钮 | — |
 | 开关 HUD | `H` | — | — |
-| 声音／下一首 | `M`／`N` | 右上声音按钮 | — |
+| 声音／下一首 | <span class="kg">`M`<i class="ks">／</i>`N`</span> | 右上声音按钮 | — |
 | 全屏 | `F` | — | — |
 | 暂停 | `Esc` | 右上暂停按钮 | `Menu` |
 

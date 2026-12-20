@@ -127,25 +127,11 @@
       "sv_max": "50"
     },
     "tab": "",
-    "h1": "STRADA · Passo Sera：GPT-6.3 Astra製、イタリアの峠道を走る3Dドライブゲーム",
+    "h1": "STRADA · Passo Sera",
     "lead": "STRADA · Passo Seraは、3台のスポーツカーから1台を選び、アルプスの湖から海辺まで約24kmのイタリアの峠道を走る無料の3Dブラウザゲーム。このページは約10分のAI試遊にもとづいています。見どころは濡れた路面の光、作り込まれた運転席、走りに響く車の損傷。",
     "h1_parts": [
       {
         "text": "STRADA · Passo Sera",
-        "keep": true
-      },
-      {
-        "text": "："
-      },
-      {
-        "text": "GPT-6.3 Astra",
-        "keep": true
-      },
-      {
-        "text": "製、イタリアの峠道を走る3D"
-      },
-      {
-        "text": "ドライブゲーム",
         "keep": true
       }
     ],
@@ -153,6 +139,7 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/ja/gpt-6-3-astra-games",
       "text": "Astra製ゲーム"
@@ -376,16 +363,16 @@
 | --- | --- | --- | --- |
 | アクセル | `W`か`↑` | 右下のアクセルペダル | トリガー |
 | ブレーキ／バック | `S`か`↓` | ブレーキ・バックペダル | トリガー |
-| ハンドル | `A` `D`か`←` `→` | 左下を左右にスライド（左右2つのボタンにも変更可） | 左スティック |
+| ハンドル | <span class="kg">`A` `D`</span>か<span class="kg">`←` `→`</span> | 左下を左右にスライド（左右2つのボタンにも変更可） | 左スティック |
 | サイドブレーキ | `Space` | サイドブレーキボタン | `A` |
-| シフトダウン／アップ（Paddlesモード） | `Z`／`X` | −／＋ボタン | `LB`／`RB` |
+| シフトダウン／アップ（Paddlesモード） | <span class="kg">`Z`<i class="ks">／</i>`X`</span> | −／＋ボタン | <span class="kg">`LB`<i class="ks">／</i>`RB`</span> |
 | 復帰と修理 | `R` | — | `X` |
 | 視点 | `C` | 右上の視点ボタン | `Y` |
-| 左／右／後ろを見る | `Q`／`E`／`B` | — | 右スティック（下に倒すと後ろ） |
+| 左／右／後ろを見る | <span class="kg">`Q`<i class="ks">／</i>`E`<i class="ks">／</i>`B`</span> | — | 右スティック（下に倒すと後ろ） |
 | クルーズコントロール | `V` | — | — |
 | フォトモード | `P` | 右上の撮影ボタン | — |
 | HUD表示の切り替え | `H` | — | — |
-| サウンド／次の曲 | `M`／`N` | 右上のサウンドボタン | — |
+| サウンド／次の曲 | <span class="kg">`M`<i class="ks">／</i>`N`</span> | 右上のサウンドボタン | — |
 | 全画面 | `F` | — | — |
 | ポーズ | `Esc` | 右上のポーズボタン | `Menu` |
 
