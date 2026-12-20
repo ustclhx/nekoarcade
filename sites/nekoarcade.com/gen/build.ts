@@ -19,7 +19,7 @@ interface Play {
   id: string; title: string; author: string; author_url: string; url: string; platform: string; lang: string;
   model: string; model_evidence: string; embed: string; embed_evidence: string; cover_url: string; mobile: string | null;
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
-  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string;
+  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string; embed_quote?: string; embed_source?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
   genres?: string[]; // 玩法：GENRES 里的 1～2 个，逐款人工判断（首页筛选用）
 }
@@ -42,16 +42,17 @@ interface Review {
 }
 
 const plays = new Map<string, Play>();
+const playRows: Play[] = []; // 两份收录表的每一行（嵌入检查逐行做，不管有没有短评）
 for (const f of ['catalog-en.jsonl', 'catalog-ja.jsonl']) {
   const p = join(root, 'catalog', f);
   if (!existsSync(p)) continue;
-  for (const line of readFileSync(p, 'utf8').split('\n')) if (line.trim()) { const g = JSON.parse(line) as Play; plays.set(g.id, g); }
+  for (const line of readFileSync(p, 'utf8').split('\n')) if (line.trim()) { const g = JSON.parse(line) as Play; plays.set(g.id, g); playRows.push(g); }
 }
 // 每款一份：gen/reviews/<id>.json（卡片概括、收录日期、详情页文字）
 const reviews = Object.fromEntries(readdirSync(join(here, 'reviews')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(here, 'reviews', f), 'utf8'))])) as Record<string, Review>;
 const ui = JSON.parse(readFileSync(join(here, 'ui.json'), 'utf8')) as Record<Lang, Record<string, string>>;
 const badgeImg = JSON.parse(readFileSync(join(here, 'badges', 'badges.json'), 'utf8')) as Record<'en' | 'ja', string>;
-const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string; card?: string }>;
+const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string; card?: string; w?: number; h?: number }>;
 // 卡片和详情页用的封面：本站存好的那份优先（gen/covers.ts），没有就空着走占位，不盗链
 const coverOf = (id: string) => covers[id]?.src ?? '';
 // 卡片图：covers.json 的 card（本站素材，左上留给机台号和分数）优先，没有就用封面
@@ -205,28 +206,36 @@ function urlProblem(u: string): string {
 // 欠账名单：apex-formula 的 embed=yes 依据是 MIT 许可证，但没测过外站框架加载（frame_loads_evidence「未测外站框架加载」），一直外链。
 // 补测后按名单流程登记，或改回 embed=no，再从这里删掉；不许往里加
 const EMBED_DEBT = ['apex-formula'];
-// 每款 embed=yes 的游戏在这里定下站内框地址，找不到合格地址就报错（不再悄悄退回外链）
+const EMBED_FIX = '：改回 embed=no（外链去原页玩），或补齐 catalog/frame-urls.json 里这一款的主人批准原文和响应头实测，并在收录表写上 embed_basis=owner_approved、frame_loads=yes、embed_quote（照抄批准原文）、embed_source=catalog/frame-urls.json，frame_loads_evidence 写上同一个地址的实测结果';
+// 官网名单的一条记录：单独核对，不因为这一款证据里另有 itch.io 地址就跳过
+function officialCheck(f: (typeof frameUrls)[number], p: Play): string {
+  const where = `catalog/frame-urls.json 里 ${f.id} 的 ${f.url}`;
+  const bad = urlProblem(f.url);
+  if (bad) throw new Error(`${where}：${bad}${EMBED_FIX}`);
+  for (const b of FRAME_BANNED) if (hostIs(f.url, b.host)) throw new Error(`${where}：${b.host} 不许站内嵌入（${b.why}）。把 embed 改回 no，并从名单删掉这一条`);
+  if (urlProblem(p.url) || new URL(p.url).origin !== new URL(f.url).origin) throw new Error(`${where}：名单地址要在这款游戏收录表 url（${p.url}）的同一个官网上（同一个 https 主机）${EMBED_FIX}`);
+  if (!/主人批准事项 \d+/.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」）${EMBED_FIX}`);
+  if (p.embed_basis !== 'owner_approved') throw new Error(`${where}：官网名单只收主人批准的，收录表 embed_basis 要是 owner_approved（现在是 ${p.embed_basis ?? '空'}）${EMBED_FIX}`);
+  if (p.embed_quote !== f.approved || p.embed_source !== 'catalog/frame-urls.json') throw new Error(`${where}：收录表 embed_quote 要一字不差照抄名单里的批准原文，embed_source 写 catalog/frame-urls.json${EMBED_FIX}`);
+  const checked = f.checked ?? '';
+  if (!checked.includes('frame-ancestors') || !checked.includes('X-Frame-Options') || !urlsIn(checked).includes(f.url)) throw new Error(`${where}：checked 要写对这个地址（一字不差）的响应头实测（X-Frame-Options、CSP frame-ancestors 都查过）${EMBED_FIX}`);
+  if (p.frame_loads !== 'yes') throw new Error(`${where}：收录表 frame_loads 要是 yes（实测能在框里加载）${EMBED_FIX}`);
+  if (!urlsIn(p.frame_loads_evidence ?? '').includes(f.url)) throw new Error(`${where}：收录表 frame_loads_evidence 里要写着这个地址（一字不差）的实测结果${EMBED_FIX}`);
+  return f.url;
+}
+// 每行 embed=yes 的收录在这里定下站内框地址，找不到合格地址就报错（不再悄悄退回外链）
 function frameCheck(p: Play): string {
   if (p.embed !== 'yes') return '';
   const evidence = p.frame_loads_evidence ?? '';
   for (const b of FRAME_BANNED)
     if ([p.url, ...urlsIn(evidence)].some((u) => hostIs(u, b.host))) throw new Error(`${p.id} 写了 embed=yes，但原页或证据地址在 ${b.host}：${b.why}。把 embed 改回 no`);
+  const f = frameUrls.find((x) => x.id === p.id);
+  if (f) return officialCheck(f, p);
   const itch = /https:\/\/itch\.io\/embed-upload\/\d+/.exec(evidence);
   if (itch) return itch[0];
   // 欠账（事项 364 加这条检查时已有的，只许减少）：写了 embed=yes 却没有实测框架地址的，暂时照旧外链
   if (EMBED_DEBT.includes(p.id)) return '';
-  const fix = '：改回 embed=no（外链去原页玩），或补齐 catalog/frame-urls.json 里这一款的主人批准原文和响应头实测，并在收录表 frame_loads_evidence 写上同一个地址的实测结果';
-  const f = frameUrls.find((x) => x.id === p.id);
-  if (!f) throw new Error(`${p.id} 写了 embed=yes，但没有合格的站内嵌入地址（证据里没有 itch.io embed-upload 地址，catalog/frame-urls.json 也没登记这一款）${fix}`);
-  const where = `catalog/frame-urls.json 里 ${f.id} 的 ${f.url}`;
-  const bad = urlProblem(f.url);
-  if (bad) throw new Error(`${where}：${bad}${fix}`);
-  for (const b of FRAME_BANNED) if (hostIs(f.url, b.host)) throw new Error(`${where}：${b.host} 不许站内嵌入（${b.why}）`);
-  if (urlProblem(p.url) || new URL(p.url).origin !== new URL(f.url).origin) throw new Error(`${where}：名单地址要在这款游戏收录表 url（${p.url}）的同一个官网上（同一个 https 主机）${fix}`);
-  if (!/主人批准事项 \d+/.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」）${fix}`);
-  if (!(f.checked ?? '').includes('frame-ancestors') || !(f.checked ?? '').includes('X-Frame-Options')) throw new Error(`${where}：checked 要写响应头实测（X-Frame-Options、CSP frame-ancestors 都查过）${fix}`);
-  if (!urlsIn(evidence).includes(f.url)) throw new Error(`${where}：收录表 frame_loads_evidence 里要写着这个地址（一字不差）的实测结果${fix}`);
-  return f.url;
+  throw new Error(`${p.id} 写了 embed=yes，但没有合格的站内嵌入地址（证据里没有 itch.io embed-upload 地址，catalog/frame-urls.json 也没登记这一款）${EMBED_FIX}`);
 }
 {
   const seen = new Set<string>();
@@ -235,15 +244,18 @@ function frameCheck(p: Play): string {
     seen.add(f.id);
     const p = plays.get(f.id);
     if (!p || p.embed !== 'yes') throw new Error(`catalog/frame-urls.json 里 ${f.id} 的 ${f.url}：收录表里这一款要 embed=yes；改回外链的游戏把这一条从名单删掉`);
-    frameCheck(p);
   }
 }
 for (const id of EMBED_DEBT) {
   const p = plays.get(id);
   if (!p || p.embed !== 'yes' || /https:\/\/itch\.io\/embed-upload\/\d+/.test(p.frame_loads_evidence ?? '') || frameUrls.some((f) => f.id === id)) throw new Error(`gen/build.ts 的 EMBED_DEBT 里 ${id} 已经不欠账了（改成了 embed=no 或有了合格地址）：把它从欠账名单删掉`);
 }
-const frames = new Map(entries.map((e) => [e.id, frameCheck(e.p)] as const));
+// 两份收录表的每一行都过一遍（包括没有短评的）；站内框、卡片小标、games.json 都只用这一份结果
+for (const p of playRows) frameCheck(p);
+const frames = new Map([...plays].map(([id, p]) => [id, frameCheck(p)] as const));
 const frameOf = (e: Entry) => frames.get(e.id) ?? '';
+// /best 必须保留的已放开详情页（随源码提交的名单 gen/best-keep.json，不读生成目录里的旧输出）
+const bestKeep = new Set((JSON.parse(readFileSync(join(here, 'best-keep.json'), 'utf8')) as { ids: string[] }).ids);
 const gamesFile = join(site, 'games', 'games.json');
 const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'utf8')) as { id?: string; title: string }[]) : [];
 const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
@@ -265,13 +277,6 @@ const h1Parts = (id: string, h1: string, keep: string[]) => {
 
 // 输出
 const pagesDir = join(site, 'pages');
-// 上一版推荐页里的游戏（生成前先读，/best 先保留其中的已放开详情页）
-const prevBest = new Set<string>((() => {
-  const f = join(pagesDir, 'best.md');
-  if (!existsSync(f)) return [];
-  const cards = ((parsePage(readFileSync(f, 'utf8')).meta.content as { cards?: { href: string }[] } | undefined)?.cards ?? []);
-  return cards.map((c) => /\/games\/([^/]+)$/.exec(c.href)?.[1] ?? '').filter(Boolean);
-})());
 rmSync(pagesDir, { recursive: true, force: true });
 // 收录节奏（saas总管 12-04）：中文版全部不收录；详情页只放开 catalog/index-batches.json 里列过的（英日成对），其余在线但不收录。
 // 每页都明确写 noindex（true / false）：引擎 page_upsert 省略的字段保留旧值，不写就改不回来。（batches、released 在文件前部读入）
@@ -356,12 +361,12 @@ const LIST: Record<string, (l: Lang) => Entry[]> = {
   // 模型页：短评 pin 写了这一页的按名次排在最前（头牌），其余照常按分数
   ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort((a, b) => pinnedFirst(m.group)(a, b) || byScore(a, b))])),
   '/new': () => [...entries].sort(byNew),
-  // 推荐（事项 364）：3.6 分以上的试玩游戏取 20 张。先保留上一版推荐页（仓库里的 pages/best.md）里仍够格的已放开详情页，
+  // 推荐（事项 364）：3.6 分以上的试玩游戏取 20 张。先保留 gen/best-keep.json 名单里仍够格（试玩过、3.6 分以上）的已放开详情页，
   // 再按分数补足 20 张（同分时已放开的排前），最后按同一顺序排——分数更高的新卡进来，也不会挤掉原来榜上的已放开页
   '/best': () => {
     const order = (a: Entry, b: Entry) => (+b.score || 0) - (+a.score || 0) || Number(released.has(b.id)) - Number(released.has(a.id)) || byScore(a, b);
     const pool = entries.filter((e) => e.played && +e.score >= 3.6).sort(order);
-    const kept = pool.filter((e) => released.has(e.id) && prevBest.has(e.id)).slice(0, 20);
+    const kept = pool.filter((e) => released.has(e.id) && bestKeep.has(e.id)).slice(0, 20);
     return [...kept, ...pool.filter((e) => !kept.includes(e)).slice(0, 20 - kept.length)].sort(order);
   },
 
@@ -453,6 +458,8 @@ for (const l of LANGS) {
       ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
       related_more: model ? { href: `${PREFIX[l]}${model.path}`, text: ui[l][`more_${model.group}`] } : { href: PREFIX[l] || '/', text: ui[l].more_all },
       cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
+      // 播放区封面的真实宽高：covers.json 记了 w、h 的才传（旧条目照旧输出 630×500）
+      ...(covers[e.id]?.w && covers[e.id]?.h ? { cover_w: covers[e.id]!.w, cover_h: covers[e.id]!.h } : {}),
       play_label: playLabel(e.p, l),
       embed_note: d.note?.[l] ?? (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p, l)),
       // 收录表 needs_webgpu=true 的才有：要支持 WebGPU 的浏览器（出处记在 needs_webgpu_source / needs_webgpu_quote）

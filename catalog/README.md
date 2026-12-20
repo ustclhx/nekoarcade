@@ -47,13 +47,13 @@
 |---|---|
 | embed | 写 yes 要两样都有：依据（作者原话、作者给的嵌入代码、平台公开条文，或主人逐款批准）和实测能加载的地址（下面的名单）；否则 no。embed=yes 却找不到合格地址，生成直接报错 |
 | embed_basis | embed=yes 时必填：author_words / author_embed_code / platform_terms / owner_approved（主人逐款批准：catalog/owner-approvals.json 的名单，或 catalog/frame-urls.json 里写了批准原文的那条） |
-| embed_quote | embed=yes 时必填：原话或条文原文 |
-| embed_source | embed=yes 时必填：原话或条文所在网址（不能是游戏文件地址，如 itch.io/embed-upload/…） |
+| embed_quote | embed=yes 时必填：原话或条文原文；owner_approved 时填主人批准原文（如 `catalog/frame-urls.json` 那条的 approved，一字不差） |
+| embed_source | embed=yes 时必填：原话或条文所在网址（不能是游戏文件地址，如 itch.io/embed-upload/…）；owner_approved 时填仓库里的批准记录路径，如 `catalog/frame-urls.json` |
 | embed_evidence | 文字说明 |
 | frame_loads | 技术上能不能在框架里加载（yes / no）；这不是许可 |
 | frame_loads_evidence | 加载测试的地址和结果 |
 
-站内框只用「允许站内嵌入的地址」名单里的地址（gen/build.ts 的 frameCheck，卡片小标「站内直玩」和 games.json 都按它）：itch.io 作者本人上传的 embed-upload 地址；或 `catalog/frame-urls.json` 给某一款登记的游戏官网地址——每条写 id、url、approved（主人批准原文）、checked（X-Frame-Options 和 CSP frame-ancestors 的响应头实测）。官网地址要是规范写法（https、不带用户名密码、主机名小写不带结尾的点），和收录表这一款的 url 在同一个官网上；收录表要 embed=yes、embed_basis=owner_approved，frame_loads_evidence 一字不差写着这个地址的浏览器实测。名单外的地址不出站内框；改回外链的游戏把名单里那条删掉。apex-formula 是加这条检查时已有的欠账（embed=yes 但没测框架加载，照旧外链），记在 gen/build.ts 的 EMBED_DEBT，只许减少。
+站内框只用「允许站内嵌入的地址」名单里的地址（gen/build.ts 的 frameCheck，两份收录表每一行 embed=yes 都查，没有短评的也查；名单里登记了的那款一律按名单核对；卡片小标「站内直玩」和 games.json 都按它）：itch.io 作者本人上传的 embed-upload 地址；或 `catalog/frame-urls.json` 给某一款登记的游戏官网地址——每条写 id、url、approved（主人批准原文）、checked（对这个地址的 X-Frame-Options 和 CSP frame-ancestors 响应头实测，写上地址）。官网地址要是规范写法（https、不带用户名密码、主机名小写不带结尾的点），和收录表这一款的 url 在同一个官网上；收录表要 embed=yes、embed_basis=owner_approved、frame_loads=yes，embed_quote 照抄 approved、embed_source 写 catalog/frame-urls.json，frame_loads_evidence 一字不差写着这个地址的浏览器实测。名单外的地址不出站内框；改回外链的游戏把名单里那条删掉。apex-formula 是加这条检查时已有的欠账（embed=yes 但没测框架加载，照旧外链），记在 gen/build.ts 的 EMBED_DEBT，只许减少。
 
 Spawn 上的游戏一律 embed=no：Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）。
 

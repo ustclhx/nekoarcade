@@ -126,6 +126,8 @@
       "text": "更多 GPT-6.3 Astra 做的游戏"
     },
     "cover_alt": "STRADA · Passo Sera 游戏画面",
+    "cover_w": 1200,
+    "cover_h": 675,
     "play_label": "去官网玩",
     "embed_note": "这里加载的是 Leon Lin 官网上的游戏，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。窄屏竖着拿时播放区较矮，建议横屏或全屏。",
     "takedown": "/zh/contact",

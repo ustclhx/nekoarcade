@@ -155,6 +155,8 @@
       "text": "More games made with GPT-6.3 Astra"
     },
     "cover_alt": "Screenshot of STRADA · Passo Sera",
+    "cover_w": 1200,
+    "cover_h": 675,
     "play_label": "Play on Official Site",
     "embed_note": "This game loads from Leon Lin's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a narrow screen held upright the game area is short, so turn it sideways or use Fullscreen.",
     "takedown": "/contact",

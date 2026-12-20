@@ -10,7 +10,7 @@
     <div class="d-play">
       <div class="stage" data-gf-frame data-gf-src="{{ game.iframe_url }}" data-gf-title="{{ game.title }}"{{#if content.share}} data-go-frame="{{ content.g.id }}"{{/if}}>
         <div class="cover" data-gf-cover>
-          {{#if game.cover_url}}<img src="{{ game.cover_url }}" alt="{{ content.cover_alt }}" width="630" height="500">{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
+          {{#if game.cover_url}}<img src="{{ game.cover_url }}" alt="{{ content.cover_alt }}" width="{{#if content.cover_w}}{{ content.cover_w }}{{else}}630{{/if}}" height="{{#if content.cover_h}}{{ content.cover_h }}{{else}}500{{/if}}">{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
           <button class="coin play" type="button" data-gf-play><i aria-hidden="true"></i>{{ content.ui.play }}</button>
         </div>
         <div class="loader" data-gf-loading role="status"><span class="cat" data-state="load">{{> partials/cat}}</span>{{ content.ui.loading }}</div>
