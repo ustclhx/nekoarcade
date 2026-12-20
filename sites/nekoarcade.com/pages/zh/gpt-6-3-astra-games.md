@@ -116,6 +116,20 @@
     "tab": "astra",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/zh/games/strada-passo-sera",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "开着三款跑车之一，沿 24 公里的意大利山路从高山湖开到海边，全程 6 段。"
+      },
+      {
         "no": "137",
         "title": "Aftershock",
         "author": "Matt Shumer",

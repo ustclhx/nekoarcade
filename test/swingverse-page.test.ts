@@ -74,22 +74,25 @@ test('去原页玩的链接新标签打开；带 noreferrer 的详情页是 rel=
   assert.equal(render(false), 'target="_blank" rel="noopener"');
   for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f))) {
     const { content } = (parsePage(read(join(pages, f))) as { meta: Record<string, any> }).meta;
-    assert.equal('noreferrer' in content, f.endsWith('swingverse.md'), `${f}：noreferrer 只给短评写了 detail.noreferrer 的游戏`);
+    const id = f.replace(/\.md$/, '').split('/').pop()!;
+    const want = JSON.parse(read(join(site, 'gen/reviews', `${id}.json`))).detail?.noreferrer === true;
+    assert.equal('noreferrer' in content, want, `${f}：noreferrer 只给短评写了 detail.noreferrer 的游戏`);
   }
 });
 
 test('操控表样式只内联在正文有表格的详情页；全站 style.css 不带；「更多游戏」缩略图懒加载并保留宽高', () => {
-  assert.doesNotMatch(read(join(site, 'theme/style.css')), /\.prose (table|th|td)/, '表格样式不进全站共享的 style.css：放在 detail.html 的 content.has_table 条件里');
-  assert.match(read(join(site, 'theme/detail.html')), /\{\{#if content\.has_table\}\}<style>\.prose table\{/, 'detail.html 只在 content.has_table 时内联表格样式');
+  assert.doesNotMatch(read(join(site, 'theme/style.css')), /\.prose (table|th|td)/, '表格样式不进全站共享的 style.css：放在 partials/prose.html 的 content.has_table 条件里');
+  const prose = read(join(site, 'theme/partials/prose.html'));
+  assert.match(prose, /\{\{#if content\.has_table\}\}<style>\.prose table\{/, 'partials/prose.html 只在 content.has_table 时内联表格样式');
+  for (const t of ['detail.html', 'game.html']) assert.ok(read(join(site, 'theme', t)).includes('{{> partials/prose}}'), `${t} 的正文要用 partials/prose（外链和站内玩详情页同一套表格样式）`);
   for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parsePage(read(join(pages, f))) as { meta: Record<string, any>; body: string };
     const hasTable = /^\|(\s*:?-+:?\s*\|)+\s*$/m.test(body);
-    assert.equal(meta.content?.has_table === true, hasTable && meta.template === 'detail.html', `${f}：has_table 只给正文里有表格的详情页（gen/build.ts 按正文自动判断，不手写）`);
+    assert.equal(meta.content?.has_table === true, hasTable && /^(detail|game)\.html$/.test(meta.template), `${f}：has_table 只给正文里有表格的详情页（gen/build.ts 按正文自动判断，不手写）`);
   }
-  const detail = read(join(site, 'theme/detail.html'));
   const style = read(join(site, 'theme/style.css'));
-  const toggled = [...detail.matchAll(/(?:classList\.toggle|toggleAttribute)\("([\w-]+)"/g)].map((m) => m[1]);
-  assert.ok(toggled.length > 0, 'detail.html 的表格渐隐脚本应通过 classList.toggle / toggleAttribute 切换一个表格专属的类或属性');
+  const toggled = [...prose.matchAll(/(?:classList\.toggle|toggleAttribute)\("([\w-]+)"/g)].map((m) => m[1]);
+  assert.ok(toggled.length > 0, 'partials/prose.html 的表格渐隐脚本应通过 classList.toggle / toggleAttribute 切换一个表格专属的类或属性');
   for (const name of toggled) {
     assert.doesNotMatch(style, new RegExp(`(\\.|\\[)${name}(?![\\w-])`), `表格渐隐切换的「${name}」也出现在 theme/style.css 的规则里：会让表格同时命中共享样式（如 .more 改字重和最小高度），换一个表格专属的类名或 data 属性`);
   }

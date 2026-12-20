@@ -146,6 +146,27 @@
     "tab": "astra",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/games/strada-passo-sera",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Drive a 24 km Italian mountain road from an alpine lake to the coast in one of three sports cars, across six stages.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        },
+        "id": "strada-passo-sera",
+        "save": "Save STRADA · Passo Sera"
+      },
+      {
         "no": "137",
         "title": "Aftershock",
         "author": "Matt Shumer",

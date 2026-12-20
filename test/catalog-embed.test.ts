@@ -10,6 +10,9 @@ const files = existsSync(dir) ? readdirSync(dir).filter((f) => /^catalog-.*\.jso
 const BASIS = ['author_words', 'author_embed_code', 'platform_terms', 'owner_approved'];
 // 主人逐款同意的名单：只有名单里的才能写 owner_approved（2026-12-04 主人同意原预览里的 17 款）
 const approvals = existsSync(join(dir, 'owner-approvals.json')) ? (JSON.parse(readFileSync(join(dir, 'owner-approvals.json'), 'utf8')) as { embed?: { date: string; ids: string[] } }) : {};
+// 允许站内嵌入的官方地址名单（事项 364 起）：每条是主人逐款批准的一款游戏的官网地址，写了批准原文和响应头实测；gen/build.ts 的 frameOf 只认名单里的地址和 itch.io embed-upload
+const frameUrls = (JSON.parse(readFileSync(join(dir, 'frame-urls.json'), 'utf8')) as { urls: { id: string; url: string; approved: string; checked: string }[] }).urls;
+const listedFrame = (id: string) => frameUrls.find((f) => f.id === id);
 
 // Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（12-16 saas总管 定）：原页或框架地址的主机是 spawn.co 或它的子域，就不许 embed=yes。
 // 按解析后的主机名判断，respawn.com 这类名字里带 spawn 的不算。
@@ -55,7 +58,9 @@ for (const f of files) {
       if (r.embed !== 'yes') continue;
       assert.ok(BASIS.includes(r.embed_basis), `${where}：embed=yes 要写 embed_basis（${BASIS.join(' / ')}）；只是能在框架里加载的，embed 写 no，加载情况记在 frame_loads`);
       if (r.embed_basis === 'owner_approved') {
-        assert.ok(approvals.embed?.date && approvals.embed.ids.includes(r.id), `${where}：owner_approved 只给 catalog/owner-approvals.json 名单里的游戏（主人逐款同意、写了日期）；不在名单里的要先问主人`);
+        const listed = listedFrame(r.id);
+        assert.ok((approvals.embed?.date && approvals.embed.ids.includes(r.id)) || /主人批准事项 \d+/.test(listed?.approved ?? ''), `${where}：owner_approved 只给 catalog/owner-approvals.json 名单里的游戏（主人逐款同意、写了日期），或 catalog/frame-urls.json 里登记了主人批准原文的官方地址；都不在的要先问主人`);
+        if (listed) assert.ok(urlsIn(r.frame_loads_evidence ?? '').some((u) => u.replace(/[，。；]+$/, '') === listed.url), `${where}：frame_loads_evidence 要写名单里这个地址（${listed.url}）的实测结果`);
         assert.equal(r.frame_loads, 'yes', `${where}：主人同意站内玩的也要实测能在框架里加载（frame_loads=yes）`);
         continue;
       }
@@ -66,3 +71,16 @@ for (const f of files) {
     }
   });
 }
+
+test('允许站内嵌入的官方地址名单：每条有主人批准原文和响应头实测，不能是 Spawn 或 swingverse.app，一款只登记一次', () => {
+  const ids = new Set<string>();
+  for (const f of frameUrls) {
+    const where = `catalog/frame-urls.json 的 ${f.id}`;
+    assert.ok(!ids.has(f.id), `${where} 登记了两次`);
+    ids.add(f.id);
+    assert.match(f.url, /^https:\/\//, `${where}：地址要 https`);
+    assert.ok(!isHost(f.url, 'spawn.co') && !isHost(f.url, 'swingverse.app'), `${where}：Spawn 条款禁止 frame，swingverse.app 只许自己和 X 嵌入，不能进名单`);
+    assert.match(f.approved, /主人批准事项 \d+/, `${where}：approved 照抄主人的批准记录`);
+    assert.ok(/X-Frame-Options/.test(f.checked) && /frame-ancestors/.test(f.checked), `${where}：checked 要写 X-Frame-Options 和 CSP frame-ancestors 的实测`);
+  }
+});

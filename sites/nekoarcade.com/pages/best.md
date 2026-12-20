@@ -132,6 +132,27 @@
     "tab": "best",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/games/strada-passo-sera",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Drive a 24 km Italian mountain road from an alpine lake to the coast in one of three sports cars, across six stages.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        },
+        "id": "strada-passo-sera",
+        "save": "Save STRADA · Passo Sera"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",
@@ -174,6 +195,29 @@
         },
         "id": "humanoid-zero",
         "save": "Save HUMANOID ZERO"
+      },
+      {
+        "no": "138",
+        "title": "Swingverse",
+        "author": "Jake Fitzgerald",
+        "model": "GPT-6.3 Astra",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "href": "/games/swingverse",
+        "external": false,
+        "platform": "swingverse.app",
+        "ext": "on swingverse.app",
+        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        },
+        "id": "swingverse",
+        "save": "Save Swingverse"
       },
       {
         "no": "122",
@@ -240,29 +284,6 @@
         },
         "id": "neko-hado-exodus",
         "save": "Save Neko-Hado Exodus"
-      },
-      {
-        "no": "138",
-        "title": "Swingverse",
-        "author": "Jake Fitzgerald",
-        "model": "GPT-6.3 Astra",
-        "score": "4.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
-        "href": "/games/swingverse",
-        "external": false,
-        "platform": "swingverse.app",
-        "ext": "on swingverse.app",
-        "blurb": "Swing, dive and rope-zip between sunset skyscrapers in Manhattan and Sunset City, racing through 17 ring checkpoints.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true,
-          "phone": "Phone OK"
-        },
-        "id": "swingverse",
-        "save": "Save Swingverse"
       },
       {
         "no": "128",
@@ -333,29 +354,6 @@
         "save": "Save Splice the Night"
       },
       {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "href": "/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true,
-          "phone": "Phone OK"
-        },
-        "id": "pumpoko",
-        "save": "Save PUMPOKO"
-      },
-      {
         "no": "09",
         "title": "Cinderwatch",
         "author": "Kevin Ngo",
@@ -399,6 +397,50 @@
         },
         "id": "neuro-market",
         "save": "Save Neuro-Market"
+      },
+      {
+        "no": "17",
+        "title": "Due Shift: 30 Days Between Swipe and Pay",
+        "author": "coo001",
+        "model": "Claude Code",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-due-shift.460d7a813f.png",
+        "href": "/games/due-shift",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        },
+        "id": "due-shift",
+        "save": "Save Due Shift: 30 Days Between Swipe and Pay"
+      },
+      {
+        "no": "121",
+        "title": "PUMPOKO",
+        "author": "SukimaStock",
+        "model": "ChatGPT",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
+        "href": "/games/pumpoko",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        },
+        "id": "pumpoko",
+        "save": "Save PUMPOKO"
       },
       {
         "no": "124",
@@ -445,27 +487,6 @@
         "save": "Save Pumpkin by Midnight"
       },
       {
-        "no": "17",
-        "title": "Due Shift: 30 Days Between Swipe and Pay",
-        "author": "coo001",
-        "model": "Claude Code",
-        "score": "4.2",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-due-shift.460d7a813f.png",
-        "href": "/games/due-shift",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "A card timing sim where paying before payday sank our first round, until shifting a bill and bus pass earned three stars.",
-        "tags": {
-          "on": true,
-          "play": "On-site",
-          "phone": "Phone OK"
-        },
-        "id": "due-shift",
-        "save": "Save Due Shift: 30 Days Between Swipe and Pay"
-      },
-      {
         "no": "102",
         "title": "RITSU: FIRST MIX",
         "author": "こぐわらのAIゲーム開発部",
@@ -486,28 +507,6 @@
         },
         "id": "ritsu-first-mix",
         "save": "Save RITSU: FIRST MIX"
-      },
-      {
-        "no": "127",
-        "title": "trick or logic!",
-        "author": "readmaster",
-        "model": "Codex (WebSim) / Gemini-Flash",
-        "score": "4.0",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-trick-or-logic.b20173a36c.gif",
-        "href": "/games/trick-or-logic",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Halloween logic puzzle fusing Nonograms with Minesweeper across 3 lives and bilingual UI; on Normal we cleared Stages 00 through 03—including spotless sweeps of Stages 01 and 03—and opened Stage 04's 6×6 grid.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "trick-or-logic",
-        "save": "Save trick or logic!"
       },
       {
         "no": "95",

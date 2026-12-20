@@ -13,10 +13,10 @@
 | title | 游戏原名（照原页面写，不翻译） |
 | author / author_url | 作者署名和作者页面 |
 | url | 原游戏页面（玩的地方） |
-| platform | itch.io / 作者自建站 / GitHub Pages / 其他 |
+| platform | itch.io / 作者自建站 / GitHub Pages / 官网 / 其他（官网 = 游戏自己的官方网站，按钮写 Play on Official Site / 公式サイトで遊ぶ / 去官网玩；作者自建站和其他显示域名） |
 | lang | en / ja（作者和游戏的主要语言） |
 | model / model_evidence | 作者自己说用什么 AI 做的（Claude、Claude Fable 5.2、Claude Code、ChatGPT、Gemini、未注明），依据写原文和出处网址；作者没写就填「未注明」，不猜 |
-| embed / embed_evidence | yes = 原作者本人上传且作者或平台明确开放嵌入（如 itch.io 作者开了允许嵌入、作者给了嵌入代码），写嵌入地址和依据网址；no = 只能外链；拿不准填 no |
+| embed / embed_evidence | yes = 站内玩，依据和实测见下面「能否嵌入」；no = 只能外链；拿不准填 no |
 | cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
 | mobile | yes / no / partial（390 宽触屏实测） |
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
@@ -41,17 +41,19 @@
 | intro_url | 作者简介出处 |
 | community | { rating, rating_count, comments_count（按人数：同一个人发几条算 1，不算作者本人、广告，也不算到处留一句画面描述的账号，如 Foundry Bell；notes 里的人数同样算）, notes（玩家普遍好评 / 差评的中文概括，带依据条数）, quote（可选，最多一句短原话）, quote_url, sources（看过的评论页） } |
 
-## 能否嵌入（12-04 改定）
+## 能否嵌入（12-04 改定，12-20 事项 364 加官网名单）
 
 | 字段 | 说明 |
 |---|---|
-| embed | 只有作者原话、作者给的嵌入代码或平台公开条文明确允许别的网站嵌入，才写 yes；否则 no。站内玩还要主人点头，目前一律去作者页面玩 |
-| embed_basis | embed=yes 时必填：author_words / author_embed_code / platform_terms |
-| embed_quote | embed=yes 时必填：原话或条文原文 |
-| embed_source | embed=yes 时必填：原话或条文所在网址（不能是游戏文件地址，如 itch.io/embed-upload/…） |
+| embed | 写 yes 要两样都有：依据（作者原话、作者给的嵌入代码、平台公开条文，或主人逐款批准）和实测能加载的地址（下面的名单）；否则 no。embed=yes 却找不到合格地址，生成直接报错 |
+| embed_basis | embed=yes 时必填：author_words / author_embed_code / platform_terms / owner_approved（主人逐款批准：catalog/owner-approvals.json 的名单，或 catalog/frame-urls.json 里写了批准原文的那条） |
+| embed_quote | embed=yes 时必填：原话或条文原文；owner_approved 时填主人批准原文（如 `catalog/frame-urls.json` 那条的 approved，一字不差） |
+| embed_source | embed=yes 时必填：原话或条文所在网址（不能是游戏文件地址，如 itch.io/embed-upload/…）；owner_approved 时填仓库里的批准记录路径，如 `catalog/frame-urls.json` |
 | embed_evidence | 文字说明 |
 | frame_loads | 技术上能不能在框架里加载（yes / no）；这不是许可 |
 | frame_loads_evidence | 加载测试的地址和结果 |
+
+站内框只用「允许站内嵌入的地址」名单里的地址（gen/build.ts 的 frameCheck，两份收录表每一行 embed=yes 都查，没有短评的也查；名单里登记了的那款一律按名单核对；卡片小标「站内直玩」和 games.json 都按它）：itch.io 作者本人上传的 embed-upload 地址；或 `catalog/frame-urls.json` 给某一款登记的游戏官网地址——每条写 id、url、approved（主人批准原文）、checked（对这个地址的 X-Frame-Options 和 CSP frame-ancestors 响应头实测，写上地址）。官网地址要是规范写法（https、不带用户名密码、主机名小写不带结尾的点），和收录表这一款的 url 在同一个官网上；收录表要 embed=yes、embed_basis=owner_approved、frame_loads=yes，embed_quote 照抄 approved、embed_source 写 catalog/frame-urls.json，frame_loads_evidence 一字不差写着这个地址的浏览器实测。名单外的地址不出站内框；改回外链的游戏把名单里那条删掉。apex-formula 是加这条检查时已有的欠账（embed=yes 但没测框架加载，照旧外链），记在 gen/build.ts 的 EMBED_DEBT，只许减少。
 
 Spawn 上的游戏一律 embed=no：Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）。
 

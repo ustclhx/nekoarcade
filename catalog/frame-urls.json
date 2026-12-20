@@ -1,0 +1,10 @@
+{
+  "urls": [
+    {
+      "id": "strada-passo-sera",
+      "url": "https://strada-passo-sera.lexn8.chatgpt.site/",
+      "approved": "主人批准事项 364：STRADA · Passo Sera 站内直玩（2026-12-20）",
+      "checked": "2026-12-20 curl -sIL https://strada-passo-sera.lexn8.chatgpt.site/ ：HTTP/2 200，响应头没有 X-Frame-Options，也没有 Content-Security-Policy frame-ancestors"
+    }
+  ]
+}

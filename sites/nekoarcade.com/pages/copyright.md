@@ -127,12 +127,12 @@
       "sv_src": "/_d/catalog/en",
       "sv_max": "50"
     },
-    "modified": "2026-12-15"
+    "modified": "2026-12-20"
   },
   "noindex": false
 }
 ---
-We respect the rights of game authors. Neko Arcade does not host copies of games. It links to the author's page, and for 17 games shows the author's own itch.io upload inside our page with credit; those authors have not explicitly given permission, so we remove any of them the same day on request.
+We respect the rights of game authors. Neko Arcade does not host copies of games. It links to the author's page, and for 18 games shows the author's own version (17 itch.io uploads and one official game site) inside our page with credit; those authors have not explicitly given permission, so we remove any of them the same day on request.
 
 ## Asking for removal
 

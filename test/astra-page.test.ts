@@ -184,17 +184,18 @@ test('Astra 游戏缺出处或打不开时生成报错，并说明怎么改', ()
   assert.match(error, /收录表 model 写的是「GPT-6\.3」/);
 });
 
-// 头牌：短评 pin 按名次排在 Astra 页最前（12-16 事项 329：Aftershock 第 1 张；12-17 事项 343：Swingverse 第 2 张），都链站内详情页
-test('Astra 页三语前两张卡依次是 Aftershock、Swingverse，都链到站内详情页', () => {
+// 头牌：短评 pin 按名次排在 Astra 页最前（12-20 事项 364：Strada 第 1 张，Aftershock、Swingverse 依次后移到第 2、3 张），都链站内详情页
+const HEADS = [['strada-passo-sera', 1], ['aftershock', 2], ['swingverse', 3]] as const;
+test('Astra 页三语前三张卡依次是 STRADA · Passo Sera、Aftershock、Swingverse，都链到站内详情页', () => {
   const pages = join(site, 'pages');
+  const fix = `：检查 ${HEADS.map(([id, n]) => `gen/reviews/${id}.json 的 pin.astra 是 ${n}`).join('、')}，再 npm run build`;
+  const link = '：卡片要链站内详情页，不外链作者站——这一款的 gen/reviews/<id>.json 要有 detail（有详情页的卡片自动链站内）';
   for (const prefix of Object.values(LANGS)) {
-    const [first, second] = page(pages, `${prefix}${PATH}`).content.cards;
-    const fix = '：检查 gen/reviews/aftershock.json 的 pin.astra 是 1、gen/reviews/swingverse.json 的 pin.astra 是 2，再 npm run build';
-    assert.equal(first?.href, `${prefix}/games/aftershock`, `${prefix}${PATH} 第一张卡应是 Aftershock 的站内详情页 ${prefix}/games/aftershock${fix}`);
-    assert.equal(second?.href, `${prefix}/games/swingverse`, `${prefix}${PATH} 第二张卡应是 Swingverse 的站内详情页 ${prefix}/games/swingverse${fix}`);
-    const link = '：卡片要链站内详情页，不外链作者站——这一款的 gen/reviews/<id>.json 要有 detail（有详情页的卡片自动链站内）';
-    assert.equal(first?.external, false, `${prefix}${PATH} 第一张卡 external 应为 false${link}`);
-    assert.equal(second?.external, false, `${prefix}${PATH} 第二张卡 external 应为 false${link}`);
+    const cards = page(pages, `${prefix}${PATH}`).content.cards;
+    HEADS.forEach(([id, n], i) => {
+      assert.equal(cards[i]?.href, `${prefix}/games/${id}`, `${prefix}${PATH} 第 ${n} 张卡应是 ${id} 的站内详情页 ${prefix}/games/${id}${fix}`);
+      assert.equal(cards[i]?.external, false, `${prefix}${PATH} 第 ${n} 张卡 external 应为 false${link}`);
+    });
   }
 });
 

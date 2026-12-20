@@ -172,27 +172,36 @@
     },
     "tab": "all",
     "sign": {
-      "count": "138本・ダウンロード不要",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse",
+      "count": "139本・ダウンロード不要",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "Swingverse"
+        "title": "STRADA · Passo Sera"
       },
       {
         "label": "新着",
-        "title": "Aftershock"
+        "title": "Swingverse"
       },
       {
         "label": "最高評価",
-        "title": "Jack-o’-Lantern Drop"
+        "title": "STRADA · Passo Sera"
       }
     ],
     "board": [
       {
         "rank": "1ST",
+        "title": "STRADA · Passo Sera",
+        "model": "GPT-6.3 Astra",
+        "model_px": true,
+        "score": "4.8",
+        "href": "/ja/games/strada-passo-sera",
+        "external": false
+      },
+      {
+        "rank": "2ND",
         "title": "Jack-o’-Lantern Drop",
         "model": "Claude Code",
         "model_px": true,
@@ -201,7 +210,7 @@
         "external": false
       },
       {
-        "rank": "2ND",
+        "rank": "3RD",
         "title": "HUMANOID ZERO",
         "model": "Codex / Claude Code",
         "model_px": true,
@@ -210,7 +219,7 @@
         "external": false
       },
       {
-        "rank": "3RD",
+        "rank": "4TH",
         "title": "TRICK OR RUTABAGA",
         "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
         "model_px": true,
@@ -219,21 +228,12 @@
         "external": false
       },
       {
-        "rank": "4TH",
+        "rank": "5TH",
         "title": "Dwarf Breaks Out",
         "model": "Claude / Nanogram",
         "model_px": true,
         "score": "4.6",
         "href": "/ja/games/dwarf-breaks-out",
-        "external": false
-      },
-      {
-        "rank": "5TH",
-        "title": "Neko-Hado Exodus",
-        "model": "Claude Code / ChatGPT / Bing",
-        "model_px": true,
-        "score": "4.6",
-        "href": "/ja/games/neko-hado-exodus",
         "external": false
       }
     ],
@@ -333,6 +333,27 @@
       ]
     },
     "cards": [
+      {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/ja/games/strada-passo-sera",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "アルプスの湖から海辺の岬まで、イタリアの峠道24kmを3台のスポーツカーで走る。全6区間のドライブゲーム。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "strada-passo-sera",
+        "save": "STRADA · Passo Seraをお気に入りに登録"
+      },
       {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
@@ -1351,29 +1372,6 @@
         },
         "id": "neko-hado-exodus",
         "save": "Neko-Hado Exodusをお気に入りに登録"
-      },
-      {
-        "no": "128",
-        "title": "Wardian: Worlds Under Glass",
-        "author": "Atlas",
-        "model": "Claude Code / OpenAI Codex / Suno",
-        "score": "4.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-wardian.72b8f0f0ca.png",
-        "href": "/ja/games/wardian",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "コード描画の立体ミニチュア世界をガラス瓶の中で蘇らせる癒やし系放置クリッカーで、406回のタッチで『The Verdant Cathedral』を57%まで修復し雨の妖精を招きオオミズアオと仲良くなりました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true,
-          "phone": "スマホOK"
-        },
-        "id": "wardian",
-        "save": "Wardian: Worlds Under Glassをお気に入りに登録"
       }
     ],
     "pagination": {

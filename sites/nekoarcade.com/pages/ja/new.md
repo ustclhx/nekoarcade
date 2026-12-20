@@ -132,6 +132,27 @@
     "tab": "new",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/ja/games/strada-passo-sera",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "アルプスの湖から海辺の岬まで、イタリアの峠道24kmを3台のスポーツカーで走る。全6区間のドライブゲーム。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "strada-passo-sera",
+        "save": "STRADA · Passo Seraをお気に入りに登録"
+      },
+      {
         "no": "138",
         "title": "Swingverse",
         "author": "Jake Fitzgerald",
@@ -495,6 +516,28 @@
         "save": "Dwarf Breaks Outをお気に入りに登録"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/ja/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "全30体の暴走ロボから毎回8体と連戦する横スクロール3Dボスラッシュで、日本語UIのNORMALでKOU-01とRIPPERに挑み各2回の見切りを決め練習モードへ登録しました。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "humanoid-zero",
+        "save": "HUMANOID ZEROをお気に入りに登録"
+      },
+      {
         "no": "122",
         "title": "TRICK OR RUTABAGA",
         "author": "こぐわらのAIゲーム開発部",
@@ -562,28 +605,6 @@
         "save": "Lucidityをお気に入りに登録"
       },
       {
-        "no": "119",
-        "title": "HUMANOID ZERO",
-        "author": "nekodaman",
-        "model": "Codex / Claude Code",
-        "score": "4.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
-        "href": "/ja/games/humanoid-zero",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "全30体の暴走ロボから毎回8体と連戦する横スクロール3Dボスラッシュで、日本語UIのNORMALでKOU-01とRIPPERに挑み各2回の見切りを決め練習モードへ登録しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "humanoid-zero",
-        "save": "HUMANOID ZEROをお気に入りに登録"
-      },
-      {
         "no": "118",
         "title": "DreamOfDeadMan",
         "author": "SatyrikaErga",
@@ -628,6 +649,28 @@
         "save": "Dream Guardianをお気に入りに登録"
       },
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/ja/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "jack-o-lantern-drop",
+        "save": "Jack-o’-Lantern Dropをお気に入りに登録"
+      },
+      {
         "no": "116",
         "title": "ORACLE_ISLE",
         "author": "Kacchyan",
@@ -670,28 +713,6 @@
         },
         "id": "little-dreamer",
         "save": "Little Dreamerをお気に入りに登録"
-      },
-      {
-        "no": "114",
-        "title": "Jack-o’-Lantern Drop",
-        "author": "nekodaman",
-        "model": "Claude Code",
-        "score": "4.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
-        "href": "/ja/games/jack-o-lantern-drop",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "カボチャ合成とカブ×キャベツ交配の2系統を同時に育てる物理落ちものパズルで、2連鎖を出しつつ彫刻ルタバガとランタンかぼちゃまで育て481点を取りました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "jack-o-lantern-drop",
-        "save": "Jack-o’-Lantern Dropをお気に入りに登録"
       },
       {
         "no": "113",
@@ -761,6 +782,50 @@
         "save": "Counting Sheep of SPLORR!!をお気に入りに登録"
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/ja/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "夢カセットをクイック洗浄で純度アップ・ディープ洗浄でICE除去しつつ巡回へ賄賂をさばく3夜のサイバーパンク経営シムで、第1夜は残り53秒で売上$762/$500とノルマを大きく突破しました。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "neuro-market",
+        "save": "Neuro-Marketをお気に入りに登録"
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/ja/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "鉱脈から元素を掘りコンベアと反応炉で分子を合成する化学工場パズルで、第1・2面をクリアし第3面で最初のH2O（水）納品まで進めました。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "chemipath",
+        "save": "ChemiPathをお気に入りに登録"
+      },
+      {
         "no": "110",
         "title": "The Director Never Sleeps",
         "author": "Beeblebuzz",
@@ -805,28 +870,6 @@
         "save": "SKYBIRDをお気に入りに登録"
       },
       {
-        "no": "108",
-        "title": "Neuro-Market",
-        "author": "Mallen",
-        "model": "Claude / ChatGPT",
-        "score": "4.2",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
-        "href": "/ja/games/neuro-market",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "夢カセットをクイック洗浄で純度アップ・ディープ洗浄でICE除去しつつ巡回へ賄賂をさばく3夜のサイバーパンク経営シムで、第1夜は残り53秒で売上$762/$500とノルマを大きく突破しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "neuro-market",
-        "save": "Neuro-Marketをお気に入りに登録"
-      },
-      {
         "no": "107",
         "title": "Coat on the Door",
         "author": "CocolitoCollective",
@@ -847,28 +890,6 @@
         },
         "id": "coat-on-the-door",
         "save": "Coat on the Doorをお気に入りに登録"
-      },
-      {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/ja/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "鉱脈から元素を掘りコンベアと反応炉で分子を合成する化学工場パズルで、第1・2面をクリアし第3面で最初のH2O（水）納品まで進めました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "chemipath",
-        "save": "ChemiPathをお気に入りに登録"
       },
       {
         "no": "105",
@@ -893,28 +914,6 @@
         "save": "By the way.をお気に入りに登録"
       },
       {
-        "no": "99",
-        "title": "Change Calibur Dream",
-        "author": "Kacchyan",
-        "model": "ChatGPT / Gemini",
-        "score": "2.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
-        "href": "/ja/games/change-calibur-dream",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "意思を持つ聖剣として騎士の身体で戦う3Dアクションで、教会の雑魚15体を倒して開門まで進めましたが、キーボード視点や壁のめり込みは粗削りでした。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "change-calibur-dream",
-        "save": "Change Calibur Dreamをお気に入りに登録"
-      },
-      {
         "no": "104",
         "title": "Splice the Night",
         "author": "pizza-pesto",
@@ -935,28 +934,6 @@
         },
         "id": "splice-the-night",
         "save": "Splice the Nightをお気に入りに登録"
-      },
-      {
-        "no": "103",
-        "title": "Sleepless Sheep",
-        "author": "vendatta77",
-        "model": "Claude",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
-        "href": "/ja/games/sleepless-sheep",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "4拍子の子守唄に合わせて行進・カタパルト発射・ガードを羊部隊へ指示するリズムゲームで、ステージ1でstreak 2とREM bonus 1を発動しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "sleepless-sheep",
-        "save": "Sleepless Sheepをお気に入りに登録"
       },
       {
         "no": "102",
@@ -1004,6 +981,50 @@
         "save": "Fill to the Lineをお気に入りに登録"
       },
       {
+        "no": "99",
+        "title": "Change Calibur Dream",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Gemini",
+        "score": "2.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
+        "href": "/ja/games/change-calibur-dream",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "意思を持つ聖剣として騎士の身体で戦う3Dアクションで、教会の雑魚15体を倒して開門まで進めましたが、キーボード視点や壁のめり込みは粗削りでした。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "change-calibur-dream",
+        "save": "Change Calibur Dreamをお気に入りに登録"
+      },
+      {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
+        "href": "/ja/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "4拍子の子守唄に合わせて行進・カタパルト発射・ガードを羊部隊へ指示するリズムゲームで、ステージ1でstreak 2とREM bonus 1を発動しました。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "sleepless-sheep",
+        "save": "Sleepless Sheepをお気に入りに登録"
+      },
+      {
         "no": "100",
         "title": "Dreamstravaganza - 夢想天外",
         "author": "SukimaStock",
@@ -1024,28 +1045,6 @@
         },
         "id": "dreamstravaganza",
         "save": "Dreamstravaganza - 夢想天外をお気に入りに登録"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
-        "href": "/ja/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "雨夜の和室で正座するフルボイスの幽霊に手がかりを聞きながら謎を解く脱出ゲーム。レトロTVを通電し、2つの道具と状況別の助言を引き出しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "yurei-no-iru-heya",
-        "save": "幽霊のいる部屋 The Room Where the Ghost Isをお気に入りに登録"
       },
       {
         "no": "97",
@@ -1136,6 +1135,28 @@
         "save": "HAPPY BIRTHDAY THE EARTH!!!をお気に入りに登録"
       },
       {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
+        "href": "/ja/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "itch.io",
+        "blurb": "雨夜の和室で正座するフルボイスの幽霊に手がかりを聞きながら謎を解く脱出ゲーム。レトロTVを通電し、2つの道具と状況別の助言を引き出しました。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "yurei-no-iru-heya",
+        "save": "幽霊のいる部屋 The Room Where the Ghost Isをお気に入りに登録"
+      },
+      {
         "no": "93",
         "title": "ECHO NOEIN: 残響戦線",
         "author": "noanoa",
@@ -1156,28 +1177,6 @@
         },
         "id": "echo-noein-battlefront",
         "save": "ECHO NOEIN: 残響戦線をお気に入りに登録"
-      },
-      {
-        "no": "92",
-        "title": "Zero Charge",
-        "author": "Focaccai",
-        "model": "Claude Opus 5 / Google Gemini / Suno",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-zero-charge.42e5ce150b.png",
-        "href": "/ja/games/zero-charge",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "バッテリーが燃料兼ライトになる3Dネオンバイク疾走ゲーム。過充電で障害物を吹き飛ばしつつ867mまで走りました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "zero-charge",
-        "save": "Zero Chargeをお気に入りに登録"
       },
       {
         "no": "91",

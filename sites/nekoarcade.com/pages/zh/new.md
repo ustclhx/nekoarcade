@@ -100,6 +100,20 @@
     "tab": "new",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/zh/games/strada-passo-sera",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "开着三款跑车之一，沿 24 公里的意大利山路从高山湖开到海边，全程 6 段。"
+      },
+      {
         "no": "138",
         "title": "Swingverse",
         "author": "Jake Fitzgerald",
@@ -341,6 +355,20 @@
         "blurb": "结合打砖块与肉鸽爬塔的挖矿动作游戏；我们用矮人 BRANN 打出 16×2 连击、凑齐 4 把伴飞镐并拿到炸弹背包遗物，一路打到第 1 幕头目「STONE GOLEM」并将其削至残血。"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/zh/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
+      },
+      {
         "no": "122",
         "title": "TRICK OR RUTABAGA",
         "author": "こぐわらのAIゲーム開発部",
@@ -383,20 +411,6 @@
         "blurb": "从青草祭坛穿过六座无缝透明石拱门进入六个梦境的第一人称 3D 跳台游戏，我们无缝走入糖果天空与巨人图书馆，实测了浮空云台、弹跳垫和存档点。"
       },
       {
-        "no": "119",
-        "title": "HUMANOID ZERO",
-        "author": "nekodaman",
-        "model": "Codex / Claude Code",
-        "score": "4.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
-        "href": "/zh/games/humanoid-zero",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "收录 30 台暴走工业兵器、每局随机连战 8 台的横版 3D Boss 动作游戏；我们在日语界面 NORMAL 难度迎战 KOU-01 与 RIPPER，打出多次「見切り」并解锁进练习模式。"
-      },
-      {
         "no": "118",
         "title": "DreamOfDeadMan",
         "author": "SatyrikaErga",
@@ -425,6 +439,20 @@
         "blurb": "俯视角动作守护游戏，操控手持剑盾的泰迪熊骑士守在熟睡孩子床边挥剑驱逐暗影噩梦、同时放行美梦小羊；第 1 关暗影靠近床边后睡眠值掉得很快。"
       },
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/zh/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
+      },
+      {
         "no": "116",
         "title": "ORACLE_ISLE",
         "author": "Kacchyan",
@@ -451,20 +479,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "翻身入睡后缩小成玩具大小探索自家卧室的 3D 沙盒，我们开着木头吉普车冲上彩虹斜坡，并扑进豆袋椅拿下了 21 颗星里的第 1 颗。"
-      },
-      {
-        "no": "114",
-        "title": "Jack-o’-Lantern Drop",
-        "author": "nekodaman",
-        "model": "Claude Code",
-        "score": "4.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
-        "href": "/zh/games/jack-o-lantern-drop",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "兼顾南瓜升级与芜菁×卷心菜杂交双路线的物理下落合成解谜，我们打出 2 连锁并合出笑脸雕刻芜菁与「ランタンかぼちゃ」，结算拿下 481 分。"
       },
       {
         "no": "113",
@@ -509,6 +523,34 @@
         "blurb": "把数羊助眠和四子棋落子、克里比奇计分糅在一起的像素增量游戏，我们抛过 10 只扑克小羊拿到 2 分和 2 Zzz，并进了床头柜商店查看 6 项升级。"
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/zh/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/zh/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "采矿脉、拖传送带并串联反应炉合成分子的化工厂自动化解谜；我们打通第 1、2 关并在第 3 关用两级反应炉合成送出了首份 H₂O。"
+      },
+      {
         "no": "110",
         "title": "The Director Never Sleeps",
         "author": "Beeblebuzz",
@@ -537,20 +579,6 @@
         "blurb": "操控可爱黄色小鸟踩着飘动云朵向上跳并能跨局保留金币的纵版跳跃动作游戏；我们爬到 2/50F 并攒下 560 金币，但全程无声且手感偏硬。"
       },
       {
-        "no": "108",
-        "title": "Neuro-Market",
-        "author": "Mallen",
-        "model": "Claude / ChatGPT",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
-        "href": "/zh/games/neuro-market",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
-      },
-      {
         "no": "107",
         "title": "Coat on the Door",
         "author": "CocolitoCollective",
@@ -563,20 +591,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "在凌晨三点被迷雾放大的卧室里用手摇手电把高大黑影照回日常衣物的第一人称恐怖小品；到 3:21 时我们已把一件大衣缩回原样，随后被其余四个黑影围住。"
-      },
-      {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/zh/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "采矿脉、拖传送带并串联反应炉合成分子的化工厂自动化解谜；我们打通第 1、2 关并在第 3 关用两级反应炉合成送出了首份 H₂O。"
       },
       {
         "no": "105",
@@ -593,20 +607,6 @@
         "blurb": "把十款无教程单键迷你游戏塞进 16×16 极简像素画框的创意合集；我们连过三轨滑块与落物进锅两关后，卡在了规则颇难摸透的水龙头避水关。"
       },
       {
-        "no": "99",
-        "title": "Change Calibur Dream",
-        "author": "Kacchyan",
-        "model": "ChatGPT / Gemini",
-        "score": "2.4",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
-        "href": "/zh/games/change-calibur-dream",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "扮演有自我意识的圣剑附身骑士战斗的 3D 动作游戏；我们清空了教堂 15 只杂鱼触发开门，但键盘视角和贴墙穿模比较粗糙。"
-      },
-      {
         "no": "104",
         "title": "Splice the Night",
         "author": "pizza-pesto",
@@ -619,20 +619,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "扮演梦境事务所夜班职员，把排队来客与地点拼成三格梦境胶片；第 1 晚我们把恐惧压得过低，结果主角跳过最后排练、讲到第 3 页忘词。"
-      },
-      {
-        "no": "103",
-        "title": "Sleepless Sheep",
-        "author": "vendatta77",
-        "model": "Claude",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
-        "href": "/zh/games/sleepless-sheep",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
       },
       {
         "no": "102",
@@ -663,6 +649,34 @@
         "blurb": "单键传送带倒茶小游戏：遇到 POUR 杯时按住，把茶倒进两条虚线之间；我们刷到了最高分 11，竖屏手机玩起来也很顺手。"
       },
       {
+        "no": "99",
+        "title": "Change Calibur Dream",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Gemini",
+        "score": "2.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
+        "href": "/zh/games/change-calibur-dream",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "扮演有自我意识的圣剑附身骑士战斗的 3D 动作游戏；我们清空了教堂 15 只杂鱼触发开门，但键盘视角和贴墙穿模比较粗糙。"
+      },
+      {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
+        "href": "/zh/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
+      },
+      {
         "no": "100",
         "title": "Dreamstravaganza - 夢想天外",
         "author": "SukimaStock",
@@ -675,20 +689,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "先拖动剧场红幕上投映的三个影子改变形状，拉开帷幕后自己捏的钟楼和巨型橘子会直接化作梦境里的舞台与平台，氛围奇特迷人。"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
-        "href": "/zh/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
       },
       {
         "no": "97",
@@ -747,6 +747,20 @@
         "blurb": "萌系地球从冥王代一路吹灭各时代生日蜡烛的科普点击游戏，我们打倒首只饼干 Boss 并把进度推到了原生代第 198 根蜡烛。"
       },
       {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
+        "href": "/zh/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "在 itch.io",
+        "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
+      },
+      {
         "no": "93",
         "title": "ECHO NOEIN: 残響戦線",
         "author": "noanoa",
@@ -759,20 +773,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
-      },
-      {
-        "no": "92",
-        "title": "Zero Charge",
-        "author": "Focaccai",
-        "model": "Claude Opus 5 / Google Gemini / Suno",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-zero-charge.42e5ce150b.png",
-        "href": "/zh/games/zero-charge",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "一块电池同时当燃料、血量和车灯的 3D 霓虹摩托跑酷，我们开过载冲过 696m，最高跑到 867m 撞毁。"
       },
       {
         "no": "91",

@@ -1345,6 +1345,26 @@
       "Stockroom"
     ]
   },
+  "/games/strada-passo-sera": {
+    "title": [
+      "Strada Passo Sera: 3D Driving Game Made with GPT-6.3 Astra"
+    ],
+    "description": [
+      "STRADA · Passo Sera is Leon Lin's 3D mountain road driving game made with GPT-6.3 Astra. Three cars, six stages, four modes, controls and our AI play notes."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/strada-passo-sera"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/strada-passo-sera",
+      "ja https://nekoarcade.com/ja/games/strada-passo-sera",
+      "x-default https://nekoarcade.com/games/strada-passo-sera"
+    ],
+    "h1": [
+      "STRADA · Passo Sera"
+    ]
+  },
   "/games/swingverse": {
     "title": [
       "Swingverse Game: 3D Swinging Parkour Made with GPT-6.3 Astra"
@@ -2957,6 +2977,26 @@
     "hreflang": [],
     "h1": [
       "Stockroom"
+    ]
+  },
+  "/ja/games/strada-passo-sera": {
+    "title": [
+      "STRADA · Passo Sera｜GPT-6.3 Astra製の3D峠ドライブゲーム - Neko Arcade"
+    ],
+    "description": [
+      "STRADA · Passo SeraはLeon LinさんがGPT-6.3 Astraで作った3D峠ドライブゲーム。ブラウザですぐ遊べます。3台の車、6区間のコース、4つのモード、操作方法、AIによる試遊レビューをまとめました。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/strada-passo-sera"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/strada-passo-sera",
+      "ja https://nekoarcade.com/ja/games/strada-passo-sera",
+      "x-default https://nekoarcade.com/games/strada-passo-sera"
+    ],
+    "h1": [
+      "STRADA · Passo Sera"
     ]
   },
   "/ja/games/swingverse": {
@@ -4847,6 +4887,24 @@
     "hreflang": [],
     "h1": [
       "Stockroom"
+    ]
+  },
+  "/zh/games/strada-passo-sera": {
+    "title": [
+      "STRADA · Passo Sera：用 GPT-6.3 Astra 做的 3D 山路驾驶网页游戏 - Neko Arcade"
+    ],
+    "description": [
+      "STRADA · Passo Sera 是 Leon Lin 用 GPT-6.3 Astra 做的 3D 意大利山路驾驶网页游戏。这里有三辆车、6 段路线、四个模式、操作对照和我们的 AI 试玩评测。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/strada-passo-sera"
+    ],
+    "hreflang": [],
+    "h1": [
+      "STRADA · Passo Sera"
     ]
   },
   "/zh/games/swingverse": {

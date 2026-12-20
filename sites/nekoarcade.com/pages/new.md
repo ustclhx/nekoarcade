@@ -132,6 +132,27 @@
     "tab": "new",
     "cards": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "author": "Leon Lin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/games/strada-passo-sera",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Drive a 24 km Italian mountain road from an alpine lake to the coast in one of three sports cars, across six stages.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        },
+        "id": "strada-passo-sera",
+        "save": "Save STRADA · Passo Sera"
+      },
+      {
         "no": "138",
         "title": "Swingverse",
         "author": "Jake Fitzgerald",
@@ -495,6 +516,28 @@
         "save": "Save Dwarf Breaks Out"
       },
       {
+        "no": "119",
+        "title": "HUMANOID ZERO",
+        "author": "nekodaman",
+        "model": "Codex / Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "href": "/games/humanoid-zero",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "humanoid-zero",
+        "save": "Save HUMANOID ZERO"
+      },
+      {
         "no": "122",
         "title": "TRICK OR RUTABAGA",
         "author": "こぐわらのAIゲーム開発部",
@@ -562,28 +605,6 @@
         "save": "Save Lucidity"
       },
       {
-        "no": "119",
-        "title": "HUMANOID ZERO",
-        "author": "nekodaman",
-        "model": "Codex / Claude Code",
-        "score": "4.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
-        "href": "/games/humanoid-zero",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "3D side-scrolling boss-rush action game with 30 distinct rogue machines; in Japanese UI on Normal we fought KOU-01 and RIPPER, landed Just Dodges, and unlocked both in Practice mode.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "humanoid-zero",
-        "save": "Save HUMANOID ZERO"
-      },
-      {
         "no": "118",
         "title": "DreamOfDeadMan",
         "author": "SatyrikaErga",
@@ -628,6 +649,28 @@
         "save": "Save Dream Guardian"
       },
       {
+        "no": "114",
+        "title": "Jack-o’-Lantern Drop",
+        "author": "nekodaman",
+        "model": "Claude Code",
+        "score": "4.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "href": "/games/jack-o-lantern-drop",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "jack-o-lantern-drop",
+        "save": "Save Jack-o’-Lantern Drop"
+      },
+      {
         "no": "116",
         "title": "ORACLE_ISLE",
         "author": "Kacchyan",
@@ -670,28 +713,6 @@
         },
         "id": "little-dreamer",
         "save": "Save Little Dreamer"
-      },
-      {
-        "no": "114",
-        "title": "Jack-o’-Lantern Drop",
-        "author": "nekodaman",
-        "model": "Claude Code",
-        "score": "4.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
-        "href": "/games/jack-o-lantern-drop",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Tactile dual-track Suika-style puzzle where pumpkins merge up while turnips crossbreed with cabbages into rutabagas; we scored 481, triggered 2-chains, and reached both Carved Rutabaga and Carving Pumpkin.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "jack-o-lantern-drop",
-        "save": "Save Jack-o’-Lantern Drop"
       },
       {
         "no": "113",
@@ -761,6 +782,50 @@
         "save": "Save Counting Sheep of SPLORR!!"
       },
       {
+        "no": "108",
+        "title": "Neuro-Market",
+        "author": "Mallen",
+        "model": "Claude / ChatGPT",
+        "score": "4.2",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
+        "href": "/games/neuro-market",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "neuro-market",
+        "save": "Save Neuro-Market"
+      },
+      {
+        "no": "106",
+        "title": "ChemiPath",
+        "author": "readmaster",
+        "model": "Codex",
+        "score": "3.8",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-chemipath.f9519db402.gif",
+        "href": "/games/chemipath",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "chemipath",
+        "save": "Save ChemiPath"
+      },
+      {
         "no": "110",
         "title": "The Director Never Sleeps",
         "author": "Beeblebuzz",
@@ -805,28 +870,6 @@
         "save": "Save SKYBIRD"
       },
       {
-        "no": "108",
-        "title": "Neuro-Market",
-        "author": "Mallen",
-        "model": "Claude / ChatGPT",
-        "score": "4.2",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-neuro-market.898d1d3b9c.png",
-        "href": "/games/neuro-market",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Cyberpunk dream-cartridge stall sim where you quick-wash for purity, deep-scrub ICE, and bribe patrols across three night shifts; we beat Night 1 quota at $762/$500 with 0:53 left.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "neuro-market",
-        "save": "Save Neuro-Market"
-      },
-      {
         "no": "107",
         "title": "Coat on the Door",
         "author": "CocolitoCollective",
@@ -847,28 +890,6 @@
         },
         "id": "coat-on-the-door",
         "save": "Save Coat on the Door"
-      },
-      {
-        "no": "106",
-        "title": "ChemiPath",
-        "author": "readmaster",
-        "model": "Codex",
-        "score": "3.8",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-chemipath.f9519db402.gif",
-        "href": "/games/chemipath",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Chemical-factory automation puzzle where you mine veins, drag conveyors, and chain reactors; we cleared Stages 1–2 and synthesized our first H2O molecule in Stage 3.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "chemipath",
-        "save": "Save ChemiPath"
       },
       {
         "no": "105",
@@ -893,28 +914,6 @@
         "save": "Save By the way."
       },
       {
-        "no": "99",
-        "title": "Change Calibur Dream",
-        "author": "Kacchyan",
-        "model": "ChatGPT / Gemini",
-        "score": "2.4",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
-        "href": "/games/change-calibur-dream",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "3D browser action game where you play a living holy sword borrowing a knight's body; we cleared all 15 church enemies to open the door, though keyboard camera and wall clipping get rough.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "change-calibur-dream",
-        "save": "Save Change Calibur Dream"
-      },
-      {
         "no": "104",
         "title": "Splice the Night",
         "author": "pizza-pesto",
@@ -935,28 +934,6 @@
         },
         "id": "splice-the-night",
         "save": "Save Splice the Night"
-      },
-      {
-        "no": "103",
-        "title": "Sleepless Sheep",
-        "author": "vendatta77",
-        "model": "Claude",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
-        "href": "/games/sleepless-sheep",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "sleepless-sheep",
-        "save": "Save Sleepless Sheep"
       },
       {
         "no": "102",
@@ -1004,6 +981,50 @@
         "save": "Save Fill to the Line"
       },
       {
+        "no": "99",
+        "title": "Change Calibur Dream",
+        "author": "Kacchyan",
+        "model": "ChatGPT / Gemini",
+        "score": "2.4",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
+        "href": "/games/change-calibur-dream",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "3D browser action game where you play a living holy sword borrowing a knight's body; we cleared all 15 church enemies to open the door, though keyboard camera and wall clipping get rough.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "change-calibur-dream",
+        "save": "Save Change Calibur Dream"
+      },
+      {
+        "no": "103",
+        "title": "Sleepless Sheep",
+        "author": "vendatta77",
+        "model": "Claude",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
+        "href": "/games/sleepless-sheep",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "sleepless-sheep",
+        "save": "Save Sleepless Sheep"
+      },
+      {
         "no": "100",
         "title": "Dreamstravaganza - 夢想天外",
         "author": "SukimaStock",
@@ -1024,28 +1045,6 @@
         },
         "id": "dreamstravaganza",
         "save": "Save Dreamstravaganza - 夢想天外"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
-        "href": "/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "yurei-no-iru-heya",
-        "save": "Save 幽霊のいる部屋 The Room Where the Ghost Is"
       },
       {
         "no": "97",
@@ -1136,6 +1135,28 @@
         "save": "Save HAPPY BIRTHDAY THE EARTH!!!"
       },
       {
+        "no": "98",
+        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
+        "author": "KM",
+        "model": "Claude / Gemini / ElevenLabs / Suno",
+        "score": "3.6",
+        "basis": "Played and scored by us",
+        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
+        "href": "/games/yurei-no-iru-heya",
+        "external": false,
+        "platform": "itch.io",
+        "ext": "on itch.io",
+        "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "yurei-no-iru-heya",
+        "save": "Save 幽霊のいる部屋 The Room Where the Ghost Is"
+      },
+      {
         "no": "93",
         "title": "ECHO NOEIN: 残響戦線",
         "author": "noanoa",
@@ -1156,28 +1177,6 @@
         },
         "id": "echo-noein-battlefront",
         "save": "Save ECHO NOEIN: 残響戦線"
-      },
-      {
-        "no": "92",
-        "title": "Zero Charge",
-        "author": "Focaccai",
-        "model": "Claude Opus 5 / Google Gemini / Suno",
-        "score": "3.6",
-        "basis": "Played and scored by us",
-        "cover": "/_a/cover-zero-charge.42e5ce150b.png",
-        "href": "/games/zero-charge",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "A neon 3D cyberbike runner where your battery is your only headlight; we burned OVERCHARGE past 696m and hit 867m before wrecking.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "zero-charge",
-        "save": "Save Zero Charge"
       },
       {
         "no": "91",

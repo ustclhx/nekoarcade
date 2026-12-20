@@ -213,6 +213,15 @@
     },
     "related": [
       {
+        "no": "139",
+        "title": "STRADA · Passo Sera",
+        "model": "GPT-6.3 Astra",
+        "score": "4.8",
+        "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "href": "/games/strada-passo-sera",
+        "external": false
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "model": "Claude Code",
@@ -255,15 +264,6 @@
         "score": "4.6",
         "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
         "href": "/games/neko-hado-exodus",
-        "external": false
-      },
-      {
-        "no": "138",
-        "title": "Swingverse",
-        "model": "GPT-6.3 Astra",
-        "score": "4.6",
-        "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
-        "href": "/games/swingverse",
         "external": false
       }
     ],
