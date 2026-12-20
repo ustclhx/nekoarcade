@@ -62,20 +62,20 @@ const idOf = new Map(['en', 'ja'].flatMap((l) => rowsOf(l).map((r) => [r.h, r.id
 const mobileIds = new Set(listed.filter((g) => g.mobile === 'yes').map((g) => g.id));
 
 // 1
-test('英日首页第 1 页（前 48 张）包含全部 35 个已放开收录的详情页，并且 17 款站内玩的都在第 1 页', { skip }, () => {
-  assert.equal(released.length, 35, '放开收录的详情页数量变了：核对 catalog/index-batches.json，再改这里的数字');
-  assert.equal(onIds.size, 17, 'games.json 的站内玩游戏对不上收录表：核对 games.json 的标题');
+test('英日首页第 1 页（前 48 张）包含全部 36 个已放开收录的详情页，并且 18 款站内玩的都在第 1 页', { skip }, () => {
+  assert.equal(released.length, 36, '放开收录的详情页数量变了：核对 catalog/index-batches.json，再改这里的数字');
+  assert.equal(onIds.size, 18, 'games.json 的站内玩游戏对不上收录表：核对 games.json 的标题');
   for (const p of ['/', '/ja']) {
     const pre = p === '/' ? '' : '/ja';
     const cards = cardsIn(homeGrid(p));
     assert.equal(cards.length, 48, `${p} 渲染出的首页网格要有 48 张静态卡片（theme/directory.html 的卡片输出）`);
-    assert.deepEqual(cards.slice(0, 35).map((c) => c.href).sort(), released.map((id) => `${pre}/games/${id}`).sort(), `${p} 前 35 张必须是放开收录的详情页（gen/build.ts LIST[''] 的排序）`);
+    assert.deepEqual(cards.slice(0, released.length).map((c) => c.href).sort(), released.map((id) => `${pre}/games/${id}`).sort(), `${p} 前 ${released.length} 张必须是放开收录的详情页（gen/build.ts LIST[''] 的排序）`);
     assert.deepEqual(cards.filter((c) => c.on).map((c) => idOf.get(c.href) ?? c.href.split('/').pop()).sort(), [...onIds].sort(), `${p} 第 1 页要放下全部站内玩的游戏，而且带 tg-on 小标`);
   }
 });
 
 // 2
-test('渲染后的卡片小标：站内玩只给 games.json 的 17 款，手机只给 mobile=yes；中文卡片没有小标；每个小标都有文字名称', { skip }, () => {
+test('渲染后的卡片小标：站内玩只给 games.json 的 18 款，手机只给 mobile=yes；中文卡片没有小标；每个小标都有文字名称', { skip }, () => {
   for (const g of games) assert.doesNotMatch(g.iframe_url, /spawn\.co|swingverse/i, `${g.title} 的站内玩地址不能是 Spawn 或 Swingverse`);
   const spawnOrSwing = listed.filter((g) => /spawn\.co|swingverse\.app/i.test(g.url)).map((g) => g.id);
   assert.ok(spawnOrSwing.length > 0);
@@ -112,8 +112,8 @@ const allowedPage = (p: string) => WHITELIST.includes(p) || ZH_STATIC.includes(p
   /^(?:\/(?:ja|zh))?(?:\/new|\/claude-games)?\/page\/\d+$/.test(p) ||
   (/^(?:\/(?:ja|zh))?\/games\/([^/]+)$/.test(p) && LISTED_IDS.has(/\/games\/([^/]+)$/.exec(p)![1]!));
 const noindexOf = (p: string) => seoOf(rendered!.html.get(p)!).robots.some((r) => /noindex/i.test(r));
-test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页）', { skip }, () => {
-  assert.equal(WHITELIST.length, 94);
+test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页 + 事项 364 Strada 英日 2 页）', { skip }, () => {
+  assert.equal(WHITELIST.length, 96);
   for (const p of rendered!.html.keys()) assert.ok(allowedPage(p), `生成了 ${p}：不到放开批次的页（分类页、作者页、收藏页、中文新页面等）先别生成，noindex 也不行`);
   assert.deepEqual([...rendered!.html.keys()].filter((p) => !noindexOf(p)).sort(), WHITELIST, '收录的页面（网页里没有 noindex 的）和批次白名单不一致');
   const sm = [...rendered!.sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => normPath(new URL(m[1]!))).sort();
@@ -195,7 +195,7 @@ async function runHome(p: string, answer: (url: string) => Promise<Response>) {
 const settle = () => new Promise((r) => setTimeout(r, 300));
 const indexOf = (url: string) => /\/_d\/catalog\/(en|ja)$/.exec(new URL(url, SITE).pathname)?.[1];
 const okIndex = async (url: string) => new Response(read(join(site, `data/catalog/${indexOf(url) ?? 'en'}.json`)), { headers: { 'content-type': 'application/json' } });
-test('首页打开时不请求索引；第一次点「站内玩」才请求一次，结果是 17 款', { skip }, async () => {
+test('首页打开时不请求索引；第一次点「站内玩」才请求一次，结果是 games.json 里的全部站内玩游戏', { skip }, async () => {
   for (const p of ['/', '/ja']) {
     const { win, doc, requests, errors } = await runHome(p, okIndex);
     assert.deepEqual(requests.filter(indexOf), [], `${p} 页面初始化时就请求了索引：索引只在第一次用搜索、开关或筛选时读`);
@@ -204,8 +204,8 @@ test('首页打开时不请求索引；第一次点「站内玩」才请求一�
     (doc.querySelector('[data-f=on]') as HTMLButtonElement).click();
     await settle();
     assert.equal(requests.filter(indexOf).length, 1, `${p} 第一次点站内玩应该读一次索引`);
-    assert.equal(doc.querySelectorAll('.grid .card').length, 17, `${p} 站内玩应该筛出 17 款`);
-    assert.equal(doc.querySelectorAll('.grid .card .tg-on').length, 17);
+    assert.equal(doc.querySelectorAll('.grid .card').length, onIds.size, `${p} 站内玩应该筛出 ${onIds.size} 款`);
+    assert.equal(doc.querySelectorAll('.grid .card .tg-on').length, onIds.size);
     assert.ok((doc.querySelector('.pagination') as HTMLElement).hidden, `${p} 筛选后隐藏分页`);
     assert.deepEqual(errors, [], `${p} 脚本报错`);
     win.close();
@@ -236,7 +236,7 @@ test('索引坏了（不是数组、条目不对、请求失败）：保留静�
     (doc.querySelector('[data-retry]') as HTMLButtonElement).click();
     await settle();
     assert.equal(requests.filter(indexOf).length, 2, `${fail}：失败的结果不能缓存，重试要重新请求`);
-    assert.equal(doc.querySelectorAll('.grid .card').length, 17, `${fail}：重试成功后正常筛选`);
+    assert.equal(doc.querySelectorAll('.grid .card').length, onIds.size, `${fail}：重试成功后正常筛选`);
     assert.deepEqual(errors, []);
     win.close();
   }
@@ -272,7 +272,7 @@ test('预览里（引擎给了 __gfPreviewUrl）脚本拼的卡片地址带预�
   await settle();
   const links = [...prev.document.querySelectorAll('.grid .card-title a')].map((a) => a.getAttribute('href')!);
   const imgs = [...prev.document.querySelectorAll('.grid .card img')].map((i) => i.getAttribute('src')!);
-  assert.equal(links.length, 17);
+  assert.equal(links.length, onIds.size);
   for (const h of [...links, ...imgs]) assert.ok(h.startsWith(base + '/') || /^https?:/.test(h), `预览里的卡片地址 ${h} 没带预览前缀`);
   prev.close();
   const { win, doc } = await runHome('/', okIndex);

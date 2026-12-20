@@ -13,7 +13,7 @@
 | title | 游戏原名（照原页面写，不翻译） |
 | author / author_url | 作者署名和作者页面 |
 | url | 原游戏页面（玩的地方） |
-| platform | itch.io / 作者自建站 / GitHub Pages / 其他 |
+| platform | itch.io / 作者自建站 / GitHub Pages / 官网 / 其他（官网 = 游戏自己的官方网站，按钮写 Play on Official Site / 公式サイトで遊ぶ / 去官网玩；作者自建站和其他显示域名） |
 | lang | en / ja（作者和游戏的主要语言） |
 | model / model_evidence | 作者自己说用什么 AI 做的（Claude、Claude Fable 5.2、Claude Code、ChatGPT、Gemini、未注明），依据写原文和出处网址；作者没写就填「未注明」，不猜 |
 | embed / embed_evidence | yes = 原作者本人上传且作者或平台明确开放嵌入（如 itch.io 作者开了允许嵌入、作者给了嵌入代码），写嵌入地址和依据网址；no = 只能外链；拿不准填 no |
@@ -52,6 +52,8 @@
 | embed_evidence | 文字说明 |
 | frame_loads | 技术上能不能在框架里加载（yes / no）；这不是许可 |
 | frame_loads_evidence | 加载测试的地址和结果 |
+
+站内框只用「允许站内嵌入的地址」名单里的地址（gen/build.ts 的 frameOf，卡片小标「站内直玩」和 games.json 都按它）：itch.io 作者本人上传的 embed-upload 地址；或 `catalog/frame-urls.json` 给某一款登记的官方地址——每条写 id、url、approved（主人批准原文）、checked（X-Frame-Options 和 CSP frame-ancestors 的响应头实测），收录表这一款要 embed=yes、embed_basis=owner_approved，frame_loads_evidence 写着这个地址的实测。名单外的地址不出站内框；改回外链的游戏把名单里那条删掉。
 
 Spawn 上的游戏一律 embed=no：Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）。
 

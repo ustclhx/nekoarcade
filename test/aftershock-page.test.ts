@@ -56,7 +56,7 @@ test('Aftershock 这一页专有的排版：H1 里 GPT-6.3 Astra 不断开、封
     assert.equal(c.g.cover_fill, true);
     assert.doesNotMatch(c.embed_note, /Play on|遊ぶ|去 Spawn 玩/, '封面下的说明不再重复「去 Spawn 玩」');
   }
-  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !/(aftershock|swingverse)\.md$/.test(f))) {
+  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !/(aftershock|swingverse|strada-passo-sera)\.md$/.test(f))) {
     const { content } = (parsePage(read(join(pages, f))) as { meta: Record<string, any> }).meta;
     for (const k of ['h1_parts', 'prose_class', 'single_play_link', 'noreferrer']) assert.ok(!(k in content), `${f} 不该有 ${k}`);
     assert.ok(!('cover_fill' in content.g), `${f} 不该有 cover_fill`);
@@ -68,9 +68,8 @@ test('Astra 专题页 Aftershock 卡片用左上留空的实机截图，详情�
   const covers = JSON.parse(read(join(site, 'gen/covers.json'))) as Record<string, { src: string; card?: string }>;
   assert.match(covers.aftershock!.card ?? '', /^\/_a\/card-aftershock\.[0-9a-f]{10}\.jpg$/);
   for (const prefix of Object.values(LANGS)) {
-    const [first] = (page(`${prefix}/gpt-6-3-astra-games`).meta.content.cards as { title: string; cover: string }[]);
-    assert.equal(first!.title, 'Aftershock');
-    assert.equal(first!.cover, covers.aftershock!.card);
+    const card = (page(`${prefix}/gpt-6-3-astra-games`).meta.content.cards as { title: string; cover: string }[]).find((c) => c.title === 'Aftershock');
+    assert.equal(card!.cover, covers.aftershock!.card);
     assert.equal(page(`${prefix}/games/aftershock`).meta.content.g.cover, covers.aftershock!.src);
   }
 });

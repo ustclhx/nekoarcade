@@ -25,6 +25,7 @@ const FIRST_BATCH = { date: '2026-12-04', ids: ['cinderwatch', 'due-shift', 'lit
 const ONE_GAME_EXCEPTIONS = [
   { date: '2026-12-16', ids: ['aftershock'], approved: '主人批准事项 329：Aftershock 单页上线（2026-12-16）' },
   { date: '2026-12-17', ids: ['swingverse'], approved: '主人批准事项 343：Swingverse 单页上线（2026-12-17）' },
+  { date: '2026-12-20', ids: ['strada-passo-sera'], approved: '主人批准事项 364：STRADA · Passo Sera 单页上线（2026-12-20）' },
 ];
 const EXCEPTION_TEXT = ONE_GAME_EXCEPTIONS.map((x) => `${x.date} 的 ${x.ids[0]}（${/事项 \d+/.exec(x.approved)![0]}）`).join('、');
 type Batch = { date: string; ids: string[]; approved?: string };
@@ -50,8 +51,8 @@ test(`批次：日期递增、一款只放开一次；第一批之后每批 2～
   assert.deepEqual(batchErrors(batches.batches), []);
 });
 test('批次检查拦得住：名单外再开单款批次（写了 approved 也一样）、例外批次的批准原文不对、例外换了日期或 id，都失败', () => {
-  const extra = [...batches.batches, { date: '2026-12-18', ids: ['by-the-way'], approved: '主人批准（2026-12-18）' }];
-  assert.ok(batchErrors(extra).some((e) => e.startsWith('2026-12-18 放开了 1 款')), '名单外再开一个单款批次应该失败');
+  const extra = [...batches.batches, { date: '2026-12-21', ids: ['by-the-way'], approved: '主人批准（2026-12-21）' }];
+  assert.ok(batchErrors(extra).some((e) => e.startsWith('2026-12-21 放开了 1 款')), '名单外再开一个单款批次应该失败');
   for (const x of ONE_GAME_EXCEPTIONS) {
     const no = /事项 \d+/.exec(x.approved)![0];
     const noApproval = batches.batches.map((b) => (b.date === x.date ? { date: b.date, ids: b.ids } : b));
@@ -68,6 +69,13 @@ test('批次检查拦得住：名单外再开单款批次（写了 approved 也�
   assert.ok(batchErrors(swapped).some((e) => e.includes('事项 343')), 'swingverse 抄成事项 329 的批准应该失败');
   const moved = [...batches.batches.filter((b) => b.date !== '2026-12-17'), { date: '2026-12-18', ids: ['swingverse'], approved: ONE_GAME_EXCEPTIONS[1]!.approved }];
   assert.ok(batchErrors(moved).some((e) => e.startsWith('2026-12-18 放开了 1 款')), 'swingverse 挪到别的日期就不在名单里，应该失败');
+  // Strada（事项 364）：抄成别的事项、挪到别的日期、换成别的 id 都不算
+  const stradaWrong = batches.batches.map((b) => (b.date === '2026-12-20' ? { ...b, approved: ONE_GAME_EXCEPTIONS[1]!.approved } : b));
+  assert.ok(batchErrors(stradaWrong).some((e) => e.includes('事项 364')), 'strada-passo-sera 抄成事项 343 的批准应该失败');
+  const stradaMoved = [...batches.batches.filter((b) => b.date !== '2026-12-20'), { date: '2026-12-21', ids: ['strada-passo-sera'], approved: ONE_GAME_EXCEPTIONS[2]!.approved }];
+  assert.ok(batchErrors(stradaMoved).some((e) => e.startsWith('2026-12-21 放开了 1 款')), 'strada-passo-sera 挪到别的日期就不在名单里，应该失败');
+  const stradaTitle = batches.batches.map((b) => (b.date === '2026-12-20' ? { ...b, approved: '主人批准事项 364：Strada 单页上线（2026-12-20）' } : b));
+  assert.ok(batchErrors(stradaTitle).some((e) => e.includes('事项 364')), 'strada-passo-sera 的批准原文改了字应该失败');
   const firstSingle = batches.batches.map((b, i) => (i === 0 ? { date: b.date, ids: ['by-the-way'] } : b));
   assert.ok(batchErrors(firstSingle).some((e) => e.startsWith('第一批固定')), '首批改成单款应该失败');
   const firstMoved = batches.batches.map((b, i) => (i === 0 ? { ...b, date: '2026-12-03' } : b));

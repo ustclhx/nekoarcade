@@ -544,5 +544,9 @@
     "src": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
     "from": "https://swingverse.app/share.jpg?v=ae3bb2d9f4",
     "fit": "cover"
+  },
+  "strada-passo-sera": {
+    "src": "/_a/cover-strada-passo-sera.f4ae901cec.png",
+    "from": "https://strada-passo-sera.lexn8.chatgpt.site/strada.png"
   }
 }

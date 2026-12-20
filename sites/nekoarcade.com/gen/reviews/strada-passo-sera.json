@@ -1,0 +1,66 @@
+{
+  "added": "2026-12-20",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "pin": {
+    "astra": 1,
+    "vibe": 1
+  },
+  "blurb": {
+    "en": "Drive a 24 km Italian mountain road from an alpine lake to the coast in one of three sports cars, across six stages.",
+    "ja": "アルプスの湖から海辺の岬まで、イタリアの峠道24kmを3台のスポーツカーで走る。全6区間のドライブゲーム。",
+    "zh": "开着三款跑车之一，沿 24 公里的意大利山路从高山湖开到海边，全程 6 段。"
+  },
+  "detail": {
+    "title": {
+      "en": "Strada Passo Sera: 3D Driving Game Made with GPT-6.3 Astra",
+      "ja": "STRADA · Passo Sera｜GPT-6.3 Astra製の3D峠ドライブゲーム - Neko Arcade",
+      "zh": "STRADA · Passo Sera：用 GPT-6.3 Astra 做的 3D 山路驾驶网页游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "«待补：英文描述（evidence）»",
+      "ja": "«待补：日文描述（evidence）»",
+      "zh": "«待补：中文描述（evidence）»"
+    },
+    "h1": {
+      "en": "STRADA · Passo Sera: A 3D Mountain Road Driving Game Made with GPT-6.3 Astra",
+      "ja": "STRADA · Passo Sera：GPT-6.3 Astra製、イタリアの峠道を走る3Dドライブゲーム",
+      "zh": "STRADA · Passo Sera：GPT-6.3 Astra 做的 3D 意大利山路驾驶游戏"
+    },
+    "h1_keep": {
+      "en": [
+        "STRADA · Passo Sera",
+        "GPT-6.3 Astra"
+      ],
+      "ja": [
+        "STRADA · Passo Sera",
+        "GPT-6.3 Astra",
+        "ドライブゲーム"
+      ],
+      "zh": [
+        "STRADA · Passo Sera",
+        "GPT-6.3 Astra"
+      ]
+    },
+    "prose_class": "keys",
+    "single_play_link": true,
+    "noreferrer": true,
+    "note": {
+      "en": "This game loads from Leon Lin's official site, with credit and a link back. We didn't get the author's explicit permission. If you're the author and want it taken down, let us know and we'll remove it the same day.",
+      "ja": "Leon Linさんの公式サイトにあるゲームを、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+      "zh": "这里加载的是 Leon Lin 官网上的游戏，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。"
+    },
+    "lead": {
+      "en": "«待补：英文导语（含试玩时长）（evidence）»",
+      "ja": "«待补：日文导语（evidence）»",
+      "zh": "«待补：中文导语（evidence）»"
+    },
+    "body": {
+      "en": "«待补：英文正文（evidence）»",
+      "ja": "«待补：日文正文（evidence）»",
+      "zh": "«待补：中文正文（evidence）»"
+    }
+  }
+}
