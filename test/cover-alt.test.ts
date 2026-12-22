@@ -73,13 +73,16 @@ test('渲染后的每一页：卡片、翻页卡片、更多游戏、详情大�
   for (const [k, n] of Object.entries(min)) assert.ok((count[k] ?? 0) >= n, `${WHERE[k as Kind]}：只检查到 ${count[k] ?? 0} 张，至少应有 ${n} 张，检查页面结构或游戏模块是否装上`);
 });
 
-// 模拟浏览器跑首页筛选和收藏抽屉（主题脚本换成本地这份；索引用本地 data/catalog，第一款换成 TRICKY 名字）
+// 模拟浏览器跑首页筛选和收藏抽屉（主题脚本换成本地这份；索引用本地 data/catalog，第一款换成 TRICKY 名字）。
+// 有引擎时用刚渲染的首页；没有引擎（合并检查）时用 test/fixtures/cover-alt/ 里提交的首页样例（引擎渲染后裁掉样式和多余卡片），照样真跑脚本
+const FIX = join(import.meta.dirname, 'fixtures/cover-alt');
+const pageHtml = (p: string) => (rendered ? rendered.html.get(p)! : read(join(FIX, p === '/' ? 'en.html' : 'ja.html')));
 const themeJs = read(join(site, 'theme/script.js'));
 async function run(p: string, saved: string[] = []) {
   const errors: string[] = [];
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => errors.push(String(e.message)));
-  const html = rendered!.html.get(p)!.replace(/<script defer src="\/_s\/local\.js"><\/script>/, '').replace('</body>', `<script>${themeJs}</script></body>`);
+  const html = pageHtml(p).replace(/<script defer src="\/_s\/local\.js"><\/script>/, '').replace('</body>', `<script>${themeJs}</script></body>`);
   const win = new JSDOM(html, {
     url: SITE + p, runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w: any) {
@@ -103,7 +106,7 @@ async function run(p: string, saved: string[] = []) {
 }
 const settle = () => new Promise((r) => setTimeout(r, 300));
 
-test('首页筛选后脚本画的卡片：封面 alt 是本语言 cover_alt + 游戏名（游戏名含引号、&、$& 也原样）', { skip }, async () => {
+test('首页筛选后脚本画的卡片：封面 alt 是本语言 cover_alt + 游戏名（游戏名含引号、&、$& 也原样）', async () => {
   for (const p of ['/', '/ja']) {
     const l = langOf(p);
     const { win, doc, errors } = await run(p);
@@ -123,8 +126,8 @@ test('首页筛选后脚本画的卡片：封面 alt 是本语言 cover_alt + �
   }
 });
 
-test('收藏抽屉的小图：alt 是本语言 cover_alt + 游戏名，aria-hidden（和游戏名同一个链接，读屏只念一次）', { skip }, async () => {
-  for (const p of ['/', '/ja/games/due-shift']) {
+test('收藏抽屉的小图：alt 是本语言 cover_alt + 游戏名，aria-hidden（和游戏名同一个链接，读屏只念一次）', async () => {
+  for (const p of ['/', '/ja']) {
     const l = langOf(p);
     const ids = (JSON.parse(read(join(site, `data/catalog/${l}.json`))).value as { id: string; on?: 1 }[]);
     const tricky = ids.find((g) => g.on)!.id;
@@ -145,7 +148,7 @@ test('收藏抽屉的小图：alt 是本语言 cover_alt + 游戏名，aria-hidd
 });
 
 // 隔离样例：复制生成器和主题到临时目录，加一款名字含引号、&、$& 的游戏再生成、渲染，不碰真实文件
-test('生成的静态卡片：游戏名含引号、&、$& 时封面 alt 原样（gen/build.ts 的替换用回调）', { skip }, async () => {
+test('生成的静态卡片：游戏名含引号、&、$& 时封面 alt 原样（gen/build.ts 的替换用回调；有引擎时再渲染成网页核对）', async () => {
   const tmp = mkdtempSync(join(tmpdir(), 'neko-alt-'));
   try {
     symlinkSync(join(root, '..', 'gefeisites-sites'), join(tmp, 'gefeisites-sites'));
@@ -165,6 +168,10 @@ test('生成的静态卡片：游戏名含引号、&、$& 时封面 alt 原样�
     writeFileSync(join(out, 'gen/covers.json'), JSON.stringify(cv));
     const r = spawnSync(process.execPath, [join(out, 'gen/build.ts')], { encoding: 'utf8' });
     assert.equal(r.status, 0, r.stderr);
+    const data = (parsePage(read(join(out, 'pages/new.md'))).meta as { content: { cards: { title: string; alt?: string }[] } }).content.cards.find((c) => c.title === TRICKY);
+    assert.ok(data, 'pages/new.md 里找不到样例游戏的卡片');
+    assert.equal(data.alt, altOf('en', TRICKY), 'gen/build.ts 的 coverAlt 要用回调替换（sub），游戏名里的 $& 不能被当成替换符号');
+    if (!engineAvailable) return;
     const html = (await renderSite(out)).html.get('/new')!;
     const card = [...new JSDOM(html).window.document.querySelectorAll('.card')].find((c) => c.querySelector('.card-title span')?.textContent === TRICKY);
     assert.ok(card, '/new 里找不到样例游戏的卡片');
@@ -172,4 +179,39 @@ test('生成的静态卡片：游戏名含引号、&、$& 时封面 alt 原样�
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }
+});
+
+// 不装引擎也能跑：模板里封面图写的 alt、pages/ 页面数据里的 alt 字段
+test('模板和 pages/ 页面数据：每张封面都带「本语言 cover_alt + 游戏名」', () => {
+  const tpl = (f: string) => read(join(site, 'theme', f));
+  const need: [string, RegExp, string][] = [
+    ['partials/card.html', /<img[^>]*src="\{\{ c\.cover \}\}" alt="\{\{ c\.alt \}\}"/, '卡片封面要写 alt="{{ c.alt }}"'],
+    ['partials/related.html', /<img src="\{\{ r\.cover \}\}" alt="\{\{ r\.alt \}\}" aria-hidden="true"/, '侧栏缩略图要写 alt="{{ r.alt }}" aria-hidden="true"'],
+    ['detail.html', /<img src="\{\{ content\.g\.cover \}\}" alt="\{\{ content\.cover_alt \}\}"/, '外链详情页大图要写 alt="{{ content.cover_alt }}"'],
+    ['game.html', /<img src="\{\{ game\.cover_url \}\}" alt="\{\{ content\.cover_alt \}\}"/, '播放器封面要写 alt="{{ content.cover_alt }}"'],
+    ['directory.html', /data-tb="[^"]*"[^>]*data-t-alt="\{\{ content\.ui\.cover_alt \}\}"/, '首页工具条 [data-tb] 要带 data-t-alt="{{ content.ui.cover_alt }}"（脚本画卡片时读它）'],
+    ['partials/header.html', /<template data-sv[^>]*data-t-alt="\{\{ content\.ui\.cover_alt \}\}"/, '收藏抽屉模板要带 data-t-alt="{{ content.ui.cover_alt }}"（脚本画小图时读它）'],
+  ];
+  for (const [f, re, msg] of need) assert.match(tpl(f), re, `theme/${f}：${msg}`);
+  const bad: string[] = [];
+  const count = { cards: 0, related: 0, detail: 0 };
+  for (const f of readdirSync(join(site, 'pages'), { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md'))) {
+    const path = pagePath(f), l = langOf(path);
+    const c = (parsePage(read(join(site, 'pages', f))).meta as { content?: Record<string, any> }).content ?? {};
+    if (c.ui && c.ui.cover_alt !== ui[l]!.cover_alt) bad.push(`${path}：content.ui.cover_alt 应为 ${ui[l]!.cover_alt}（页头抽屉和首页工具条的 data-t-alt 读它）`);
+    for (const x of (c.cards ?? []) as { title: string; cover?: string; alt?: string }[]) if (x.cover) { count.cards++; if (x.alt !== altOf(l, x.title)) bad.push(`${path} 卡片 ${x.cover}：alt 是 ${JSON.stringify(x.alt)}，应为 ${JSON.stringify(altOf(l, x.title))}（gen/build.ts 的 card() 写 alt: coverAlt(e, l)）`); }
+    for (const x of (c.related ?? []) as { title: string; cover?: string; alt?: string }[]) if (x.cover) { count.related++; if (x.alt !== altOf(l, x.title)) bad.push(`${path} 更多游戏 ${x.cover}：alt 是 ${JSON.stringify(x.alt)}，应为 ${JSON.stringify(altOf(l, x.title))}（gen/build.ts 的 related 写 alt: coverAlt(x, l)）`); }
+    if (c.g?.title && c.cover_alt !== undefined) { count.detail++; if (c.cover_alt !== altOf(l, c.g.title)) bad.push(`${path}：content.cover_alt 是 ${JSON.stringify(c.cover_alt)}，应为 ${JSON.stringify(altOf(l, c.g.title))}`); }
+  }
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} 处封面 alt 不对`);
+  assert.ok(count.cards > 1000 && count.related > 1000 && count.detail > 200, `页面数据里检查到的封面太少：${JSON.stringify(count)}，检查 pages/ 是否生成、字段名是否改了`);
+});
+
+// 不装引擎时用的首页样例要和当前主题一致：有引擎时拿刚渲染的首页比对脚本读的那几处属性
+test('首页样例 test/fixtures/cover-alt/ 和当前渲染一致（工具条、收藏抽屉模板的属性），不一致就运行 node test/fixtures/cover-alt/make.ts 重新生成', { skip }, () => {
+  const attrs = (html: string) => {
+    const d = new JSDOM(html).window.document;
+    return ['[data-tb]', 'template[data-sv]'].map((q) => [...d.querySelector(q)!.attributes].map((a) => `${a.name}=${a.value}`).join(' '));
+  };
+  for (const p of ['/', '/ja']) assert.deepEqual(attrs(read(join(FIX, p === '/' ? 'en.html' : 'ja.html'))), attrs(rendered!.html.get(p)!), `${p} 的样例过期了：设好 GEFEISITES_ENGINE 后运行 node test/fixtures/cover-alt/make.ts`);
 });
