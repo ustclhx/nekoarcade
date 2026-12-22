@@ -26,7 +26,7 @@
   <h1>{{#if content.h1_head}}<span class="h1-head">{{ content.h1_head }}</span>{{ content.h1_tail }}{{else}}{{ content.h1 }}{{/if}}</h1>
   <p class="lead">{{ content.lead }}</p>
 </section>{{/if}}
-{{#if content.tools}}<section class="wrap tbs" aria-labelledby="tb-h" data-tb="{{ content.tools.src }}" data-t-count="{{ content.tools.count }}" data-t-count-one="{{ content.tools.count_one }}" data-t-on="{{ content.tools.tag_on }}" data-t-off="{{ content.tools.tag_off }}" data-t-off-sr="{{ content.tools.tag_off_sr }}" data-t-phone="{{ content.tools.tag_phone }}" data-t-score="{{ content.tools.score_title }}">
+{{#if content.tools}}<section class="wrap tbs" aria-labelledby="tb-h" data-tb="{{ content.tools.src }}" data-t-count="{{ content.tools.count }}" data-t-count-one="{{ content.tools.count_one }}" data-t-on="{{ content.tools.tag_on }}" data-t-off="{{ content.tools.tag_off }}" data-t-off-sr="{{ content.tools.tag_off_sr }}" data-t-phone="{{ content.tools.tag_phone }}" data-t-score="{{ content.tools.score_title }}" data-t-alt="{{ content.ui.cover_alt }}">
   <h2 class="sr" id="tb-h">{{ content.models_h2 }}</h2>
   <div class="tb">
     <div class="tb-q"><label class="sr" for="tb-q">{{ content.tools.search_label }}</label><span class="tb-in"><svg class="tb-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="tb-q" type="search" placeholder="{{ content.tools.search }}" autocomplete="off" enterkeyhint="done" data-q><button type="button" class="tb-x" data-clear aria-label="{{ content.tools.clear }}" hidden>×</button></span><button type="button" class="tb-done" data-done>{{ content.tools.done }}</button></div>

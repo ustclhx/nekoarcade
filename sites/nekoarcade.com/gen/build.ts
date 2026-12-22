@@ -153,9 +153,11 @@ entries.sort((a, b) => a.r.added.localeCompare(b.r.added) || a.id.localeCompare(
 // 没试玩、又没有任何玩家评论或评分的，只能说「来自作者原帖」，不能写「作者和玩家」
 const hasPlayerVoice = (p: Entry['p']) => (p.community?.comments_count ?? 0) > 0 || (p.community?.rating_count ?? 0) > 0;
 const href = (e: Entry, l: Lang) => (e.r.detail ? `${PREFIX[l]}/games/${e.id}` : e.p.url);
+// 封面图的替代文字：游戏名 + 封面说明（ui.json 的 cover_alt，详情页封面同一句）
+const coverAlt = (e: Entry, l: Lang) => ui[l].cover_alt.replace('{t}', e.p.title);
 const card = (e: Entry, l: Lang) => ({
   no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : hasPlayerVoice(e.p) ? ui[l].basis_collected : ui[l].basis_author,
-  cover: cardCoverOf(e.id), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p, l), ext: ui[l].on_site.replace('{p}', platformName(e.p, l)), blurb: e.r.blurb[l],
+  cover: cardCoverOf(e.id), alt: coverAlt(e, l), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p, l), ext: ui[l].on_site.replace('{p}', platformName(e.p, l)), blurb: e.r.blurb[l],
   // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
   ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
   // 收藏按钮（事项 351 第 1B 批，英日）：id 给书签按钮；直接外跳的卡片点开就记进「最近开いた」（go）
@@ -459,7 +461,7 @@ for (const l of LANGS) {
       ...(/class="kg"/.test(d.body[l]) ? { key_groups: true } : {}),
       ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
       related_more: model ? { href: `${PREFIX[l]}${model.path}`, text: ui[l][`more_${model.group}`] } : { href: PREFIX[l] || '/', text: ui[l].more_all },
-      cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
+      cover_alt: coverAlt(e, l),
       // 播放区封面的真实宽高：covers.json 记了 w、h 的才传（旧条目照旧输出 630×500）
       ...(covers[e.id]?.w && covers[e.id]?.h ? { cover_w: covers[e.id]!.w, cover_h: covers[e.id]!.h } : {}),
       play_label: playLabel(e.p, l),
@@ -483,7 +485,7 @@ for (const l of LANGS) {
         // 收录表写了源码仓库的才有（作者公开源码，如 MIT）
         ...(e.p.source_url ? { source_url: e.p.source_url, source_text: ui[l].source_code.replace('{l}', e.p.license!) } : {}),
       },
-      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), href: href(x, l), external: !x.r.detail, ...(TAGGED(l) && !x.r.detail ? { go: x.id } : {}) })),
+      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), alt: coverAlt(x, l), href: href(x, l), external: !x.r.detail, ...(TAGGED(l) && !x.r.detail ? { go: x.id } : {}) })),
       // 收藏和分享（英日）：中文详情页保持原来的点赞 + 分享
       ...(TAGGED(l) ? { share: shareOf(e, l) } : {}),
     };

@@ -156,7 +156,7 @@ var NK = (function () {
   function item(g) {
     var ext = g.x ? ' target="_blank" rel="noopener" data-go="' + esc(g.id) + '"' : '', c = g.c && NK.U(g.c);
     return '<li class="sv-i" data-id="' + esc(g.id) + '"><a class="sv-a" href="' + esc(g.x ? g.h : NK.U(g.h)) + '"' + ext + '>' +
-      (c ? '<img src="' + esc(c) + '" alt="" width="60" height="46" loading="lazy" decoding="async">' : '<span class="ph"></span>') +
+      (c ? '<img src="' + esc(c) + '" alt="' + esc(T('alt').replace('{t}', g.t)) + '" width="60" height="46" loading="lazy" decoding="async">' : '<span class="ph"></span>') +
       '<span><b>' + esc(g.t) + '</b><small>' + esc(g.on ? T('on') : T('off') + ' ↗') + '</small></span></a>' +
       (tab ? '' : '<button type="button" class="bm sv-rm" data-rm="' + esc(g.id) + '" aria-label="' + esc(T('remove').replace('{t}', g.t)) + '"><span>' + BM + '</span></button>') + '</li>';
   }
@@ -315,21 +315,16 @@ var NK = (function () {
   if (!row) return;
   var placed = false;
   function fadeOnly() { row.classList.toggle('tabs-fade', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }
-  // Vibe coded 入口：样式里默认收起，这里按实际宽度量过、放得下才显示（字体加载后、窗口变化时重量）；正在看这一页时一直显示
-  var vibe = row.querySelector('.tab-vibe:not([aria-current])');
-  function fit() {
-    if (!vibe) return;
-    vibe.classList.add('tab-fit');
-    if (row.scrollWidth > row.clientWidth + 1) vibe.classList.remove('tab-fit');
-  }
+  // Vibe coded 入口：样式里默认收起（脚本没跑时首屏不露半截），脚本跑了就显示；放不下时标签栏可横滑，右边渐隐提示还有内容
+  var vibe = row.querySelector('.tab-vibe');
+  if (vibe) vibe.classList.add('tab-fit');
   function update() {
-    fit();
     var cur = row.querySelector('[aria-current]');
     var more = function () { return row.scrollLeft + row.clientWidth < row.scrollWidth - 1; };
     if (cur && !placed) {
       var r = row.getBoundingClientRect(), c = cur.getBoundingClientRect();
       if (c.left < r.left) row.scrollLeft -= r.left - c.left;
-      else if (c.right > r.right - (more() ? 28 : 0)) row.scrollLeft += c.right - (r.right - (more() ? 28 : 0));
+      else if (c.right > r.right - (more() ? 40 : 0)) row.scrollLeft += c.right - (r.right - (more() ? 40 : 0));
     }
     fadeOnly();
   }
@@ -373,7 +368,7 @@ var NK = (function () {
     g = Object.assign({}, g, { h: g.x ? g.h : U(g.h), c: g.c && U(g.c) });
     var ext = g.x ? ' target="_blank" rel="noopener" data-go="' + esc(g.id) + '"' : '';
     return '<article class="card"><a class="card-shot" href="' + esc(g.h) + '"' + ext + ' tabindex="-1" aria-hidden="true">' +
-      (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
+      (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="' + esc(T('alt').replace('{t}', g.t)) + '" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
       '</a>' + (NK.bm ? NK.bm(g) : '') + '<p class="no"><span class="px">No.' + esc(g.no) + '</span>' + (g.s ? '<b title="' + esc(T('score')) + '">' + esc(g.s) + '</b>' : '') + '</p>' +
       '<div class="card-no px">No.' + esc(g.no) + '</div>' +
       '<h3 class="card-title"><a href="' + esc(g.h) + '" title="' + esc(g.t) + '"' + ext + '><span>' + esc(g.t) + '</span>' + (g.x ? ' <span class="ext" aria-label="' + esc(g.ext) + '">↗</span>' : '') + '</a></h3>' +

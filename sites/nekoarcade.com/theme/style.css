@@ -56,17 +56,18 @@ h3{font-size:18px;font-weight:700}
 .tabs{border-top:2px solid var(--line)}
 .tabs-row{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .tabs-row::-webkit-scrollbar{display:none}
+/* 右边还有标签时渐隐，滑到最右脚本去掉 */
+.tabs-fade{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent)}
 .tabs a{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:64px;min-height:48px;padding:0 16px;font-family:var(--head);font-weight:500;font-size:16px;color:var(--ink);text-decoration:none;border-bottom:4px solid transparent;white-space:nowrap}
 .tabs a{position:relative}
 @media (max-width:639px){
   .tab-long{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .tabs-row{gap:0}
-  .tabs-row.tabs-fade{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
   .tabs a{min-width:44px;padding:0 8px;font-size:14px}
   .h1-head{display:block}
 }
 .tabs a[aria-current]{border-bottom-color:var(--accent);color:var(--accent)}
-/* Vibe coded 入口默认收起：主题脚本量过宽度、放得下才加 .tab-fit 显示；脚本没跑时首屏不会露出半截。当前页不收 */
+/* Vibe coded 入口默认收起，脚本加 .tab-fit 才显示：脚本没跑时首屏不露半截。当前页不收 */
 .tabs a.tab-vibe:not([aria-current]):not(.tab-fit){display:none}
 
 /* intro */

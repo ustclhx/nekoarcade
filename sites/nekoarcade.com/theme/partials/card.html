@@ -1,6 +1,6 @@
 <article class="card">
   <a class="card-shot" href="{{ c.href }}"{{#if c.external}} target="_blank" rel="noopener"{{/if}}{{#if c.go}} data-go="{{ c.go }}"{{/if}} tabindex="-1" aria-hidden="true">
-    {{#if c.cover}}<img{{#if c.cover_pos}} class="pos-{{ c.cover_pos }}"{{/if}} src="{{ c.cover }}" alt="" width="630" height="500" loading="lazy" decoding="async">{{else}}<span class="ph"><span class="ph-no">No.{{ c.no }}</span><span class="ph-t">{{ c.title }}</span></span>{{/if}}
+    {{#if c.cover}}<img{{#if c.cover_pos}} class="pos-{{ c.cover_pos }}"{{/if}} src="{{ c.cover }}" alt="{{ c.alt }}" width="630" height="500" loading="lazy" decoding="async">{{else}}<span class="ph"><span class="ph-no">No.{{ c.no }}</span><span class="ph-t">{{ c.title }}</span></span>{{/if}}
   </a>{{#if c.id}}<button type="button" class="bm" data-save="{{ c.id }}" aria-pressed="false" aria-label="{{ c.save }}"><span>{{> partials/bm}}</span></button>{{/if}}
   <p class="no"><span class="px">No.{{ c.no }}</span>{{#if c.score}}<b title="{{ content.ui.score_title }}">{{ c.score }}</b>{{/if}}</p>
   <div class="card-no px">No.{{ c.no }}</div>

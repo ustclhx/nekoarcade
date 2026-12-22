@@ -66,7 +66,7 @@
       "c_empty": "No comments yet.",
       "c_owner": "Owner",
       "c_reply": "Reply",
-      "basis_played": "Played and scored by us",
+      "basis_played": "Played & rated",
       "basis_collected": "From author & players",
       "basis_author": "From the author's post",
       "basis_collected_short": "not scored yet",

@@ -392,7 +392,7 @@ test('专题链接：全名的后半段（带前导空格）不能直接放在 f
   }
 });
 
-test('页头 Vibe coded 入口：不运行脚本时，非当前页默认收起（脚本量过宽度才显示），当前页照常显示', { skip }, () => {
+test('页头 Vibe coded 入口：不运行脚本时，非当前页默认收起（脚本跑了才显示，放不下时横滑加右侧渐隐），当前页照常显示', { skip }, () => {
   const css = read(join(site, 'theme/style.css'));
   for (const p of ['/', '/ja', '/new', '/ja/games/due-shift', '/vibe-coded-games', '/ja/vibe-coded-games']) {
     // 引擎把 style.css 内联进网页；按访客浏览器不跑脚本时的样子算样式
@@ -402,7 +402,7 @@ test('页头 Vibe coded 入口：不运行脚本时，非当前页默认收起�
     assert.ok(a, `${p} 页头没有 Vibe coded 入口`);
     const current = a.hasAttribute('aria-current');
     assert.equal(current, /vibe-coded-games$/.test(p), p);
-    assert.equal(win.getComputedStyle(a).display === 'none', !current, `${p}：Vibe coded 入口${current ? '是当前页，要照常显示' : '不是当前页，脚本量过宽度之前要收起（style.css 的 .tab-vibe:not(.tab-fit)）'}`);
+    assert.equal(win.getComputedStyle(a).display === 'none', !current, `${p}：Vibe coded 入口${current ? '是当前页，要照常显示' : '不是当前页，脚本跑之前要收起（style.css 的 .tab-vibe:not(.tab-fit)）'}`);
     win.close();
   }
 });

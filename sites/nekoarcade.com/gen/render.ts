@@ -38,7 +38,7 @@ async function loadEngine() {
     },
     load(url, context, next) {
       if (url.startsWith(src) && /\.tsx?$/.test(url)) {
-        const source = ts.transpileModule(readFileSync(new URL(url), 'utf8'), { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ESNext, jsx: ts.JsxEmit.ReactJSX } }).outputText;
+        const source = ts.transpileModule(readFileSync(new URL(url), 'utf8'), { fileName: new URL(url).pathname, compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ESNext, jsx: ts.JsxEmit.ReactJSX } }).outputText;
         return { format: 'module', source, shortCircuit: true };
       }
       return next(url, context);
