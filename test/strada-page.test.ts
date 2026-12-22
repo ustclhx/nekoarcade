@@ -151,8 +151,10 @@ test('渲染后：三语页绑上引擎游戏编号，播放器地址是名单�
   assert.equal(attr(all(bar, (e) => e.tagName === 'a')[0]!, 'class'), 'btn-line', '其他站内玩详情页的「原页面」按钮不变');
 });
 
-// 原有 17 款站内玩游戏的三语详情页：除了共用侧栏「更多游戏」（按分数取前 6，会随新卡变），网页输出和 main（b6e0e3d）逐字节一致。
-// 对照表 test/fixtures/onsite-detail-main.json 记的是去掉 <aside class="related"> 之后整页 HTML 的 sha256 前 16 位
+// 原有 17 款站内玩游戏的三语详情页：除了共用侧栏「更多游戏」（按分数取前 6，会随新卡变），网页输出和对照表逐字节一致。
+// 对照表 test/fixtures/onsite-detail-main.json 记的是去掉 <aside class="related"> 之后整页 HTML 的 sha256 前 16 位。
+// 2026-12-22 刷新（PR #48）：原表按 main b6e0e3d 和当时的引擎生成，引擎更新到 78770c1 后 main 上已对不上；PR #48 又有获准的共用主题改动
+// （页头标签栏渐隐、收藏抽屉模板 data-t-alt、内联的 style.css）。按引擎 78770c1 + PR #48 重新生成，之后其他改动影响这些页面仍会报错
 test('原有 17 款站内玩详情页：去掉「更多游戏」侧栏后，三语网页输出和 main 逐字节一致', { skip }, () => {
   const want = JSON.parse(read(join(import.meta.dirname, 'fixtures/onsite-detail-main.json'))) as Record<string, string>;
   assert.equal(Object.keys(want).length, 51);

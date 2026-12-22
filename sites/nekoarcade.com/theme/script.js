@@ -57,7 +57,9 @@ var NK = (function () {
     if (bad) bad.focus();
     return !bad;
   }
-  return { load: load, drop: function (src) { delete cache[src]; }, esc: esc, U: U, check: check };
+  // 文案里的 {t} 换成游戏名：用回调，游戏名里的 $& 之类不被当成替换符号
+  function tt(s, t) { return String(s).replace('{t}', function () { return t; }); }
+  return { load: load, drop: function (src) { delete cache[src]; }, esc: esc, U: U, check: check, tt: tt };
 })();
 // 收藏和最近打开（事项 351 第 1B 批，英日；中文页没有抽屉模板，这段不跑）：只存在这个浏览器的 localStorage，不发请求、不进网址。
 // 只记「点开始玩站内游戏」和「点外链去玩」（带 data-go 的按钮和链接），单纯打开详情页不记；外站游戏只说「打开过」。
@@ -132,7 +134,7 @@ var NK = (function () {
   }
   NK.has = function (id) { return get(KS).indexOf(id) >= 0; };
   NK.paint = paint;
-  NK.bm = function (g) { return '<button type="button" class="bm" data-save="' + esc(g.id) + '" aria-pressed="' + NK.has(g.id) + '" aria-label="' + esc(T('card').replace('{t}', g.t)) + '"><span>' + BM + '</span></button>'; };
+  NK.bm = function (g) { return '<button type="button" class="bm" data-save="' + esc(g.id) + '" aria-pressed="' + NK.has(g.id) + '" aria-label="' + esc(NK.tt(T('card'), g.t)) + '"><span>' + BM + '</span></button>'; };
   d.addEventListener('click', function (e) {
     var t = e.target.nodeType === 1 ? e.target : e.target.parentElement;
     var b = t && t.closest('[data-save]');
@@ -156,9 +158,9 @@ var NK = (function () {
   function item(g) {
     var ext = g.x ? ' target="_blank" rel="noopener" data-go="' + esc(g.id) + '"' : '', c = g.c && NK.U(g.c);
     return '<li class="sv-i" data-id="' + esc(g.id) + '"><a class="sv-a" href="' + esc(g.x ? g.h : NK.U(g.h)) + '"' + ext + '>' +
-      (c ? '<img src="' + esc(c) + '" alt="' + esc(T('alt').replace('{t}', g.t)) + '" width="60" height="46" loading="lazy" decoding="async">' : '<span class="ph"></span>') +
+      (c ? '<img src="' + esc(c) + '" alt="' + esc(NK.tt(T('alt'), g.t)) + '" aria-hidden="true" width="60" height="46" loading="lazy" decoding="async">' : '<span class="ph"></span>') +
       '<span><b>' + esc(g.t) + '</b><small>' + esc(g.on ? T('on') : T('off') + ' ↗') + '</small></span></a>' +
-      (tab ? '' : '<button type="button" class="bm sv-rm" data-rm="' + esc(g.id) + '" aria-label="' + esc(T('remove').replace('{t}', g.t)) + '"><span>' + BM + '</span></button>') + '</li>';
+      (tab ? '' : '<button type="button" class="bm sv-rm" data-rm="' + esc(g.id) + '" aria-label="' + esc(NK.tt(T('remove'), g.t)) + '"><span>' + BM + '</span></button>') + '</li>';
   }
   function render() {
     var ids = get(tab ? KR : KS), ns = get(KS).length, panel = dlg.querySelectorAll('[role=tabpanel]')[tab];
@@ -314,6 +316,8 @@ var NK = (function () {
   var row = document.querySelector('.tabs-row');
   if (!row) return;
   var placed = false;
+  // 渐隐宽度和样式里的遮罩一致：中文 28，英日 40
+  var F = row.matches(':lang(zh)') ? 28 : 40;
   function fadeOnly() { row.classList.toggle('tabs-fade', row.scrollLeft + row.clientWidth < row.scrollWidth - 1); }
   // Vibe coded 入口：样式里默认收起（脚本没跑时首屏不露半截），脚本跑了就显示；放不下时标签栏可横滑，右边渐隐提示还有内容
   var vibe = row.querySelector('.tab-vibe');
@@ -324,7 +328,7 @@ var NK = (function () {
     if (cur && !placed) {
       var r = row.getBoundingClientRect(), c = cur.getBoundingClientRect();
       if (c.left < r.left) row.scrollLeft -= r.left - c.left;
-      else if (c.right > r.right - (more() ? 40 : 0)) row.scrollLeft += c.right - (r.right - (more() ? 40 : 0));
+      else if (c.right > r.right - (more() ? F : 0)) row.scrollLeft += c.right - (r.right - (more() ? F : 0));
     }
     fadeOnly();
   }
@@ -368,7 +372,7 @@ var NK = (function () {
     g = Object.assign({}, g, { h: g.x ? g.h : U(g.h), c: g.c && U(g.c) });
     var ext = g.x ? ' target="_blank" rel="noopener" data-go="' + esc(g.id) + '"' : '';
     return '<article class="card"><a class="card-shot" href="' + esc(g.h) + '"' + ext + ' tabindex="-1" aria-hidden="true">' +
-      (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="' + esc(T('alt').replace('{t}', g.t)) + '" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
+      (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="' + esc(NK.tt(T('alt'), g.t)) + '" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
       '</a>' + (NK.bm ? NK.bm(g) : '') + '<p class="no"><span class="px">No.' + esc(g.no) + '</span>' + (g.s ? '<b title="' + esc(T('score')) + '">' + esc(g.s) + '</b>' : '') + '</p>' +
       '<div class="card-no px">No.' + esc(g.no) + '</div>' +
       '<h3 class="card-title"><a href="' + esc(g.h) + '" title="' + esc(g.t) + '"' + ext + '><span>' + esc(g.t) + '</span>' + (g.x ? ' <span class="ext" aria-label="' + esc(g.ext) + '">↗</span>' : '') + '</a></h3>' +

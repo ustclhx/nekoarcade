@@ -1,45 +1,175 @@
-// 游戏封面图都要有替代文字（Bing 网址检查报首页 47 张图缺 alt）：卡片、「更多游戏」侧栏、详情页封面，模板渲染的和主题脚本画的都一样，
-// 写 gen/ui.json 的 cover_alt（{t} 换成游戏名）。纯装饰的图标、占位图仍是 alt=""。
+// 游戏封面图都要有替代文字（Bing 网址检查报首页 47 张图缺 alt）：卡片（含翻页）、「更多游戏」侧栏、外链详情页大图、站内玩播放器封面，
+// 模板渲染的和主题脚本画的（首页筛选、收藏抽屉）都写 gen/ui.json 的 cover_alt（{t} 换成游戏名）。站标这类装饰图仍是 alt=""。
+// 侧栏和抽屉的缩略图和游戏名在同一个链接里：缩略图 aria-hidden，读屏只念一次游戏名。
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync, appendFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { test } from 'node:test';
-import { engineAvailable, engineDir, renderSite, tagsOf } from '../sites/nekoarcade.com/gen/render.ts';
+import { JSDOM, VirtualConsole } from 'jsdom';
+import { pagePath, parsePage } from '../../gefeisites-sites/scripts/lib/layout.ts';
+import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
 
-const site = join(import.meta.dirname, '..', 'sites/nekoarcade.com');
-const read = (f: string) => readFileSync(join(site, f), 'utf8');
-const covers = JSON.parse(read('gen/covers.json')) as Record<string, { src: string; card?: string }>;
+const root = join(import.meta.dirname, '..');
+const site = join(root, 'sites/nekoarcade.com');
+const read = (f: string) => readFileSync(f, 'utf8');
+const SITE = 'https://nekoarcade.com';
+const ui = JSON.parse(read(join(site, 'gen/ui.json'))) as Record<string, Record<string, string>>;
+const covers = JSON.parse(read(join(site, 'gen/covers.json'))) as Record<string, { src: string; card?: string }>;
 const coverSrc = new Set(Object.values(covers).flatMap((c) => [c.src, c.card].filter(Boolean) as string[]));
-const ui = JSON.parse(read('gen/ui.json')) as Record<string, Record<string, string>>;
+const langOf = (p: string) => (p.startsWith('/ja') ? 'ja' : p.startsWith('/zh') ? 'zh' : 'en');
+const altOf = (l: string, t: string) => ui[l]!.cover_alt!.split('{t}').join(t);
+// 含引号、&、$& 的游戏名：替换文案时不能被当成特殊符号，写进属性也要原样还原
+const TRICKY = `Pr48 "Quote" & $& 'Tick'`;
 
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
-const rendered = engineAvailable ? await renderSite(site) : undefined;
+// 和 test/strada-page.test.ts 一样装上引擎的游戏模块，站内玩详情页才渲染出播放器封面（theme/game.html）；先渲染一次让引擎的加载钩子注册上
+const rendered = engineAvailable ? await (async () => { await renderSite(site); await import(pathToFileURL(join(engineDir, 'src/types/game/index.ts')).href); return renderSite(site); })() : undefined;
+const titleOf = new Map(readdirSync(join(site, 'pages'), { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md'))
+  .map((f) => [pagePath(f), (parsePage(read(join(site, 'pages', f))).meta as { content?: { g?: { title?: string } } }).content?.g?.title]));
 
-test('渲染后的每一页：游戏封面图（卡片、更多游戏、详情页封面）的 alt 都不为空', { skip }, () => {
+// 每张封面图归到一个位置，按位置算它该写的 alt
+type Kind = 'card' | 'card-page' | 'related' | 'detail' | 'player';
+const WHERE: Record<Kind, string> = {
+  card: 'theme/partials/card.html（alt="{{ c.alt }}"，gen/build.ts 的 coverAlt）',
+  'card-page': '翻页里的卡片 theme/partials/card.html（alt="{{ c.alt }}"）',
+  related: 'theme/partials/related.html（alt="{{ r.alt }}" aria-hidden="true"）',
+  detail: 'theme/detail.html 的 .outshot（alt="{{ content.cover_alt }}"）',
+  player: 'theme/game.html 的 [data-gf-cover]（alt="{{ content.cover_alt }}"）',
+};
+function coverImgs(path: string, doc: Document) {
+  const out: { kind: Kind | 'unknown'; img: Element; want?: string }[] = [];
+  const l = langOf(path);
+  for (const img of doc.querySelectorAll('img')) {
+    if (!coverSrc.has(img.getAttribute('src') ?? '')) continue;
+    const card = img.closest('.card'), rel = img.closest('a.rel');
+    if (card && img.closest('.card-shot')) out.push({ kind: /\/page\/\d+$/.test(path) ? 'card-page' : 'card', img, want: altOf(l, card.querySelector('.card-title span')!.textContent!) });
+    else if (rel) out.push({ kind: 'related', img, want: altOf(l, rel.querySelector('b')!.textContent!) });
+    else if (img.closest('a.outshot')) out.push({ kind: 'detail', img, want: altOf(l, titleOf.get(path)!) });
+    else if (img.closest('[data-gf-cover]')) out.push({ kind: 'player', img, want: altOf(l, titleOf.get(path)!) });
+    else out.push({ kind: 'unknown', img });
+  }
+  return out;
+}
+
+test('渲染后的每一页：卡片、翻页卡片、更多游戏、详情大图、播放器封面的 alt 都是「本语言 cover_alt + 游戏名」', { skip }, () => {
+  const count: Record<string, number> = {};
   const bad: string[] = [];
-  let seen = 0;
   for (const [path, html] of rendered!.html) {
-    for (const img of tagsOf(html, ['img']).filter((t) => coverSrc.has(t.attrs.src ?? ''))) {
-      seen++;
-      if (!(img.attrs.alt ?? '').trim()) bad.push(`${path} 的 ${img.attrs.src}`);
+    const doc = new JSDOM(html).window.document;
+    for (const { kind, img, want } of coverImgs(path, doc)) {
+      count[kind] = (count[kind] ?? 0) + 1;
+      const src = img.getAttribute('src'), alt = img.getAttribute('alt');
+      if (kind === 'unknown') bad.push(`${path} 的 ${src}：认不出是哪类封面（不在 .card-shot、a.rel、a.outshot、[data-gf-cover] 里），新位置要写 cover_alt 并加进本测试`);
+      else if (alt !== want) bad.push(`${path} 的 ${src}：alt 是 ${JSON.stringify(alt)}，应为 ${JSON.stringify(want)}。改 ${WHERE[kind]}`);
+      else if (kind === 'related' && img.getAttribute('aria-hidden') !== 'true') bad.push(`${path} 的 ${src}：侧栏缩略图和游戏名在同一个链接里，要加 aria-hidden="true"（${WHERE.related}）`);
     }
   }
-  assert.ok(seen > 1000, `只找到 ${seen} 张封面图，检查是否认错了封面地址（gen/covers.json 的 src、card）`);
-  assert.deepEqual(bad, [], `这些封面图 alt 是空的：卡片在 theme/partials/card.html 写 alt="{{ c.alt }}"，侧栏在 theme/partials/related.html 写 alt="{{ r.alt }}"，详情页在 detail.html 写 content.cover_alt；值由 gen/build.ts 的 coverAlt 按 gen/ui.json 的 cover_alt 生成`);
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} 张封面图不对`);
+  // 每类都要真的检查到：模板换了结构、播放器模块没装上时这里会先报
+  const min: Record<Kind, number> = { card: 450, 'card-page': 600, related: 1100, detail: 140, player: 45 };
+  for (const [k, n] of Object.entries(min)) assert.ok((count[k] ?? 0) >= n, `${WHERE[k as Kind]}：只检查到 ${count[k] ?? 0} 张，至少应有 ${n} 张，检查页面结构或游戏模块是否装上`);
 });
 
-test('主题脚本画的卡片和收藏抽屉小图：alt 用页面带过去的 cover_alt（data-t-alt），不写死空字符串', () => {
-  const js = read('theme/script.js');
-  const imgs = [...js.matchAll(/'<img[^\n]*?width="(\d+)"/g)].map((m) => m[0]);
-  assert.ok(imgs.length >= 2, 'theme/script.js 里找不到画卡片、抽屉小图的 <img>');
-  for (const s of imgs) assert.match(s, /alt="' \+ esc\(T\('alt'\)\.replace\('\{t\}', g\.t\)\)/, `theme/script.js 里的封面 <img> 要写 alt="' + esc(T('alt').replace('{t}', g.t)) + '"：${s.slice(0, 80)}`);
+// 模拟浏览器跑首页筛选和收藏抽屉（主题脚本换成本地这份；索引用本地 data/catalog，第一款换成 TRICKY 名字）
+const themeJs = read(join(site, 'theme/script.js'));
+async function run(p: string, saved: string[] = []) {
+  const errors: string[] = [];
+  const vc = new VirtualConsole();
+  vc.on('jsdomError', (e) => errors.push(String(e.message)));
+  const html = rendered!.html.get(p)!.replace(/<script defer src="\/_s\/local\.js"><\/script>/, '').replace('</body>', `<script>${themeJs}</script></body>`);
+  const win = new JSDOM(html, {
+    url: SITE + p, runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
+    beforeParse(w: any) {
+      w.localStorage.setItem('neko:saved', JSON.stringify(saved));
+      Object.assign(w, {
+        matchMedia: () => ({ matches: false, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} }),
+        fetch: async (u: unknown) => {
+          const l = /\/ja$/.test(String(u)) ? 'ja' : 'en';
+          const j = JSON.parse(read(join(site, `data/catalog/${l}.json`))) as { value: { id: string; t: string; on?: 1 }[] };
+          j.value.find((g) => g.on)!.t = TRICKY;
+          return new Response(JSON.stringify(j), { headers: { 'content-type': 'application/json' } });
+        },
+      });
+      w.HTMLDialogElement.prototype.showModal = function (this: any) { this.setAttribute('open', ''); };
+      w.HTMLDialogElement.prototype.close = function (this: any) { this.removeAttribute('open'); };
+    },
+  }).window as any;
+  if (win.document.readyState !== 'complete') await new Promise((r) => win.addEventListener('load', r));
+  await new Promise((r) => setTimeout(r, 60));
+  return { win, doc: win.document as Document, errors };
+}
+const settle = () => new Promise((r) => setTimeout(r, 300));
+
+test('首页筛选后脚本画的卡片：封面 alt 是本语言 cover_alt + 游戏名（游戏名含引号、&、$& 也原样）', { skip }, async () => {
+  for (const p of ['/', '/ja']) {
+    const l = langOf(p);
+    const { win, doc, errors } = await run(p);
+    (doc.querySelector('[data-f=on]') as HTMLButtonElement).click();
+    await settle();
+    const cards = [...doc.querySelectorAll('.grid .card')];
+    assert.ok(cards.length > 5, `${p} 筛选后没有画出卡片`);
+    for (const c of cards) {
+      const img = c.querySelector('.card-shot img');
+      if (!img) continue;
+      const t = c.querySelector('.card-title span')!.textContent!;
+      assert.equal(img.getAttribute('alt'), altOf(l, t), `${p} 筛选后 ${img.getAttribute('src')} 的 alt 不对：theme/script.js 的 card() 要写 NK.tt(T('alt'), g.t)，页面的 [data-tb] 要带 data-t-alt（theme/directory.html）`);
+    }
+    assert.ok(cards.some((c) => c.querySelector('.card-shot img')?.getAttribute('alt') === altOf(l, TRICKY)), `${p} 含 $& 的游戏名没有原样进 alt：替换要用回调（NK.tt）`);
+    assert.deepEqual(errors, [], `${p} 脚本报错`);
+    win.close();
+  }
 });
 
-test('渲染后的首页工具条和收藏抽屉模板带 data-t-alt（本语言的 cover_alt），脚本画卡片时才有 alt', { skip }, () => {
-  // 脚本从 [data-tb]（首页工具条）和 template[data-sv]（收藏抽屉）读 data-t-alt；读不到就是空 alt
-  for (const [path, html] of rendered!.html) {
-    const l = path.startsWith('/ja') ? 'ja' : path.startsWith('/zh') ? 'zh' : 'en';
-    for (const t of tagsOf(html).filter((t) => 'data-tb' in t.attrs || 'data-sv' in t.attrs))
-      assert.equal(t.attrs['data-t-alt'], ui[l]!.cover_alt, `${path} 的 <${t.name}${'data-tb' in t.attrs ? ' data-tb' : ' data-sv'}> 要带 data-t-alt="{{ content.ui.cover_alt }}"（theme/directory.html、theme/partials/header.html）`);
+test('收藏抽屉的小图：alt 是本语言 cover_alt + 游戏名，aria-hidden（和游戏名同一个链接，读屏只念一次）', { skip }, async () => {
+  for (const p of ['/', '/ja/games/due-shift']) {
+    const l = langOf(p);
+    const ids = (JSON.parse(read(join(site, `data/catalog/${l}.json`))).value as { id: string; on?: 1 }[]);
+    const tricky = ids.find((g) => g.on)!.id;
+    const { win, doc, errors } = await run(p, [tricky, 'due-shift', 'swingverse']);
+    (doc.querySelector('[data-sv-open]') as HTMLButtonElement).click();
+    await settle();
+    const items = [...doc.querySelectorAll('#sv-p0 li')];
+    assert.equal(items.length, 3, `${p} 抽屉里应有 3 款`);
+    for (const li of items) {
+      const img = li.querySelector('img')!, t = li.querySelector('b')!.textContent!;
+      assert.equal(img.getAttribute('alt'), altOf(l, t), `${p} 抽屉小图 ${img.getAttribute('src')} 的 alt 不对：theme/script.js 的 item() 要写 NK.tt(T('alt'), g.t)，template[data-sv] 要带 data-t-alt（theme/partials/header.html）`);
+      assert.equal(img.getAttribute('aria-hidden'), 'true', `${p} 抽屉小图要 aria-hidden="true"：和游戏名在同一个链接里`);
+    }
+    assert.equal(items[0]!.querySelector('img')!.getAttribute('alt'), altOf(l, TRICKY), `${p} 含 $& 的游戏名没有原样进抽屉小图 alt：替换要用回调（NK.tt）`);
+    assert.deepEqual(errors, [], `${p} 脚本报错`);
+    win.close();
+  }
+});
+
+// 隔离样例：复制生成器和主题到临时目录，加一款名字含引号、&、$& 的游戏再生成、渲染，不碰真实文件
+test('生成的静态卡片：游戏名含引号、&、$& 时封面 alt 原样（gen/build.ts 的替换用回调）', { skip }, async () => {
+  const tmp = mkdtempSync(join(tmpdir(), 'neko-alt-'));
+  try {
+    symlinkSync(join(root, '..', 'gefeisites-sites'), join(tmp, 'gefeisites-sites'));
+    const repo = join(tmp, 'r'), out = join(repo, 'sites/nekoarcade.com');
+    cpSync(join(root, 'catalog'), join(repo, 'catalog'), { recursive: true });
+    cpSync(site, out, { recursive: true, filter: (f) => !f.startsWith(join(site, 'pages')) });
+    writeFileSync(join(out, 'gen/pinned-dates.json'), '{}\n');
+    const id = 'pr48-tricky';
+    appendFileSync(join(repo, 'catalog/catalog-en.jsonl'), `${JSON.stringify({
+      id, title: TRICKY, author: 'fixture-author', author_url: 'https://example.com/', url: `https://example.org/${id}/`, platform: 'itch.io', lang: 'en',
+      model: 'Claude', model_evidence: '“Made with Claude” — https://example.com/post', embed: 'no', cover_url: '', mobile: 'yes', played_at: null, play_minutes: 0, scores: null, status: 'ok', played: false, genres: ['action'],
+    })}\n`);
+    const L3 = (v: string) => ({ en: v, ja: v, zh: v });
+    writeFileSync(join(out, 'gen/reviews', `${id}.json`), JSON.stringify({ added: '2026-12-21', blurb: L3('Fixture.') }));
+    const cv = JSON.parse(read(join(out, 'gen/covers.json')));
+    cv[id] = { src: covers['due-shift']!.src };
+    writeFileSync(join(out, 'gen/covers.json'), JSON.stringify(cv));
+    const r = spawnSync(process.execPath, [join(out, 'gen/build.ts')], { encoding: 'utf8' });
+    assert.equal(r.status, 0, r.stderr);
+    const html = (await renderSite(out)).html.get('/new')!;
+    const card = [...new JSDOM(html).window.document.querySelectorAll('.card')].find((c) => c.querySelector('.card-title span')?.textContent === TRICKY);
+    assert.ok(card, '/new 里找不到样例游戏的卡片');
+    assert.equal(card.querySelector('.card-shot img')!.getAttribute('alt'), altOf('en', TRICKY), 'gen/build.ts 的 coverAlt 要用回调替换（sub），游戏名里的 $& 不能被当成替换符号');
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
   }
 });
