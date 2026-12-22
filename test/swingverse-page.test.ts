@@ -96,5 +96,5 @@ test('操控表样式只内联在正文有表格的详情页；全站 style.css 
   for (const name of toggled) {
     assert.doesNotMatch(style, new RegExp(`(\\.|\\[)${name}(?![\\w-])`), `表格渐隐切换的「${name}」也出现在 theme/style.css 的规则里：会让表格同时命中共享样式（如 .more 改字重和最小高度），换一个表格专属的类名或 data 属性`);
   }
-  assert.ok(read(join(site, 'theme/partials/related.html')).includes('<img src="{{ r.cover }}" alt="" width="120" height="95" loading="lazy" decoding="async">'), '「更多游戏」缩略图在正文下方：要懒加载，并保留 width / height 防跳动');
+  assert.ok(read(join(site, 'theme/partials/related.html')).includes('<img src="{{ r.cover }}" alt="{{ r.alt }}" aria-hidden="true" width="120" height="95" loading="lazy" decoding="async">'), '「更多游戏」缩略图在正文下方：要懒加载，并保留 width / height 防跳动');
 });

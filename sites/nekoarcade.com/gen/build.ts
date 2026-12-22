@@ -61,7 +61,7 @@ const cardCoverOf = (id: string) => covers[id]?.card ?? coverOf(id);
 const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.mobile + s.ai_use) / 5).toFixed(1);
 // 平台名：「官网」是游戏自己的官方网站（按语言写成 Official Site / 公式サイト / 官网）；作者自建站和其他取域名
 const platformName = (p: Play, l: Lang) => (p.platform === '官网' ? ui[l].platform_official! : p.platform === '其他' || p.platform === '作者自建站' ? new URL(p.url).hostname.replace(/^www\./, '') : p.platform);
-const playLabel = (p: Play, l: Lang) => (p.platform === '官网' ? ui[l].play_official! : ui[l].play_on.replace('{p}', platformName(p, l)));
+const playLabel = (p: Play, l: Lang) => (p.platform === '官网' ? ui[l].play_official! : sub(ui[l].play_on, '{p}', platformName(p, l)));
 // 模型依据里作者原帖的网址（卡片「来源」链接和详情页都用它）
 const sourceOf = (p: Play) => (/https?:\/\/\S+/.exec(p.model_evidence) ?? [''])[0].replace(/[)）。]+$/, '');
 // 录屏地址：视频文件，或 YouTube、X 上的视频链接
@@ -153,13 +153,17 @@ entries.sort((a, b) => a.r.added.localeCompare(b.r.added) || a.id.localeCompare(
 // 没试玩、又没有任何玩家评论或评分的，只能说「来自作者原帖」，不能写「作者和玩家」
 const hasPlayerVoice = (p: Entry['p']) => (p.community?.comments_count ?? 0) > 0 || (p.community?.rating_count ?? 0) > 0;
 const href = (e: Entry, l: Lang) => (e.r.detail ? `${PREFIX[l]}/games/${e.id}` : e.p.url);
+// 封面图的替代文字：游戏名 + 封面说明（ui.json 的 cover_alt，详情页封面同一句）
+// 文案占位符换成数据：用回调，游戏名、作者名里的 $& 之类不被当成替换符号
+const sub = (s: string, k: string, v: string) => s.replace(k, () => v);
+const coverAlt = (e: Entry, l: Lang) => sub(ui[l].cover_alt, '{t}', e.p.title);
 const card = (e: Entry, l: Lang) => ({
   no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : hasPlayerVoice(e.p) ? ui[l].basis_collected : ui[l].basis_author,
-  cover: cardCoverOf(e.id), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p, l), ext: ui[l].on_site.replace('{p}', platformName(e.p, l)), blurb: e.r.blurb[l],
+  cover: cardCoverOf(e.id), alt: coverAlt(e, l), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p, l), ext: sub(ui[l].on_site, '{p}', platformName(e.p, l)), blurb: e.r.blurb[l],
   // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
   ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
   // 收藏按钮（事项 351 第 1B 批，英日）：id 给书签按钮；直接外跳的卡片点开就记进「最近开いた」（go）
-  ...(TAGGED(l) ? { tags: tagsOf(e, l), id: e.id, save: ui[l].sv_card!.replace('{t}', e.p.title), ...(!e.r.detail ? { go: e.id } : {}) } : {}),
+  ...(TAGGED(l) ? { tags: tagsOf(e, l), id: e.id, save: sub(ui[l].sv_card!, '{t}', e.p.title), ...(!e.r.detail ? { go: e.id } : {}) } : {}),
 });
 // 卡片小标：在哪里玩（只按 frameOf）+ 手机（只认 mobile=yes）。直接外跳的卡标题已有 ↗，外部小标不再带箭头
 function tagsOf(e: Entry, l: Lang) {
@@ -459,11 +463,11 @@ for (const l of LANGS) {
       ...(/class="kg"/.test(d.body[l]) ? { key_groups: true } : {}),
       ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
       related_more: model ? { href: `${PREFIX[l]}${model.path}`, text: ui[l][`more_${model.group}`] } : { href: PREFIX[l] || '/', text: ui[l].more_all },
-      cover_alt: ui[l].cover_alt.replace('{t}', e.p.title),
+      cover_alt: coverAlt(e, l),
       // 播放区封面的真实宽高：covers.json 记了 w、h 的才传（旧条目照旧输出 630×500）
       ...(covers[e.id]?.w && covers[e.id]?.h ? { cover_w: covers[e.id]!.w, cover_h: covers[e.id]!.h } : {}),
       play_label: playLabel(e.p, l),
-      embed_note: d.note?.[l] ?? (frame ? ui[l].owner_embed_note : ui[l].link_note).replace('{a}', e.p.author).replace('{p}', platformName(e.p, l)),
+      embed_note: d.note?.[l] ?? sub(sub(frame ? ui[l].owner_embed_note : ui[l].link_note, '{a}', e.p.author), '{p}', platformName(e.p, l)),
       // 收录表 needs_webgpu=true 的才有：要支持 WebGPU 的浏览器（出处记在 needs_webgpu_source / needs_webgpu_quote）
       ...(e.p.needs_webgpu ? { tip: ui[l].webgpu_tip } : {}),
       takedown: `${PREFIX[l]}/contact`,
@@ -478,12 +482,12 @@ for (const l of LANGS) {
         parts: e.p.scores ? ([['s_fun', e.p.scores.fun], ['s_polish', e.p.scores.polish], ['s_mobile', e.p.scores.mobile], ['s_ai', e.p.scores.ai_use]] as const).map(([k, v]) => ({ label: ui[l][k], value: v, segs: [1, 2, 3, 4, 5].map((j) => (j <= v ? 'f' : '')) })) : [], cover: coverOf(e.id),
         // 封面比例和容器差得多时，covers.json 写 fit: cover 铺满，不留黑边
         ...(covers[e.id]?.fit === 'cover' ? { cover_fill: true } : {}),
-        community: e.p.community?.rating ? ui[l].community_rating.replace('{r}', String(e.p.community.rating)).replace('{n}', String(e.p.community.rating_count)).replace('{p}', platformName(e.p, l)) : '',
+        community: e.p.community?.rating ? ui[l].community_rating.replace('{r}', String(e.p.community.rating)).replace('{n}', String(e.p.community.rating_count)).replace('{p}', () => platformName(e.p, l)) : '',
         community_src: e.p.community?.sources?.[0] ?? '',
         // 收录表写了源码仓库的才有（作者公开源码，如 MIT）
-        ...(e.p.source_url ? { source_url: e.p.source_url, source_text: ui[l].source_code.replace('{l}', e.p.license!) } : {}),
+        ...(e.p.source_url ? { source_url: e.p.source_url, source_text: sub(ui[l].source_code, '{l}', e.p.license!) } : {}),
       },
-      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), href: href(x, l), external: !x.r.detail, ...(TAGGED(l) && !x.r.detail ? { go: x.id } : {}) })),
+      related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), alt: coverAlt(x, l), href: href(x, l), external: !x.r.detail, ...(TAGGED(l) && !x.r.detail ? { go: x.id } : {}) })),
       // 收藏和分享（英日）：中文详情页保持原来的点赞 + 分享
       ...(TAGGED(l) ? { share: shareOf(e, l) } : {}),
     };
@@ -537,7 +541,7 @@ function toolsOf(l: Lang, models: { name: string; href: string }[]) {
 function shareOf(e: Entry, l: Lang) {
   const t = ui[l];
   const url = `https://nekoarcade.com${PREFIX[l]}/games/${e.id}`;
-  const text = (e.score ? t.sh_scored! : t.sh_unscored!).replace('{t}', e.p.title).replace('{s}', e.score).replace('{m}', modelText(e.r.model ?? e.p.model, l));
+  const text = sub(sub(sub(e.score ? t.sh_scored! : t.sh_unscored!, '{t}', e.p.title), '{s}', e.score), '{m}', modelText(e.r.model ?? e.p.model, l));
   return {
     url, text, x: t.sh_x, copy: t.sh_copy, copied: t.sh_copied, copy_fail: t.sh_copy_fail, link: t.sh_link,
     // LINE 官方分享链接：https://social-plugins.line.me/lineit/share?url=…&text=…

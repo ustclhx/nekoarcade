@@ -182,6 +182,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.8",
         "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "alt": "STRADA · Passo Sera 游戏画面",
         "href": "/zh/games/strada-passo-sera",
         "external": false
       },
@@ -191,6 +192,7 @@
         "model": "Claude Code",
         "score": "4.6",
         "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "alt": "Jack-o’-Lantern Drop 游戏画面",
         "href": "/zh/games/jack-o-lantern-drop",
         "external": false
       },
@@ -200,6 +202,7 @@
         "model": "Codex / Claude Code",
         "score": "4.6",
         "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "alt": "HUMANOID ZERO 游戏画面",
         "href": "/zh/games/humanoid-zero",
         "external": false
       },
@@ -209,6 +212,7 @@
         "model": "Claude / Nanogram",
         "score": "4.6",
         "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "alt": "Dwarf Breaks Out 游戏画面",
         "href": "/zh/games/dwarf-breaks-out",
         "external": false
       },
@@ -218,6 +222,7 @@
         "model": "Claude Code / ChatGPT / Bing",
         "score": "4.6",
         "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "alt": "Neko-Hado Exodus 游戏画面",
         "href": "/zh/games/neko-hado-exodus",
         "external": false
       },
@@ -227,6 +232,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.6",
         "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "alt": "Swingverse 游戏画面",
         "href": "/zh/games/swingverse",
         "external": false
       }

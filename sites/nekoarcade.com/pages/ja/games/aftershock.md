@@ -257,6 +257,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.8",
         "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "alt": "STRADA · Passo Seraのゲーム画面",
         "href": "/ja/games/strada-passo-sera",
         "external": false
       },
@@ -266,6 +267,7 @@
         "model": "Claude Code",
         "score": "4.6",
         "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "alt": "Jack-o’-Lantern Dropのゲーム画面",
         "href": "/ja/games/jack-o-lantern-drop",
         "external": false
       },
@@ -275,6 +277,7 @@
         "model": "Codex / Claude Code",
         "score": "4.6",
         "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "alt": "HUMANOID ZEROのゲーム画面",
         "href": "/ja/games/humanoid-zero",
         "external": false
       },
@@ -284,6 +287,7 @@
         "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
         "score": "4.6",
         "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "alt": "TRICK OR RUTABAGAのゲーム画面",
         "href": "/ja/games/trick-or-rutabaga",
         "external": false
       },
@@ -293,6 +297,7 @@
         "model": "Claude / Nanogram",
         "score": "4.6",
         "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "alt": "Dwarf Breaks Outのゲーム画面",
         "href": "/ja/games/dwarf-breaks-out",
         "external": false
       },
@@ -302,6 +307,7 @@
         "model": "Claude Code / ChatGPT / Bing",
         "score": "4.6",
         "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
+        "alt": "Neko-Hado Exodusのゲーム画面",
         "href": "/ja/games/neko-hado-exodus",
         "external": false
       }

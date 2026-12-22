@@ -65,9 +65,9 @@
       "c_empty": "No comments yet.",
       "c_owner": "Owner",
       "c_reply": "Reply",
-      "basis_played": "Played and scored by us",
-      "basis_collected": "From author & players",
-      "basis_author": "From the author's post",
+      "basis_played": "Played & rated",
+      "basis_collected": "Via author & players",
+      "basis_author": "From author's post",
       "basis_collected_short": "not scored yet",
       "not_played_yet": "Not yet",
       "community_rating": "{r} / 5 on {p} ({n} ratings)",
@@ -218,6 +218,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.8",
         "cover": "/_a/card-strada-passo-sera.4789a079d9.jpg",
+        "alt": "Screenshot of STRADA · Passo Sera",
         "href": "/games/strada-passo-sera",
         "external": false
       },
@@ -227,6 +228,7 @@
         "model": "Claude Code",
         "score": "4.6",
         "cover": "/_a/cover-jack-o-lantern-drop.b078c8ba84.png",
+        "alt": "Screenshot of Jack-o’-Lantern Drop",
         "href": "/games/jack-o-lantern-drop",
         "external": false
       },
@@ -236,6 +238,7 @@
         "model": "Codex / Claude Code",
         "score": "4.6",
         "cover": "/_a/cover-humanoid-zero.70f6ff8b60.png",
+        "alt": "Screenshot of HUMANOID ZERO",
         "href": "/games/humanoid-zero",
         "external": false
       },
@@ -245,6 +248,7 @@
         "model": "ChatGPT / Stable Diffusion / Suno / ElevenLabs",
         "score": "4.6",
         "cover": "/_a/cover-trick-or-rutabaga.f1ab1a66fb.png",
+        "alt": "Screenshot of TRICK OR RUTABAGA",
         "href": "/games/trick-or-rutabaga",
         "external": false
       },
@@ -254,6 +258,7 @@
         "model": "Claude / Nanogram",
         "score": "4.6",
         "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
+        "alt": "Screenshot of Dwarf Breaks Out",
         "href": "/games/dwarf-breaks-out",
         "external": false
       },
@@ -263,6 +268,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.6",
         "cover": "/_a/cover-swingverse.ae3bb2d9f4.jpg",
+        "alt": "Screenshot of Swingverse",
         "href": "/games/swingverse",
         "external": false
       }

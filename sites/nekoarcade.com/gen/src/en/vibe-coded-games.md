@@ -22,7 +22,7 @@ Every game on Neko Arcade is vibe-coded in this sense: the creator says on a pub
 
 - **Named AI tools.** We only list games whose creators name the AI they used. If they don't say, we don't guess.
 - **Loads and is free.** We open every game to check it runs in a browser without paying or installing anything.
-- **Played and scored.** Some games we play for at least five minutes and score on fun, polish, phone play and AI use. Their cards say "Played and scored by us". Games we haven't played yet stay unscored.
+- **Played and scored.** Some games we play for at least five minutes and score on fun, polish, phone play and AI use. Their cards say "Played & rated". Games we haven't played yet stay unscored.
 
 The full rules are on [how we pick and rate games](/how-we-rate).
 
