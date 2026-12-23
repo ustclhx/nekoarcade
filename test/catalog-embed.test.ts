@@ -4,6 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { LICENSE_FIX, unlicensedRepo } from '../sites/nekoarcade.com/gen/license.ts';
 
 const dir = join(import.meta.dirname, '..', 'catalog');
 const files = existsSync(dir) ? readdirSync(dir).filter((f) => /^catalog-.*\.jsonl$/.test(f)) : [];
@@ -48,19 +49,16 @@ test('swingverse.app 判定按主机名：本域和子域算，名字相似的�
 });
 
 // 仓库没有开源许可的不许站内嵌入（12-23 事项 392）：公开了仓库的（写了 source_url 或 license，或游戏就放在 GitHub 上），license 是开源许可证的 SPDX 名才可以 embed=yes；
-// 空着、「无许可」、认不出的写法都不行。生成脚本（gen/build.ts 的 frameCheck）有同一道检查
-const OPEN = /^(MIT|Apache-2\.0|BSD-[23]-Clause|ISC|MPL-2\.0|[AL]?GPL-[23]\.\d|Unlicense|CC0-1\.0|0BSD|Zlib)$/;
-const unlicensedRepo = (r: { url?: string; source_url?: string; license?: string }) =>
-  !!(r.source_url || r.license || isHost(r.url ?? '', 'github.io') || isHost(r.url ?? '', 'github.com')) && !OPEN.test(r.license ?? '');
+// 空着、「无许可」、名单外的写法都不行。名单和判定和生成脚本共用 gen/license.ts 一份
 const rows = files.flatMap((f) => readFileSync(join(dir, f), 'utf8').split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l)));
 
 test('仓库没有开源许可的条目：embed 不许为 yes；standing-rain 归这条管', () => {
-  for (const r of rows.filter(unlicensedRepo)) assert.notEqual(r.embed, 'yes', `收录表里的 ${r.id}：仓库没有开源许可（license 是「${r.license ?? '空'}」），把 embed 改成 no（外链去原页玩）；仓库其实有许可证的，补上 source_url 和 license（SPDX 名，如 MIT）`);
+  for (const r of rows.filter(unlicensedRepo)) assert.notEqual(r.embed, 'yes', `收录表里的 ${r.id}：仓库没有开源许可（license 是「${r.license ?? '空'}」）：${LICENSE_FIX}`);
   const sr = rows.find((r) => r.id === 'standing-rain');
   assert.ok(sr && unlicensedRepo(sr), 'standing-rain 的仓库 RezAIT00/agent-demos 没有许可证，license 要写「无许可」');
   // 写法变体：空、无许可、随手写的都算没有；有 SPDX 名的、没有仓库的不归这条管
   const src = 'https://github.com/a/b';
-  for (const license of [undefined, '', '无许可', 'none', 'All rights reserved', 'CC-BY-NC-4.0']) assert.ok(unlicensedRepo({ url: 'https://example.com/g', source_url: src, license }), String(license));
+  for (const license of [undefined, '', '无许可', 'none', 'All rights reserved', 'CC-BY-NC-4.0', 'AGPL-2.9', 'GPL-9.9', 'mit', 'MIT ']) assert.ok(unlicensedRepo({ url: 'https://example.com/g', source_url: src, license }), String(license));
   assert.ok(unlicensedRepo({ url: 'https://a.github.io/g/' }), '放在 GitHub Pages、没记许可证的也算');
   assert.ok(!unlicensedRepo({ url: 'https://a.github.io/g/', source_url: src, license: 'MIT' }));
   assert.ok(!unlicensedRepo({ url: 'https://a.itch.io/g' }));

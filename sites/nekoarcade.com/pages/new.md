@@ -144,7 +144,7 @@
         "external": false,
         "platform": "Official Site",
         "ext": "on Official Site",
-        "blurb": "Fight machines on a sinking North Sea oil rig, and hold Q to freeze the rain, the waves and your own bullets in midair. Desktop only.",
+        "blurb": "Fight machines on a sinking North Sea oil rig, and hold Q to hang the rain, waves and shell casings in midair while your bullets crawl through. Desktop only.",
         "tags": {
           "on": false,
           "play": "Off-site",

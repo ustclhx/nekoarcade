@@ -84,7 +84,7 @@ test('渲染后：没有播放器和 iframe；去官网的每个链接都是新�
   }
 });
 
-// 专区只看数据：短评 pin.claude 的游戏，加 gen/section-cards.json 的外链卡，按名次放；外链卡新标签打开、noopener，不算收录
+// 专区只看数据：短评 pin.claude 的游戏，加 gen/section-cards.json 的外链卡，按名次放；外链卡新标签打开、noopener noreferrer，不算收录
 const extra = JSON.parse(read(join(site, 'gen/section-cards.json'))).cards as { id: string; rank: number; url: string; title: string; source: { url: string } }[];
 const pins = [
   ...readdirSync(join(site, 'gen/reviews')).map((f) => ({ id: f.slice(0, -5), rank: JSON.parse(read(join(site, 'gen/reviews', f))).pin?.claude as number | undefined, url: '' })).filter((x) => x.rank !== undefined),
@@ -101,7 +101,15 @@ test('/claude-games 三语：专区在列表上方、第 1 张是 Standing Rain�
     assert.equal(grids[0]!.closest('.hl'), hl, `${path}：专区在列表上方`);
     const cards = [...hl.querySelectorAll('.card-title a')];
     assert.deepEqual(cards.map((a) => a.getAttribute('href')), pins.map((x) => x.url || `${prefix}/games/${x.id}`));
-    cards.forEach((a, i) => assert.equal(a.getAttribute('rel'), pins[i]!.url ? 'noopener' : null, `${path} 专区第 ${i + 1} 张`));
+    cards.forEach((a, i) => assert.equal(a.getAttribute('rel'), pins[i]!.url ? 'noopener noreferrer' : null, `${path} 专区第 ${i + 1} 张`));
+    // 封面和标题是两处链接：外链卡都是新标签、noopener noreferrer，站内卡都不开新标签
+    [...hl.querySelectorAll('.card')].forEach((c, i) => {
+      const links = [...c.querySelectorAll('.card-shot, .card-title a')];
+      assert.equal(links.length, 2);
+      if (pins[i]!.url) assert.equal(c.querySelector('.card-src a')?.getAttribute('rel'), 'noopener noreferrer nofollow', `${path} 专区第 ${i + 1} 张的来源链接`);
+      const want = pins[i]!.url ? ['_blank', 'noopener noreferrer'] : [null, null];
+      for (const a of links) assert.deepEqual([a.getAttribute('target'), a.getAttribute('rel')], want, `${path} 专区第 ${i + 1} 张的${a.className === 'card-shot' ? '封面' : '标题'}链接`);
+    });
     const below = new Set([...grids[1]!.querySelectorAll('.card-title a')].map((a) => a.getAttribute('href')));
     for (const a of cards) assert.ok(!below.has(a.getAttribute('href')), `${path}：专区里的卡不在下面列表重复`);
     assert.equal(dom(`${path}/page/2`).querySelector('.hl'), null, `${path}/page/2 不带专区`);

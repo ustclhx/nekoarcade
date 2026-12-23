@@ -20,7 +20,7 @@ for (const lang of ['en', 'ja']) {
     urls.set(id, url);
   }
 }
-const sectionCards = JSON.parse(read(join(site, 'gen/section-cards.json'))).cards as { url: string }[];
+const sectionCards = JSON.parse(read(join(site, 'gen/section-cards.json'))).cards as { url: string; rank: number }[];
 const reviews = join(site, 'gen/reviews');
 const games = readdirSync(reviews).filter((f) => f.endsWith('.json')).map((file) => {
   const review = JSON.parse(read(join(reviews, file)));
@@ -40,9 +40,11 @@ for (const [path, first] of Object.entries(firstPages)) {
   const model = { 'claude-games': 'claude', 'gpt-6-3-astra-games': 'astra' }[path.split('/').pop()!];
   const hrefOf = (g: (typeof games)[number]) => g.detail ? `${prefix}/games/${g.id}` : urls.get(g.id);
   // Claude 页的置顶（短评 pin.claude）放在列表上方的专区，列表里不再重复（事项 392）
-  const top = model === 'claude' ? games.filter((g) => g.pin.claude !== undefined).sort((a, b) => a.pin.claude! - b.pin.claude!).map(hrefOf) : [];
-  // 专区里的外链卡（gen/section-cards.json）不算收录，排在置顶的游戏后面
-  const extra = model === 'claude' ? sectionCards.map((c) => c.url) : [];
+  // 专区 = 置顶的游戏 + 外链卡（gen/section-cards.json，不算收录），合在一起按名次排
+  const pinned = model === 'claude' ? games.filter((g) => g.pin.claude !== undefined) : [];
+  const top = pinned.map(hrefOf);
+  const section = [...pinned.map((g) => ({ rank: g.pin.claude!, href: hrefOf(g) })), ...(model === 'claude' ? sectionCards.map((c) => ({ rank: c.rank, href: c.url })) : [])]
+    .sort((a, b) => a.rank - b.rank).map((x) => x.href);
   const expected = games.filter((g) => !model || g.group.includes(model)).map(hrefOf).filter((h) => !top.includes(h));
   const paths = Array.from({ length: Math.max(1, Math.ceil(expected.length / 48)) }, (_, i) => i ? `${path === '/' ? '' : path}/page/${i + 1}` : path);
   expectedPaths.push(...paths.slice(1));
@@ -51,7 +53,7 @@ for (const [path, first] of Object.entries(firstPages)) {
     const hrefs: string[] = [];
     for (const [i, url] of paths.entries()) {
       const { meta } = parsePage(read(join(pages, pageFile(url))));
-      const { cards, section, pagination: nav, h1, lead, canonical } = meta.content as Directory;
+      const { cards, section: shown, pagination: nav, h1, lead, canonical } = meta.content as Directory;
       const label = prefix === '/ja' ? `${i + 1}ページ目` : prefix === '/zh' ? `第 ${i + 1} 页` : `Page ${i + 1}`;
       const suffix = i ? ` – ${label}` : '';
       const brand = prefix ? ' - Neko Arcade' : ' | Neko Arcade';
@@ -63,7 +65,7 @@ for (const [path, first] of Object.entries(firstPages)) {
       assert.equal(canonical, undefined, `${url} 应使用引擎默认的自指规范链接`);
       assert.equal(meta.noindex, i > 0 || prefix === '/zh', `${url} 的收录设置不对，页码页必须排除在站点地图和 IndexNow 之外`);
       assert.equal(cards.length, Math.min(48, expected.length - i * 48), url);
-      assert.deepEqual(section?.cards.map((c) => c.href) ?? [], i ? [] : [...top, ...extra], `${url} 的专区：只在第一页，放置顶的游戏`);
+      assert.deepEqual(shown?.cards.map((c) => c.href) ?? [], i ? [] : section, `${url} 的专区：只在第一页，放置顶的游戏`);
       hrefs.push(...cards.map((c) => c.href));
       if (paths.length === 1) {
         assert.equal(nav, undefined, `${url} 只有一页（48 款以内）时不该有翻页导航`);

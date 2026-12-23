@@ -128,7 +128,7 @@
           "external": false,
           "platform": "官网",
           "ext": "在 官网",
-          "blurb": "在快要沉没的北海钻井平台上打机械怪，按住 Q，暴雨、海浪和子弹都停在半空。只能用电脑玩。"
+          "blurb": "在快要沉没的北海钻井平台上打机械怪，按住 Q，雨、浪和弹壳悬停在半空，子弹慢慢穿过雨幕。只能用电脑玩。"
         },
         {
           "title": "RIMLIGHT",
@@ -139,6 +139,7 @@
           "alt": "RIMLIGHT 游戏画面",
           "href": "https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o",
           "external": true,
+          "noreferrer": true,
           "ext": "在 claude.ai",
           "blurb": "漫画描边、夜场灯光的 3D 街头篮球。先在 Open Gym 学动作，再打野球局。据报道是用 Claude Opus 5.6 做的。",
           "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",

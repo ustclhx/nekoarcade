@@ -316,7 +316,7 @@ That moment is the reason to play. The short trip from the first deck to a boss 
 
 ## How freezing the storm works
 
-- **Hold `Q`** and the world slows to about 2% of normal speed. Rain, waves and ejected shells stop in midair, and your bullets crawl forward, drilling visible tunnels through the rain. You still move and aim at roughly half speed.
+- **Hold `Q`** and the world slows to about 2% of normal speed. Rain, waves and shell casings stop in midair, and your bullets crawl forward, drilling visible tunnels through the rain. You still move and aim at roughly half speed.
 - **It runs on a meter** at the bottom of the screen. A full bar lasted about 9 seconds in our test and took about 17 seconds to refill. The game's code sets it at about 8 and 13 seconds when it runs at 60 FPS.
 - **Kills refill it.** Each machine you destroy gives back 16% of the bar.
 - **Let go** and everything crashes down at once.
@@ -330,7 +330,7 @@ It matters most on the bridge, where two giant waves break over the walkway and 
 3. **Bridge.** Cross an open grating while the sea comes at you from the side.
 4. **Helideck.** The Tender, a 95-meter giant built from shipwrecks, rises out of the water. Shoot out its three furnace hearts while it slams the deck.
 
-You carry one automatic rifle with a red-dot sight, 30 rounds in the magazine and 240 in reserve, plus a flare and a flashlight. Health comes back after about 5 seconds without being hit. If you go down, you restart from the last deck you reached with full health and ammo. A run takes roughly 5 to 12 minutes.
+You carry one automatic rifle with a holographic sight, 30 rounds in the magazine and 240 in reserve, plus a flare and a flashlight. Health comes back after about 5 seconds without being hit. If you go down, you restart from the last deck you reached with full health and ammo. A run takes roughly 5 to 12 minutes.
 
 ## Controls
 
@@ -362,7 +362,7 @@ It doesn't work on phones. On a simulated phone screen (not a real phone), uprig
 
 ## What could be better
 
-- It's demanding. Most computers will need a lower resolution setting.
+- It's demanding. On our test Mac the default setting ran at only 14–21 FPS; if it stutters on yours, lower **Resolution** on the title screen.
 - It's short and linear, with one gun, and you can sprint past many of the enemies in the first two stages.
 - The difficulty is a guess. The author's notes say nobody had played it from start to finish by hand when it was published.
 - It's easy to get stuck on equipment on the drill floor.

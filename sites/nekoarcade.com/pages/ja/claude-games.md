@@ -160,7 +160,7 @@
           "external": false,
           "platform": "公式サイト",
           "ext": "公式サイト",
-          "blurb": "沈みゆく北海の石油リグで機械の群れと戦う3D FPS。Qを押している間、雨も波も弾も空中で止まる。パソコン専用。",
+          "blurb": "沈みゆく北海の石油リグで機械の群れと戦う3D FPS。Qを押している間、雨も波も薬きょうも空中で止まり、撃った弾だけがゆっくり雨の中を進む。パソコン専用。",
           "tags": {
             "on": false,
             "play": "外部",
@@ -179,6 +179,7 @@
           "alt": "RIMLIGHTのゲーム画面",
           "href": "https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o",
           "external": true,
+          "noreferrer": true,
           "ext": "claude.ai",
           "blurb": "アメコミ風の輪郭線とナイター照明が目を引く3Dストリートバスケ。Open Gymで動きを覚えて、ピックアップゲームへ。Claude Opus 5.6で作られたとされる作品です。",
           "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",

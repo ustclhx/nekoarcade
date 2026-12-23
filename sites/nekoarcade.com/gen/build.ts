@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, relative } from 'node:path';
+import { LICENSE_FIX, NO_LICENSE, OPEN_LICENSES, hostIs, unlicensedRepo } from './license.ts';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
@@ -101,9 +102,6 @@ const FILTER_MODELS = [
   { v: 'gemini', test: (e: Entry) => /Gemini|Nano Banana|Antigravity/i.test(e.p.model) },
   { v: 'astra', test: (e: Entry) => groupOf(e.r, 'astra') },
 ];
-// 收录表 license 的写法：仓库许可证的 SPDX 名；仓库没有许可证（默认保留所有权利）写「无许可」
-const NO_LICENSE = '无许可';
-const OPEN_LICENSES = ['MIT', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', 'MPL-2.0', 'GPL-2.0', 'GPL-3.0', 'LGPL-3.0', 'AGPL-3.0', 'Unlicense', 'CC0-1.0', '0BSD', 'Zlib'];
 // 卡片小标、首页工具条、徽章只给英文和日文（中文页保持原样）
 const TAGGED = (l: Lang) => l !== 'zh';
 
@@ -199,9 +197,6 @@ const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || Numb
 const frameUrls = (JSON.parse(readFileSync(join(root, 'catalog', 'frame-urls.json'), 'utf8')) as { urls: { id: string; url: string; approved: string; checked: string }[] }).urls;
 // 证据里的网址：协议大小写都认（禁止嵌入的主机按解析后的主机名判断）
 const urlsIn = (text: string): string[] => text.match(/https?:\/\/[^\s"'<>)）」”，。；]+/gi) ?? [];
-const hostIs = (url: string, host: string) => {
-  try { const h = new URL(url).hostname.toLowerCase().replace(/\.+$/, ''); return h === host || h.endsWith(`.${host}`); } catch { return false; }
-};
 // 不许站内嵌入的平台：原页或证据里的地址在这些主机或子域上，embed=yes 直接报错
 const FRAME_BANNED = [
   { host: 'spawn.co', why: 'Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）' },
@@ -242,8 +237,7 @@ function officialCheck(f: (typeof frameUrls)[number], p: Play): string {
 function frameCheck(p: Play): string {
   if (p.embed !== 'yes') return '';
   // 公开了仓库的（写了 source_url，或游戏就放在 GitHub 上）：仓库没有开源许可就不许站内嵌入（事项 392）
-  if ((p.source_url || p.license || hostIs(p.url, 'github.io') || hostIs(p.url, 'github.com')) && !OPEN_LICENSES.includes(p.license ?? ''))
-    throw new Error(`${p.id} 写了 embed=yes，但它的仓库没有开源许可（收录表 license 是「${p.license ?? '空'}」）：把 embed 改回 no（外链去原页玩）；仓库其实有许可证的，在收录表补上 source_url 和 license（SPDX 名，如 MIT）`);
+  if (unlicensedRepo(p)) throw new Error(`${p.id} 写了 embed=yes，但它的仓库没有开源许可（收录表 license 是「${p.license ?? '空'}」）：${LICENSE_FIX}`);
   const evidence = p.frame_loads_evidence ?? '';
   for (const b of FRAME_BANNED)
     if ([p.url, ...urlsIn(evidence)].some((u) => hostIs(u, b.host))) throw new Error(`${p.id} 写了 embed=yes，但原页或证据地址在 ${b.host}：${b.why}。把 embed 改回 no`);
@@ -413,7 +407,7 @@ for (const c of sectionCards) {
 const sectionCard = (c: SectionCard, l: Lang) => {
   const host = sub(ui[l].on_site, '{p}', new URL(c.url).hostname.replace(/^www\./, ''));
   return {
-    title: c.title, author: c.maker, model: c.model, basis: ui[l].hl_reported, cover: c.cover, alt: sub(ui[l].cover_alt, '{t}', c.title), href: c.url, external: true, ext: host, blurb: c.blurb[l],
+    title: c.title, author: c.maker, model: c.model, basis: ui[l].hl_reported, cover: c.cover, alt: sub(ui[l].cover_alt, '{t}', c.title), href: c.url, external: true, noreferrer: true, ext: host, blurb: c.blurb[l],
     source: c.source.url, source_text: sub(ui[l].hl_source!, '{p}', c.source.name), ...(TAGGED(l) ? { tags: { on: false, play: ui[l].tag_off } } : {}),
   };
 };
