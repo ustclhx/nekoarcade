@@ -84,9 +84,12 @@ test('渲染后：没有播放器和 iframe；去官网的每个链接都是新�
   }
 });
 
-// 专区只看数据：短评 pin.claude 的按名次放，列表里不重复；没有详情页的（外链卡）新标签打开、noopener，并且不进站点地图
-const pins = readdirSync(join(site, 'gen/reviews')).map((f) => ({ id: f.slice(0, -5), r: JSON.parse(read(join(site, 'gen/reviews', f))) }))
-  .filter((x) => x.r.pin?.claude !== undefined).sort((a, b) => a.r.pin.claude - b.r.pin.claude);
+// 专区只看数据：短评 pin.claude 的游戏，加 gen/section-cards.json 的外链卡，按名次放；外链卡新标签打开、noopener，不算收录
+const extra = JSON.parse(read(join(site, 'gen/section-cards.json'))).cards as { id: string; rank: number; url: string; title: string; source: { url: string } }[];
+const pins = [
+  ...readdirSync(join(site, 'gen/reviews')).map((f) => ({ id: f.slice(0, -5), rank: JSON.parse(read(join(site, 'gen/reviews', f))).pin?.claude as number | undefined, url: '' })).filter((x) => x.rank !== undefined),
+  ...extra,
+].sort((a, b) => a.rank! - b.rank!);
 test('/claude-games 三语：专区在列表上方、第 1 张是 Standing Rain（链站内详情页），翻页不带专区，列表不重复', { skip }, () => {
   assert.equal(pins[0]?.id, ID);
   for (const [l, prefix] of Object.entries(LANGS)) {
@@ -97,13 +100,28 @@ test('/claude-games 三语：专区在列表上方、第 1 张是 Standing Rain�
     const grids = [...d.querySelectorAll('.grid')];
     assert.equal(grids[0]!.closest('.hl'), hl, `${path}：专区在列表上方`);
     const cards = [...hl.querySelectorAll('.card-title a')];
-    assert.deepEqual(cards.map((a) => a.getAttribute('href')), pins.map((x) => (x.r.detail ? `${prefix}/games/${x.id}` : rows.find((g) => g.id === x.id).url)));
-    cards.forEach((a, i) => assert.equal(a.getAttribute('rel'), pins[i]!.r.detail ? null : 'noopener', `${path} 专区第 ${i + 1} 张`));
+    assert.deepEqual(cards.map((a) => a.getAttribute('href')), pins.map((x) => x.url || `${prefix}/games/${x.id}`));
+    cards.forEach((a, i) => assert.equal(a.getAttribute('rel'), pins[i]!.url ? 'noopener' : null, `${path} 专区第 ${i + 1} 张`));
     const below = new Set([...grids[1]!.querySelectorAll('.card-title a')].map((a) => a.getAttribute('href')));
     for (const a of cards) assert.ok(!below.has(a.getAttribute('href')), `${path}：专区里的卡不在下面列表重复`);
     assert.equal(dom(`${path}/page/2`).querySelector('.hl'), null, `${path}/page/2 不带专区`);
   }
   for (const p of rendered!.html.keys()) if (!/^(\/(ja|zh))?\/claude-games$/.test(p)) assert.ok(!rendered!.html.get(p)!.includes('class="hl"'), `${p} 不该有专区`);
+});
+
+test('专区外链卡 Rimlight：不算收录（不进收录表、首页、新收录、站点地图和索引），卡上写明模型据外部报道、附来源，不写作者、不打分', { skip }, () => {
+  for (const c of extra) {
+    assert.ok(!rows.some((g) => g.id === c.id));
+    assert.ok(!rendered!.sitemap.includes(c.id) && !rendered!.llms.toLowerCase().includes(c.id));
+    for (const [path, html] of rendered!.html) assert.equal(html.includes(c.url), /^(\/(ja|zh))?\/claude-games$/.test(path), `${path}：外链卡只在 Claude 页第一页`);
+    for (const [l, prefix] of Object.entries(LANGS)) {
+      const el = [...dom(`${prefix}/claude-games`).querySelectorAll('.hl .card')].find((x) => x.querySelector('.card-title a')!.getAttribute('href') === c.url)!;
+      assert.equal(el.querySelector('.card-basis')!.textContent!.trim(), ui[l]!.hl_reported);
+      assert.equal(el.querySelector('.card-src a')!.getAttribute('href'), c.source.url);
+      assert.match(el.querySelector('.card-blurb')!.textContent!, { en: /[Rr]eportedly/, ja: /とされる/, zh: /据报道/ }[l]!);
+      assert.equal(el.querySelector('.no, .card-no'), null);
+    }
+  }
 });
 
 // 主人要求严禁改动（事项 392）：对照表 test/fixtures/key-pages-seo.json 是改动前 main 上这几页的值，不随 seo-freeze 刷新

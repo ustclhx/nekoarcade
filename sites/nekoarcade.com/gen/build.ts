@@ -398,11 +398,34 @@ const LIST: Record<string, (l: Lang) => Entry[]> = {
   },
 
 };
-// 模型页列表上方的专区：置顶到这一页的游戏按名次排；没有置顶的不出专区
+// 专区里的外链卡（gen/section-cards.json）：没有作者署名、模型只有第三方报道的作品，不算收录，只在专区放一张卡，写明模型据外部报道并附来源
+interface SectionCard { id: string; section: string; rank: number; title: string; maker: string; url: string; model: string; source: { name: string; url: string }; checked: string; cover: string; blurb: Record<Lang, string> }
+const sectionCards = (JSON.parse(readFileSync(join(here, 'section-cards.json'), 'utf8')) as { cards: SectionCard[] }).cards;
+for (const c of sectionCards) {
+  const where = `gen/section-cards.json 的 ${c.id}`;
+  const m = MODELS.find((x) => x.group === c.section);
+  if (!m?.section || !hasModel(c.model, m.section.model)) throw new Error(`${where}：section 要是有专区的模型页，model 要写专区的模型（${m?.section?.model ?? '这一页没有专区'}）`);
+  if (!/^https:\/\/\S+$/.test(c.url) || !/^https:\/\/\S+$/.test(c.source?.url ?? '') || !c.source.name || !c.checked) throw new Error(`${where}：要写 https 的 url、模型出处 source（name、https 的 url）和打开实测 checked`);
+  if (plays.has(c.id)) throw new Error(`${where}：收录表里已有这一款，从这里删掉，专区改用短评 pin.${c.section}`);
+  const same = [...sectionCards.filter((x) => x !== c && x.section === c.section && x.rank === c.rank), ...entries.filter((e) => e.r.pin?.[c.section] === c.rank)];
+  if (same.length) throw new Error(`${where}：名次 ${c.rank} 和 ${same[0]!.id} 重复`);
+}
+const sectionCard = (c: SectionCard, l: Lang) => {
+  const host = sub(ui[l].on_site, '{p}', new URL(c.url).hostname.replace(/^www\./, ''));
+  return {
+    title: c.title, author: c.maker, model: c.model, basis: ui[l].hl_reported, cover: c.cover, alt: sub(ui[l].cover_alt, '{t}', c.title), href: c.url, external: true, ext: host, blurb: c.blurb[l],
+    source: c.source.url, source_text: sub(ui[l].hl_source!, '{p}', c.source.name), ...(TAGGED(l) ? { tags: { on: false, play: ui[l].tag_off } } : {}),
+  };
+};
+// 模型页列表上方的专区：置顶到这一页的游戏和专区外链卡按名次排在一起；都没有就不出专区
 function sectionOf(path: string, l: Lang) {
   const m = MODELS.find((x) => x.path === path);
-  const top = m?.section ? entries.filter((e) => e.r.pin?.[m.group] !== undefined).sort(pinnedFirst(m.group)) : [];
-  return top.length ? { title: ui[l][m!.section!.title], cards: top.map((e) => card(e, l)) } : undefined;
+  if (!m?.section) return undefined;
+  const top = [
+    ...entries.filter((e) => e.r.pin?.[m.group] !== undefined).map((e) => ({ rank: e.r.pin![m.group]!, card: card(e, l) as object })),
+    ...sectionCards.filter((c) => c.section === m.group).map((c) => ({ rank: c.rank, card: sectionCard(c, l) as object })),
+  ].sort((a, b) => a.rank - b.rank);
+  return top.length ? { title: ui[l][m.section.title], cards: top.map((x) => x.card) } : undefined;
 }
 const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];
 const TAB: Record<string, string> = { '': 'all', ...Object.fromEntries(MODELS.map((m) => [m.path, m.group])), '/new': 'new', '/best': 'best', '/vibe-coded-games': 'vibe' };

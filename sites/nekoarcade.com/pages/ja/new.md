@@ -132,6 +132,29 @@
     "tab": "new",
     "cards": [
       {
+        "no": "140",
+        "title": "Standing Rain",
+        "author": "Rez",
+        "model": "Claude Opus 5.6",
+        "score": "3.6",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-standing-rain.c00b2b7aee.jpg",
+        "alt": "Standing Rainのゲーム画面",
+        "href": "/ja/games/standing-rain",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "沈みゆく北海の石油リグで機械の群れと戦う3D FPS。Qを押している間、雨も波も弾も空中で止まる。パソコン専用。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "standing-rain",
+        "save": "Standing Rainをお気に入りに登録"
+      },
+      {
         "no": "139",
         "title": "STRADA · Passo Sera",
         "author": "Leon Lin",
@@ -1201,29 +1224,6 @@
         },
         "id": "yurei-no-iru-heya",
         "save": "幽霊のいる部屋 The Room Where the Ghost Isをお気に入りに登録"
-      },
-      {
-        "no": "93",
-        "title": "ECHO NOEIN: 残響戦線",
-        "author": "noanoa",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
-        "alt": "ECHO NOEIN: 残響戦線のゲーム画面",
-        "href": "/ja/games/echo-noein-battlefront",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "Claudeで約3時間のうちに組み上げられた見下ろし型ドット絵メカローグライト。1回目はショットガン僚機を連れて廃道へ、2回目はその機体に乗り換えて沖合ステージへ出撃しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "echo-noein-battlefront",
-        "save": "ECHO NOEIN: 残響戦線をお気に入りに登録"
       },
       {
         "no": "91",

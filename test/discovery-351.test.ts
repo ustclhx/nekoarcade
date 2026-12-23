@@ -59,6 +59,8 @@ const frames = new Set(games.map((g) => g.title));
 const onIds = new Set(listed.filter((g) => frames.has(g.title)).map((g) => g.id));
 const rowsOf = (l: string) => JSON.parse(read(join(site, `data/catalog/${l}.json`))).value as { id: string; h: string; on?: 1; ph?: 1 }[];
 const idOf = new Map(['en', 'ja'].flatMap((l) => rowsOf(l).map((r) => [r.h, r.id] as const)));
+// 专区里的外链卡（gen/section-cards.json）不在收录表，也要有「外部」小标
+for (const c of JSON.parse(read(join(site, 'gen/section-cards.json'))).cards as { id: string; url: string }[]) idOf.set(c.url, c.id);
 const mobileIds = new Set(listed.filter((g) => g.mobile === 'yes').map((g) => g.id));
 
 // 1

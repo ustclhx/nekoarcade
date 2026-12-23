@@ -53,7 +53,7 @@
     {{#each content.models as m}}<a class="model" href="{{ m.href }}"><span class="model-name">{{ m.name }}</span><span class="model-n">{{ m.count }}</span></a>{{/each}}
   </div>
 </section>{{/if}}{{/if}}
-{{#if content.section}}<style>.hl{margin-bottom:24px;padding:20px 0 24px;background:var(--panel);border:solid var(--line);border-width:2px 0}.hl h2{margin-bottom:16px}.hl .card{background:var(--bg)}.hl .card:only-child{grid-column:1/-1}@media (min-width:640px){.hl .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hl .card:only-child{display:block;min-height:300px;padding-left:52%}.hl .card:only-child .card-shot{position:absolute;inset:0 auto 0 0;width:52%;aspect-ratio:auto;border-bottom:0;border-right:2px solid var(--line)}.hl .card:only-child .card-title{padding:20px 52px 0 12px;font-size:24px}.hl .card:only-child .card-title a>span:first-child{min-height:0}}</style>
+{{#if content.section}}<style>.hl{margin-bottom:24px;padding:20px 0 24px;background:var(--panel);border:solid var(--line);border-width:2px 0}.hl h2{margin-bottom:16px}.hl .card{background:var(--bg)}.hl .card:only-child{grid-column:1/-1}@media (min-width:640px){.hl .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:900px){.hl .card{display:block;min-height:290px;padding-left:50%}.hl .card-shot{position:absolute;inset:0 auto 0 0;width:50%;aspect-ratio:auto;border-bottom:0;border-right:2px solid var(--line)}.hl .card .card-title{padding:16px 48px 0 12px;font-size:20px}.hl .card .card-title a>span:first-child{min-height:0}}</style>
 <section class="hl" aria-labelledby="hl-h"><div class="wrap">
   <h2 id="hl-h">{{ content.section.title }}</h2>
   <div class="grid">

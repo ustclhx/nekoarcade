@@ -100,6 +100,21 @@
     "tab": "new",
     "cards": [
       {
+        "no": "140",
+        "title": "Standing Rain",
+        "author": "Rez",
+        "model": "Claude Opus 5.6",
+        "score": "3.6",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-standing-rain.c00b2b7aee.jpg",
+        "alt": "Standing Rain 游戏画面",
+        "href": "/zh/games/standing-rain",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "在快要沉没的北海钻井平台上打机械怪，按住 Q，暴雨、海浪和子弹都停在半空。只能用电脑玩。"
+      },
+      {
         "no": "139",
         "title": "STRADA · Passo Sera",
         "author": "Leon Lin",
@@ -805,21 +820,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
-      },
-      {
-        "no": "93",
-        "title": "ECHO NOEIN: 残響戦線",
-        "author": "noanoa",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
-        "alt": "ECHO NOEIN: 残響戦線 游戏画面",
-        "href": "/zh/games/echo-noein-battlefront",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
       },
       {
         "no": "91",
