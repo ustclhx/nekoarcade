@@ -1,0 +1,50 @@
+{
+  "/": {
+    "title": "Play AI Browser Games | Neko Arcade",
+    "description": "Play AI browser games made with Claude and other models. Checked to load, scored only after we play.",
+    "h1": "AI Browser Games",
+    "canonical": "https://nekoarcade.com/"
+  },
+  "/ja": {
+    "title": "AIゲーム｜ブラウザで遊べるAI製ゲーム - Neko Arcade",
+    "description": "Claudeなどで作られたAIゲームをブラウザで遊べるサイト。インストール不要・無料で、遊んだ作品だけ点をつけています。",
+    "h1": "AIゲーム",
+    "canonical": "https://nekoarcade.com/ja"
+  },
+  "/claude-games": {
+    "title": "Browser Games Made with Claude | Neko Arcade",
+    "description": "Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play.",
+    "h1": "Games Made with Claude",
+    "canonical": "https://nekoarcade.com/claude-games"
+  },
+  "/ja/claude-games": {
+    "title": "Claudeで作ったAIゲーム - Neko Arcade",
+    "description": "Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。",
+    "h1": "Claudeで作ったゲーム",
+    "canonical": "https://nekoarcade.com/ja/claude-games"
+  },
+  "/new": {
+    "title": "New AI Browser Games | Neko Arcade",
+    "description": "Latest AI browser games added to Neko Arcade, newest first. Every game is checked to load.",
+    "h1": "New AI Games",
+    "canonical": "https://nekoarcade.com/new"
+  },
+  "/ja/new": {
+    "title": "新着AIゲーム - Neko Arcade",
+    "description": "Neko Arcadeに追加した最新のAIゲーム一覧。起動できる作品だけを、新しい順に並べて載せています。",
+    "h1": "新着AIゲーム",
+    "canonical": "https://nekoarcade.com/ja/new"
+  },
+  "/best": {
+    "title": "Best AI Browser Games | Neko Arcade",
+    "description": "Top-rated AI browser games we've played, ranked by fun, polish, phone play, and AI use. Fun counts double.",
+    "h1": "Best AI Browser Games",
+    "canonical": "https://nekoarcade.com/best"
+  },
+  "/ja/best": {
+    "title": "おすすめAIゲームランキング - Neko Arcade",
+    "description": "実際に遊んだAIゲームの高評価ランキング。おもしろさ、完成度、スマホ、AIの使い方の4項目で採点しています。",
+    "h1": "おすすめAIゲーム",
+    "canonical": "https://nekoarcade.com/ja/best"
+  }
+}

@@ -26,6 +26,7 @@ const ONE_GAME_EXCEPTIONS = [
   { date: '2026-12-16', ids: ['aftershock'], approved: '主人批准事项 329：Aftershock 单页上线（2026-12-16）' },
   { date: '2026-12-17', ids: ['swingverse'], approved: '主人批准事项 343：Swingverse 单页上线（2026-12-17）' },
   { date: '2026-12-20', ids: ['strada-passo-sera'], approved: '主人批准事项 364：STRADA · Passo Sera 单页上线（2026-12-20）' },
+  { date: '2026-12-23', ids: ['standing-rain'], approved: '主人批准事项 392：Standing Rain 单页上线（2026-12-23）' },
 ];
 const EXCEPTION_TEXT = ONE_GAME_EXCEPTIONS.map((x) => `${x.date} 的 ${x.ids[0]}（${/事项 \d+/.exec(x.approved)![0]}）`).join('、');
 type Batch = { date: string; ids: string[]; approved?: string };
@@ -51,8 +52,8 @@ test(`批次：日期递增、一款只放开一次；第一批之后每批 2～
   assert.deepEqual(batchErrors(batches.batches), []);
 });
 test('批次检查拦得住：名单外再开单款批次（写了 approved 也一样）、例外批次的批准原文不对、例外换了日期或 id，都失败', () => {
-  const extra = [...batches.batches, { date: '2026-12-21', ids: ['by-the-way'], approved: '主人批准（2026-12-21）' }];
-  assert.ok(batchErrors(extra).some((e) => e.startsWith('2026-12-21 放开了 1 款')), '名单外再开一个单款批次应该失败');
+  const extra = [...batches.batches, { date: '2026-12-24', ids: ['by-the-way'], approved: '主人批准（2026-12-24）' }];
+  assert.ok(batchErrors(extra).some((e) => e.startsWith('2026-12-24 放开了 1 款')), '名单外再开一个单款批次应该失败');
   for (const x of ONE_GAME_EXCEPTIONS) {
     const no = /事项 \d+/.exec(x.approved)![0];
     const noApproval = batches.batches.map((b) => (b.date === x.date ? { date: b.date, ids: b.ids } : b));

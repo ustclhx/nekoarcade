@@ -1,0 +1,51 @@
+{
+  "added": "2026-12-23",
+  "model": "Claude Opus 5.6",
+  "group": [
+    "claude"
+  ],
+  "pin": {
+    "claude": 1,
+    "vibe": 2
+  },
+  "blurb": {
+    "en": "«待补：en 卡片概括»",
+    "ja": "«待补：ja 卡片概括»",
+    "zh": "«待补：zh 卡片概括»"
+  },
+  "detail": {
+    "title": {
+      "en": "Standing Rain: 3D Browser FPS Made with Claude Opus 5.6",
+      "ja": "Standing Rain｜Claude Opus 5.6製の3DブラウザFPS - Neko Arcade",
+      "zh": "Standing Rain：用 Claude Opus 5.6 做的 3D 射击网页游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "«待补：en 描述»",
+      "ja": "«待补：ja 描述»",
+      "zh": "«待补：zh 描述»"
+    },
+    "h1": {
+      "en": "Standing Rain",
+      "ja": "Standing Rain",
+      "zh": "Standing Rain"
+    },
+    "prose_class": "keys",
+    "single_play_link": true,
+    "noreferrer": true,
+    "note": {
+      "en": "You play Standing Rain on Rez's own page. This page links there and doesn't host the game.",
+      "ja": "Standing RainはRezさん本人のページで遊べます。このページにはゲーム本体を置かず、リンクだけを載せています。",
+      "zh": "Standing Rain 在 Rez 自己的页面上玩，本页只放链接，不放游戏本体。"
+    },
+    "lead": {
+      "en": "«待补：en 导语»",
+      "ja": "«待补：ja 导语»",
+      "zh": "«待补：zh 导语»"
+    },
+    "body": {
+      "en": "«待补：en 正文：玩法、Q 冻结、关卡／敌人／武器、操控表、手机、感受、缺点、怎么做出来的、作者、试玩说明»",
+      "ja": "«待补：ja 正文：玩法、Q 冻结、关卡／敌人／武器、操控表、手机、感受、缺点、怎么做出来的、作者、试玩说明»",
+      "zh": "«待补：zh 正文：玩法、Q 冻结、关卡／敌人／武器、操控表、手机、感受、缺点、怎么做出来的、作者、试玩说明»"
+    }
+  }
+}
