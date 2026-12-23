@@ -107,18 +107,18 @@
     },
     "cover_alt": "Lantern Inn (Demo) 游戏画面",
     "play_label": "去 itch.io 玩",
-    "embed_note": "这里展示的是 Lemon Porch 自己上传到 itch.io 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",
+    "embed_note": "这里展示的是 Lemon Burrow 自己上传到 itch.io 的版本，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。",
     "takedown": "/zh/contact",
     "g": {
       "id": "lantern-inn-demo",
       "no": "32",
       "title": "Lantern Inn (Demo)",
-      "author": "Lemon Porch",
-      "author_url": "https://lemon-porch.itch.io/",
-      "url": "https://lemon-porch.itch.io/lantern-inn-demo",
+      "author": "Lemon Burrow",
+      "author_url": "https://lemonburrow.itch.io/",
+      "url": "https://lemonburrow.itch.io/lantern-inn-demo",
       "platform": "itch.io",
       "model": "Claude Code",
-      "model_src": "https://lemon-porch.itch.io/lantern-inn-demo",
+      "model_src": "https://lemonburrow.itch.io/lantern-inn-demo",
       "mobile_text": "能玩，有些操作别扭",
       "played": "2026-12-04",
       "is_played": true,
@@ -256,4 +256,4 @@
 
 ## 手机和作者
 
-390 像素宽的竖屏会让你转成横屏，横过来之后触屏和暂停都能正常用。作者 Lemon Porch，用 Claude Code 做的，目前是试玩版。
+390 像素宽的竖屏会让你转成横屏，横过来之后触屏和暂停都能正常用。作者 Lemon Burrow，用 Claude Code 做的，目前是试玩版。

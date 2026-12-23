@@ -139,18 +139,18 @@
     },
     "cover_alt": "Screenshot of Lantern Inn (Demo)",
     "play_label": "Play on itch.io",
-    "embed_note": "Loaded from Lemon Porch's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
+    "embed_note": "Loaded from Lemon Burrow's own upload on itch.io, with credit and a link back. We didn't get explicit permission—if you're the author and want it taken down, let us know and we'll remove it the same day.",
     "takedown": "/contact",
     "g": {
       "id": "lantern-inn-demo",
       "no": "32",
       "title": "Lantern Inn (Demo)",
-      "author": "Lemon Porch",
-      "author_url": "https://lemon-porch.itch.io/",
-      "url": "https://lemon-porch.itch.io/lantern-inn-demo",
+      "author": "Lemon Burrow",
+      "author_url": "https://lemonburrow.itch.io/",
+      "url": "https://lemonburrow.itch.io/lantern-inn-demo",
       "platform": "itch.io",
       "model": "Claude Code",
-      "model_src": "https://lemon-porch.itch.io/lantern-inn-demo",
+      "model_src": "https://lemonburrow.itch.io/lantern-inn-demo",
       "mobile_text": "Playable, with rough spots",
       "played": "2026-12-04",
       "is_played": true,
@@ -297,4 +297,4 @@ Day one went smoothly: 8 guests served, nobody walked out, 48 coins in the till.
 
 ## On phones & credits
 
-On a 390-pixel screen, portrait mode tells you to rotate, and once you're in landscape both touch play and pause work fine. Made by Lemon Porch with Claude Code—this is a demo.
+On a 390-pixel screen, portrait mode tells you to rotate, and once you're in landscape both touch play and pause work fine. Made by Lemon Burrow with Claude Code—this is a demo.

@@ -1183,7 +1183,7 @@
       {
         "no": "32",
         "title": "Lantern Inn (Demo)",
-        "author": "Lemon Porch",
+        "author": "Lemon Burrow",
         "model": "Claude Code",
         "score": "3.6",
         "basis": "Played & rated",
