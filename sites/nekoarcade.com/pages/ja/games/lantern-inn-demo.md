@@ -139,18 +139,18 @@
     },
     "cover_alt": "Lantern Inn (Demo)のゲーム画面",
     "play_label": "itch.ioで遊ぶ",
-    "embed_note": "itch.ioにあるLemon Porchさん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
+    "embed_note": "itch.ioにあるLemon Burrowさん本人の公開版を、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。",
     "takedown": "/ja/contact",
     "g": {
       "id": "lantern-inn-demo",
       "no": "32",
       "title": "Lantern Inn (Demo)",
-      "author": "Lemon Porch",
-      "author_url": "https://lemon-porch.itch.io/",
-      "url": "https://lemon-porch.itch.io/lantern-inn-demo",
+      "author": "Lemon Burrow",
+      "author_url": "https://lemonburrow.itch.io/",
+      "url": "https://lemonburrow.itch.io/lantern-inn-demo",
       "platform": "itch.io",
       "model": "Claude Code",
-      "model_src": "https://lemon-porch.itch.io/lantern-inn-demo",
+      "model_src": "https://lemonburrow.itch.io/lantern-inn-demo",
       "mobile_text": "遊べるが一部操作しにくい",
       "played": "2026-12-04",
       "is_played": true,
@@ -299,4 +299,4 @@
 
 ## スマホと作者
 
-390ピクセルの縦画面だと横持ちにするよう案内が出て、横にすればタッチ操作も一時停止も効きました。作者はLemon Porchで、Claude Code製。こちらは体験版です。
+390ピクセルの縦画面だと横持ちにするよう案内が出て、横にすればタッチ操作も一時停止も効きました。作者はLemon Burrowで、Claude Code製。こちらは体験版です。
