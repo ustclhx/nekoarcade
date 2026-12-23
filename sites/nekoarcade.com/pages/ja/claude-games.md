@@ -144,6 +144,54 @@
       "sv_max": "50"
     },
     "tab": "claude",
+    "section": {
+      "title": "Claude Opus 5.6製の3D注目作",
+      "cards": [
+        {
+          "no": "140",
+          "title": "Standing Rain",
+          "author": "Rez",
+          "model": "Claude Opus 5.6",
+          "score": "3.6",
+          "basis": "プレイして評価済み",
+          "cover": "/_a/card-standing-rain.c00b2b7aee.jpg",
+          "alt": "Standing Rainのゲーム画面",
+          "href": "/ja/games/standing-rain",
+          "external": false,
+          "platform": "公式サイト",
+          "ext": "公式サイト",
+          "blurb": "沈みゆく北海の石油リグで機械の群れと戦う3D FPS。Qを押している間、雨も波も薬きょうも空中で止まり、撃った弾だけがゆっくり雨の中を進む。パソコン専用。",
+          "tags": {
+            "on": false,
+            "play": "外部",
+            "play_sr": "作者のサイトで遊べます",
+            "arrow": true
+          },
+          "id": "standing-rain",
+          "save": "Standing Rainをお気に入りに登録"
+        },
+        {
+          "title": "RIMLIGHT",
+          "author": "Claude Artifact",
+          "model": "Claude Opus 5.6",
+          "basis": "モデル名は外部記事より",
+          "cover": "/_a/cover-rimlight.8322e2c9a2.jpg",
+          "alt": "RIMLIGHTのゲーム画面",
+          "href": "https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o",
+          "external": true,
+          "noreferrer": true,
+          "ext": "claude.ai",
+          "place": "claude.ai",
+          "blurb": "アメコミ風の輪郭線とナイター照明が目を引く3Dストリートバスケ。Open Gymで動きを覚えて、ピックアップゲームへ。Claude Opus 5.6で作られたとされる作品です。",
+          "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",
+          "source_text": "出典：MindStudio",
+          "tags": {
+            "on": false,
+            "play": "外部"
+          }
+        }
+      ]
+    },
     "cards": [
       {
         "no": "114",

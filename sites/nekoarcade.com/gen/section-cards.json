@@ -1,0 +1,25 @@
+{
+  "note": "模型页专区里的外链卡：没有作者署名、模型只有第三方报道的作品，不算收录（不进收录表、首页、新收录、数量和站点地图），只在专区放一张卡，写明模型据外部报道并附来源。rank 和短评 pin 的名次排在一起，不能重复",
+  "cards": [
+    {
+      "id": "rimlight",
+      "section": "claude",
+      "rank": 2,
+      "title": "RIMLIGHT",
+      "maker": "Claude Artifact",
+      "url": "https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o",
+      "model": "Claude Opus 5.6",
+      "source": {
+        "name": "MindStudio",
+        "url": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review"
+      },
+      "checked": "2026-12-23 未登录打开能直接玩（进到 Open Gym）；页面没写作者和模型，MindStudio 的评测说它是 Opus 5.6 做的",
+      "cover": "/_a/cover-rimlight.8322e2c9a2.jpg",
+      "blurb": {
+        "en": "3D street basketball with comic-style outlines and a floodlit court. Learn the moves in Open Gym, then play pick-up. Reportedly made with Claude Opus 5.6.",
+        "ja": "アメコミ風の輪郭線とナイター照明が目を引く3Dストリートバスケ。Open Gymで動きを覚えて、ピックアップゲームへ。Claude Opus 5.6で作られたとされる作品です。",
+        "zh": "漫画描边、夜场灯光的 3D 街头篮球。先在 Open Gym 学动作，再打野球局。据报道是用 Claude Opus 5.6 做的。"
+      }
+    }
+  ]
+}

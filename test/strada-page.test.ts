@@ -86,14 +86,16 @@ test('Vibe coded 专题页英日第 1 张是 STRADA，链站内详情页；其�
     const cards = page(path).meta.content.cards as { href: string; external: boolean; score: string }[];
     assert.equal(cards[0]?.href, `${prefix}/games/${ID}`, `${path} 第 1 张应是 ${ID}：检查 gen/reviews/${ID}.json 的 pin.vibe 是 1`);
     assert.equal(cards[0]?.external, false);
-    const rest = cards.slice(1).map((c) => +c.score);
+    const pins = readdirSync(join(site, 'gen/reviews')).filter((f) => JSON.parse(read(join(site, 'gen/reviews', f))).pin?.vibe !== undefined).length;
+    const rest = cards.slice(pins).map((c) => +c.score);
     assert.deepEqual(rest, [...rest].sort((a, b) => b - a), `${path}：头牌之后按分数从高到低`);
-    assert.equal(cards.length, was[path]!.length + 1, `${path}：头牌不占按分数精选的 12 个位置`);
+    assert.equal(cards.length, 12 + pins, `${path}：头牌不占按分数精选的 12 个位置`);
+    assert.deepEqual(was[path]!.filter((id) => !cards.some((c) => c.href.endsWith(`/${id}`))), [], `${path}：原有的一张不少`);
   }
 });
 
 // 硬性要求（事项 364）：加这一款之前已放开收录、排在各列表第 1 页的详情页，加了以后仍在第 1 页（不被挤到 /page/2，也不被挤出不分页的精选列表）。
-// 对照表 test/fixtures/first-page-released.json 是加这一款之前 main 上各列表第 1 页里的已放开详情页
+// 对照表 test/fixtures/first-page-released.json 是 main 上各列表第 1 页里的已放开详情页（事项 392 加 Standing Rain 之前刷新，多了 STRADA）
 test('原有已放开的详情页在首页、/new、各模型页和精选页都还在第 1 页', () => {
   const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/first-page-released.json'))) as Record<string, string[]>;
   for (const [path, ids] of Object.entries(was)) {

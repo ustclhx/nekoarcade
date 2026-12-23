@@ -132,6 +132,29 @@
     "tab": "new",
     "cards": [
       {
+        "no": "140",
+        "title": "Standing Rain",
+        "author": "Rez",
+        "model": "Claude Opus 5.6",
+        "score": "3.6",
+        "basis": "Played & rated",
+        "cover": "/_a/card-standing-rain.c00b2b7aee.jpg",
+        "alt": "Screenshot of Standing Rain",
+        "href": "/games/standing-rain",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Fight machines on a sinking North Sea oil rig, and hold Q to hang the rain, waves and shell casings in midair while your bullets crawl through. Desktop only.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "standing-rain",
+        "save": "Save Standing Rain"
+      },
+      {
         "no": "139",
         "title": "STRADA · Passo Sera",
         "author": "Leon Lin",
@@ -1201,29 +1224,6 @@
         },
         "id": "yurei-no-iru-heya",
         "save": "Save 幽霊のいる部屋 The Room Where the Ghost Is"
-      },
-      {
-        "no": "93",
-        "title": "ECHO NOEIN: 残響戦線",
-        "author": "noanoa",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-echo-noein-battlefront.89ccbc973c.png",
-        "alt": "Screenshot of ECHO NOEIN: 残響戦線",
-        "href": "/games/echo-noein-battlefront",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Top-down pixel mecha roguelite shooter built with Claude in about three hours; we sortied onto a ruined highway with a shotgun wingman, then switched to pilot that mech ourselves on an offshore sea arena.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "echo-noein-battlefront",
-        "save": "Save ECHO NOEIN: 残響戦線"
       },
       {
         "no": "91",

@@ -59,11 +59,13 @@ const frames = new Set(games.map((g) => g.title));
 const onIds = new Set(listed.filter((g) => frames.has(g.title)).map((g) => g.id));
 const rowsOf = (l: string) => JSON.parse(read(join(site, `data/catalog/${l}.json`))).value as { id: string; h: string; on?: 1; ph?: 1 }[];
 const idOf = new Map(['en', 'ja'].flatMap((l) => rowsOf(l).map((r) => [r.h, r.id] as const)));
+// 专区里的外链卡（gen/section-cards.json）不在收录表，也要有「外部」小标
+for (const c of JSON.parse(read(join(site, 'gen/section-cards.json'))).cards as { id: string; url: string }[]) idOf.set(c.url, c.id);
 const mobileIds = new Set(listed.filter((g) => g.mobile === 'yes').map((g) => g.id));
 
 // 1
-test('英日首页第 1 页（前 48 张）包含全部 36 个已放开收录的详情页，并且 18 款站内玩的都在第 1 页', { skip }, () => {
-  assert.equal(released.length, 36, '放开收录的详情页数量变了：核对 catalog/index-batches.json，再改这里的数字');
+test('英日首页第 1 页（前 48 张）包含全部 37 个已放开收录的详情页，并且 18 款站内玩的都在第 1 页', { skip }, () => {
+  assert.equal(released.length, 37, '放开收录的详情页数量变了：核对 catalog/index-batches.json，再改这里的数字');
   assert.equal(onIds.size, 18, 'games.json 的站内玩游戏对不上收录表：核对 games.json 的标题');
   for (const p of ['/', '/ja']) {
     const pre = p === '/' ? '' : '/ja';
@@ -112,8 +114,8 @@ const allowedPage = (p: string) => WHITELIST.includes(p) || ZH_STATIC.includes(p
   /^(?:\/(?:ja|zh))?(?:\/new|\/claude-games)?\/page\/\d+$/.test(p) ||
   (/^(?:\/(?:ja|zh))?\/games\/([^/]+)$/.test(p) && LISTED_IDS.has(/\/games\/([^/]+)$/.exec(p)![1]!));
 const noindexOf = (p: string) => seoOf(rendered!.html.get(p)!).robots.some((r) => /noindex/i.test(r));
-test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页 + 事项 364 Strada 英日 2 页）', { skip }, () => {
-  assert.equal(WHITELIST.length, 96);
+test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页 + 事项 364 Strada 英日 2 页 + 事项 392 Standing Rain 英日 2 页）', { skip }, () => {
+  assert.equal(WHITELIST.length, 98);
   for (const p of rendered!.html.keys()) assert.ok(allowedPage(p), `生成了 ${p}：不到放开批次的页（分类页、作者页、收藏页、中文新页面等）先别生成，noindex 也不行`);
   assert.deepEqual([...rendered!.html.keys()].filter((p) => !noindexOf(p)).sort(), WHITELIST, '收录的页面（网页里没有 noindex 的）和批次白名单不一致');
   const sm = [...rendered!.sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => normPath(new URL(m[1]!))).sort();

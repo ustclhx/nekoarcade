@@ -1327,6 +1327,26 @@
       "Splice the Night"
     ]
   },
+  "/games/standing-rain": {
+    "title": [
+      "Standing Rain: 3D Browser FPS Made with Claude Opus 5.6"
+    ],
+    "description": [
+      "Standing Rain review: Rez's 3D browser shooter made with Claude Opus 5.6. How freezing the storm works, all four stages, controls, PC needs and our score."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/standing-rain"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/standing-rain",
+      "ja https://nekoarcade.com/ja/games/standing-rain",
+      "x-default https://nekoarcade.com/games/standing-rain"
+    ],
+    "h1": [
+      "Standing Rain"
+    ]
+  },
   "/games/stockroom": {
     "title": [
       "Stockroom: Sorting and Shop Game Made with Claude"
@@ -2959,6 +2979,26 @@
     ],
     "h1": [
       "Splice the Night ─ 夢の窓口で夜を繋ぐパズル"
+    ]
+  },
+  "/ja/games/standing-rain": {
+    "title": [
+      "Standing Rain｜Claude Opus 5.6製の3DブラウザFPS - Neko Arcade"
+    ],
+    "description": [
+      "Standing RainはRezさんがClaude Opus 5.6で作った3DブラウザFPS。Qで嵐を止める仕組み、4つのステージ、操作方法、必要なパソコンの性能、AIによる試遊レビューをまとめました。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/standing-rain"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/standing-rain",
+      "ja https://nekoarcade.com/ja/games/standing-rain",
+      "x-default https://nekoarcade.com/games/standing-rain"
+    ],
+    "h1": [
+      "Standing Rain"
     ]
   },
   "/ja/games/stockroom": {
@@ -4869,6 +4909,24 @@
     "hreflang": [],
     "h1": [
       "Splice the Night（梦境夜班剪辑室）"
+    ]
+  },
+  "/zh/games/standing-rain": {
+    "title": [
+      "Standing Rain：用 Claude Opus 5.6 做的 3D 射击网页游戏 - Neko Arcade"
+    ],
+    "description": [
+      "Standing Rain 是 Rez 用 Claude Opus 5.6 做的 3D 第一人称射击网页游戏。这里有按 Q 冻结暴雨的玩法、四段关卡、操作对照、电脑配置要求和我们的 AI 试玩评测。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/standing-rain"
+    ],
+    "hreflang": [],
+    "h1": [
+      "Standing Rain"
     ]
   },
   "/zh/games/stockroom": {

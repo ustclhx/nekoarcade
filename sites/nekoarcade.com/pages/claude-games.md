@@ -144,6 +144,54 @@
       "sv_max": "50"
     },
     "tab": "claude",
+    "section": {
+      "title": "Claude Opus 5.6 3D Highlights",
+      "cards": [
+        {
+          "no": "140",
+          "title": "Standing Rain",
+          "author": "Rez",
+          "model": "Claude Opus 5.6",
+          "score": "3.6",
+          "basis": "Played & rated",
+          "cover": "/_a/card-standing-rain.c00b2b7aee.jpg",
+          "alt": "Screenshot of Standing Rain",
+          "href": "/games/standing-rain",
+          "external": false,
+          "platform": "Official Site",
+          "ext": "on Official Site",
+          "blurb": "Fight machines on a sinking North Sea oil rig, and hold Q to hang the rain, waves and shell casings in midair while your bullets crawl through. Desktop only.",
+          "tags": {
+            "on": false,
+            "play": "Off-site",
+            "play_sr": "Plays on the maker’s site",
+            "arrow": true
+          },
+          "id": "standing-rain",
+          "save": "Save Standing Rain"
+        },
+        {
+          "title": "RIMLIGHT",
+          "author": "Claude Artifact",
+          "model": "Claude Opus 5.6",
+          "basis": "Model per outside reports",
+          "cover": "/_a/cover-rimlight.8322e2c9a2.jpg",
+          "alt": "Screenshot of RIMLIGHT",
+          "href": "https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o",
+          "external": true,
+          "noreferrer": true,
+          "ext": "on claude.ai",
+          "place": "claude.ai",
+          "blurb": "3D street basketball with comic-style outlines and a floodlit court. Learn the moves in Open Gym, then play pick-up. Reportedly made with Claude Opus 5.6.",
+          "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",
+          "source_text": "Source: MindStudio",
+          "tags": {
+            "on": false,
+            "play": "Off-site"
+          }
+        }
+      ]
+    },
     "cards": [
       {
         "no": "114",

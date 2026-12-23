@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, relative } from 'node:path';
+import { LICENSE_FIX, NO_LICENSE, OPEN_LICENSES, hostIs, unlicensedRepo } from './license.ts';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
@@ -27,7 +28,7 @@ interface Review {
   added: string; // 收录日期 YYYY-MM-DD
   model?: string; // 展示用的模型写法（不写用试玩记录里的）
   group?: string[]; // 归到哪些模型页：MODELS 里的 group（claude、astra）
-  pin?: Record<string, number>; // 在哪些页置顶、排第几（{ astra: 1 } = Astra 页第 1 张）：键是 PIN_PAGES 里的 key（模型页要 group 里有，vibe 页要已放开收录并试玩过），同一页的名次不能重复
+  pin?: Record<string, number>; // 在哪些页置顶（claude 页的置顶放在列表上方的专区）、排第几（{ astra: 1 } = Astra 页第 1 张）：键是 PIN_PAGES 里的 key（模型页要 group 里有，vibe 页要已放开收录并试玩过），同一页的名次不能重复
   blurb: Record<Lang, string>;
   detail?: {
     cover?: string; h1: Record<Lang, string>;
@@ -74,15 +75,22 @@ const modelText = (m: string, l: Lang) => (m === '未注明' ? ui[l].model_unkno
 
 // 模型页：卡片按短评的 group 归页；首页「按模型找」只列有游戏的，至少两个才显示
 const MODELS = [
-  { group: 'claude', path: '/claude-games', name: 'Claude' },
+  // section：这一页置顶的游戏（短评 pin）不混进下面的列表，单独放在列表上方的专区里；专区标题写明了模型，只收收录表 model 含这个模型的（事项 392）
+  { group: 'claude', path: '/claude-games', name: 'Claude', section: { title: 'hl_claude', model: 'Claude Opus 5.6' } },
   { group: 'astra', path: '/gpt-6-3-astra-games', name: 'GPT-6.3 Astra' },
-];
+] as { group: string; path: string; name: string; section?: { title: string; model: string } }[];
+// 收录表 model 里写着这个模型（词边界匹配，Claude Opus 5.60 这类不算）
+const hasModel = (model: string, want: string) => new RegExp(`(^|[^\\w.-])${want.replace(/\./g, '\\.')}(?![\\w-]|\\.\\d)`).test(model);
 const groupOf = (r: Review, group: string) => r.group?.includes(group) ?? false;
 const batches = (JSON.parse(readFileSync(join(root, 'catalog', 'index-batches.json'), 'utf8')) as { batches: { date: string; ids: string[] }[] }).batches;
 const released = new Set(batches.flatMap((b) => b.ids));
 // 能置顶的页（短评 pin 的键）：模型页只能置顶归在这一页的游戏；Vibe coded 专题页只能置顶已放开收录、试玩过的（事项 364）
 const PIN_PAGES: { key: string; path: string; may: (id: string, r: Review, played: boolean) => boolean; why: string }[] = [
-  ...MODELS.map((m) => ({ key: m.group, path: m.path, may: (_: string, r: Review) => groupOf(r, m.group), why: 'group 里没有：只能在自己归属的模型页置顶' })),
+  ...MODELS.map((m) => ({
+    key: m.group, path: m.path,
+    may: (id: string, r: Review) => groupOf(r, m.group) && (!m.section || hasModel(plays.get(id)!.model, m.section.model)),
+    why: m.section ? `group 里没有 ${m.group}，或收录表 model 没写 ${m.section.model}：这一页的置顶放在「${m.section.model}」专区，只收作者写明用它做的` : 'group 里没有：只能在自己归属的模型页置顶',
+  })),
   { key: 'vibe', path: '/vibe-coded-games', may: (id, _r, played) => released.has(id) && played, why: '它还没放开收录或没试玩：Vibe coded 页只收已放开收录、玩过并打分的' },
 ];
 // 玩法固定 7 类（事项 351，saas总管 12-18 定）：每款 1～2 个，写在收录表 genres；显示名在 gen/ui.json 的 g_<值>
@@ -112,7 +120,8 @@ for (const [id, r] of Object.entries(reviews)) {
     if (!Number.isInteger(n) || n < 1) throw new Error(`${id} 的 pin.${g} 写了 ${n}：写从 1 开始的名次（1 = 第一张）`);
   }
   // 有源码仓库的：只收 https 地址，并写明许可证
-  if (p.source_url !== undefined && (!/^https:\/\/\S+$/.test(p.source_url) || !p.license)) throw new Error(`${id} 写了 source_url，但不是 https 地址或没写 license：两项一起在收录表补齐`);
+  if (p.source_url !== undefined && (!/^https:\/\/\S+$/.test(p.source_url) || !p.license)) throw new Error(`${id} 写了 source_url，但不是 https 地址或没写 license：两项一起在收录表补齐（仓库没有许可证的，license 写「${NO_LICENSE}」）`);
+  if (p.license !== undefined && p.license !== NO_LICENSE && !OPEN_LICENSES.includes(p.license)) throw new Error(`${id} 的 license 写的是「${p.license}」：写仓库许可证的 SPDX 名（${OPEN_LICENSES.join('、')}），没有许可证写「${NO_LICENSE}」`);
   // 等核实资料的占位（«待补…»）不许生成上线
   const hole = /«待补[^»]*»/.exec(JSON.stringify([r, p]));
   if (hole) throw new Error(`${id} 还有占位 ${hole[0]}：等核实资料补进收录表 / gen/reviews/${id}.json 再生成`);
@@ -188,9 +197,6 @@ const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || Numb
 const frameUrls = (JSON.parse(readFileSync(join(root, 'catalog', 'frame-urls.json'), 'utf8')) as { urls: { id: string; url: string; approved: string; checked: string }[] }).urls;
 // 证据里的网址：协议大小写都认（禁止嵌入的主机按解析后的主机名判断）
 const urlsIn = (text: string): string[] => text.match(/https?:\/\/[^\s"'<>)）」”，。；]+/gi) ?? [];
-const hostIs = (url: string, host: string) => {
-  try { const h = new URL(url).hostname.toLowerCase().replace(/\.+$/, ''); return h === host || h.endsWith(`.${host}`); } catch { return false; }
-};
 // 不许站内嵌入的平台：原页或证据里的地址在这些主机或子域上，embed=yes 直接报错
 const FRAME_BANNED = [
   { host: 'spawn.co', why: 'Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）' },
@@ -230,6 +236,8 @@ function officialCheck(f: (typeof frameUrls)[number], p: Play): string {
 // 每行 embed=yes 的收录在这里定下站内框地址，找不到合格地址就报错（不再悄悄退回外链）
 function frameCheck(p: Play): string {
   if (p.embed !== 'yes') return '';
+  // 公开了仓库的（写了 source_url，或游戏就放在 GitHub 上）：仓库没有开源许可就不许站内嵌入（事项 392）
+  if (unlicensedRepo(p)) throw new Error(`${p.id} 写了 embed=yes，但它的仓库没有开源许可（收录表 license 是「${p.license ?? '空'}」）：${LICENSE_FIX}`);
   const evidence = p.frame_loads_evidence ?? '';
   for (const b of FRAME_BANNED)
     if ([p.url, ...urlsIn(evidence)].some((u) => hostIs(u, b.host))) throw new Error(`${p.id} 写了 embed=yes，但原页或证据地址在 ${b.host}：${b.why}。把 embed 改回 no`);
@@ -260,6 +268,8 @@ const frames = new Map([...plays].map(([id, p]) => [id, frameCheck(p)] as const)
 const frameOf = (e: Entry) => frames.get(e.id) ?? '';
 // /best 必须保留的已放开详情页（随源码提交的名单 gen/best-keep.json，不读生成目录里的旧输出）
 const bestKeep = new Set((JSON.parse(readFileSync(join(here, 'best-keep.json'), 'utf8')) as { ids: string[] }).ids);
+// /new 第 1 页必须保留的已放开详情页（gen/new-keep.json，同样随源码提交）
+const newKeep = new Set((JSON.parse(readFileSync(join(here, 'new-keep.json'), 'utf8')) as { ids: string[] }).ids);
 const gamesFile = join(site, 'games', 'games.json');
 const oldGames = existsSync(gamesFile) ? (JSON.parse(readFileSync(gamesFile, 'utf8')) as { id?: string; title: string }[]) : [];
 const gameIds = Object.fromEntries(entries.map((e) => [e.id, oldGames.find((g) => g.title === e.p.title)?.id]).filter(([, v]) => v)) as Record<string, string>;
@@ -321,10 +331,10 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
 const uiFor = (l: Lang) => {
   // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
   // 招牌补充语（日文「ダウンロード不要」）只写进首页第一页的招牌，面包屑和侧栏分类链接按游戏单独写进 content。
-  // 首页工具条、徽章、详情页分享的文字（t_、g_、m_、b_、sh_ 开头）只写进用到的地方；
+  // 首页工具条、徽章、详情页分享、模型页专区的文字（t_、g_、m_、b_、sh_、hl_ 开头）只写进用到的地方；
   // 卡片小标（tag_）和收藏抽屉（sv_）的文字页头抽屉要用，英日每页都带（中文没有这些字段，页面不变）
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, platform_official, play_official, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
-  const common = Object.fromEntries(Object.entries(rest).filter(([k]) => !/^(t|g|m|b|sh)_/.test(k)));
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, source_nolicense, platform_official, play_official, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
+  const common = Object.fromEntries(Object.entries(rest).filter(([k]) => !/^(t|g|m|b|sh|hl)_/.test(k)));
   // 收藏抽屉读首页同一份轻量索引（只在打开抽屉时读）
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/', ...(TAGGED(l) ? { sv_src: `/_d/catalog/${l}`, sv_max: String(SAVED_MAX) } : {}) };
 };
@@ -362,9 +372,16 @@ const LIST: Record<string, (l: Lang) => Entry[]> = {
     const pins = pool.filter((e) => e.r.pin?.vibe !== undefined).sort(pinnedFirst('vibe'));
     return [...pins, ...pool.filter((e) => e.r.pin?.vibe === undefined).sort(byScore).slice(0, 12)];
   },
-  // 模型页：短评 pin 写了这一页的按名次排在最前（头牌），其余照常按分数
-  ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group)).sort((a, b) => pinnedFirst(m.group)(a, b) || byScore(a, b))])),
-  '/new': () => [...entries].sort(byNew),
+  // 模型页：短评 pin 写了这一页的按名次排在最前（头牌），其余照常按分数。有专区的页，置顶的放在专区里（sectionOf），列表不再重复
+  ...Object.fromEntries(MODELS.map((m) => [m.path, () => entries.filter((e) => groupOf(e.r, m.group) && !(m.section && e.r.pin?.[m.group] !== undefined)).sort((a, b) => pinnedFirst(m.group)(a, b) || byScore(a, b))])),
+  // 新收录（事项 392）：按收录日期。第 1 页先给 gen/new-keep.json 名单里的已放开详情页留位，其余位置按日期补满，页内仍按日期排——
+  // 加新卡时被挤到第 2 页的只会是名单外的
+  '/new': () => {
+    const all = [...entries].sort(byNew);
+    const kept = all.filter((e) => released.has(e.id) && newKeep.has(e.id)).slice(0, PAGE_SIZE);
+    const first = new Set([...kept, ...all.filter((e) => !kept.includes(e)).slice(0, PAGE_SIZE - kept.length)]);
+    return [...all.filter((e) => first.has(e)), ...all.filter((e) => !first.has(e))];
+  },
   // 推荐（事项 364）：3.6 分以上的试玩游戏取 20 张。先保留 gen/best-keep.json 名单里仍够格（试玩过、3.6 分以上）的已放开详情页，
   // 再按分数补足 20 张（同分时已放开的排前），最后按同一顺序排——分数更高的新卡进来，也不会挤掉原来榜上的已放开页
   '/best': () => {
@@ -375,6 +392,35 @@ const LIST: Record<string, (l: Lang) => Entry[]> = {
   },
 
 };
+// 专区里的外链卡（gen/section-cards.json）：没有作者署名、模型只有第三方报道的作品，不算收录，只在专区放一张卡，写明模型据外部报道并附来源
+interface SectionCard { id: string; section: string; rank: number; title: string; maker: string; url: string; model: string; source: { name: string; url: string }; checked: string; cover: string; blurb: Record<Lang, string> }
+const sectionCards = (JSON.parse(readFileSync(join(here, 'section-cards.json'), 'utf8')) as { cards: SectionCard[] }).cards;
+for (const c of sectionCards) {
+  const where = `gen/section-cards.json 的 ${c.id}`;
+  const m = MODELS.find((x) => x.group === c.section);
+  if (!m?.section || !hasModel(c.model, m.section.model)) throw new Error(`${where}：section 要是有专区的模型页，model 要写专区的模型（${m?.section?.model ?? '这一页没有专区'}）`);
+  if (!/^https:\/\/\S+$/.test(c.url) || !/^https:\/\/\S+$/.test(c.source?.url ?? '') || !c.source.name || !c.checked) throw new Error(`${where}：要写 https 的 url、模型出处 source（name、https 的 url）和打开实测 checked`);
+  if (plays.has(c.id)) throw new Error(`${where}：收录表里已有这一款，从这里删掉，专区改用短评 pin.${c.section}`);
+  const same = [...sectionCards.filter((x) => x !== c && x.section === c.section && x.rank === c.rank), ...entries.filter((e) => e.r.pin?.[c.section] === c.rank)];
+  if (same.length) throw new Error(`${where}：名次 ${c.rank} 和 ${same[0]!.id} 重复`);
+}
+const sectionCard = (c: SectionCard, l: Lang) => {
+  const place = new URL(c.url).hostname.replace(/^www\./, ''), host = sub(ui[l].on_site, '{p}', place);
+  return {
+    title: c.title, author: c.maker, model: c.model, basis: ui[l].hl_reported, cover: c.cover, alt: sub(ui[l].cover_alt, '{t}', c.title), href: c.url, external: true, noreferrer: true, ext: host, place, blurb: c.blurb[l],
+    source: c.source.url, source_text: sub(ui[l].hl_source!, '{p}', c.source.name), ...(TAGGED(l) ? { tags: { on: false, play: ui[l].tag_off } } : {}),
+  };
+};
+// 模型页列表上方的专区：置顶到这一页的游戏和专区外链卡按名次排在一起；都没有就不出专区
+function sectionOf(path: string, l: Lang) {
+  const m = MODELS.find((x) => x.path === path);
+  if (!m?.section) return undefined;
+  const top = [
+    ...entries.filter((e) => e.r.pin?.[m.group] !== undefined).map((e) => ({ rank: e.r.pin![m.group]!, card: card(e, l) as object })),
+    ...sectionCards.filter((c) => c.section === m.group).map((c) => ({ rank: c.rank, card: sectionCard(c, l) as object })),
+  ].sort((a, b) => a.rank - b.rank);
+  return top.length ? { title: ui[l][m.section.title], cards: top.map((x) => x.card) } : undefined;
+}
 const RANKS = ['1ST', '2ND', '3RD', '4TH', '5TH'];
 const TAB: Record<string, string> = { '': 'all', ...Object.fromEntries(MODELS.map((m) => [m.path, m.group])), '/new': 'new', '/best': 'best', '/vibe-coded-games': 'vibe' };
 for (const l of LANGS) {
@@ -388,6 +434,8 @@ for (const l of LANGS) {
     let countText = '';
     if (list) {
       content.tab = TAB[local];
+      const section = sectionOf(local, l);
+      if (section) content.section = section;
       if (local === '') {
         // 首页招牌、消息条、记分牌：数量、随机玩、最新收录、只排玩过并打分的前五名（手机上只显示前三）
         const inside = entries.filter((e) => e.r.detail).map((e) => href(e, l));
@@ -429,9 +477,10 @@ for (const l of LANGS) {
       const title = String(meta.title).replace(/ [|-] Neko Arcade$/, `${suffix}$&`);
       const cards = list.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE).map((e) => card(e, l));
       // 首页的翻页只换卡片：第一页的正文、常见问题和招牌补充语不带过去，招牌数量行用原来的写法（事项 156 审查）。
-      // 其他列表的翻页照旧带正文和常见问题；第一页正文改过、翻页要保持原文的，原文放在 gen/paged/<语言>/<路径>.md
-      const { faq, sign, ...rest } = content as { faq?: unknown; sign?: Record<string, unknown> } & Record<string, unknown>;
-      const paged = n === 1 || local !== '' ? content : { ...rest, ...(sign ? { sign: { ...sign, count: countText } } : {}) };
+      // 专区（content.section）只在第一页。其他列表的翻页照旧带正文和常见问题；第一页正文改过、翻页要保持原文的，原文放在 gen/paged/<语言>/<路径>.md
+      const { section, ...later } = content;
+      const { faq, sign, ...rest } = later as { faq?: unknown; sign?: Record<string, unknown> } & Record<string, unknown>;
+      const paged = n === 1 ? content : local !== '' ? later : { ...rest, ...(sign ? { sign: { ...sign, count: countText } } : {}) };
       const pagedBody = n === 1 ? body : local === '' ? '' : existsSync(join(here, 'paged', l, `${local}.md`)) ? readFileSync(join(here, 'paged', l, `${local}.md`), 'utf8') : body;
       write(nav.pages[n - 1].href, {
         ...meta, title, description: `${meta.description}${suffix}`,
@@ -485,7 +534,7 @@ for (const l of LANGS) {
         community: e.p.community?.rating ? ui[l].community_rating.replace('{r}', String(e.p.community.rating)).replace('{n}', String(e.p.community.rating_count)).replace('{p}', () => platformName(e.p, l)) : '',
         community_src: e.p.community?.sources?.[0] ?? '',
         // 收录表写了源码仓库的才有（作者公开源码，如 MIT）
-        ...(e.p.source_url ? { source_url: e.p.source_url, source_text: sub(ui[l].source_code, '{l}', e.p.license!) } : {}),
+        ...(e.p.source_url ? { source_url: e.p.source_url, source_text: e.p.license === NO_LICENSE ? ui[l].source_nolicense : sub(ui[l].source_code, '{l}', e.p.license!) } : {}),
       },
       related: others.map((x) => ({ no: x.no, title: x.p.title, model: modelText(x.r.model ?? x.p.model, l), score: x.score || ui[l].basis_collected_short, cover: cardCoverOf(x.id), alt: coverAlt(x, l), href: href(x, l), external: !x.r.detail, ...(TAGGED(l) && !x.r.detail ? { go: x.id } : {}) })),
       // 收藏和分享（英日）：中文详情页保持原来的点赞 + 分享

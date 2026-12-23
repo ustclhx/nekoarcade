@@ -112,6 +112,42 @@
       "home": "/zh"
     },
     "tab": "claude",
+    "section": {
+      "title": "Claude Opus 5.6 做的 3D 精选",
+      "cards": [
+        {
+          "no": "140",
+          "title": "Standing Rain",
+          "author": "Rez",
+          "model": "Claude Opus 5.6",
+          "score": "3.6",
+          "basis": "我们玩过并打了分",
+          "cover": "/_a/card-standing-rain.c00b2b7aee.jpg",
+          "alt": "Standing Rain 游戏画面",
+          "href": "/zh/games/standing-rain",
+          "external": false,
+          "platform": "官网",
+          "ext": "在 官网",
+          "blurb": "在快要沉没的北海钻井平台上打机械怪，按住 Q，雨、浪和弹壳悬停在半空，子弹慢慢穿过雨幕。只能用电脑玩。"
+        },
+        {
+          "title": "RIMLIGHT",
+          "author": "Claude Artifact",
+          "model": "Claude Opus 5.6",
+          "basis": "模型据外部报道",
+          "cover": "/_a/cover-rimlight.8322e2c9a2.jpg",
+          "alt": "RIMLIGHT 游戏画面",
+          "href": "https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o",
+          "external": true,
+          "noreferrer": true,
+          "ext": "在 claude.ai",
+          "place": "claude.ai",
+          "blurb": "漫画描边、夜场灯光的 3D 街头篮球。先在 Open Gym 学动作，再打野球局。据报道是用 Claude Opus 5.6 做的。",
+          "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",
+          "source_text": "来源：MindStudio"
+        }
+      ]
+    },
     "cards": [
       {
         "no": "114",

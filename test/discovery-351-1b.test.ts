@@ -352,7 +352,8 @@ test('卡片书签：在整卡链接上层（z-index），可见 32、点按 44�
   assert.match(css, /\n\.bm span\{[^}]*width:32px;height:32px/);
   for (const [p, html] of rendered!.html) {
     const doc = new JSDOM(html).window.document;
-    const cards = doc.querySelectorAll('.grid .card');
+    // 专区里不算收录的外链卡（gen/section-cards.json）没有机台号，也不能收藏
+    const cards = [...doc.querySelectorAll('.grid .card')].filter((c) => c.querySelector('.card-no'));
     if (!cards.length) continue;
     const bms = doc.querySelectorAll('.grid .card > .bm[data-save]');
     assert.equal(bms.length, p.startsWith('/zh') ? 0 : cards.length, `${p}：英日每张卡一个书签，中文没有`);

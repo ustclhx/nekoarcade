@@ -56,7 +56,7 @@ test('Aftershock 这一页专有的排版：H1 里 GPT-6.3 Astra 不断开、封
     assert.equal(c.g.cover_fill, true);
     assert.doesNotMatch(c.embed_note, /Play on|遊ぶ|去 Spawn 玩/, '封面下的说明不再重复「去 Spawn 玩」');
   }
-  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !/(aftershock|swingverse|strada-passo-sera)\.md$/.test(f))) {
+  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => /games\/[^/]+\.md$/.test(f) && !/(aftershock|swingverse|strada-passo-sera|standing-rain)\.md$/.test(f))) {
     const { content } = (parsePage(read(join(pages, f))) as { meta: Record<string, any> }).meta;
     for (const k of ['h1_parts', 'prose_class', 'single_play_link', 'noreferrer']) assert.ok(!(k in content), `${f} 不该有 ${k}`);
     assert.ok(!('cover_fill' in content.g), `${f} 不该有 cover_fill`);

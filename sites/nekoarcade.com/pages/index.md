@@ -168,18 +168,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "139 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera",
+      "count": "140 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "STRADA · Passo Sera"
+        "title": "Standing Rain"
       },
       {
         "label": "New",
-        "title": "Swingverse"
+        "title": "STRADA · Passo Sera"
       },
       {
         "label": "Top rated",
@@ -1065,6 +1065,29 @@
         "save": "Save Aftershock"
       },
       {
+        "no": "140",
+        "title": "Standing Rain",
+        "author": "Rez",
+        "model": "Claude Opus 5.6",
+        "score": "3.6",
+        "basis": "Played & rated",
+        "cover": "/_a/card-standing-rain.c00b2b7aee.jpg",
+        "alt": "Screenshot of Standing Rain",
+        "href": "/games/standing-rain",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Fight machines on a sinking North Sea oil rig, and hold Q to hang the rain, waves and shell casings in midair while your bullets crawl through. Desktop only.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "standing-rain",
+        "save": "Save Standing Rain"
+      },
+      {
         "no": "60",
         "title": "雪山からの脱出",
         "author": "dipper",
@@ -1393,29 +1416,6 @@
         },
         "id": "dwarf-breaks-out",
         "save": "Save Dwarf Breaks Out"
-      },
-      {
-        "no": "125",
-        "title": "Neko-Hado Exodus",
-        "author": "Neko-Hado Project",
-        "model": "Claude Code / ChatGPT / Bing",
-        "score": "4.6",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-neko-hado-exodus.7153b5ff07.png",
-        "alt": "Screenshot of Neko-Hado Exodus",
-        "href": "/games/neko-hado-exodus",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Cyberpunk cat roguelike deckbuilder with 1 active Nyanko, 2 bench slots, and a Japanese/English toggle; we won the Tutorial Battle 16–0 HP and buffed a Beast cat to 12 ATK in Booster Run Floor 1.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "neko-hado-exodus",
-        "save": "Save Neko-Hado Exodus"
       }
     ],
     "pagination": {
