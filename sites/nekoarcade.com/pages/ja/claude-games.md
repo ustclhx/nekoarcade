@@ -181,6 +181,7 @@
           "external": true,
           "noreferrer": true,
           "ext": "claude.ai",
+          "place": "claude.ai",
           "blurb": "アメコミ風の輪郭線とナイター照明が目を引く3Dストリートバスケ。Open Gymで動きを覚えて、ピックアップゲームへ。Claude Opus 5.6で作られたとされる作品です。",
           "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",
           "source_text": "出典：MindStudio",

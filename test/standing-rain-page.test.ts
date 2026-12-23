@@ -128,6 +128,8 @@ test('专区外链卡 Rimlight：不算收录（不进收录表、首页、新�
       assert.equal(el.querySelector('.card-src a')!.getAttribute('href'), c.source.url);
       assert.match(el.querySelector('.card-blurb')!.textContent!, { en: /[Rr]eportedly/, ja: /とされる/, zh: /据报道/ }[l]!);
       assert.equal(el.querySelector('.no, .card-no'), null);
+      // 手机宽度占住编号那一行，标题、小标、模型才和旁边的卡对齐；只写平台名，不编编号
+      assert.equal(el.querySelector('.card-at + .card-title') && el.querySelector('.card-at')!.textContent, new URL(c.url).hostname, `${prefix || '/en'}：专区外链卡标题上方要有平台名一行（partials/card.html 的 c.place）`);
     }
   }
 });
@@ -185,4 +187,13 @@ test('Claude 页的专区只收作者写明用 Claude Opus 5.6 做的：别的�
   const b = build('pin-model', 'due-shift', {}, (r) => { r.pin = { claude: 9 }; });
   assert.ok(!b.ok);
   assert.match(b.error, /due-shift 的 pin 写了 claude，但 .*收录表 model 没写 Claude Opus 5\.6/);
+});
+
+test('操控表里连着的几枚按键要包成一组（<span class="kg">），窄屏不会有一枚单独掉到下一行', () => {
+  const loose = (md: string) => md.split('\n').filter((x) => x.startsWith('|')).map((x) => x.replace(/<span class="kg">.*?<\/span>/g, '')).filter((x) => /`[^`|]+` +`/.test(x));
+  assert.equal(loose('| Move | `W` `A` |').length, 1);
+  for (const f of readdirSync(join(site, 'gen/reviews'))) {
+    const body = JSON.parse(read(join(site, 'gen/reviews', f))).detail?.body ?? {};
+    for (const l of Object.keys(body)) assert.deepEqual(loose(body[l]), [], `gen/reviews/${f} 的 ${l} 正文：表格里连着的按键写成 <span class="kg">\`W\` \`A\`</span>`);
+  }
 });

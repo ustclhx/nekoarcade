@@ -113,6 +113,7 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/zh/gpt-6-3-astra-games",
       "text": "Astra 做的"
@@ -274,7 +275,7 @@
 
 | 操作 | 键鼠 | 触屏 | 手柄 |
 | --- | --- | --- | --- |
-| 移动 | `W` `A` `S` `D` | 左下摇杆 | 左摇杆 |
+| 移动 | <span class="kg">`W` `A` `S` `D`</span> | 左下摇杆 | 左摇杆 |
 | 冲刺／慢走 | `Shift` 冲刺，`C` 慢走 | — | 按住 `LT` 冲刺，摇杆轻推慢走 |
 | 跳跃／空中拉索 | `Space` | Jump 键 | `A` |
 | 荡绳 | 按住 `E`；按住 `E` 再猛打 `A` 或 `D` 拐角甩荡 | 按住大荡绳键拖动 | 按住 `RT`；摇杆横推拐角甩荡 |

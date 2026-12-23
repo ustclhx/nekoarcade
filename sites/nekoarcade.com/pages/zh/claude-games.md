@@ -141,6 +141,7 @@
           "external": true,
           "noreferrer": true,
           "ext": "在 claude.ai",
+          "place": "claude.ai",
           "blurb": "漫画描边、夜场灯光的 3D 街头篮球。先在 Open Gym 学动作，再打野球局。据报道是用 Claude Opus 5.6 做的。",
           "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",
           "source_text": "来源：MindStudio"

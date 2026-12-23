@@ -3,7 +3,7 @@
     {{#if c.cover}}<img{{#if c.cover_pos}} class="pos-{{ c.cover_pos }}"{{/if}} src="{{ c.cover }}" alt="{{ c.alt }}" width="630" height="500" loading="lazy" decoding="async">{{else}}<span class="ph"><span class="ph-no">No.{{ c.no }}</span><span class="ph-t">{{ c.title }}</span></span>{{/if}}
   </a>{{#if c.id}}<button type="button" class="bm" data-save="{{ c.id }}" aria-pressed="false" aria-label="{{ c.save }}"><span>{{> partials/bm}}</span></button>{{/if}}
   {{#if c.no}}<p class="no"><span class="px">No.{{ c.no }}</span>{{#if c.score}}<b title="{{ content.ui.score_title }}">{{ c.score }}</b>{{/if}}</p>
-  <div class="card-no px">No.{{ c.no }}</div>{{/if}}
+  <div class="card-no px">No.{{ c.no }}</div>{{/if}}{{#if c.place}}<div class="card-at px">{{ c.place }}</div>{{/if}}
   <h3 class="card-title"><a href="{{ c.href }}" title="{{ c.title }}"{{#if c.external}} target="_blank" rel="noopener{{#if c.noreferrer}} noreferrer{{/if}}"{{/if}}{{#if c.go}} data-go="{{ c.go }}"{{/if}}><span>{{ c.title }}</span>{{#if c.external}} <span class="ext" aria-label="{{ c.ext }}">↗</span>{{/if}}</a></h3>
   {{#if c.tags}}<p class="tags"><span class="tg{{#if c.tags.on}} tg-on{{/if}}">{{#if c.tags.play_sr}}<span class="tg-l" aria-hidden="true">{{ c.tags.play }}{{#if c.tags.arrow}}<i> ↗</i>{{/if}}</span><span class="sr">{{ c.tags.play_sr }}</span>{{else}}<span class="tg-l">{{ c.tags.play }}</span>{{/if}}</span>{{#if c.tags.phone}}<span class="tg tg-ph"><span class="tg-l">{{ c.tags.phone }}</span></span>{{/if}}</p>{{/if}}
   <div class="card-author">{{ c.author }}{{#if c.external}} · {{ c.ext }}{{/if}}</div>

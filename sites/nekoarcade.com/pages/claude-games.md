@@ -181,6 +181,7 @@
           "external": true,
           "noreferrer": true,
           "ext": "on claude.ai",
+          "place": "claude.ai",
           "blurb": "3D street basketball with comic-style outlines and a floodlit court. Learn the moves in Open Gym, then play pick-up. Reportedly made with Claude Opus 5.6.",
           "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",
           "source_text": "Source: MindStudio",

@@ -133,6 +133,7 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/claude-games",
       "text": "Claude games"
@@ -336,7 +337,7 @@ You carry one automatic rifle with a holographic sight, 30 rounds in the magazin
 
 | Action | Keys | Checked |
 | --- | --- | --- |
-| Move | `W` `A` `S` `D` | Tested |
+| Move | <span class="kg">`W` `A` `S` `D`</span> | Tested |
 | Look and fire | Mouse, left button | Tested |
 | Aim down sights | Right mouse button | Tested |
 | Stop the storm | Hold `Q` | Tested |

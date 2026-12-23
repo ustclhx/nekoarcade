@@ -101,6 +101,7 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/zh/claude-games",
       "text": "Claude 做的"
@@ -279,7 +280,7 @@
 
 | 操作 | 按键 | 核对方式 |
 | --- | --- | --- |
-| 移动 | `W` `A` `S` `D` | 试玩核对 |
+| 移动 | <span class="kg">`W` `A` `S` `D`</span> | 试玩核对 |
 | 视角和射击 | 鼠标、左键 | 试玩核对 |
 | 开镜瞄准 | 右键 | 试玩核对 |
 | 冻结风暴 | 按住 `Q` | 试玩核对 |

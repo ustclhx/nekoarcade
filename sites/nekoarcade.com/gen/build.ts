@@ -405,9 +405,9 @@ for (const c of sectionCards) {
   if (same.length) throw new Error(`${where}：名次 ${c.rank} 和 ${same[0]!.id} 重复`);
 }
 const sectionCard = (c: SectionCard, l: Lang) => {
-  const host = sub(ui[l].on_site, '{p}', new URL(c.url).hostname.replace(/^www\./, ''));
+  const place = new URL(c.url).hostname.replace(/^www\./, ''), host = sub(ui[l].on_site, '{p}', place);
   return {
-    title: c.title, author: c.maker, model: c.model, basis: ui[l].hl_reported, cover: c.cover, alt: sub(ui[l].cover_alt, '{t}', c.title), href: c.url, external: true, noreferrer: true, ext: host, blurb: c.blurb[l],
+    title: c.title, author: c.maker, model: c.model, basis: ui[l].hl_reported, cover: c.cover, alt: sub(ui[l].cover_alt, '{t}', c.title), href: c.url, external: true, noreferrer: true, ext: host, place, blurb: c.blurb[l],
     source: c.source.url, source_text: sub(ui[l].hl_source!, '{p}', c.source.name), ...(TAGGED(l) ? { tags: { on: false, play: ui[l].tag_off } } : {}),
   };
 };

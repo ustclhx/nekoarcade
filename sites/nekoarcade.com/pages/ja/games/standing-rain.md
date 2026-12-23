@@ -133,6 +133,7 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/ja/claude-games",
       "text": "Claude製ゲーム"
@@ -338,7 +339,7 @@
 
 | 操作 | キー | 確認 |
 | --- | --- | --- |
-| 移動 | `W` `A` `S` `D` | 試遊で確認 |
+| 移動 | <span class="kg">`W` `A` `S` `D`</span> | 試遊で確認 |
 | 視点・射撃 | マウス、左クリック | 試遊で確認 |
 | サイトをのぞく | 右クリック | 試遊で確認 |
 | 嵐を止める | `Q`長押し | 試遊で確認 |

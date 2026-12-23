@@ -142,6 +142,7 @@
     "single_play_link": true,
     "noreferrer": true,
     "has_table": true,
+    "key_groups": true,
     "crumb": {
       "href": "/gpt-6-3-astra-games",
       "text": "Astra games"
@@ -328,7 +329,7 @@ The art is the standout. Hand-written shaders give the buildings painted brushst
 
 | Action | Keyboard & mouse | Touch | Gamepad |
 | --- | --- | --- | --- |
-| Move | `W` `A` `S` `D` | Joystick, bottom left | Left stick |
+| Move | <span class="kg">`W` `A` `S` `D`</span> | Joystick, bottom left | Left stick |
 | Sprint / walk | `Shift` sprints, `C` walks | — | Hold `LT` to sprint, push the stick gently to walk |
 | Jump / rope zip in midair | `Space` | Jump button | `A` |
 | Swing | Hold `E`; hold `E` and steer hard with `A` or `D` to whip around a corner | Hold and drag the large swing button | Hold `RT`; push the stick sideways for a corner swing |
