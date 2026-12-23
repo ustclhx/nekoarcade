@@ -125,6 +125,7 @@ test('专区外链卡 Rimlight：不算收录（不进收录表、首页、新�
     for (const [l, prefix] of Object.entries(LANGS)) {
       const el = [...dom(`${prefix}/claude-games`).querySelectorAll('.hl .card')].find((x) => x.querySelector('.card-title a')!.getAttribute('href') === c.url)!;
       assert.equal(el.querySelector('.card-basis')!.textContent!.trim(), ui[l]!.hl_reported);
+      assert.match(rendered!.html.get(`${prefix}/claude-games`)!, /\.hl \.card-basis\{white-space:normal;overflow:visible\}/, '专区的模型说明要能换行：窄屏一行放不下，截断就看不到「据外部报道」（theme/directory.html）');
       assert.equal(el.querySelector('.card-src a')!.getAttribute('href'), c.source.url);
       assert.match(el.querySelector('.card-blurb')!.textContent!, { en: /[Rr]eportedly/, ja: /とされる/, zh: /据报道/ }[l]!);
       assert.equal(el.querySelector('.no, .card-no'), null);
