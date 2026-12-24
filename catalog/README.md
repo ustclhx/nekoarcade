@@ -4,7 +4,7 @@
 
 - `catalog-en.jsonl`：英文作者的游戏，一行一条
 - `catalog-ja.jsonl`：日文作者的游戏，一行一条
-- 截图存在 `catalog/plays/<en|ja>/<id>/`，上线时挑用的再传成站点素材
+- 截图存在 `catalog/plays/<en|ja>/<id>/`，上线时挑用的再传成站点素材；封面传上去的那张原件存成 `cover.jpg`，gen/covers.json 的 w、h 写它的真实宽高（test/covers.test.ts 核对）
 
 ## 每条的字段
 | 字段 | 说明 |

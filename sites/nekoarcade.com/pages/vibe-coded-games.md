@@ -170,7 +170,7 @@
         "external": false,
         "platform": "Official Site",
         "ext": "on Official Site",
-        "blurb": "Walk up to one of 24 cars and drive wherever you like in a mountain valley, with tunnels, a night city, nitrous and six kinds of weather.",
+        "blurb": "Walk up to one of 24 cars and drive wherever you like in a mountain valley, with a lit tunnel, a night city, nitrous and six kinds of weather.",
         "tags": {
           "on": false,
           "play": "Off-site",

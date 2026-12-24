@@ -515,7 +515,7 @@ for (const l of LANGS) {
       ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
       related_more: model ? { href: `${PREFIX[l]}${model.path}`, text: ui[l][`more_${model.group}`] } : { href: PREFIX[l] || '/', text: ui[l].more_all },
       cover_alt: coverAlt(e, l),
-      // 播放区封面的真实宽高：covers.json 记了 w、h 的才传（旧条目照旧输出 630×500）
+      // 详情页封面的真实宽高（站内玩和外链页都用）：covers.json 记了 w、h 的才传（旧条目照旧输出 630×500；12-24 起收录的必须记，test/covers.test.ts 管着）
       ...(covers[e.id]?.w && covers[e.id]?.h ? { cover_w: covers[e.id]!.w, cover_h: covers[e.id]!.h } : {}),
       play_label: playLabel(e.p, l),
       embed_note: d.note?.[l] ?? sub(sub(frame ? ui[l].owner_embed_note : ui[l].link_note, '{a}', e.p.author), '{p}', platformName(e.p, l)),

@@ -1,7 +1,7 @@
 ---
 {
-  "title": "HighvaleとVale Free Drive｜GPT-6.3 Astra製3Dドライブ - Neko Arcade",
-  "description": "HighvaleはMorax HubさんがGPT-6.3 Astraで作った3Dオープンワールドのドライブゲーム。24台の車、マップ、操作方法、AIによる試遊レビューと、姉妹作Vale Free Driveとの違いをまとめました。",
+  "title": "HighvaleとVale Free Drive｜GPT-6.3 Astra製ドライブゲーム - Neko Arcade",
+  "description": "HighvaleはMorax Hubさんの3Dオープンワールドドライブゲーム。作者は公開時の投稿にGPT-6.3 Astraのタグを付けています。24台の車、マップ、操作方法、AIによる試遊レビューと、姉妹作Vale Free Driveとの違いをまとめました。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "Highvale",
-    "lead": "Highvaleは、山あいの谷を24台の車で気ままに走れる無料の3Dドライブゲーム。ブラウザで動きますが、最初の読み込みに2分ほどかかることがあります。同じ作者の小さな姉妹作、Vale Free Driveもあわせて紹介します。",
+    "lead": "Highvaleは、山に囲まれた谷を24台の車で気ままに走れる無料の3Dドライブゲーム。ブラウザで動きますが、最初の読み込みに2分ほどかかることがあります。同じ作者による軽量な姉妹作、Vale Free Driveもあわせて紹介します。",
     "prose_class": "keys",
     "single_play_link": true,
     "noreferrer": true,
@@ -144,6 +144,8 @@
       "text": "ほかのGPT-6.3 Astra製ゲームも見る"
     },
     "cover_alt": "Highvaleのゲーム画面",
+    "cover_w": 1200,
+    "cover_h": 675,
     "play_label": "公式サイトで遊ぶ",
     "embed_note": "HighvaleはMorax Hubさん本人のサイトで遊べます。このページにはゲーム本体を置かず、リンクだけを載せています。",
     "takedown": "/ja/contact",
@@ -313,19 +315,19 @@
 ---
 ## 遊んでみた感じ
 
-スタートはSummit Lodgeの駐車場。車ではなく徒歩から始まり、数歩先にオリーブ色のPorscheが停まっています。近づいて`F`で乗り込み、`E`でエンジンをかけたら、あとは自由。山道、明かりの灯るトンネル、斜張橋、夕暮れに店の看板が光る街まで走っていけます。
+スタートはSummit Lodgeの駐車場。車ではなく徒歩から始まり、数歩先にオリーブ色のPorscheが停まっています。近づいて`F`で乗り込み、`E`でエンジンをかけたら、あとは自由。山道、明かりの灯るトンネル、斜張橋、店の看板が光る夜の街まで走っていけます。
 
-空模様で雰囲気ががらりと変わります。Golden hourのKestrel Passは低い夕日に照らされ、StormのGlacier Roadは路面が黒く光って雨が横を流れていきます。`Shift`を押すとニトロで青い炎が噴き出し、試遊では時速157kmまで出ました。
+空模様で雰囲気ががらりと変わります。Golden hourのKestrel Passは金色の夕日に照らされ、StormのGlacier Roadは路面が黒く光って雨が横を流れていきます。`Shift`を押し続けるとニトロで青い炎が噴き出し、試遊では時速157kmまで出ました。
 
 レースもミッションもタイム計測もありません。点数らしいものは、画面の隅に出るドリフトのカウンターだけ。景色を見ながら流すゲームなので、それを楽しめるかどうかで遊べる長さが変わります。
 
 ## マップ：Raven Valley
 
-行き先は全部で11か所。Summit Lodge、Amber Canyon、North Parkway、Union Station、Highvale City、North Quarter、Kestrel Pass、Sable Crossing、Raven Lake、Lookout Bend、Glacier Roadです。`M`で地図を開いて場所を選ぶと、車ごとワープできます。**Navigate**タブに切り替えて選べば、小さな地図つきの道案内が始まります。
+マップのエリアは全部で11か所。Summit Lodge、Amber Canyon、North Parkway、Union Station、Highvale City、North Quarter、Kestrel Pass、Sable Crossing、Raven Lake、Lookout Bend、Glacier Roadです。`M`で地図を開いて場所を選ぶと、車ごとワープできます。**Navigate**タブに切り替えて選べば、ミニマップ付きのルート案内が始まります。
 
 試遊で走ったのはKestrel Pass、Sable Crossing、Highvale City、Raven Lake、Glacier Roadの一部で、すべての道を走り切ったわけではありません。
 
-## 24台の車と6種類の空
+## 24台の車と6種類の天気
 
 車は24台。ゲーム内の表記のまま並べると、Toyota Altezza、MPV、SUV、Delivery Truck、Lamborghini Centenario、Aventador SVJ Katana、BMW M8 Competition、Porsche 911 Turbo S、Cadillac Escalade、Ferrari LaFerrari、Toyota Supra、BMW M3 GTR、Nissan Skyline R34、Mazda Furai、Lamborghini Veneno、Zhiguli I–IV、Ford Mustang GT-R、McLaren、Velora、Raijin、Tachyonです。
 
@@ -337,27 +339,26 @@
 
 | 操作 | キーボード・マウス | タッチ | 確認 |
 | --- | --- | --- | --- |
-| 歩く／運転 | <span class="kg">`W` `A` `S` `D`</span> | 徒歩はスティック、車はハンドル・Gas・Brake | 試遊で確認 |
+| 歩く／運転 | <span class="kg">`W` `A` `S` `D`</span> | 徒歩はスティック、車は左右ボタン（&lt; &gt;）・Gas・Brake | 試遊で確認 |
 | 見回す | マウス | — | 試遊で確認 |
 | 走る／ニトロ | `Shift` | Nitro | 試遊で確認 |
-| 乗り降り | `F` | Exit | 試遊で確認 |
-| エンジン始動 | `E` | 始動・停止ボタン | 試遊で確認 |
-| エンジン停止 | `I` | 始動・停止ボタン | 試遊で確認 |
+| 乗り降り | `F` | 車内のExitで降りる。タッチでの乗り込みは未確認 | 試遊で確認 |
+| エンジン始動／停止 | <span class="kg">`E`<i class="ks">／</i>`I`</span> | Stop（始動・停止） | 試遊で確認 |
 | サイドブレーキ／ドリフト | `Space` | Drift | 試遊で確認 |
 | 視点の切り替え | `C` | 右上の視点ボタン | 試遊で確認 |
 | 運転席視点 | `J` | 視点ボタンを長押し | 試遊で確認 |
 | 後ろを見る | `B` | — | 試遊で確認 |
 | 車を止める（徒歩のとき） | `G` | Hail | 試遊で確認 |
-| オートマ／マニュアル | `G` | — | 試遊で確認 |
+| オートマ／マニュアル（運転中） | `G` | — | 試遊で確認 |
 | シフトダウン／アップ（マニュアル） | <span class="kg">`Q` `E`</span> | — | ゲーム内の説明による |
 | ウインカー | <span class="kg">`,` `.`</span> | — | 試遊で確認 |
 | クラクション／ライト | <span class="kg">`K` `L`</span> | — | 試遊で確認 |
 | ハンドルのアシスト | `T` | — | 試遊で確認 |
-| 地図とワープ | `M` | 地図ボタン | 試遊で確認 |
+| 地図とワープ | <span class="kg">`M`<i class="ks">／</i>`Tab`</span> | 地図ボタン | 試遊で確認 |
 | 天気 | `P` | — | 試遊で確認 |
-| ルートの線 | `Z` | — | 試遊で確認 |
+| ルート案内線 | `Z` | — | 試遊で確認 |
 | 道路に戻る | `R` | リセットボタン | 試遊で確認 |
-| 画面表示を隠す | `H` | — | 試遊で確認 |
+| 画面表示のオン／オフ | `H` | — | 試遊で確認 |
 | ポーズ | `Esc` | ポーズボタン | 試遊で確認 |
 | ゲームパッド | 記載なし | — | 未確認 |
 
@@ -365,12 +366,12 @@
 
 ## スマホで遊べる？
 
-遊べますが、気になる点もあります。実機ではなくスマホ画面のシミュレーションで試したところ、縦向きでも横向きでもタッチ用のボタンがひととおり表示されました。縦向きだと車の名前が地図ボタンに少し重なり、視界も狭いので、横向きがおすすめです。駐車場に入った直後は4～10FPSまで落ち、自動で画質が下がったあとは59FPSになりました。作者によると容量は140MBあるので、モバイル回線では通信量にも注意してください。
+遊べますが、気になる点もあります。実機ではなくスマホ画面のシミュレーションで試したところ、縦向きでも横向きでも、歩くときと運転するときのタッチ用ボタンが表示されました。車を降りる**Exit**ボタンはありましたが、タッチでの乗り込み方は確認していません。縦向きだと車の名前が地図ボタンに少し重なり、視界も狭いので、横向きがおすすめです。このシミュレーションでは駐車場に入った直後に4～10FPSまで落ち、車に乗ったあと自動で画質が下がってから測ると59FPSでした。作者によると容量は140MBあるので、モバイル回線では通信量にも注意してください。
 
 ## 気になったところ
 
 - 最初の読み込みが長く、試遊に使ったパソコンでは2分近くかかりました。
-- 車がずらりと並ぶ駐車場では32～37FPS、夜の街では43FPS。山道や湖畔、橋では48～60FPSでした。
+- 山道や湖畔、橋では48～60FPS出ましたが、車がずらりと並ぶ駐車場では32～37FPS、夜の街では43FPSまで落ちました。
 - 目標がないので、ひととおり景色を見たあとに続ける理由が少なめです。
 - 谷に入ったあとは、メニューから車を選び直せません。
 - バックから前進に切り替えたとき、ギア表示が一瞬「D-1」になりました。1280×720では操作一覧の下の方がバージョン表示と重なります。
@@ -384,20 +385,20 @@ Vale Free Driveは、同じ作者がHighvaleの3日後に公開した別のゲ�
 | マップ | Raven Valley、11か所 | Cedar Forest、Sawmill、Valley、Mountain Passの4か所 |
 | 車 | 24台 | GT-R R35 NISMO、Porsche 911 Turbo S、Cadillac Escalade Premiumの3台 |
 | 天気 | 6種類 | Forest After Rainの1種類 |
-| 道案内 | 曲がる場所まで案内 | 丸い小さな地図だけ |
+| ナビ | ルート案内あり | 丸いミニマップだけ |
 | 最初の読み込み（試遊） | 約100～114秒 | 約20～24秒 |
-| 動作（試遊） | 32～60FPS | 72～109FPS |
+| フレームレート（試遊） | 32～60FPS | 72～109FPS |
 
 徒歩で始まり、ニトロを使って自由に走れるところは同じで、PorscheとEscaladeは両方に登場します。Valeには製材所の未舗装路があり、`R`で車を修理できます。試遊は3分弱ですが、軽くてすぐ始められることはわかりました。Highvaleがカクつくなら、先にこちらを試すのがおすすめです。このページの点数はHighvaleだけのものです。
 
-作者は<a href="https://x.com/Morax_Hub/status/2134058203474481416" target="_blank" rel="noopener noreferrer">公開時の投稿</a>に「See what GPT ASTRA 6.3 + hi3d.ai + Three.js can do.」と書いています。hi3d.aiは3Dモデルを生成するツールです。投稿ではモデルはすべてこのツールで作ったとしていますが、ゲーム内のクレジットには、PorscheとEscaladeの元になったモデルの作者として別の人の名前も載っています。
+作者は<a href="https://x.com/Morax_Hub/status/2134058203474481416" target="_blank" rel="noopener noreferrer">公開時の投稿</a>で、GPT-6.3 Astra、hi3d.ai、Three.jsの名前を挙げています。hi3d.aiは3Dモデルを生成するツールです。投稿ではモデルはすべてこのツールで作ったとしていますが、ゲーム内のクレジットには、PorscheとEscaladeの元になったモデルの作者として別の人の名前も載っています。
 
 ## Highvaleはどう作られたか
 
-作者のMorax Hubさん（<a href="https://x.com/Morax_Hub" target="_blank" rel="noopener noreferrer">@Morax_Hub</a>）は、Xのプロフィールで3Dアーティスト兼アニメーターと名乗っています。Highvaleの公開は2026年12月15日。<a href="https://x.com/Morax_Hub/status/2132847604715110525" target="_blank" rel="noopener noreferrer">投稿</a>では大きなマップに挑戦したと説明し、「#OpenAI #gptastra63 #threejs」のタグを付けています。このページでGPT-6.3 Astra製としているのは、このタグが根拠です。制作にかかった時間や、作者とAIの分担は書かれておらず、ゲーム内にもモデル名はありません。
+作者のMorax Hubさん（<a href="https://x.com/Morax_Hub" target="_blank" rel="noopener noreferrer">@Morax_Hub</a>）は、Xのプロフィールに3Dアーティスト兼アニメーターと書いています。Highvaleの公開は2026年12月15日。<a href="https://x.com/Morax_Hub/status/2132847604715110525" target="_blank" rel="noopener noreferrer">投稿</a>では大きなマップに挑戦したと説明し、「#OpenAI #gptastra63 #threejs」のタグを付けています。このページでGPT-6.3 Astra製としている根拠は、このタグだけです。制作にかかった時間や、作者とAIの分担は書かれておらず、ゲーム内にもモデル名はありません。
 
-どちらのサイトにもライセンスや埋め込みを許可する記載が見つからなかったため、このサイトではゲームを置かず、リンクだけを載せています。Neko ArcadeはMorax Hubさん、OpenAI、各自動車メーカーとは関係ありません。
+どちらのサイトにもゲーム本体のオープンソースライセンスや埋め込みを許可する記載が見つからなかったため、このサイトではゲームを置かず、リンクだけを載せています。Neko ArcadeはMorax Hubさん、OpenAI、各自動車メーカーとは関係ありません。
 
 ## このレビューについて
 
-このレビューは編集者ではなく、AIエージェントの試遊にもとづいています。2026年12月24日、パソコンのブラウザ（1280×720）で合計約10分、Highvaleを約7分、Vale Free Driveを3分弱遊びました。どちらもコンソールやWebGLのエラーは出ていません。作者の投稿への返信はログインしないと読めなかったため、プレイヤーの感想は載せていません。採点の基準は[評価の方法](/ja/how-we-rate)のとおりです。
+このレビューは人間の編集者ではなく、AIエージェントの試遊にもとづいています。2026年12月24日、パソコンのブラウザ（1280×720）で合計約10分、Highvaleを約7分、Vale Free Driveを3分弱遊びました。どちらもコンソールやWebGLのエラーは出ていません。作者の投稿への返信はログインしないと読めなかったため、プレイヤーの感想は載せていません。採点の基準は[評価の方法](/ja/how-we-rate)のとおりです。

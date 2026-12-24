@@ -17,6 +17,7 @@ const page = (path: string) => parsePage(read(join(site, 'pages', pageFile(path)
 const ui = JSON.parse(read(join(site, 'gen/ui.json'))) as Record<string, Record<string, string>>;
 const LANGS = { en: '', ja: '/ja', zh: '/zh' } as const;
 const ID = 'highvale';
+const cover = JSON.parse(read(join(site, 'gen/covers.json')))[ID] as { src: string; w: number; h: number };
 const OFFICIAL = 'https://highvale.basicdough1.chatgpt.site/';
 const FREE_DRIVE = 'https://vale-drive.basicdough1.chatgpt.site/';
 const row = read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === ID);
@@ -45,6 +46,10 @@ test('Highvale 详情页：三语外链官网、不嵌入、署名 @Morax_Hub �
     assert.match(c.g.model_src, /^https:\/\//, `${path}：模型出处要有网址`);
     assert.equal(c.crumb?.href, `${prefix}/gpt-6-3-astra-games`);
     assert.equal(c.h1, 'Highvale', `${path}：H1 只写游戏名`);
+    assert.ok(meta.title.length <= 60, `${path} 标题 ${meta.title.length} 字，不超过 60`);
+    // 依据只有发布帖的标签：描述和正文写「作者标注」，不直接写成用它做的
+    assert.match(meta.description, { en: /tagged GPT-6\.3 Astra by its author/, ja: /GPT-6\.3 Astraのタグ/, zh: /作者.*标签标注了 GPT-6\.3 Astra/ }[l]!, path);
+    assert.ok(body.includes('#gptastra63') && body.includes('https://x.com/Morax_Hub/status/2132847604715110525'), `${path} 正文要写明标签并链原帖`);
     for (const [where, text] of Object.entries({ 标题和描述: `${meta.title} ${meta.description}`, 正文: `${c.lead} ${body}` }))
       for (const name of ['Highvale', 'Vale Free Drive', 'GPT-6.3 Astra']) assert.ok(text.includes(name), `${path} 的${where}要有 ${name}`);
     const vale = body.split(/^## /m).filter((s) => s.split('\n')[0]!.includes('Vale Free Drive'));
@@ -76,6 +81,8 @@ test('渲染后：没有播放器和 iframe；首屏大按钮去 Highvale 官网
     assert.equal(d.querySelectorAll('iframe,[data-gf-frame],[data-gf-src]').length, 0, `${path}：不许有站内框`);
     assert.equal(d.querySelector('a.outshot')?.getAttribute('href'), OFFICIAL);
     assert.equal(d.querySelector('a.outshot .btn')?.textContent?.trim(), `${ui[l]!.play_official} ↗`);
+    const img = d.querySelector('a.outshot img')!;
+    assert.deepEqual([img.getAttribute('src'), img.getAttribute('width'), img.getAttribute('height')], [cover.src, String(cover.w), String(cover.h)], `${path}：封面宽高要等于图片真实宽高（gen/covers.json 的 w、h）`);
     assert.ok(d.querySelector(`.d-prose a[href="${FREE_DRIVE}"]`), `${path} 正文要链 Vale Free Drive 官网`);
     const out = [...d.querySelectorAll('.d-head a, .d-play a, .d-prose a, .d-facts a')].filter((a) => /^https?:/.test(a.getAttribute('href') ?? ''));
     assert.ok(out.length >= 5, path);

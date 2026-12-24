@@ -8,7 +8,7 @@
     </div>
     <div class="d-play">{{#if content.g.cover_fill}}<style>.outshot .play{top:10px;transform:translateX(-50%)}@media (max-width:767px){.outshot .play{top:auto;bottom:12px}}</style>{{/if}}
       <a class="outshot" href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>
-        {{#if content.g.cover}}<img src="{{ content.g.cover }}" alt="{{ content.cover_alt }}" width="630" height="500"{{#if content.g.cover_fill}} class="fill"{{/if}}>{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
+        {{#if content.g.cover}}<img src="{{ content.g.cover }}" alt="{{ content.cover_alt }}" width="{{#if content.cover_w}}{{ content.cover_w }}{{else}}630{{/if}}" height="{{#if content.cover_h}}{{ content.cover_h }}{{else}}500{{/if}}"{{#if content.g.cover_fill}} class="fill"{{/if}}>{{else}}<span class="ph"><span class="ph-no">No.{{ content.g.no }}</span><span class="ph-t">{{ content.g.title }}</span></span>{{/if}}
         <span class="btn play">{{ content.play_label }} ↗</span>
       </a>
       {{#if content.tip}}<p class="stage-tip">{{ content.tip }}</p>{{/if}}

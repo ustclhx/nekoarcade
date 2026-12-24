@@ -561,6 +561,8 @@
     "src": "/_a/cover-highvale.6bf2ba9561.jpg",
     "from": "我们 2026-12-24 试玩的截图（作者没有公开封面图）",
     "card": "/_a/card-highvale.ba30fd5c13.jpg",
-    "fit": "cover"
+    "fit": "cover",
+    "w": 1200,
+    "h": 675
   }
 }
