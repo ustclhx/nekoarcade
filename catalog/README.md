@@ -21,7 +21,7 @@
 | mobile | yes / no / partial（390 宽触屏实测） |
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
 | source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale） |
-| entry_urls | 同一款游戏除 url 以外的官方入口（https 地址数组，如 Highvale 的 Free Drive），正文里只能链收录表记下的网址 |
+| related_urls | 正文里要介绍的同作者其他作品的官网和发布帖（https 地址数组，如 Highvale 页里的姊妹作 Vale Free Drive）；正文只能链收录表记下的网址 |
 | played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
 | played_end | 结束玩的时间（同上；手机检查在它之后做） |
 | play_minutes | played_end − played_at 的分钟数（一位小数，不估）；同一个 worker 的两条记录时间段不许重叠 |

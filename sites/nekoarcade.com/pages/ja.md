@@ -172,18 +172,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "140本・ダウンロード不要",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain",
+      "count": "141本・ダウンロード不要",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "Standing Rain"
+        "title": "Highvale"
       },
       {
         "label": "新着",
-        "title": "STRADA · Passo Sera"
+        "title": "Standing Rain"
       },
       {
         "label": "最高評価",
@@ -795,6 +795,29 @@
         "save": "ChemiPathをお気に入りに登録"
       },
       {
+        "no": "141",
+        "title": "Highvale",
+        "author": "Morax Hub",
+        "model": "GPT-6.3 Astra",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-highvale.ba30fd5c13.jpg",
+        "alt": "Highvaleのゲーム画面",
+        "href": "/ja/games/highvale",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "24台の車から1台を選んで乗り込み、山あいの谷を自由に走る3Dドライブ。トンネルに夜の街、ニトロ、6種類の天気。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "highvale",
+        "save": "Highvaleをお気に入りに登録"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -1397,29 +1420,6 @@
         },
         "id": "trick-or-rutabaga",
         "save": "TRICK OR RUTABAGAをお気に入りに登録"
-      },
-      {
-        "no": "123",
-        "title": "Dwarf Breaks Out",
-        "author": "yukajii",
-        "model": "Claude / Nanogram",
-        "score": "4.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-dwarf-breaks-out.e679fee491.png",
-        "alt": "Dwarf Breaks Outのゲーム画面",
-        "href": "/ja/games/dwarf-breaks-out",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "ドワーフの盾でツルハシを弾き返して4幕の鉱山を掘り進むローグライト・ブロック崩しで、Brannで16連撃×2や4本の仲間ツルハシを揃え第1幕ボス「STONE GOLEM」を残りわずかまで追い詰めました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "dwarf-breaks-out",
-        "save": "Dwarf Breaks Outをお気に入りに登録"
       }
     ],
     "pagination": {

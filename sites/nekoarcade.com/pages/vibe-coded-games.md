@@ -158,6 +158,29 @@
         "save": "Save STRADA · Passo Sera"
       },
       {
+        "no": "141",
+        "title": "Highvale",
+        "author": "Morax Hub",
+        "model": "GPT-6.3 Astra",
+        "score": "3.8",
+        "basis": "Played & rated",
+        "cover": "/_a/card-highvale.ba30fd5c13.jpg",
+        "alt": "Screenshot of Highvale",
+        "href": "/games/highvale",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Walk up to one of 24 cars and drive wherever you like in a mountain valley, with tunnels, a night city, nitrous and six kinds of weather.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "highvale",
+        "save": "Save Highvale"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

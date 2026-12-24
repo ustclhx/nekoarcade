@@ -132,6 +132,29 @@
     "tab": "new",
     "cards": [
       {
+        "no": "141",
+        "title": "Highvale",
+        "author": "Morax Hub",
+        "model": "GPT-6.3 Astra",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-highvale.ba30fd5c13.jpg",
+        "alt": "Highvaleのゲーム画面",
+        "href": "/ja/games/highvale",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "24台の車から1台を選んで乗り込み、山あいの谷を自由に走る3Dドライブ。トンネルに夜の街、ニトロ、6種類の天気。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "highvale",
+        "save": "Highvaleをお気に入りに登録"
+      },
+      {
         "no": "140",
         "title": "Standing Rain",
         "author": "Rez",
@@ -1201,29 +1224,6 @@
         },
         "id": "happy-birthday-the-earth",
         "save": "HAPPY BIRTHDAY THE EARTH!!!をお気に入りに登録"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
-        "alt": "幽霊のいる部屋 The Room Where the Ghost Isのゲーム画面",
-        "href": "/ja/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "雨夜の和室で正座するフルボイスの幽霊に手がかりを聞きながら謎を解く脱出ゲーム。レトロTVを通電し、2つの道具と状況別の助言を引き出しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "yurei-no-iru-heya",
-        "save": "幽霊のいる部屋 The Room Where the Ghost Isをお気に入りに登録"
       },
       {
         "no": "91",

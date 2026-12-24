@@ -1,4 +1,5 @@
-// Highvale 单页（12-24 主人批准事项 404）：作者没有公开许可，三语详情页只外链两个官方入口（新标签、noopener noreferrer），不站内嵌入；
+// Highvale 单页（12-24 主人批准事项 404）：作者没有公开许可，三语详情页只外链官网（新标签、noopener noreferrer），不站内嵌入；
+// Vale Free Drive 是同一作者三天后发的另一款姊妹作，不是 Highvale 的别名或入口：单独一节写，不写成同一个游戏，不链它的离线安装包；
 // 署名作者 @Morax_Hub 和 GPT-6.3 Astra；英日收录、中文不收录；写明 AI 试玩；Astra、Vibe coded、首页、新收录第 1 页都有卡。
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -46,6 +47,11 @@ test('Highvale 详情页：三语外链官网、不嵌入、署名 @Morax_Hub �
     assert.equal(c.h1, 'Highvale', `${path}：H1 只写游戏名`);
     for (const [where, text] of Object.entries({ 标题和描述: `${meta.title} ${meta.description}`, 正文: `${c.lead} ${body}` }))
       for (const name of ['Highvale', 'Vale Free Drive', 'GPT-6.3 Astra']) assert.ok(text.includes(name), `${path} 的${where}要有 ${name}`);
+    const vale = body.split(/^## /m).filter((s) => s.split('\n')[0]!.includes('Vale Free Drive'));
+    assert.equal(vale.length, 1, `${path}：Vale Free Drive 要单独一节`);
+    assert.match(vale[0]!, { en: /separate game/, ja: /別のゲーム/, zh: /另一款游戏/ }[l]!, `${path}：Vale Free Drive 是独立的姊妹作，要写明不是同一个游戏`);
+    assert.ok(vale[0]!.includes(FREE_DRIVE) && vale[0]!.includes('https://x.com/Morax_Hub/status/2134058203474481416'), `${path}：这一节要有它的官网和模型出处`);
+    assert.doesNotMatch(body, /\.(apk|zip|exe)\b/i, `${path} 不链离线安装包`);
     assert.match(body, /@Morax_Hub/, `${path} 正文要署名作者`);
     assert.match(body, AI[l]!, `${path} 正文要写明是 AI 试玩`);
     assert.doesNotMatch(`${meta.description} ${c.lead} ${body}`, HUMAN, `${path}：试玩是 AI 做的，不能写人工实测`);
@@ -63,14 +69,14 @@ test('Highvale 卡片：英日 Astra、Vibe coded、首页、新收录第 1 页�
     }
 });
 
-test('渲染后：没有播放器和 iframe；首屏大按钮去主站，正文另链 Free Drive；所有出站链接都是新标签、noopener noreferrer', { skip }, () => {
+test('渲染后：没有播放器和 iframe；首屏大按钮去 Highvale 官网，正文另链姊妹作 Vale Free Drive；所有出站链接都是新标签、noopener noreferrer', { skip }, () => {
   for (const [l, prefix] of Object.entries(LANGS)) {
     const path = `${prefix}/games/${ID}`;
     const d = new JSDOM(rendered!.html.get(path)!).window.document;
     assert.equal(d.querySelectorAll('iframe,[data-gf-frame],[data-gf-src]').length, 0, `${path}：不许有站内框`);
     assert.equal(d.querySelector('a.outshot')?.getAttribute('href'), OFFICIAL);
     assert.equal(d.querySelector('a.outshot .btn')?.textContent?.trim(), `${ui[l]!.play_official} ↗`);
-    assert.ok(d.querySelector(`.d-prose a[href="${FREE_DRIVE}"]`), `${path} 正文要链 Free Drive 入口`);
+    assert.ok(d.querySelector(`.d-prose a[href="${FREE_DRIVE}"]`), `${path} 正文要链 Vale Free Drive 官网`);
     const out = [...d.querySelectorAll('.d-head a, .d-play a, .d-prose a, .d-facts a')].filter((a) => /^https?:/.test(a.getAttribute('href') ?? ''));
     assert.ok(out.length >= 5, path);
     for (const a of out) assert.deepEqual([a.getAttribute('target'), a.getAttribute('rel')], ['_blank', 'noopener noreferrer'], `${path} 的 ${a.getAttribute('href')}：正文里的写成 <a href="…" target="_blank" rel="noopener noreferrer">`);

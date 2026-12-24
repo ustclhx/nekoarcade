@@ -20,7 +20,7 @@ interface Play {
   id: string; title: string; author: string; author_url: string; url: string; platform: string; lang: string;
   model: string; model_evidence: string; embed: string; embed_evidence: string; cover_url: string; mobile: string | null;
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
-  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; entry_urls?: string[]; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string; embed_quote?: string; embed_source?: string;
+  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; related_urls?: string[]; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string; embed_quote?: string; embed_source?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
   genres?: string[]; // 玩法：GENRES 里的 1～2 个，逐款人工判断（首页筛选用）
 }
@@ -494,7 +494,7 @@ for (const l of LANGS) {
     const d = e.r.detail;
     if (!d) continue;
     // 正文里的网址只能是收录表里这一款记下的（原页面、作者页、评论来源、简介出处、模型依据），防止手写错链接
-    const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', e.p.source_url ?? '', ...(e.p.entry_urls ?? []), ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
+    const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', e.p.source_url ?? '', ...(e.p.related_urls ?? []), ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
     for (const u of d.body[l].match(/https?:\/\/[^\s)\"<]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
     if (e.p.needs_webgpu && (!/^https:\/\//.test(e.p.needs_webgpu_source ?? '') || !(e.p.needs_webgpu_quote ?? '').includes('WebGPU'))) throw new Error(`${e.id} 写了 needs_webgpu，但没记出处：在收录表补 needs_webgpu_source（https 网址）和 needs_webgpu_quote（写明 WebGPU 的原文）`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
