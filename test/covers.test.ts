@@ -29,17 +29,40 @@ function jpegSize(b: Buffer): [number, number] {
   }
   throw new Error('JPG 里读不到宽高');
 }
-test('封面声明的宽高（covers.json 的 w、h）和素材真实尺寸一致；2026-12-24 起收录的详情页都要写', () => {
-  for (const id of reviewed) {
-    const r = JSON.parse(readFileSync(join(gen, 'reviews', `${id}.json`), 'utf8')) as { added: string; detail?: unknown };
-    const c = covers[id];
-    if (!c) continue;
-    if (r.detail && r.added >= '2026-12-24') assert.ok(c.w && c.h, `${id}：gen/covers.json 要写封面的真实宽高 w、h，不写网页会声明成 630×500`);
-    if (!c.w && !c.h) continue;
+type Covers = Record<string, { src: string; w?: number; h?: number }>;
+type Reviews = Record<string, { added: string; detail?: unknown }>;
+const reviews = Object.fromEntries([...reviewed].map((id) => [id, JSON.parse(readFileSync(join(gen, 'reviews', `${id}.json`), 'utf8'))])) as Reviews;
+// 哪些必须登记按收录批次的放开日算（不看短评的 added）；以前已放开的照旧，不登记就按 630×500 输出
+const mustHaveSize = (JSON.parse(readFileSync(join(import.meta.dirname, '../catalog/index-batches.json'), 'utf8')) as { batches: { date: string; ids: string[] }[] }).batches.filter((b) => b.date >= '2026-12-24').flatMap((b) => b.ids);
+function sizeErrors(all: Covers, list: Reviews): string[] {
+  const errors: string[] = [];
+  for (const id of mustHaveSize) if (!all[id]?.src || !all[id].w || !all[id].h) errors.push(`${id}：2026-12-24 起放开的详情页，gen/covers.json 要有封面登记和真实宽高 w、h，不写网页会没有封面或声明成 630×500`);
+  for (const id of Object.keys(list)) {
+    const c = all[id];
+    if (!c || (!c.w && !c.h)) continue;
     const file = ['en', 'ja'].map((l) => join(import.meta.dirname, '../catalog/plays', l, id, 'cover.jpg')).find((f) => existsSync(f));
-    assert.ok(file, `${id} 写了封面宽高：把传成素材的那张原件存到 catalog/plays/<en|ja>/${id}/cover.jpg`);
-    const b = readFileSync(file);
-    assert.ok(c.src.includes(`.${createHash('sha256').update(b).digest('hex').slice(0, 10)}.`), `${file} 不是 ${c.src} 那张：换成传上去的原件`);
-    assert.deepEqual([c.w, c.h], jpegSize(b), `${id}：gen/covers.json 的 w、h 和图片真实宽高不一致`);
+    if (!file) { errors.push(`${id} 写了封面宽高：把传成素材的那张原件存到 catalog/plays/<en|ja>/${id}/cover.jpg`); continue; }
+    const b = readFileSync(file), [w, h] = jpegSize(b);
+    if (!c.src.includes(`.${createHash('sha256').update(b).digest('hex').slice(0, 10)}.`)) errors.push(`${file} 不是 ${c.src} 那张：换成传上去的原件`);
+    if (c.w !== w || c.h !== h) errors.push(`${id}：gen/covers.json 写的 ${c.w}×${c.h} 和图片真实宽高 ${w}×${h} 不一致`);
+  }
+  return errors;
+}
+test('封面声明的宽高（covers.json 的 w、h）和素材真实尺寸一致；2026-12-24 起放开的详情页都要登记', () => {
+  assert.ok(mustHaveSize.includes('highvale'));
+  assert.deepEqual(sizeErrors(covers, reviews), []);
+});
+test('封面检查拦得住：整条登记被删、added 改早又没写宽高、宽高写错', () => {
+  const { highvale, ...gone } = covers;
+  const { w, h, ...noSize } = highvale!;
+  const early = { ...reviews, highvale: { ...reviews.highvale!, added: '2026-12-23' } };
+  for (const [name, all, list, want] of [
+    ['整条登记被删', gone, reviews, /highvale：2026-12-24 起放开/],
+    ['added 改早又没写宽高', { ...covers, highvale: noSize }, early, /highvale：2026-12-24 起放开/],
+    ['宽高写错', { ...covers, highvale: { ...highvale!, w: 630 } }, reviews, /630×675 和图片真实宽高 1200×675 不一致/],
+  ] as [string, Covers, Reviews, RegExp][]) {
+    const errors = sizeErrors(all, list);
+    assert.equal(errors.length, 1, name);
+    assert.match(errors[0]!, want, name);
   }
 });

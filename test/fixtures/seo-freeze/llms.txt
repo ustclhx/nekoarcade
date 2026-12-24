@@ -63,7 +63,7 @@
 - [Grandma's Tech Support｜おばあちゃんのパソコン相談 - Neko Arcade](https://nekoarcade.com/ja/games/grandmas-tech-support): Grandma's Tech SupportはClaude Codeで作られた無料のブラウザパズル。おばあちゃんから届く6件のパソコン相談を解決します。プレイメモと評価です。
 - [HAPPY BIRTHDAY THE EARTH!!!｜地球史を辿るろうそく消しクリッカー - Neko Arcade](https://nekoarcade.com/ja/games/happy-birthday-the-earth): HAPPY BIRTHDAY THE EARTH!!!はryokucha-yunomi氏がKIROとGeminiで制作した無料ブラウザクリッカー。冥王代から現代までのろうそくを吹き消しながら地球史を辿れます。試遊メモと評価つき。
 - [HEIR GUITAR｜世代をつなぐロック放置ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/heir-guitar): HEIR GUITARはClaudeとGeminiで作られた無料のブラウザ放置ゲーム。世代ごとにロッカーを育ててギターを受け継ぎます。プレイメモと評価です。
-- [HighvaleとVale Free Drive｜GPT-6.3 Astra製ドライブゲーム - Neko Arcade](https://nekoarcade.com/ja/games/highvale): HighvaleはMorax Hubさんの3Dオープンワールドドライブゲーム。作者は公開時の投稿にGPT-6.3 Astraのタグを付けています。24台の車、マップ、操作方法、AIによる試遊レビューと、姉妹作Vale Free Driveとの違いをまとめました。
+- [HighvaleとVale Free Drive｜GPT-6.3 Astraのドライブゲーム - Neko Arcade](https://nekoarcade.com/ja/games/highvale): HighvaleはMorax Hubさんの3Dオープンワールドドライブゲーム。作者は公開時の投稿にGPT-6.3 Astraのタグを付けています。24台の車、マップ、操作方法、AIによる試遊レビューと、姉妹作Vale Free Driveとの違いをまとめました。
 - [HUMANOID ZERO｜30体ボス連戦3Dアクション - Neko Arcade](https://nekoarcade.com/ja/games/humanoid-zero): HUMANOID ZEROはnekodamanがCodexとClaude Codeで制作した無料3Dボス連戦アクション。30体のボス、無敵ダッシュと見切り、練習モード搭載。試遊メモと評価つき。
 - [Ikuta '73｜1973年夏の庭歩き・草刈りシム - Neko Arcade](https://nekoarcade.com/ja/games/ikuta-73): Ikuta '73はClaude Code (Opus 5)とGrok Buildで制作された無料のブラウザ一人称シム。1973年夏の川崎で日差しと体力をやりくりします。試遊メモと評価つき。
 - [Jack-o’-Lantern Drop｜カボチャ＆ルタバガ合成 - Neko Arcade](https://nekoarcade.com/ja/games/jack-o-lantern-drop): Jack-o’-Lantern DropはnekodamanがClaude Codeのみで制作した無料物理合成パズル。カボチャとルタバガの2系統を育ててランタンを灯します。試遊メモと評価つき。

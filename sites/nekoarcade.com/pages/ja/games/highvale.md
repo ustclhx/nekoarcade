@@ -1,6 +1,6 @@
 ---
 {
-  "title": "HighvaleとVale Free Drive｜GPT-6.3 Astra製ドライブゲーム - Neko Arcade",
+  "title": "HighvaleとVale Free Drive｜GPT-6.3 Astraのドライブゲーム - Neko Arcade",
   "description": "HighvaleはMorax Hubさんの3Dオープンワールドドライブゲーム。作者は公開時の投稿にGPT-6.3 Astraのタグを付けています。24台の車、マップ、操作方法、AIによる試遊レビューと、姉妹作Vale Free Driveとの違いをまとめました。",
   "kind": "page",
   "status": "ready",
@@ -395,7 +395,7 @@ Vale Free Driveは、同じ作者がHighvaleの3日後に公開した別のゲ�
 
 ## Highvaleはどう作られたか
 
-作者のMorax Hubさん（<a href="https://x.com/Morax_Hub" target="_blank" rel="noopener noreferrer">@Morax_Hub</a>）は、Xのプロフィールに3Dアーティスト兼アニメーターと書いています。Highvaleの公開は2026年12月15日。<a href="https://x.com/Morax_Hub/status/2132847604715110525" target="_blank" rel="noopener noreferrer">投稿</a>では大きなマップに挑戦したと説明し、「#OpenAI #gptastra63 #threejs」のタグを付けています。このページでGPT-6.3 Astra製としている根拠は、このタグだけです。制作にかかった時間や、作者とAIの分担は書かれておらず、ゲーム内にもモデル名はありません。
+作者のMorax Hubさん（<a href="https://x.com/Morax_Hub" target="_blank" rel="noopener noreferrer">@Morax_Hub</a>）は、Xのプロフィールに3Dアーティスト兼アニメーターと書いています。Highvaleの公開は2026年12月15日。<a href="https://x.com/Morax_Hub/status/2132847604715110525" target="_blank" rel="noopener noreferrer">投稿</a>では大きなマップに挑戦したと説明し、「#OpenAI #gptastra63 #threejs」のタグを付けています。このページでGPT-6.3 Astraに触れている根拠は、このタグだけです。制作にかかった時間や、作者とAIの分担は書かれておらず、ゲーム内にもモデル名はありません。
 
 どちらのサイトにもゲーム本体のオープンソースライセンスや埋め込みを許可する記載が見つからなかったため、このサイトではゲームを置かず、リンクだけを載せています。Neko ArcadeはMorax Hubさん、OpenAI、各自動車メーカーとは関係ありません。
 
