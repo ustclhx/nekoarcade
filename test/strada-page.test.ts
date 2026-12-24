@@ -95,7 +95,7 @@ test('Vibe coded 专题页英日第 1 张是 STRADA，链站内详情页；其�
 });
 
 // 硬性要求（事项 364）：加这一款之前已放开收录、排在各列表第 1 页的详情页，加了以后仍在第 1 页（不被挤到 /page/2，也不被挤出不分页的精选列表）。
-// 对照表 test/fixtures/first-page-released.json 是 main 上各列表第 1 页里的已放开详情页（事项 392 加 Standing Rain 之前刷新，多了 STRADA）
+// 对照表 test/fixtures/first-page-released.json 是 main 上各列表第 1 页里的已放开详情页（事项 404 加 Highvale 之前刷新，多了 Standing Rain）
 test('原有已放开的详情页在首页、/new、各模型页和精选页都还在第 1 页', () => {
   const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/first-page-released.json'))) as Record<string, string[]>;
   for (const [path, ids] of Object.entries(was)) {

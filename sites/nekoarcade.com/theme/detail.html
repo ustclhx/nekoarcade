@@ -13,7 +13,7 @@
       </a>
       {{#if content.tip}}<p class="stage-tip">{{ content.tip }}</p>{{/if}}
       <div class="credit">
-        <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener">{{ content.g.author }}</a></p>
+        <p class="credit-by">{{ content.ui.credit_by }} <a href="{{ content.g.author_url }}" target="_blank" rel="noopener{{#if content.noreferrer_all}} noreferrer{{/if}}">{{ content.g.author }}</a></p>
         <p class="credit-links">{{#if content.single_play_link}}<a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{else}}<a href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.play_label }} ↗</a> · <a href="{{ content.takedown }}">{{ content.ui.takedown }}</a>{{/if}}</p>{{#if content.g.source_url}}
         <p class="credit-links"><a href="{{ content.g.source_url }}" target="_blank" rel="noopener">{{ content.g.source_text }} ↗</a></p>{{/if}}
       </div>

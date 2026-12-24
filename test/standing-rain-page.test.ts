@@ -135,11 +135,15 @@ test('专区外链卡 Rimlight：不算收录（不进收录表、首页、新�
   }
 });
 
-// 主人要求严禁改动（事项 392）：对照表 test/fixtures/key-pages-seo.json 是改动前 main 上这几页的值，不随 seo-freeze 刷新
+// 主人要求严禁改动（事项 392、404）：对照表 test/fixtures/key-pages-seo.json 是改动前 main 上这些页的值，不随 seo-freeze 刷新。
+// 事项 404 加上 Astra、Vibe coded 两个专题页和当时已放开的全部 37 款旧详情页（英日）
 const KEY = JSON.parse(read(join(import.meta.dirname, 'fixtures/key-pages-seo.json'))) as Record<string, { title: string; description: string; h1: string; canonical: string }>;
-const FROZEN = '是主人明令不许改的（事项 392）：把改动撤回，不要改对照表';
-test('首页、Claude 页、新收录、推荐页（英日）的网址、Title、描述、H1、canonical 和改动前一致', () => {
-  assert.deepEqual(Object.keys(KEY).sort(), ['/', '/best', '/claude-games', '/ja', '/ja/best', '/ja/claude-games', '/ja/new', '/new']);
+const FROZEN = '是主人明令不许改的（事项 392、404）：把改动撤回，不要改对照表';
+test('首页、各专题页、新收录、推荐页和事项 404 前已放开的旧详情页（英日）的网址、Title、描述、H1、canonical 和改动前一致', () => {
+  const old = (JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { date: string; ids: string[] }[]).filter((b) => b.date < '2026-12-24').flatMap((b) => b.ids);
+  assert.equal(old.length, 37);
+  const paths = ['', '/best', '/claude-games', '/gpt-6-3-astra-games', '/new', '/vibe-coded-games', ...old.map((id) => `/games/${id}`)];
+  assert.deepEqual(Object.keys(KEY).sort(), ['', '/ja'].flatMap((l) => paths.map((p) => `${l}${p}` || '/')).sort());
   for (const [path, want] of Object.entries(KEY)) {
     const { meta } = page(path);
     assert.deepEqual({ title: meta.title, description: meta.description, h1: meta.content.h1 }, { title: want.title, description: want.description, h1: want.h1 }, `${path} 的标题、描述、H1 ${FROZEN}`);
