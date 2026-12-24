@@ -144,8 +144,8 @@
       "text": "ほかのGPT-6.3 Astra製ゲームも見る"
     },
     "cover_alt": "Highvaleのゲーム画面",
-    "cover_w": 1200,
-    "cover_h": 675,
+    "cover_w": 920,
+    "cover_h": 574,
     "play_label": "公式サイトで遊ぶ",
     "embed_note": "HighvaleはMorax Hubさん本人のサイトで遊べます。このページにはゲーム本体を置かず、リンクだけを載せています。",
     "takedown": "/ja/contact",
@@ -230,7 +230,7 @@
           ]
         }
       ],
-      "cover": "/_a/cover-highvale.6bf2ba9561.jpg",
+      "cover": "/_a/cover-highvale.a40be55236.jpg",
       "cover_fill": true,
       "community": "",
       "community_src": ""
@@ -337,14 +337,14 @@
 
 ## 操作方法
 
-| 操作 | キーボード・マウス | タッチ | 確認 |
+| 操作 | キーボード・<wbr><span class="nowrap">マウス</span> | タッチ | 確認 |
 | --- | --- | --- | --- |
 | 歩く／運転 | <span class="kg">`W` `A` `S` `D`</span> | 徒歩はスティック、車は左右ボタン（&lt; &gt;）・Gas・Brake | 試遊で確認 |
 | 見回す | マウス | — | 試遊で確認 |
 | 走る／ニトロ | `Shift` | Nitro | 試遊で確認 |
 | 乗り降り | `F` | 車内のExitで降りる。タッチでの乗り込みは未確認 | 試遊で確認 |
 | エンジン始動／停止 | <span class="kg">`E`<i class="ks">／</i>`I`</span> | Stop（始動・停止） | 試遊で確認 |
-| サイドブレーキ／ドリフト | `Space` | Drift | 試遊で確認 |
+| サイドブレーキ／<wbr><span class="nowrap">ドリフト</span> | `Space` | Drift | 試遊で確認 |
 | 視点の切り替え | `C` | 右上の視点ボタン | 試遊で確認 |
 | 運転席視点 | `J` | 視点ボタンを長押し | 試遊で確認 |
 | 後ろを見る | `B` | — | 試遊で確認 |
@@ -386,8 +386,8 @@ Vale Free Driveは、同じ作者がHighvaleの3日後に公開した別のゲ�
 | 車 | 24台 | GT-R R35 NISMO、Porsche 911 Turbo S、Cadillac Escalade Premiumの3台 |
 | 天気 | 6種類 | Forest After Rainの1種類 |
 | ナビ | ルート案内あり | 丸いミニマップだけ |
-| 最初の読み込み（試遊） | 約100～114秒 | 約20～24秒 |
-| フレームレート（試遊） | 32～60FPS | 72～109FPS |
+| 最初の読み込み<wbr><span class="nowrap">（試遊）</span> | 約100～114秒 | 約20～24秒 |
+| フレームレート<wbr><span class="nowrap">（試遊）</span> | 32～60FPS | 72～109FPS |
 
 徒歩で始まり、ニトロを使って自由に走れるところは同じで、PorscheとEscaladeは両方に登場します。Valeには製材所の未舗装路があり、`R`で車を修理できます。試遊は3分弱ですが、軽くてすぐ始められることはわかりました。Highvaleがカクつくなら、先にこちらを試すのがおすすめです。このページの点数はHighvaleだけのものです。
 

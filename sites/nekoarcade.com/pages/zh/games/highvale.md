@@ -112,8 +112,8 @@
       "text": "更多 GPT-6.3 Astra 做的游戏"
     },
     "cover_alt": "Highvale 游戏画面",
-    "cover_w": 1200,
-    "cover_h": 675,
+    "cover_w": 920,
+    "cover_h": 574,
     "play_label": "去官网玩",
     "embed_note": "Highvale 在 Morax Hub 自己的网站上玩，本页只放链接，不放游戏本体。",
     "takedown": "/zh/contact",
@@ -183,7 +183,7 @@
           ]
         }
       ],
-      "cover": "/_a/cover-highvale.6bf2ba9561.jpg",
+      "cover": "/_a/cover-highvale.a40be55236.jpg",
       "cover_fill": true,
       "community": "",
       "community_src": ""

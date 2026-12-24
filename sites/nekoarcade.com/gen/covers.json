@@ -558,11 +558,11 @@
     "card": "/_a/card-standing-rain.c00b2b7aee.jpg"
   },
   "highvale": {
-    "src": "/_a/cover-highvale.6bf2ba9561.jpg",
-    "from": "我们 2026-12-24 试玩的截图（作者没有公开封面图）",
+    "src": "/_a/cover-highvale.a40be55236.jpg",
+    "from": "我们 2026-12-24 试玩的截图（作者没有公开封面图）；详情封面裁自 play-1，车身下方留出官网按钮的位置",
     "card": "/_a/card-highvale.ba30fd5c13.jpg",
     "fit": "cover",
-    "w": 1200,
-    "h": 675
+    "w": 920,
+    "h": 574
   }
 }

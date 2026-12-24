@@ -144,8 +144,8 @@
       "text": "More games made with GPT-6.3 Astra"
     },
     "cover_alt": "Screenshot of Highvale",
-    "cover_w": 1200,
-    "cover_h": 675,
+    "cover_w": 920,
+    "cover_h": 574,
     "play_label": "Play on Official Site",
     "embed_note": "You play Highvale on Morax Hub's own site. This page links there and doesn't host the game.",
     "takedown": "/contact",
@@ -230,7 +230,7 @@
           ]
         }
       ],
-      "cover": "/_a/cover-highvale.6bf2ba9561.jpg",
+      "cover": "/_a/cover-highvale.a40be55236.jpg",
       "cover_fill": true,
       "community": "",
       "community_src": ""
