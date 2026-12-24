@@ -20,7 +20,7 @@ interface Play {
   id: string; title: string; author: string; author_url: string; url: string; platform: string; lang: string;
   model: string; model_evidence: string; embed: string; embed_evidence: string; cover_url: string; mobile: string | null;
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
-  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string; embed_quote?: string; embed_source?: string;
+  played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; related_urls?: string[]; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string; embed_quote?: string; embed_source?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
   genres?: string[]; // 玩法：GENRES 里的 1～2 个，逐款人工判断（首页筛选用）
 }
@@ -37,6 +37,7 @@ interface Review {
     note?: Record<Lang, string>; // 换掉封面下的通用外链说明
     single_play_link?: boolean; // 封面按钮已经够用：作者框里不再重复「去某某玩」
     noreferrer?: boolean; // 去原页玩的链接加 rel="noopener noreferrer"（不把本站地址带给对方）
+    noreferrer_all?: boolean; // 作者、模型出处、玩家评论的链接也加 noreferrer（事项 404 起的新页面；旧页面输出不改）
     title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string>;
   };
   cover?: string; // 卡片图（素材地址），不写用作者封面
@@ -493,8 +494,8 @@ for (const l of LANGS) {
     const d = e.r.detail;
     if (!d) continue;
     // 正文里的网址只能是收录表里这一款记下的（原页面、作者页、评论来源、简介出处、模型依据），防止手写错链接
-    const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', e.p.source_url ?? '', ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
-    for (const u of d.body[l].match(/https?:\/\/[^\s)]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
+    const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', e.p.source_url ?? '', ...(e.p.related_urls ?? []), ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
+    for (const u of d.body[l].match(/https?:\/\/[^\s)\"<]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
     if (e.p.needs_webgpu && (!/^https:\/\//.test(e.p.needs_webgpu_source ?? '') || !(e.p.needs_webgpu_quote ?? '').includes('WebGPU'))) throw new Error(`${e.id} 写了 needs_webgpu，但没记出处：在收录表补 needs_webgpu_source（https 网址）和 needs_webgpu_quote（写明 WebGPU 的原文）`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
     // 面包屑中间一级和「更多游戏」底部链接：归在模型分类的指向分类页，不归类的只在侧栏底部链回首页
@@ -506,6 +507,7 @@ for (const l of LANGS) {
       ...(d.prose_class ? { prose_class: d.prose_class } : {}),
       ...(d.single_play_link ? { single_play_link: true } : {}),
       ...(d.noreferrer ? { noreferrer: true } : {}),
+      ...(d.noreferrer_all ? { noreferrer_all: true } : {}),
       // 正文里有表格的详情页才内联表格样式（不进全站共享的 style.css）
       ...(/^\|(\s*:?-+:?\s*\|)+\s*$/m.test(d.body[l]) ? { has_table: true } : {}),
       // 正文里有整组按键（<span class="kg">，如转向的 A D、← →）的才内联按键分组样式：整组不拆行，窄屏去掉斜线
@@ -513,7 +515,7 @@ for (const l of LANGS) {
       ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
       related_more: model ? { href: `${PREFIX[l]}${model.path}`, text: ui[l][`more_${model.group}`] } : { href: PREFIX[l] || '/', text: ui[l].more_all },
       cover_alt: coverAlt(e, l),
-      // 播放区封面的真实宽高：covers.json 记了 w、h 的才传（旧条目照旧输出 630×500）
+      // 详情页封面的真实宽高（站内玩和外链页都用）：covers.json 记了 w、h 的才传（旧条目照旧输出 630×500；12-24 起收录的必须记，test/covers.test.ts 管着）
       ...(covers[e.id]?.w && covers[e.id]?.h ? { cover_w: covers[e.id]!.w, cover_h: covers[e.id]!.h } : {}),
       play_label: playLabel(e.p, l),
       embed_note: d.note?.[l] ?? sub(sub(frame ? ui[l].owner_embed_note : ui[l].link_note, '{a}', e.p.author), '{p}', platformName(e.p, l)),

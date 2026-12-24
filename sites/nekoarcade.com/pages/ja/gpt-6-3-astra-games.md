@@ -217,6 +217,29 @@
         "save": "Swingverseをお気に入りに登録"
       },
       {
+        "no": "141",
+        "title": "Highvale",
+        "author": "Morax Hub",
+        "model": "GPT-6.3 Astra",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-highvale.ba30fd5c13.jpg",
+        "alt": "Highvaleのゲーム画面",
+        "href": "/ja/games/highvale",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "24台の車から1台を選んで乗り込み、山に囲まれた谷を自由に走る3Dドライブゲーム。明かりの灯るトンネルに夜の街、ニトロ、6種類の天気。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "highvale",
+        "save": "Highvaleをお気に入りに登録"
+      },
+      {
         "no": "129",
         "title": "Alpenrush • St. Gallen",
         "author": "Andreas Goeldi",

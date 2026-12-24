@@ -100,6 +100,21 @@
     "tab": "new",
     "cards": [
       {
+        "no": "141",
+        "title": "Highvale",
+        "author": "Morax Hub",
+        "model": "GPT-6.3 Astra",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-highvale.ba30fd5c13.jpg",
+        "alt": "Highvale 游戏画面",
+        "href": "/zh/games/highvale",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "从 24 辆车里挑一辆，在山谷里自由兜风：亮着灯的隧道、夜晚的城市、氮气加速和 6 种天气。"
+      },
+      {
         "no": "140",
         "title": "Standing Rain",
         "author": "Rez",
@@ -805,21 +820,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "萌系地球从冥王代一路吹灭各时代生日蜡烛的科普点击游戏，我们打倒首只饼干 Boss 并把进度推到了原生代第 198 根蜡烛。"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.6",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
-        "alt": "幽霊のいる部屋 The Room Where the Ghost Is 游戏画面",
-        "href": "/zh/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "雨夜老式日式茶室里的点击脱出解谜，角落全配音白衣女幽灵会随调查进度给提示；我们插通了老电视电源、找到两件道具并触发了她的动态线索。"
       },
       {
         "no": "91",

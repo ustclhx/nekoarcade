@@ -132,6 +132,29 @@
     "tab": "new",
     "cards": [
       {
+        "no": "141",
+        "title": "Highvale",
+        "author": "Morax Hub",
+        "model": "GPT-6.3 Astra",
+        "score": "3.8",
+        "basis": "Played & rated",
+        "cover": "/_a/card-highvale.ba30fd5c13.jpg",
+        "alt": "Screenshot of Highvale",
+        "href": "/games/highvale",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Walk up to one of 24 cars and drive wherever you like in a mountain valley, with a lit tunnel, a night city, nitrous and six kinds of weather.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "highvale",
+        "save": "Save Highvale"
+      },
+      {
         "no": "140",
         "title": "Standing Rain",
         "author": "Rez",
@@ -1201,29 +1224,6 @@
         },
         "id": "happy-birthday-the-earth",
         "save": "Save HAPPY BIRTHDAY THE EARTH!!!"
-      },
-      {
-        "no": "98",
-        "title": "幽霊のいる部屋 The Room Where the Ghost Is",
-        "author": "KM",
-        "model": "Claude / Gemini / ElevenLabs / Suno",
-        "score": "3.6",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-yurei-no-iru-heya.b89a92baf5.png",
-        "alt": "Screenshot of 幽霊のいる部屋 The Room Where the Ghost Is",
-        "href": "/games/yurei-no-iru-heya",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Atmospheric rainy-night Japanese tea-room escape puzzle with a voiced ghost guide; we plugged in the retro TV, found two key items, and unlocked her context-sensitive hints.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "yurei-no-iru-heya",
-        "save": "Save 幽霊のいる部屋 The Room Where the Ghost Is"
       },
       {
         "no": "91",

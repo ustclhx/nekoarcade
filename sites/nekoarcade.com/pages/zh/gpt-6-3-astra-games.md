@@ -161,6 +161,21 @@
         "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
       },
       {
+        "no": "141",
+        "title": "Highvale",
+        "author": "Morax Hub",
+        "model": "GPT-6.3 Astra",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-highvale.ba30fd5c13.jpg",
+        "alt": "Highvale 游戏画面",
+        "href": "/zh/games/highvale",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "从 24 辆车里挑一辆，在山谷里自由兜风：亮着灯的隧道、夜晚的城市、氮气加速和 6 种天气。"
+      },
+      {
         "no": "129",
         "title": "Alpenrush • St. Gallen",
         "author": "Andreas Goeldi",
