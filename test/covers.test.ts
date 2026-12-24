@@ -59,7 +59,7 @@ test('封面检查拦得住：整条登记被删、added 改早又没写宽高�
   for (const [name, all, list, want] of [
     ['整条登记被删', gone, reviews, /highvale：2026-12-24 起放开/],
     ['added 改早又没写宽高', { ...covers, highvale: noSize }, early, /highvale：2026-12-24 起放开/],
-    ['宽高写错', { ...covers, highvale: { ...highvale!, w: 630 } }, reviews, /630×675 和图片真实宽高 1200×675 不一致/],
+    ['宽高写错', { ...covers, highvale: { ...highvale!, w: w! + 1 } }, reviews, new RegExp(`写的 ${w! + 1}×${h} 和图片真实宽高 ${w}×${h} 不一致`)],
   ] as [string, Covers, Reviews, RegExp][]) {
     const errors = sizeErrors(all, list);
     assert.equal(errors.length, 1, name);
