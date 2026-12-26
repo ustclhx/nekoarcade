@@ -132,6 +132,29 @@
     "tab": "new",
     "cards": [
       {
+        "no": "142",
+        "title": "SHUTO / EDENFALL",
+        "author": "Token Gremlin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.0",
+        "basis": "Played & rated",
+        "cover": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
+        "alt": "Screenshot of SHUTO / EDENFALL",
+        "href": "/games/shuto-edenfall",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Drift a sports car through a rainy neon city with a robot dragon overhead, race three AI cars on four tracks, then stop for photos.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "shuto-edenfall",
+        "save": "Save SHUTO / EDENFALL"
+      },
+      {
         "no": "141",
         "title": "Highvale",
         "author": "Morax Hub",
@@ -1109,29 +1132,6 @@
         },
         "id": "sleepless-sheep",
         "save": "Save Sleepless Sheep"
-      },
-      {
-        "no": "100",
-        "title": "Dreamstravaganza - 夢想天外",
-        "author": "SukimaStock",
-        "model": "ChatGPT / Suno",
-        "score": "3.4",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-dreamstravaganza.4bf30b28a4.png",
-        "alt": "Screenshot of Dreamstravaganza - 夢想天外",
-        "href": "/games/dreamstravaganza",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Drag three shadows projected on a red theater curtain to reshape them, then explore a surreal dream where your sculpted clock tower and giant orange become the world itself.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "dreamstravaganza",
-        "save": "Save Dreamstravaganza - 夢想天外"
       },
       {
         "no": "97",

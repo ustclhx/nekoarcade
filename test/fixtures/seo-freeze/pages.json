@@ -1213,6 +1213,26 @@
       "Shifter"
     ]
   },
+  "/games/shuto-edenfall": {
+    "title": [
+      "SHUTO / EDENFALL: Drift Racing Game Built with GPT-6.3 Astra"
+    ],
+    "description": [
+      "SHUTO / EDENFALL is Token Gremlin's 3D drift racer set in a neon city, built with GPT-6.3 Astra. Cars, tracks, controls, phone play and our AI review."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/shuto-edenfall"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/shuto-edenfall",
+      "ja https://nekoarcade.com/ja/games/shuto-edenfall",
+      "x-default https://nekoarcade.com/games/shuto-edenfall"
+    ],
+    "h1": [
+      "SHUTO / EDENFALL"
+    ]
+  },
   "/games/sketching-fish": {
     "title": [
       "Sketching Fish: Crayon Rhythm Fishing Game Made with Claude"
@@ -2885,6 +2905,26 @@
     "hreflang": [],
     "h1": [
       "Shifter"
+    ]
+  },
+  "/ja/games/shuto-edenfall": {
+    "title": [
+      "SHUTO / EDENFALL｜GPT-6.3 Astraで作られたドリフトレース - Neko Arcade"
+    ],
+    "description": [
+      "SHUTO / EDENFALLは、Token GremlinさんがGPT-6.3 Astraで作った3Dドリフトレースゲーム。東京風のネオン街を走る2台の車、4つのコース、操作方法、スマホ対応、AIによる試遊レビューをまとめました。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/shuto-edenfall"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/shuto-edenfall",
+      "ja https://nekoarcade.com/ja/games/shuto-edenfall",
+      "x-default https://nekoarcade.com/games/shuto-edenfall"
+    ],
+    "h1": [
+      "SHUTO / EDENFALL"
     ]
   },
   "/ja/games/sketching-fish": {
@@ -4841,6 +4881,24 @@
     "hreflang": [],
     "h1": [
       "Shifter"
+    ]
+  },
+  "/zh/games/shuto-edenfall": {
+    "title": [
+      "SHUTO / EDENFALL：用 GPT-6.3 Astra 做的漂移赛车网页游戏 - Neko Arcade"
+    ],
+    "description": [
+      "SHUTO / EDENFALL 是 Token Gremlin 用 GPT-6.3 Astra 做的 3D 漂移赛车网页游戏，在东京风格的霓虹城市里自由漫游和比赛。这里有车辆、赛道、操作对照、手机能不能玩和 AI 试玩评测。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/shuto-edenfall"
+    ],
+    "hreflang": [],
+    "h1": [
+      "SHUTO / EDENFALL"
     ]
   },
   "/zh/games/sketching-fish": {

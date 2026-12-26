@@ -161,6 +161,21 @@
         "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
       },
       {
+        "no": "142",
+        "title": "SHUTO / EDENFALL",
+        "author": "Token Gremlin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
+        "alt": "SHUTO / EDENFALL 游戏画面",
+        "href": "/zh/games/shuto-edenfall",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "开着跑车在雨夜的霓虹城市里漂移，头顶有机械龙飞过；4 条赛道对战 3 辆 AI 赛车，还能停下来拍照。"
+      },
+      {
         "no": "141",
         "title": "Highvale",
         "author": "Morax Hub",

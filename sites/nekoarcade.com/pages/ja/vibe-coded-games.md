@@ -181,6 +181,29 @@
         "save": "Highvaleをお気に入りに登録"
       },
       {
+        "no": "142",
+        "title": "SHUTO / EDENFALL",
+        "author": "Token Gremlin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.0",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
+        "alt": "SHUTO / EDENFALLのゲーム画面",
+        "href": "/ja/games/shuto-edenfall",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "機械の龍が舞う雨のネオン街を、スポーツカーでドリフト。4つのコースでAIの3台と競い、フォトモードで撮影も楽しめる3Dレースゲーム。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "shuto-edenfall",
+        "save": "SHUTO / EDENFALLをお気に入りに登録"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",
