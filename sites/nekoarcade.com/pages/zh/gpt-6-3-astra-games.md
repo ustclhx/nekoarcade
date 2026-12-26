@@ -169,6 +169,8 @@
         "basis": "我们玩过并打了分",
         "cover": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
         "alt": "SHUTO / EDENFALL 游戏画面",
+        "cover_w": 700,
+        "cover_h": 556,
         "href": "/zh/games/shuto-edenfall",
         "external": false,
         "platform": "官网",

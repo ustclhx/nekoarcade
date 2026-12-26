@@ -126,6 +126,28 @@ test('首页筛选后脚本画的卡片：封面 alt 是本语言 cover_alt + �
   }
 });
 
+test('首页按模型筛选后脚本画的卡片：登记了卡片宽高的输出登记值，没登记的旧卡照旧 630×500（和 partials/card.html 一致）', async () => {
+  const reg = JSON.parse(read(join(site, 'gen/covers.json'))) as Record<string, { card?: string; card_w?: number; card_h?: number }>;
+  const size = new Map(Object.values(reg).filter((c) => c.card && c.card_w && c.card_h).map((c) => [c.card!, [String(c.card_w), String(c.card_h)]]));
+  for (const p of ['/', '/ja']) {
+    const { win, doc, errors } = await run(p);
+    const model = doc.querySelector('select[data-s=m]') as HTMLSelectElement;
+    model.value = 'astra';
+    model.dispatchEvent(new win.Event('change', { bubbles: true }));
+    await settle();
+    const imgs = [...doc.querySelectorAll('.grid .card .card-shot img')];
+    let known = 0;
+    for (const img of imgs) {
+      const want = size.get(img.getAttribute('src')!);
+      if (want) known++;
+      assert.deepEqual([img.getAttribute('width'), img.getAttribute('height')], want ?? ['630', '500'], `${p} 筛选后 ${img.getAttribute('src')} 的宽高：改 theme/script.js 的 card()`);
+    }
+    assert.ok(known >= 1 && imgs.length > known, `${p} 筛选 Astra 后要同时有登记过的和旧的卡片`);
+    assert.deepEqual(errors, [], `${p} 脚本报错`);
+    win.close();
+  }
+});
+
 test('收藏抽屉的小图：alt 是本语言 cover_alt + 游戏名，aria-hidden（和游戏名同一个链接，读屏只念一次）', async () => {
   for (const p of ['/', '/ja']) {
     const l = langOf(p);

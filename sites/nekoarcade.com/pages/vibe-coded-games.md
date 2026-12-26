@@ -189,6 +189,8 @@
         "basis": "Played & rated",
         "cover": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
         "alt": "Screenshot of SHUTO / EDENFALL",
+        "cover_w": 700,
+        "cover_h": 556,
         "href": "/games/shuto-edenfall",
         "external": false,
         "platform": "Official Site",

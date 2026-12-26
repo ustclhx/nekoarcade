@@ -313,11 +313,11 @@
 ---
 ## What playing it is like
 
-There's no title screen. About 14 seconds after we opened the page, our orange car was sitting on a wet boulevard with cherry trees on one side, a waterfall behind the shop signs and a huge robot dragon circling overhead. You can just drive off.
+There's no title screen. About 14 seconds after we opened the page, our orange car was sitting on a wet boulevard with cherry trees, a waterfall, glowing shop signs and a huge robot dragon (Kōryū) circling overhead. You can just drive off.
 
-Shuto Edenfall is part free roam, part street racing. You cruise a Tokyo-style neon city, stop to look at the robots and foxes on the pavement, and start a race whenever you like. Hold `Space` while steering and the tail swings out, with tire spray, red light on the wet road and a drift score that climbs as you slide. It's easy to pick up and feels like an arcade game. There's no nitrous.
+SHUTO / EDENFALL is part free roam, part street racing. You cruise a Tokyo-style neon city, stop to look at the robots and foxes on the sidewalk, and start a race whenever you like. Hold `Space` while steering and the tail swings out, with tire spray, red taillights on the wet road and a drift score that climbs as you slide. It's easy to pick up and feels like an arcade game. There's no nitrous.
 
-If driving isn't the point for you, `J` starts a cinematic flight over the city and `Y` lets you watch the AI drive a race.
+When you'd rather just watch, `J` starts a cinematic flight over the city and `Y` lets you watch the AI drive a race.
 
 ## The city: five districts
 
@@ -333,22 +333,22 @@ There are six camera views. The one to try is Cockpit, where the mirrors work an
 
 ## Four tracks against three AI cars
 
-| Track | Level | Length | Gates |
+| Track | Difficulty | Length | Gates |
 | --- | --- | --- | --- |
 | Neon Sprint | Rookie | 1.09 km | 6 |
 | Tower Run | Club | 2.29 km | 12 |
-| Outer Loop | Pro | about 3.5 km | 17 |
+| Outer Loop | Pro | 3.5+ km | 17 |
 | Shio Circuit | Endurance | 3.12 km | 18 |
 
-Every race puts you on the grid with three AI cars, and shows a timer, your position and the gates you've passed. `Q` picks the track, `R` starts the race and `X` takes you back to free roam. We tried all four in short stretches rather than racing each one to the finish. The Outer Loop length is what the game showed near the start.
+Every race puts you on the grid with three AI cars, and shows a timer, your position and the gates you've passed. `Q` picks the track, `R` starts the race and `X` takes you back to free roam. We tried all four in short stretches rather than racing each one to the finish. The Outer Loop figure is the remaining distance shown right after the start.
 
 ## Photo mode: SHUTO / STUDIO
 
-Press `I` to open it. You can move the camera, change the aperture and exposure, hide the controls with `H` and save a PNG with `U`. We triggered the PNG download and it worked. Zooming with the scroll wheel, clicking to focus and holding `Shift` to move faster are listed there too, but we didn't check those.
+Press `I` to open it. You can move the camera, change the aperture and exposure, hide the controls with `H` and save a PNG with `U`. Pressing `U` started a PNG download. Zooming with the scroll wheel, clicking to focus and holding `Shift` to move faster are listed there too, but we didn't check those.
 
 ## Graphics settings
 
-The game is drawn with Three.js and WebGPU, and the `F3` readout showed WebGPU on our computer. We parked in one spot at 1280×720 and compared the four settings:
+The game runs on Three.js and WebGPU, and the `F3` readout showed WebGPU on our computer. We parked in one spot at 1280×720 and compared the four settings:
 
 | Setting | Frame rate |
 | --- | --- |
@@ -361,54 +361,55 @@ On the move we saw 42 to 98 FPS, with the lowest figures in heavy rain downtown 
 
 ## Controls
 
-| Action | Keyboard and mouse | Touch | Gamepad |
-| --- | --- | --- | --- |
-| Drive and steer | <span class="kg">`W` `A` `D`</span> | ◀ ▶ and GAS | Unconfirmed |
-| Brake, hold to reverse | `S` | BRK | Unconfirmed |
-| Drift | `Space` | DRIFT | Unconfirmed |
-| Look back | `Shift` | — | Unconfirmed |
-| Look around | Drag the mouse | — | Unconfirmed |
-| Back on the road | `B` | In the ☰ menu | Unconfirmed |
-| Change view | `C` | In the ☰ menu | Unconfirmed |
-| Switch car | `G` | In the ☰ menu | Unconfirmed |
-| Change paint | `V` | In the ☰ menu | Unconfirmed |
-| Change sky | `L` | In the ☰ menu | Unconfirmed |
-| Change weather | `T` | In the ☰ menu | Unconfirmed |
-| City map and fast travel | `Tab` | In the ☰ menu | Unconfirmed |
-| Go to Kōryū | `Home` | — | Unconfirmed |
-| Next track | `Q` | In the ☰ menu | Unconfirmed |
-| Start a race | `R` | In the ☰ menu | Unconfirmed |
-| Leave a race | `X` | In the ☰ menu | Unconfirmed |
-| Watch the AI race | `Y` | In the ☰ menu | Unconfirmed |
-| City flight | `J` | In the ☰ menu | Unconfirmed |
-| Photo mode | `I` | Not available | Unconfirmed |
-| Hide / show the display | `H` | In the ☰ menu | Unconfirmed |
-| Mute | `M` | In the ☰ menu | Unconfirmed |
-| Frame rate readout | `F3` | — | Unconfirmed |
-| Menu | <span class="kg">`Esc`<i class="ks">/</i>`P`</span> | ☰ | Unconfirmed |
-| Full screen | `F` † | In the ☰ menu | Unconfirmed |
+| Action | Keyboard and mouse | Touch |
+| --- | --- | --- |
+| Drive and steer | <span class="kg">`W` `A` `D`</span> | GAS, ◀ ▶ † |
+| Brake, hold to reverse | `S` | BRK † |
+| Drift | `Space` | DRIFT † |
+| Look back | `Shift` | Unconfirmed |
+| Look around | Drag the mouse | Unconfirmed |
+| Back on the road | `B` | In the ☰ menu † |
+| Change view | `C` | In the ☰ menu † |
+| Switch car | `G` | In the ☰ menu † |
+| Change paint | `V` | In the ☰ menu † |
+| Change sky | `L` | In the ☰ menu † |
+| Change weather | `T` | In the ☰ menu † |
+| City map and fast travel | `Tab` | In the ☰ menu † |
+| Go to Kōryū (dragon gate) | `Home` | Unconfirmed |
+| Next track | `Q` | In the ☰ menu † |
+| Start a race | `R` | In the ☰ menu † |
+| Leave a race | `X` | In the ☰ menu † |
+| Watch the AI race | `Y` | In the ☰ menu † |
+| City flight | `J` | In the ☰ menu † |
+| Photo mode | `I` | Not in the touch menu |
+| Hide / show the display | `H` | In the ☰ menu † |
+| Mute | `M` | In the ☰ menu † |
+| Frame rate readout | `F3` | Unconfirmed |
+| Menu | <span class="kg">`Esc`<i class="ks">/</i>`P`</span> | ☰ |
+| Full screen | `F` † | In the ☰ menu † |
+| Gamepad | Unconfirmed | — |
 
-We pressed the keyboard and mouse controls ourselves, except the one marked †, which is according to the game's own menu. The arrow keys also drive, according to the game's own help text; we only checked the up arrow. On touch we tried GAS and the ☰ menu. The game's help doesn't mention gamepads and we didn't test one.
+We tested the keyboard and mouse controls during our AI play session, except the one marked †. That mark means the control comes from the game's own menu or help text and we didn't test it. On touch, we tested GAS and opening the ☰ menu. The help text also lists the arrow keys for driving; we only checked the up arrow. It doesn't mention gamepads, and we didn't test one.
 
 ## On phones
 
-It's playable, with rough spots. We checked it on a simulated phone screen, not a real phone. Touch buttons for steering, gas, brake and drift appear along the bottom, and the ☰ menu opens the settings. You don't have to turn your phone, but held upright the small map and the speedometer cover the sides of the car's tail. Sideways, the layout is much clearer. Photo mode isn't available on phones. We can't say how smoothly it runs on a real one.
+It's playable, with rough spots. We checked it on a simulated phone screen, not a real phone. Five touch buttons for steering, gas, brake and drift appear along the bottom. We drove with GAS and opened the ☰ menu; the rest we saw but didn't test. You don't have to turn your phone, but held upright the small map and the rev counter slightly overlap the sides of the car's tail. Sideways, the layout is much clearer. Photo mode is missing from the menu in this layout. We can't say how smoothly it runs on a real one.
 
 ## What could be better
 
 - The name brings Tokyo's Shuto Expressway to mind, but there's no elevated highway to drive on. The streets are a flat grid, and the only raised track is for trains.
 - Hit a wall in a tight corner and the car stops dead at 0 km/h. You have to reverse out or press `B`.
 - With 90-degree corners and no nitrous, the driving doesn't have much depth over a long session.
-- Nothing explains the controls beyond a short strip of keys, and at 1280×720 the help text at the bottom of the menu is slightly cut off.
+- There's no opening tutorial, only a short strip of keys at the bottom of the screen. The menu has a fuller line of help at the bottom, but at 1280×720 it's slightly cut off.
 
 ## How SHUTO / EDENFALL was made
 
 Token Gremlin (<a href="https://x.com/TokenGremlin" target="_blank" rel="noopener noreferrer">@TokenGremlin</a>) posted the game on X on December 13, 2026. According to <a href="https://x.com/TokenGremlin/status/2132062028676112460" target="_blank" rel="noopener noreferrer">the post</a>, they "gave GPT-6.3 Astra two prompts", and the whole project took 1 hour and 2 minutes. The first prompt asked for an open-world racing game. The second turned that world into a dystopian cyberpunk city where technology and nature live side by side.
 
-The author says Astra wrote Python scripts that generated 10 original Blender projects, and that each car has more than 112,000 triangles. Engine noise, rain, waterfalls and passing trains are synthesized as you play. Everything fits in a single HTML file of about 9.99 MB, running on Three.js and WebGPU.
+The author says Astra wrote Python scripts that generated 10 original Blender projects, and that each car has more than 112,000 triangles. The author also says the sounds of the engine, rain, waterfalls and passing trains are synthesized as you play. Everything fits in a single HTML file of about 9.99 MB, running on Three.js and WebGPU.
 
 The game's page has no open-source license or permission to embed, so we link to <a href="https://shuto-edenfall.tokengremlin.chatgpt.site/" target="_blank" rel="noopener noreferrer">the author's site</a> and don't host the game. Neko Arcade isn't affiliated with Token Gremlin or OpenAI.
 
 ## How we played it
 
-This review comes from an AI agent's play session, not a human editor. On December 26, 2026, the agent played in a desktop browser at 1280×720 for 10.3 minutes, then checked the phone layout separately. There were no console errors. We couldn't read the replies to the author's post without signing in, so there are no player comments here. Scores follow [how we rate games](/how-we-rate).
+This review comes from an AI agent's play session, not a human editor. On December 26, 2026, the agent played in a desktop browser at 1280×720 for 10.3 minutes, then checked a simulated phone screen separately. There were no console errors. We couldn't read the replies to the author's post without signing in, so there are no player comments here. Scores follow [how we rate games](/how-we-rate).

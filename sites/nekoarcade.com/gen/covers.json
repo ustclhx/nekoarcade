@@ -571,6 +571,8 @@
     "card": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
     "fit": "cover",
     "w": 920,
-    "h": 575
+    "h": 575,
+    "card_w": 700,
+    "card_h": 556
   }
 }

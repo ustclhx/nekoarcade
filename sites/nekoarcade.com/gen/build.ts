@@ -54,11 +54,13 @@ for (const f of ['catalog-en.jsonl', 'catalog-ja.jsonl']) {
 const reviews = Object.fromEntries(readdirSync(join(here, 'reviews')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(here, 'reviews', f), 'utf8'))])) as Record<string, Review>;
 const ui = JSON.parse(readFileSync(join(here, 'ui.json'), 'utf8')) as Record<Lang, Record<string, string>>;
 const badgeImg = JSON.parse(readFileSync(join(here, 'badges', 'badges.json'), 'utf8')) as Record<'en' | 'ja', string>;
-const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string; card?: string; w?: number; h?: number }>;
+const covers = (existsSync(join(here, 'covers.json')) ? JSON.parse(readFileSync(join(here, 'covers.json'), 'utf8')) : {}) as Record<string, { src: string; pos?: string; fit?: string; card?: string; w?: number; h?: number; card_w?: number; card_h?: number }>;
 // 卡片和详情页用的封面：本站存好的那份优先（gen/covers.ts），没有就空着走占位，不盗链
 const coverOf = (id: string) => covers[id]?.src ?? '';
 // 卡片图：covers.json 的 card（本站素材，左上留给机台号和分数）优先，没有就用封面
 const cardCoverOf = (id: string) => covers[id]?.card ?? coverOf(id);
+// 卡片图的真实宽高：covers.json 记了 card_w、card_h 的才传（旧条目照旧输出 630×500；12-26 起收录的必须记，test/covers.test.ts 管着）
+const cardSizeOf = (id: string) => { const c = covers[id]; return c?.card && c.card_w && c.card_h ? { w: c.card_w, h: c.card_h } : undefined; };
 
 const overall = (s: NonNullable<Play['scores']>) => ((s.fun * 2 + s.polish + s.mobile + s.ai_use) / 5).toFixed(1);
 // 平台名：「官网」是游戏自己的官方网站（按语言写成 Official Site / 公式サイト / 官网）；作者自建站和其他取域名
@@ -169,7 +171,7 @@ const sub = (s: string, k: string, v: string) => s.replace(k, () => v);
 const coverAlt = (e: Entry, l: Lang) => sub(ui[l].cover_alt, '{t}', e.p.title);
 const card = (e: Entry, l: Lang) => ({
   no: e.no, title: e.p.title, author: e.p.author, model: modelText(e.r.model ?? e.p.model, l), score: e.score, basis: e.played ? ui[l].basis_played : hasPlayerVoice(e.p) ? ui[l].basis_collected : ui[l].basis_author,
-  cover: cardCoverOf(e.id), alt: coverAlt(e, l), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p, l), ext: sub(ui[l].on_site, '{p}', platformName(e.p, l)), blurb: e.r.blurb[l],
+  cover: cardCoverOf(e.id), alt: coverAlt(e, l), ...(covers[e.id]?.pos ? { cover_pos: covers[e.id]!.pos } : {}), ...(cardSizeOf(e.id) ? { cover_w: cardSizeOf(e.id)!.w, cover_h: cardSizeOf(e.id)!.h } : {}), href: href(e, l), external: !e.r.detail, platform: platformName(e.p, l), ext: sub(ui[l].on_site, '{p}', platformName(e.p, l)), blurb: e.r.blurb[l],
   // 没试玩的 Astra 游戏：卡片上标出信息来源（作者原帖）
   ...(!e.played && groupOf(e.r, 'astra') ? { source: sourceOf(e.p), source_text: ui[l].source_post } : {}),
   // 收藏按钮（事项 351 第 1B 批，英日）：id 给书签按钮；直接外跳的卡片点开就记进「最近开いた」（go）
@@ -558,7 +560,7 @@ for (const l of LANGS.filter(TAGGED)) {
   const rows = LIST['']!(l).map((e) => {
     const c = card(e, l);
     return {
-      id: e.id, no: c.no, t: c.title, a: c.author, m: c.model, s: c.score, bs: c.basis, c: c.cover, ...(c.cover_pos ? { cp: c.cover_pos } : {}),
+      id: e.id, no: c.no, t: c.title, a: c.author, m: c.model, s: c.score, bs: c.basis, c: c.cover, ...(c.cover_pos ? { cp: c.cover_pos } : {}), ...(c.cover_w ? { cw: c.cover_w, ch: c.cover_h } : {}),
       h: c.href, ...(c.external ? { x: 1, ext: c.ext } : {}), b: c.blurb, ...(c.source ? { src: c.source, srt: c.source_text } : {}),
       ...(c.tags?.on ? { on: 1 } : {}), ...(e.r.detail ? { dt: 1 } : {}), ...(c.tags?.phone ? { ph: 1 } : {}),
       g: e.p.genres, mg: FILTER_MODELS.filter((m) => m.test(e)).map((m) => m.v), d: e.r.added, pp: e.pop, ...(e.played ? { pl: 1 } : {}),

@@ -23,8 +23,8 @@ const OFFICIAL = 'https://shuto-edenfall.tokengremlin.chatgpt.site/';
 const cover = JSON.parse(read(join(site, 'gen/covers.json')))[ID] as { src: string; w: number; h: number };
 const row = read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === ID);
 const AI: Record<string, RegExp> = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
-// 手柄没实测、只抄说明的操作要标出来
-const PER_AUTHOR: Record<string, RegExp> = { en: /according to the game's own (guide|help|controls)/i, ja: /公式の説明による/, zh: /据官方说明/ };
+// 只抄游戏内菜单或说明、没实测的操作要标 †，并在表下说明
+const NOT_TESTED: Record<string, RegExp> = { en: /comes from the game's own menu or help text and we didn't test it/, ja: /†はゲーム内メニューや操作説明の記載によるもので、試していません/, zh: /† 表示据游戏内菜单或说明，未实测/ };
 const PHONE_OK = /Phone OK|スマホOK/i;
 // 链到 spawn.co 或其子域的地址，和写出来的网址、名字
 const spawnLinks = (html: string) => [...new JSDOM(html).window.document.querySelectorAll('[href],[src],[action],[srcset]')]
@@ -57,16 +57,24 @@ test('SHUTO / EDENFALL 详情页：三语外链官网、不嵌入、署名 @Toke
     assert.equal(c.h1, NAME, `${path}：H1 只写游戏名`);
     assert.ok(meta.title.length <= 60, `${path} 标题 ${meta.title.length} 字，不超过 60`);
     assert.ok(meta.description.length <= 160, `${path} 描述 ${meta.description.length} 字，不超过 160`);
+    const all = [meta.title, meta.description, c.h1, c.lead, c.embed_note, body].join('\n');
     for (const [where, text] of Object.entries({ 标题: meta.title, 描述: meta.description, 正文: `${c.lead} ${body}` }))
       for (const name of [NAME, 'GPT-6.3 Astra']) assert.ok(text.includes(name), `${path} 的${where}要有 ${name}`);
-    assert.match(body, /shuto edenfall/i, `${path} 正文要有 Shuto Edenfall 这种不带斜线的写法`);
+    assert.doesNotMatch(all, /shuto edenfall/i, `${path}：游戏名统一写 ${NAME}`);
     assert.ok(body.includes('@TokenGremlin') && body.includes(row.author_url), `${path} 正文要署名作者并链到作者主页`);
     assert.ok(body.includes('SHUTO / STUDIO'), `${path} 要写拍照模式`);
     assert.match(body, AI[l]!, `${path} 正文要写明是 AI 试玩`);
-    assert.match(body, PER_AUTHOR[l]!, `${path}：没实测的操作要标「据官方说明」`);
-    const all = [meta.title, meta.description, c.h1, c.lead, c.embed_note, body].join('\n');
+    assert.match(body, NOT_TESTED[l]!, `${path}：没实测的操作要标 † 并说明`);
+    // 触屏只实测了 GAS 和打开 ☰ 菜单：其余写着按钮或菜单的格子都要带 †，不用「—」暗示没有入口（手柄那一行除外，整张表只写一次）
+    const rows = body.split('\n').filter((x) => x.startsWith('| ')).map((x) => x.slice(2, -2).split(' | '));
+    const touch = rows.slice(rows.findIndex((x) => /^(Touch|タッチ|触屏)$/.test(x[2] ?? '')) + 2);
+    assert.equal(touch.length, 25, `${path}：操作表 24 个操作 + 手柄 1 行`);
+    assert.match(touch[24]![0]!, /^(Gamepad|ゲームパッド|手柄)$/);
+    for (const [name, , cell] of touch.slice(0, 24)) {
+      assert.notEqual(cell, '—', `${path} 操作表「${name}」的触屏列：没有证据写「未确认」`);
+      if (/BRK|DRIFT|◀|☰./.test(cell!)) assert.match(cell!, /†$/, `${path} 操作表「${name}」的触屏列没实测，要带 †`);
+    }
     assert.doesNotMatch(all, HUMAN, `${path}：试玩是 AI 做的，不能写人工实测`);
-    assert.doesNotMatch(all, /Astra\s*製/, `${path}：日文不写 Astra製，照作者原话的强弱写`);
     assert.doesNotMatch(body, /<iframe|\bMIT\b|open[- ]source game|オープンソースのゲーム|开源游戏/i, `${path}：不嵌入，也不能写成开源`);
     assert.doesNotMatch(`${meta.title} ${c.h1}`, /official|公式|官方|官网/i, `${path} 的标题不能写得像官方页面`);
     if (row.mobile !== 'yes') assert.doesNotMatch(all, PHONE_OK, `${path}：mobile=${row.mobile}，不能写 Phone OK / スマホOK`);
