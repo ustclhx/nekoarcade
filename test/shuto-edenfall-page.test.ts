@@ -24,7 +24,16 @@ const cover = JSON.parse(read(join(site, 'gen/covers.json')))[ID] as { src: stri
 const row = read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === ID);
 const AI: Record<string, RegExp> = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
 // 只抄游戏内菜单或说明、没实测的操作要标 †，并在表下说明
-const NOT_TESTED: Record<string, RegExp> = { en: /comes from the game's own menu or help text and we didn't test it/, ja: /†はゲーム内メニューや操作説明の記載によるもので、試していません/, zh: /† 表示据游戏内菜单或说明，未实测/ };
+const NOT_TESTED: Record<string, RegExp> = { en: /we saw the control in the game or its help text but didn't test it/, ja: /†はゲーム内の表示や操作説明で見ただけで、試していません/, zh: /† 表示在游戏画面或说明里看到，但未实测/ };
+// 触屏列按证据逐项登记，键是同一行的桌面按键。触屏上核对过的只有这几项：
+const TOUCH_SEEN: Record<string, Record<string, string>> = {
+  en: { 'W A D': 'GAS (tested)<br>Steering: ◀ ▶ †', S: 'BRK †', Space: 'DRIFT †', I: 'Not in the touch menu', 'Esc P': '☰' },
+  ja: { 'W A D': 'GAS（確認済み）<br>ハンドル：◀ ▶ †', S: 'BRK †', Space: 'DRIFT †', I: 'タッチ用メニューにはなし', 'Esc P': '☰' },
+  zh: { 'W A D': 'GAS（已实测）<br>转向：◀ ▶ †', S: 'BRK †', Space: 'DRIFT †', I: '触屏菜单里没有', 'Esc P': '☰' },
+};
+// 这些只有桌面记录（退出比赛 X 只在桌面比赛中见过），三语都必须写「未确认」。补到触屏证据后，才从这里移到上面的 TOUCH_SEEN
+const TOUCH_UNCONFIRMED = ['Shift', 'drag', 'B', 'C', 'G', 'V', 'L', 'T', 'Tab', 'Home', 'Q', 'R', 'X', 'Y', 'J', 'H', 'M', 'F3', 'F'];
+const UNCONFIRMED: Record<string, string> = { en: 'Unconfirmed', ja: '未確認', zh: '未确认' };
 const PHONE_OK = /Phone OK|スマホOK/i;
 // 链到 spawn.co 或其子域的地址，和写出来的网址、名字
 const spawnLinks = (html: string) => [...new JSDOM(html).window.document.querySelectorAll('[href],[src],[action],[srcset]')]
@@ -65,15 +74,12 @@ test('SHUTO / EDENFALL 详情页：三语外链官网、不嵌入、署名 @Toke
     assert.ok(body.includes('SHUTO / STUDIO'), `${path} 要写拍照模式`);
     assert.match(body, AI[l]!, `${path} 正文要写明是 AI 试玩`);
     assert.match(body, NOT_TESTED[l]!, `${path}：没实测的操作要标 † 并说明`);
-    // 触屏只实测了 GAS 和打开 ☰ 菜单：其余写着按钮或菜单的格子都要带 †，不用「—」暗示没有入口（手柄那一行除外，整张表只写一次）
     const rows = body.split('\n').filter((x) => x.startsWith('| ')).map((x) => x.slice(2, -2).split(' | '));
-    const touch = rows.slice(rows.findIndex((x) => /^(Touch|タッチ|触屏)$/.test(x[2] ?? '')) + 2);
-    assert.equal(touch.length, 25, `${path}：操作表 24 个操作 + 手柄 1 行`);
-    assert.match(touch[24]![0]!, /^(Gamepad|ゲームパッド|手柄)$/);
-    for (const [name, , cell] of touch.slice(0, 24)) {
-      assert.notEqual(cell, '—', `${path} 操作表「${name}」的触屏列：没有证据写「未确认」`);
-      if (/BRK|DRIFT|◀|☰./.test(cell!)) assert.match(cell!, /†$/, `${path} 操作表「${name}」的触屏列没实测，要带 †`);
-    }
+    const table = rows.slice(rows.findIndex((x) => /^(Touch|タッチ|触屏)$/.test(x[2] ?? '')) + 2);
+    assert.match(table.pop()![0]!, /^(Gamepad|ゲームパッド|手柄)$/, `${path}：手柄合并成最后一行`);
+    const touch = Object.fromEntries(table.map(([, keys, cell]) => [[...keys!.matchAll(/`([^`]+)`/g)].map((m) => m[1]).join(' ') || 'drag', cell]));
+    assert.deepEqual(touch, { ...TOUCH_SEEN[l], ...Object.fromEntries(TOUCH_UNCONFIRMED.map((k) => [k, UNCONFIRMED[l]])) },
+      `${path} 操作表的触屏列：没有触屏记录的一律写「${UNCONFIRMED[l]}」，加 † 也不行；有了触屏证据先改本文件的 TOUCH_SEEN`);
     assert.doesNotMatch(all, HUMAN, `${path}：试玩是 AI 做的，不能写人工实测`);
     assert.doesNotMatch(body, /<iframe|\bMIT\b|open[- ]source game|オープンソースのゲーム|开源游戏/i, `${path}：不嵌入，也不能写成开源`);
     assert.doesNotMatch(`${meta.title} ${c.h1}`, /official|公式|官方|官网/i, `${path} 的标题不能写得像官方页面`);

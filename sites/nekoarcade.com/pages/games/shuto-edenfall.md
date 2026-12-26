@@ -363,37 +363,37 @@ On the move we saw 42 to 98 FPS, with the lowest figures in heavy rain downtown 
 
 | Action | Keyboard and mouse | Touch |
 | --- | --- | --- |
-| Drive and steer | <span class="kg">`W` `A` `D`</span> | GAS, ◀ ▶ † |
+| Drive and steer | <span class="kg">`W` `A` `D`</span> | GAS (tested)<br>Steering: ◀ ▶ † |
 | Brake, hold to reverse | `S` | BRK † |
 | Drift | `Space` | DRIFT † |
 | Look back | `Shift` | Unconfirmed |
 | Look around | Drag the mouse | Unconfirmed |
-| Back on the road | `B` | In the ☰ menu † |
-| Change view | `C` | In the ☰ menu † |
-| Switch car | `G` | In the ☰ menu † |
-| Change paint | `V` | In the ☰ menu † |
-| Change sky | `L` | In the ☰ menu † |
-| Change weather | `T` | In the ☰ menu † |
-| City map and fast travel | `Tab` | In the ☰ menu † |
+| Back on the road | `B` | Unconfirmed |
+| Change view | `C` | Unconfirmed |
+| Switch car | `G` | Unconfirmed |
+| Change paint | `V` | Unconfirmed |
+| Change sky | `L` | Unconfirmed |
+| Change weather | `T` | Unconfirmed |
+| City map and fast travel | `Tab` | Unconfirmed |
 | Go to Kōryū (dragon gate) | `Home` | Unconfirmed |
-| Next track | `Q` | In the ☰ menu † |
-| Start a race | `R` | In the ☰ menu † |
-| Leave a race | `X` | In the ☰ menu † |
-| Watch the AI race | `Y` | In the ☰ menu † |
-| City flight | `J` | In the ☰ menu † |
+| Next track | `Q` | Unconfirmed |
+| Start a race | `R` | Unconfirmed |
+| Leave a race | `X` | Unconfirmed |
+| Watch the AI race | `Y` | Unconfirmed |
+| City flight | `J` | Unconfirmed |
 | Photo mode | `I` | Not in the touch menu |
-| Hide / show the display | `H` | In the ☰ menu † |
-| Mute | `M` | In the ☰ menu † |
+| Hide / show the display | `H` | Unconfirmed |
+| Mute | `M` | Unconfirmed |
 | Frame rate readout | `F3` | Unconfirmed |
 | Menu | <span class="kg">`Esc`<i class="ks">/</i>`P`</span> | ☰ |
-| Full screen | `F` † | In the ☰ menu † |
+| Full screen | `F` † | Unconfirmed |
 | Gamepad | Unconfirmed | — |
 
-We tested the keyboard and mouse controls during our AI play session, except the one marked †. That mark means the control comes from the game's own menu or help text and we didn't test it. On touch, we tested GAS and opening the ☰ menu. The help text also lists the arrow keys for driving; we only checked the up arrow. It doesn't mention gamepads, and we didn't test one.
+We tested the keyboard and mouse controls during our AI play session, except the one marked †. That mark means we saw the control in the game or its help text but didn't test it. On touch, we tested GAS and opening the ☰ menu in free roam. "Unconfirmed" means we didn't check whether it can be done by touch. The help text also lists the arrow keys for driving; we only checked the up arrow. It doesn't mention gamepads, and we didn't test one.
 
 ## On phones
 
-It's playable, with rough spots. We checked it on a simulated phone screen, not a real phone. Five touch buttons for steering, gas, brake and drift appear along the bottom. We drove with GAS and opened the ☰ menu; the rest we saw but didn't test. You don't have to turn your phone, but held upright the small map and the rev counter slightly overlap the sides of the car's tail. Sideways, the layout is much clearer. Photo mode is missing from the menu in this layout. We can't say how smoothly it runs on a real one.
+It's playable, with rough spots. We checked it on a simulated phone screen, not a real phone. Five touch buttons for steering, gas, brake and drift appear along the bottom. We tested GAS, and saw the other four buttons but didn't test them. We also opened the ☰ menu in free roam. You don't have to turn your phone, but held upright the small map and the rev counter slightly overlap the sides of the car's tail. Sideways, the layout is much clearer. Photo mode is missing from the menu in this layout. We can't say how smoothly it runs on a real one.
 
 ## What could be better
 
