@@ -100,6 +100,23 @@
     "tab": "new",
     "cards": [
       {
+        "no": "142",
+        "title": "SHUTO / EDENFALL",
+        "author": "Token Gremlin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.0",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
+        "alt": "SHUTO / EDENFALL 游戏画面",
+        "cover_w": 700,
+        "cover_h": 556,
+        "href": "/zh/games/shuto-edenfall",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "开着跑车在雨夜的霓虹城市里漂移，头顶有机械龙飞过；4 条赛道对战 3 辆 AI 赛车，还能停下来拍照。"
+      },
+      {
         "no": "141",
         "title": "Highvale",
         "author": "Morax Hub",
@@ -745,21 +762,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "踩着四拍摇篮曲鼓点指挥羊群行军、投石机发射绵羊和举盾；我们在第 1 关触发了 streak 2 与 REM bonus 1 加成。"
-      },
-      {
-        "no": "100",
-        "title": "Dreamstravaganza - 夢想天外",
-        "author": "SukimaStock",
-        "model": "ChatGPT / Suno",
-        "score": "3.4",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-dreamstravaganza.4bf30b28a4.png",
-        "alt": "Dreamstravaganza - 夢想天外 游戏画面",
-        "href": "/zh/games/dreamstravaganza",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "先拖动剧场红幕上投映的三个影子改变形状，拉开帷幕后自己捏的钟楼和巨型橘子会直接化作梦境里的舞台与平台，氛围奇特迷人。"
       },
       {
         "no": "97",

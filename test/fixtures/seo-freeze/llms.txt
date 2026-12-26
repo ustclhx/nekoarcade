@@ -34,6 +34,7 @@
 - [Prompt Panic: Play the AI in a Game Made with Claude](https://nekoarcade.com/games/prompt-panic): Prompt Panic is a free browser game made with Claude where you play the AI: build pictures and poems from requests and refuse the bad ones.
 - [RITSU: FIRST MIX: Music Auto-Chess Browser Game](https://nekoarcade.com/games/ritsu-first-mix): RITSU: FIRST MIX is a free browser music auto-chess by こぐわらのAIゲーム開発部 where recruiting DJ units builds a live track. Includes our play notes and ratings.
 - [SANTA ESCAPE: Pixel Horror Escape Made with Claude Code](https://nekoarcade.com/games/santa-escape): SANTA ESCAPE is a free browser horror escape game made with Claude Code where Santa searches a dark house for clues. Play notes and ratings.
+- [SHUTO / EDENFALL: Drift Racing Game Built with GPT-6.3 Astra](https://nekoarcade.com/games/shuto-edenfall): SHUTO / EDENFALL is Token Gremlin's 3D drift racer set in a neon city, built with GPT-6.3 Astra. Cars, tracks, controls, phone play and our AI review.
 - [Sketching Fish: Crayon Rhythm Fishing Game Made with Claude](https://nekoarcade.com/games/sketching-fish): Sketching Fish is a free browser rhythm fishing game made with Claude and Gemini. Reel in stationery fish on a crayon lake. Our play notes and ratings.
 - [Sleepwalk Stage: Pixel Theater Puzzle Game Made with Claude](https://nekoarcade.com/games/sleepwalk-stage): Sleepwalk Stage is a free browser puzzle game made with Claude. Use trapdoors, screens, and stage lifts to guide a sleepwalking actor to bed.
 - [Escape from the Snowy Mountain: Pixel Escape Game](https://nekoarcade.com/games/snow-mountain-escape-dipper): Escape from the Snowy Mountain is a free browser escape game made with Claude: solve lantern puzzles and avoid the yamauba. Our play notes and score.
@@ -78,6 +79,7 @@
 - [Prompt Panic｜AIになって注文をさばくゲーム - Neko Arcade](https://nekoarcade.com/ja/games/prompt-panic): Prompt PanicはClaudeで作られた無料のブラウザゲーム。AIになって絵や詩の注文に応え、まずい依頼は断ります。プレイメモと評価をまとめました。
 - [RITSU: FIRST MIX｜音楽×オートチェス - Neko Arcade](https://nekoarcade.com/ja/games/ritsu-first-mix): RITSU: FIRST MIXはこぐわらのAIゲーム開発部による無料の音楽×オートチェス。ユニット編成で曲を作りDJバトルに挑みます。試遊メモと評価つき。
 - [SANTA ESCAPE — サンタは かえれない｜ドット絵ホラー脱出 - Neko Arcade](https://nekoarcade.com/ja/games/santa-escape): SANTA ESCAPE — サンタは かえれないはClaude Codeで作られた無料のドット絵ホラー脱出。停電した家からサンタが脱出を図ります。試遊メモと評価つき。
+- [SHUTO / EDENFALL｜GPT-6.3 Astra製の3Dドリフトレースゲーム - Neko Arcade](https://nekoarcade.com/ja/games/shuto-edenfall): SHUTO / EDENFALLは、Token GremlinさんがGPT-6.3 Astraで作った3Dドリフトレースゲーム。東京風のネオン街を走る2台の車、4つのコース、操作方法、スマホ対応、AIによる試遊レビューをまとめました。
 - [Sketching Fish｜クレヨン画のリズム釣りゲーム - Neko Arcade](https://nekoarcade.com/ja/games/sketching-fish): Sketching FishはClaudeとGoogle Geminiで制作された無料のブラウザ釣りゲーム。コード描きのクレヨン湖でリズムに合わせて魚を釣ります。試遊メモと評価つき。
 - [Sleepwalk Stage｜舞台装置を操る夢遊パズルゲーム - Neko Arcade](https://nekoarcade.com/ja/games/sleepwalk-stage): Sleepwalk StageはClaudeを相棒に制作された無料のブラウザパズル。落とし戸や衝立、昇降台を操作して夢遊状態の俳優をベッドへ導きます。試遊メモと評価つき。
 - [雪山からの脱出｜Claudeで作ったドット絵脱出ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/snow-mountain-escape-dipper): 雪山からの脱出はClaudeで作られた無料のブラウザ脱出ゲーム。灯ろうの謎を解き、山姥から逃げます。プレイメモと評価をまとめました。

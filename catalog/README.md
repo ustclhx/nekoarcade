@@ -4,7 +4,7 @@
 
 - `catalog-en.jsonl`：英文作者的游戏，一行一条
 - `catalog-ja.jsonl`：日文作者的游戏，一行一条
-- 截图存在 `catalog/plays/<en|ja>/<id>/`，上线时挑用的再传成站点素材；封面传上去的那张原件存成 `cover.jpg`，gen/covers.json 的 w、h 写它的真实宽高（test/covers.test.ts 核对）
+- 截图存在 `catalog/plays/<en|ja>/<id>/`，上线时挑用的再传成站点素材；封面传上去的那张原件存成 `cover.jpg`，gen/covers.json 的 w、h 写它的真实宽高；另裁了卡片图的，原件存成 `card.jpg`，宽高写在 card_w、card_h（test/covers.test.ts 核对）
 
 ## 每条的字段
 | 字段 | 说明 |
@@ -20,7 +20,8 @@
 | cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
 | mobile | yes / no / partial（390 宽触屏实测） |
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
-| source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale） |
+| source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale、shuto-edenfall） |
+| model_basis | 作者对模型的说法有多明确：stated（作者明说用它做的）/ tag（只打了标签）/ mention（只提了一句）。2026-12-24 起放开收录的必须写；不是 stated 的，三语页面和卡片不许写成「用它做的」（test/model-claims.test.ts） |
 | related_urls | 正文里要介绍的同作者其他作品的官网和发布帖（https 地址数组，如 Highvale 页里的姊妹作 Vale Free Drive）；正文只能链收录表记下的网址 |
 | played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
 | played_end | 结束玩的时间（同上；手机检查在它之后做） |

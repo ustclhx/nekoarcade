@@ -18,7 +18,7 @@ var NK = (function () {
     return !!g && typeof g === 'object' && str(g.id) && str(g.no) && str(g.t) && (g.x ? web(g.h) : site(g.h)) &&
       (!g.c || site(g.c) || web(g.c)) && (!g.src || web(g.src)) && tags(g.g) && tags(g.mg) &&
       opt(g.a) && opt(g.m) && score(g.s) && opt(g.bs) && opt(g.b) && opt(g.cp) && opt(g.ext) && opt(g.srt) && day(g.d) &&
-      num(g.pp) && num(g.pl) && num(g.on) && num(g.ph) && num(g.x) && num(g.dt);
+      num(g.pp) && num(g.pl) && num(g.on) && num(g.ph) && num(g.x) && num(g.dt) && num(g.cw) && num(g.ch);
   }
   function load(src) {
     if (!cache[src]) {
@@ -372,7 +372,7 @@ var NK = (function () {
     g = Object.assign({}, g, { h: g.x ? g.h : U(g.h), c: g.c && U(g.c) });
     var ext = g.x ? ' target="_blank" rel="noopener" data-go="' + esc(g.id) + '"' : '';
     return '<article class="card"><a class="card-shot" href="' + esc(g.h) + '"' + ext + ' tabindex="-1" aria-hidden="true">' +
-      (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="' + esc(NK.tt(T('alt'), g.t)) + '" width="630" height="500" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
+      (g.c ? '<img' + (g.cp ? ' class="pos-' + esc(g.cp) + '"' : '') + ' src="' + esc(g.c) + '" alt="' + esc(NK.tt(T('alt'), g.t)) + '" width="' + (g.cw || 630) + '" height="' + (g.ch || 500) + '" loading="lazy" decoding="async">' : '<span class="ph"><span class="ph-no">No.' + esc(g.no) + '</span><span class="ph-t">' + esc(g.t) + '</span></span>') +
       '</a>' + (NK.bm ? NK.bm(g) : '') + '<p class="no"><span class="px">No.' + esc(g.no) + '</span>' + (g.s ? '<b title="' + esc(T('score')) + '">' + esc(g.s) + '</b>' : '') + '</p>' +
       '<div class="card-no px">No.' + esc(g.no) + '</div>' +
       '<h3 class="card-title"><a href="' + esc(g.h) + '" title="' + esc(g.t) + '"' + ext + '><span>' + esc(g.t) + '</span>' + (g.x ? ' <span class="ext" aria-label="' + esc(g.ext) + '">↗</span>' : '') + '</a></h3>' +

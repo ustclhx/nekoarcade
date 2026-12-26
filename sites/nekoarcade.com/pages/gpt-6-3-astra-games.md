@@ -215,6 +215,31 @@
         "save": "Save Swingverse"
       },
       {
+        "no": "142",
+        "title": "SHUTO / EDENFALL",
+        "author": "Token Gremlin",
+        "model": "GPT-6.3 Astra",
+        "score": "4.0",
+        "basis": "Played & rated",
+        "cover": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
+        "alt": "Screenshot of SHUTO / EDENFALL",
+        "cover_w": 700,
+        "cover_h": 556,
+        "href": "/games/shuto-edenfall",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Drift a sports car through a rainy neon city with a robot dragon overhead, race three AI cars on four tracks, then stop for photos.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "shuto-edenfall",
+        "save": "Save SHUTO / EDENFALL"
+      },
+      {
         "no": "141",
         "title": "Highvale",
         "author": "Morax Hub",

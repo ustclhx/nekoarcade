@@ -78,7 +78,7 @@ test('渲染后的每一页：卡片、翻页卡片、更多游戏、详情大�
 const FIX = join(import.meta.dirname, 'fixtures/cover-alt');
 const pageHtml = (p: string) => (rendered ? rendered.html.get(p)! : read(join(FIX, p === '/' ? 'en.html' : 'ja.html')));
 const themeJs = read(join(site, 'theme/script.js'));
-async function run(p: string, saved: string[] = []) {
+async function run(p: string, saved: string[] = [], wide = false) {
   const errors: string[] = [];
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => errors.push(String(e.message)));
@@ -88,7 +88,7 @@ async function run(p: string, saved: string[] = []) {
     beforeParse(w: any) {
       w.localStorage.setItem('neko:saved', JSON.stringify(saved));
       Object.assign(w, {
-        matchMedia: () => ({ matches: false, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} }),
+        matchMedia: () => ({ matches: wide, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} }),
         fetch: async (u: unknown) => {
           const l = /\/ja$/.test(String(u)) ? 'ja' : 'en';
           const j = JSON.parse(read(join(site, `data/catalog/${l}.json`))) as { value: { id: string; t: string; on?: 1 }[] };
@@ -121,6 +121,30 @@ test('首页筛选后脚本画的卡片：封面 alt 是本语言 cover_alt + �
       assert.equal(img.getAttribute('alt'), altOf(l, t), `${p} 筛选后 ${img.getAttribute('src')} 的 alt 不对：theme/script.js 的 card() 要写 NK.tt(T('alt'), g.t)，页面的 [data-tb] 要带 data-t-alt（theme/directory.html）`);
     }
     assert.ok(cards.some((c) => c.querySelector('.card-shot img')?.getAttribute('alt') === altOf(l, TRICKY)), `${p} 含 $& 的游戏名没有原样进 alt：替换要用回调（NK.tt）`);
+    assert.deepEqual(errors, [], `${p} 脚本报错`);
+    win.close();
+  }
+});
+
+test('首页按模型筛选后脚本画的卡片：登记了卡片宽高的输出登记值，没登记的旧卡照旧 630×500（和 partials/card.html 一致）', async () => {
+  const reg = JSON.parse(read(join(site, 'gen/covers.json'))) as Record<string, { card?: string; card_w?: number; card_h?: number }>;
+  const size = new Map(Object.values(reg).filter((c) => c.card && c.card_w && c.card_h).map((c) => [c.card!, [String(c.card_w), String(c.card_h)]]));
+  for (const p of ['/', '/ja']) {
+    // 宽屏：选了模型立刻筛选（窄屏要点「完成」）
+    const { win, doc, errors } = await run(p, [], true);
+    const model = doc.querySelector('select[data-s=m]') as HTMLSelectElement;
+    model.value = 'astra';
+    model.dispatchEvent(new win.Event('change', { bubbles: true }));
+    await settle();
+    assert.equal(doc.querySelector('.grid[data-filtered]')?.getAttribute('data-filtered'), '1', `${p} 没有真的筛选，读到的是静态卡片`);
+    const imgs = [...doc.querySelectorAll('.grid .card .card-shot img')];
+    let known = 0;
+    for (const img of imgs) {
+      const want = size.get(img.getAttribute('src')!);
+      if (want) known++;
+      assert.deepEqual([img.getAttribute('width'), img.getAttribute('height')], want ?? ['630', '500'], `${p} 筛选后 ${img.getAttribute('src')} 的宽高：改 theme/script.js 的 card()`);
+    }
+    assert.ok(known >= 1 && imgs.length > known, `${p} 筛选 Astra 后要同时有登记过的和旧的卡片，现在 ${known} / ${imgs.length}`);
     assert.deepEqual(errors, [], `${p} 脚本报错`);
     win.close();
   }

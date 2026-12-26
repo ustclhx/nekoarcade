@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
+import { JSDOM } from 'jsdom';
 const gen = join(import.meta.dirname, '../sites/nekoarcade.com/gen');
 const covers = JSON.parse(readFileSync(join(gen, 'covers.json'), 'utf8')) as Record<string, { src: string; from: string; w?: number; h?: number }>;
 const reviewed = new Set(readdirSync(join(gen, 'reviews')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)));
@@ -49,7 +51,7 @@ function sizeErrors(all: Covers, list: Reviews): string[] {
   return errors;
 }
 test('封面声明的宽高（covers.json 的 w、h）和素材真实尺寸一致；2026-12-24 起放开的详情页都要登记', () => {
-  assert.ok(mustHaveSize.includes('highvale'));
+  for (const id of ['highvale', 'shuto-edenfall']) assert.ok(mustHaveSize.includes(id), id);
   assert.deepEqual(sizeErrors(covers, reviews), []);
 });
 test('封面检查拦得住：整条登记被删、added 改早又没写宽高、宽高写错', () => {
@@ -65,4 +67,53 @@ test('封面检查拦得住：整条登记被删、added 改早又没写宽高�
     assert.equal(errors.length, 1, name);
     assert.match(errors[0]!, want, name);
   }
+});
+
+// 卡片图（covers.json 的 card）同样核对（事项 418 审查：700×556 的卡片图写成了 630×500）：原件存成 catalog/plays/<en|ja>/<id>/card.jpg。
+// 2026-12-26 起放开的必须登记 card、card_w、card_h；以前的不登记，照旧输出 630×500
+type Card = { card?: string; card_w?: number; card_h?: number };
+const cards = covers as Record<string, Card>;
+const needCard = (JSON.parse(readFileSync(join(import.meta.dirname, '../catalog/index-batches.json'), 'utf8')) as { batches: { date: string; ids: string[] }[] }).batches.filter((b) => b.date >= '2026-12-26').flatMap((b) => b.ids);
+function cardErrors(all: Record<string, Card>): string[] {
+  const errors: string[] = [];
+  for (const id of new Set([...needCard, ...Object.keys(all).filter((k) => all[k]!.card_w || all[k]!.card_h)])) {
+    const c = all[id];
+    if (!c?.card || !c.card_w || !c.card_h) { errors.push(`${id}：gen/covers.json 要有 card 和卡片图真实宽高 card_w、card_h`); continue; }
+    const file = ['en', 'ja'].map((l) => join(import.meta.dirname, '../catalog/plays', l, id, 'card.jpg')).find((f) => existsSync(f));
+    if (!file) { errors.push(`${id}：把传成素材的卡片图原件存到 catalog/plays/<en|ja>/${id}/card.jpg`); continue; }
+    const b = readFileSync(file), [w, h] = jpegSize(b);
+    if (c.card !== `/_a/card-${id}.${createHash('sha256').update(b).digest('hex').slice(0, 10)}.jpg`) errors.push(`${id}：gen/covers.json 的 card ${c.card} 不是 ${file} 那张`);
+    if (c.card_w !== w || c.card_h !== h) errors.push(`${id}：gen/covers.json 写的卡片图 ${c.card_w}×${c.card_h} 和真实宽高 ${w}×${h} 不一致`);
+  }
+  return errors;
+}
+test('卡片图：地址里的哈希和宽高都和原件一致；2026-12-26 起放开的都要登记', () => {
+  assert.ok(needCard.includes('shuto-edenfall'));
+  assert.deepEqual(cardErrors(cards), []);
+});
+test('卡片图检查拦得住：地址换成不存在的哈希、宽高写错、没登记宽高', () => {
+  const c = cards['shuto-edenfall']!;
+  for (const [bad, want] of [
+    [{ ...c, card: '/_a/card-shuto-edenfall.0000000000.jpg' }, /不是 .*card\.jpg 那张/],
+    [{ ...c, card_w: 630, card_h: 500 }, /写的卡片图 630×500 和真实宽高 700×556 不一致/],
+    [{ card: c.card! }, /要有 card 和卡片图真实宽高/],
+  ] as [Card, RegExp][]) {
+    const errors = cardErrors({ ...cards, 'shuto-edenfall': bad });
+    assert.equal(errors.length, 1);
+    assert.match(errors[0]!, want);
+  }
+});
+const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
+test('渲染后每一页的卡片：登记了卡片宽高的输出登记值，没登记的旧卡照旧 630×500', { skip }, async () => {
+  const size = new Map(Object.values(cards).filter((c) => c.card && c.card_w && c.card_h).map((c) => [c.card!, [String(c.card_w), String(c.card_h)]]));
+  let known = 0, old = 0;
+  for (const [path, html] of (await renderSite(join(gen, '..'))).html) {
+    if (!html.includes('card-shot')) continue;
+    for (const img of new JSDOM(html).window.document.querySelectorAll('.card-shot img')) {
+      const want = size.get(img.getAttribute('src')!);
+      if (want) known++; else old++;
+      assert.deepEqual([img.getAttribute('width'), img.getAttribute('height')], want ?? ['630', '500'], `${path} 的 ${img.getAttribute('src')}：改 theme/partials/card.html`);
+    }
+  }
+  assert.ok(known >= 11 && old > 1000, `登记过的 ${known} 张、旧卡 ${old} 张，检查可能没扫到`);
 });

@@ -8,6 +8,7 @@ import { test } from 'node:test';
 import { JSDOM } from 'jsdom';
 import { pageFile, parsePage } from '../../gefeisites-sites/scripts/lib/layout.ts';
 import { unlicensedRepo } from '../sites/nekoarcade.com/gen/license.ts';
+import { HUMAN, MADE_WITH } from './claims.ts';
 import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
 
 const root = join(import.meta.dirname, '..');
@@ -22,9 +23,6 @@ const OFFICIAL = 'https://highvale.basicdough1.chatgpt.site/';
 const FREE_DRIVE = 'https://vale-drive.basicdough1.chatgpt.site/';
 const row = read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === ID);
 const AI: Record<string, RegExp> = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
-// 模型依据只有发布帖的标签：标题、描述、导语、正文都不许写成已经确定「用 GPT-6.3 Astra 做的」
-const MADE_WITH = /Astra\s*製|Astraで(作|制作|開発)|(made|built|created|developed|powered) (with|by|using|in) (OpenAI's )?GPT-6\.3 Astra|(用|由)\s*GPT-6\.3 Astra\s*(做|制作|开发|生成)|Astra\s*(做的|制作的)/i;
-const HUMAN = /hand-tested|human (editor|tester)s? (played|tested)|we \(humans\)|人工实测|真人(试玩|实测)|人が実際に|人間が(遊|プレイ)/i;
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
 const rendered = engineAvailable ? await renderSite(site) : undefined;
 
@@ -91,9 +89,4 @@ test('渲染后：没有播放器和 iframe；首屏大按钮去 Highvale 官网
     assert.ok(out.length >= 5, path);
     for (const a of out) assert.deepEqual([a.getAttribute('target'), a.getAttribute('rel')], ['_blank', 'noopener noreferrer'], `${path} 的 ${a.getAttribute('href')}：正文里的写成 <a href="…" target="_blank" rel="noopener noreferrer">`);
   }
-});
-
-test('下定论的模型说法拦得住，现在的写法不误报', () => {
-  for (const s of ['GPT-6.3 Astra製ドライブゲーム', 'GPT-6.3 Astraで作られた', 'a driving game made with GPT-6.3 Astra', 'Built with GPT-6.3 Astra', '用 GPT-6.3 Astra 做的驾驶游戏']) assert.match(s, MADE_WITH);
-  for (const s of ['GPT-6.3 Astraのドライブゲーム', 'tagged GPT-6.3 Astra by its author', '作者用标签标注了 GPT-6.3 Astra', 'GPT-6.3 Astraに触れている根拠は、このタグだけです']) assert.doesNotMatch(s, MADE_WITH);
 });

@@ -564,5 +564,15 @@
     "fit": "cover",
     "w": 920,
     "h": 574
+  },
+  "shuto-edenfall": {
+    "src": "/_a/cover-shuto-edenfall.1dbf1162f3.jpg",
+    "from": "我们 2026-12-26 试玩的截图（作者没有公开封面图）",
+    "card": "/_a/card-shuto-edenfall.c2e1c81998.jpg",
+    "fit": "cover",
+    "w": 920,
+    "h": 575,
+    "card_w": 700,
+    "card_h": 556
   }
 }
