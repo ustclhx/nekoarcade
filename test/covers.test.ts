@@ -49,7 +49,7 @@ function sizeErrors(all: Covers, list: Reviews): string[] {
   return errors;
 }
 test('封面声明的宽高（covers.json 的 w、h）和素材真实尺寸一致；2026-12-24 起放开的详情页都要登记', () => {
-  assert.ok(mustHaveSize.includes('highvale'));
+  for (const id of ['highvale', 'shuto-edenfall']) assert.ok(mustHaveSize.includes(id), id);
   assert.deepEqual(sizeErrors(covers, reviews), []);
 });
 test('封面检查拦得住：整条登记被删、added 改早又没写宽高、宽高写错', () => {

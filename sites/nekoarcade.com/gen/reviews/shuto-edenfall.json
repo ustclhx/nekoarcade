@@ -1,0 +1,51 @@
+{
+  "added": "2026-12-26",
+  "model": "GPT-6.3 Astra",
+  "group": [
+    "astra"
+  ],
+  "pin": {
+    "vibe": 3
+  },
+  "blurb": {
+    "en": "«待补：卡片一句话 en»",
+    "ja": "«待补：卡片一句话 ja»",
+    "zh": "«待补：卡片一句话 zh»"
+  },
+  "detail": {
+    "title": {
+      "en": "«待补：标题 en»",
+      "ja": "«待补：标题 ja»",
+      "zh": "«待补：标题 zh»"
+    },
+    "description": {
+      "en": "«待补：描述 en»",
+      "ja": "«待补：描述 ja»",
+      "zh": "«待补：描述 zh»"
+    },
+    "h1": {
+      "en": "SHUTO / EDENFALL",
+      "ja": "SHUTO / EDENFALL",
+      "zh": "SHUTO / EDENFALL"
+    },
+    "prose_class": "keys",
+    "single_play_link": true,
+    "noreferrer": true,
+    "noreferrer_all": true,
+    "note": {
+      "en": "«待补：封面下说明 en»",
+      "ja": "«待补：封面下说明 ja»",
+      "zh": "«待补：封面下说明 zh»"
+    },
+    "lead": {
+      "en": "«待补：导语 en»",
+      "ja": "«待补：导语 ja»",
+      "zh": "«待补：导语 zh»"
+    },
+    "body": {
+      "en": "«待补：正文 en»",
+      "ja": "«待补：正文 ja»",
+      "zh": "«待补：正文 zh»"
+    }
+  }
+}

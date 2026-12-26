@@ -95,7 +95,7 @@ test('Vibe coded 专题页英日第 1 张是 STRADA，链站内详情页；其�
 });
 
 // 硬性要求（事项 364）：加这一款之前已放开收录、排在各列表第 1 页的详情页，加了以后仍在第 1 页（不被挤到 /page/2，也不被挤出不分页的精选列表）。
-// 对照表 test/fixtures/first-page-released.json 是 main 上各列表第 1 页里的已放开详情页（事项 404 加 Highvale 之前刷新，多了 Standing Rain）
+// 对照表 test/fixtures/first-page-released.json 是 main 上各列表第 1 页里的已放开详情页（事项 418 加 SHUTO / EDENFALL 之前刷新，多了 Highvale）
 test('原有已放开的详情页在首页、/new、各模型页和精选页都还在第 1 页', () => {
   const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/first-page-released.json'))) as Record<string, string[]>;
   for (const [path, ids] of Object.entries(was)) {
@@ -158,6 +158,7 @@ test('渲染后：三语页绑上引擎游戏编号，播放器地址是名单�
 // 2026-12-22 刷新（PR #48）：原表按 main b6e0e3d 和当时的引擎生成，引擎更新到 78770c1 后 main 上已对不上；PR #48 又有获准的共用主题改动
 // （页头标签栏渐隐、收藏抽屉模板 data-t-alt、内联的 style.css）。按引擎 78770c1 + PR #48 重新生成，之后其他改动影响这些页面仍会报错
 // 2026-12-23 事项 399：Lantern Inn 作者改名 Lemon Burrow、嵌入编号换成 21804134，只刷新这款三语三条
+// 2026-12-26 事项 418：引擎更新到 49564083，网页里公共脚本的文件名编号变了（rt.8d648e5ee514.js → rt.b35914c56c92.js），main 上 51 条都对不上；逐页比过只差这一处，按新引擎重新生成
 test('原有 17 款站内玩详情页：去掉「更多游戏」侧栏后，三语网页输出和 main 逐字节一致', { skip }, () => {
   const want = JSON.parse(read(join(import.meta.dirname, 'fixtures/onsite-detail-main.json'))) as Record<string, string>;
   assert.equal(Object.keys(want).length, 51);
