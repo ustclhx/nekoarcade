@@ -27,9 +27,9 @@ const AI: Record<string, RegExp> = { en: /AI agent/, ja: /AIエージェント/,
 const NOT_TESTED: Record<string, RegExp> = { en: /we saw the control in the game or its help text but didn't test it/, ja: /†はゲーム内の表示や操作説明で見ただけで、試していません/, zh: /† 表示在游戏画面或说明里看到，但未实测/ };
 // 触屏列按证据逐项登记，键是同一行的桌面按键。触屏上核对过的只有这几项：
 const TOUCH_SEEN: Record<string, Record<string, string>> = {
-  en: { 'W A D': 'GAS (tested)<br>Steering: ◀ ▶ †', S: 'BRK †', Space: 'DRIFT †', I: 'Not in the touch menu', 'Esc P': '☰' },
-  ja: { 'W A D': 'GAS（確認済み）<br>ハンドル：◀ ▶ †', S: 'BRK †', Space: 'DRIFT †', I: 'タッチ用メニューにはなし', 'Esc P': '☰' },
-  zh: { 'W A D': 'GAS（已实测）<br>转向：◀ ▶ †', S: 'BRK †', Space: 'DRIFT †', I: '触屏菜单里没有', 'Esc P': '☰' },
+  en: { 'W A D': 'GAS (tested)<br>Steer: <span class="nowrap">◀ ▶ †</span>', S: 'BRK †', Space: 'DRIFT †', I: 'Not in the touch menu', 'Esc P': '☰' },
+  ja: { 'W A D': 'GAS 確認済<br>左右：<span class="nowrap">◀ ▶ †</span>', S: 'BRK †', Space: 'DRIFT †', I: 'タッチ用メニューにはなし', 'Esc P': '☰' },
+  zh: { 'W A D': 'GAS 已测<br>左右：<span class="nowrap">◀ ▶ †</span>', S: 'BRK †', Space: 'DRIFT †', I: '触屏菜单里没有', 'Esc P': '☰' },
 };
 // 这些只有桌面记录（退出比赛 X 只在桌面比赛中见过），三语都必须写「未确认」。补到触屏证据后，才从这里移到上面的 TOUCH_SEEN
 const TOUCH_UNCONFIRMED = ['Shift', 'drag', 'B', 'C', 'G', 'V', 'L', 'T', 'Tab', 'Home', 'Q', 'R', 'X', 'Y', 'J', 'H', 'M', 'F3', 'F'];

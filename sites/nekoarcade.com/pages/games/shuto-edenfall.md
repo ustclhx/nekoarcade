@@ -363,7 +363,7 @@ On the move we saw 42 to 98 FPS, with the lowest figures in heavy rain downtown 
 
 | Action | Keyboard and mouse | Touch |
 | --- | --- | --- |
-| Drive and steer | <span class="kg">`W` `A` `D`</span> | GAS (tested)<br>Steering: ◀ ▶ † |
+| Drive and steer | <span class="kg">`W` `A` `D`</span> | GAS (tested)<br>Steer: <span class="nowrap">◀ ▶ †</span> |
 | Brake, hold to reverse | `S` | BRK † |
 | Drift | `Space` | DRIFT † |
 | Look back | `Shift` | Unconfirmed |

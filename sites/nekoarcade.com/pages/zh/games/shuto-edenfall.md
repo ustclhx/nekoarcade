@@ -306,7 +306,7 @@ SHUTO / EDENFALL 一半是自由漫游，一半是街头赛。你可以在东京
 
 | 操作 | 键盘和鼠标 | 触屏 |
 | --- | --- | --- |
-| 加速和转向 | <span class="kg">`W` `A` `D`</span> | GAS（已实测）<br>转向：◀ ▶ † |
+| 加速和转向 | <span class="kg">`W` `A` `D`</span> | GAS 已测<br>左右：<span class="nowrap">◀ ▶ †</span> |
 | 刹车，长按倒车 | `S` | BRK † |
 | 漂移 | `Space` | DRIFT † |
 | 向后看 | `Shift` | 未确认 |

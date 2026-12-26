@@ -365,7 +365,7 @@
 
 | 操作 | キーボード・<wbr><span class="nowrap">マウス</span> | タッチ |
 | --- | --- | --- |
-| アクセル・ハンドル | <span class="kg">`W` `A` `D`</span> | GAS（確認済み）<br>ハンドル：◀ ▶ † |
+| アクセル・ハンドル | <span class="kg">`W` `A` `D`</span> | GAS 確認済<br>左右：<span class="nowrap">◀ ▶ †</span> |
 | ブレーキ／長押しでバック | `S` | BRK † |
 | ドリフト | `Space` | DRIFT † |
 | 後ろを見る | `Shift` | 未確認 |
