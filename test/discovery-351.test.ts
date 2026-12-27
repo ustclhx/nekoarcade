@@ -64,7 +64,9 @@ for (const c of JSON.parse(read(join(site, 'gen/section-cards.json'))).cards as 
 const mobileIds = new Set(listed.filter((g) => g.mobile === 'yes').map((g) => g.id));
 
 // 1
-test('英日首页第 1 页（前 48 张）包含全部 41 个已放开收录的详情页，并且 18 款站内玩的都在第 1 页', { skip }, () => {
+// 事项 424 改：以前还要求 18 款站内玩的全在第 1 页，放开到 41 个详情页后 41 + 9 款没放开的站内玩 = 50 张，48 个位置放不下。
+// 现在已放开的必须全在第 1 页，剩下的位置先给站内玩；放不下的站内玩排在第 2 页最前，从第 1 页的翻页链接能到
+test('英日首页第 1 页（前 48 张）包含全部 41 个已放开收录的详情页，剩下的位置先给站内玩的；放不下的站内玩排在第 2 页最前，翻页链接能到', { skip }, () => {
   assert.equal(released.length, 41, '放开收录的详情页数量变了：核对 catalog/index-batches.json，再改这里的数字');
   assert.equal(onIds.size, 18, 'games.json 的站内玩游戏对不上收录表：核对 games.json 的标题');
   for (const p of ['/', '/ja']) {
@@ -72,7 +74,16 @@ test('英日首页第 1 页（前 48 张）包含全部 41 个已放开收录的
     const cards = cardsIn(homeGrid(p));
     assert.equal(cards.length, 48, `${p} 渲染出的首页网格要有 48 张静态卡片（theme/directory.html 的卡片输出）`);
     assert.deepEqual(cards.slice(0, released.length).map((c) => c.href).sort(), released.map((id) => `${pre}/games/${id}`).sort(), `${p} 前 ${released.length} 张必须是放开收录的详情页（gen/build.ts LIST[''] 的排序）`);
-    assert.deepEqual(cards.filter((c) => c.on).map((c) => idOf.get(c.href) ?? c.href.split('/').pop()).sort(), [...onIds].sort(), `${p} 第 1 页要放下全部站内玩的游戏，而且带 tg-on 小标`);
+    const idIn = (c: Seen) => idOf.get(c.href) ?? c.href.split('/').pop()!;
+    const p2 = `${pre}/page/2`, second = cardsIn(homeGrid(p2));
+    const waiting = [...onIds].filter((id) => !released.includes(id)); // 没放开的站内玩
+    const after = [...cards.slice(released.length), ...second].slice(0, waiting.length);
+    assert.deepEqual(after.map(idIn).sort(), waiting.sort(), `${p} 已放开的后面要紧接着站内玩的，第 1 页放不下的排在 ${p2} 最前（gen/build.ts LIST[''] 的排序）`);
+    assert.deepEqual([...cards, ...second].filter((c) => c.on).map(idIn).sort(), [...onIds].sort(), `${p} 和 ${p2} 合起来要有全部站内玩的游戏，各一张，而且带 tg-on 小标`);
+    // 翻页导航：第 1 页能到第 2 页，第 2 页能回第 1 页，两页都真的生成了
+    const hrefs = (path: string) => all(dom(path), (e) => e.tagName === 'a').map((a) => attr(a, 'href'));
+    assert.ok(hrefs(p).includes(p2), `${p} 要有去 ${p2} 的翻页链接`);
+    assert.ok(hrefs(p2).includes(p), `${p2} 要有回 ${p} 的翻页链接`);
   }
 });
 

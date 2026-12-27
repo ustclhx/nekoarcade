@@ -363,7 +363,7 @@ function pagination(path: string, l: Lang, current: number, count: number) {
 const srcDir = join(here, 'src');
 const walk = (d: string): string[] => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? walk(join(d, n)) : [join(d, n)]));
 const LIST: Record<string, (l: Lang) => Entry[]> = {
-  // 首页（事项 351）：已放开收录的详情页排最前（按分数），接着是没放开但能站内玩的，让站内玩的全落在第 1 页；其余按分数。
+  // 首页（事项 351）：已放开收录的详情页排最前（按分数），接着是没放开但能站内玩的（第 1 页放不下的顺延到第 2 页最前）；其余按分数。
   // 中文首页保持原来的顺序
   '': (l) => {
     const tier = (e: Entry) => (released.has(e.id) ? 0 : l !== 'zh' && e.r.detail && frameOf(e) ? 1 : 2);
