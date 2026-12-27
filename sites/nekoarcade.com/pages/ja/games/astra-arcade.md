@@ -351,12 +351,12 @@
 
 | ゲーム | キーボード・<wbr><span class="nowrap">マウス</span> | タッチ |
 | --- | --- | --- |
-| Golden Hour | `W` アクセル、<span class="kg">`A` `D`</span> ハンドル、`Space` ドリフト、`Esc` ポーズ、`S` ブレーキ †、`R` やり直し †、`M` 消音 † | タッチ用ボタンなし |
-| Whiteout | <span class="kg">`A` `D`</span> 曲がる、`Space` ジャンプ、`R` やり直し、`X` 空中で回転 †、`S` ブレーキ †、`P` ポーズ †、`H` ヘルプ † | <span class="nowrap">← →</span> FLIP JUMP † |
-| Null Vector | <span class="kg">`A` `D`</span> 曲がる、`Space` ブースト、`S` ブレーキ †、`Esc` ポーズ †、`R` やり直し †、`H` ヘルプ †、`M` 消音 † | <span class="nowrap">← → ▾ ↯ †</span> |
-| Last Signal | <span class="kg">`W` `A` `S` `D`</span> 移動、マウスで照準、左クリックで射撃、`Space` ダッシュ、`E` ブレード †、`Q` エネルギー放出 †、`Esc` ポーズ † | マウスとキーボードが必要 |
-| Astra | <span class="kg">`W` `A` `S` `D`</span> 歩く、`E` 調べる、`Esc` マウスの固定を解除、マウスで視点 †、`Shift` 走る † | なし（キーボードが必要との表示） |
-| Ion Rally | <span class="kg">`W` `A` `S` `D`</span> 移動、`Space` 長押しして離すと投げる、`Shift` ダッシュ、`E` 必殺技（OVERDRIVE） | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER † |
+| Golden Hour | <span class="nowrap">`W` アクセル</span>、<span class="nowrap"><span class="kg">`A` `D`</span> ハンドル</span>、<span class="nowrap">`Space` ドリフト</span>、<span class="nowrap">`Esc` ポーズ</span>、<span class="nowrap">`S` ブレーキ †</span>、<span class="nowrap">`R` やり直し †</span>、<span class="nowrap">`M` 消音 †</span> | タッチ用ボタンなし |
+| Whiteout | <span class="nowrap"><span class="kg">`A` `D`</span> 曲がる</span>、<span class="nowrap">`Space` ジャンプ</span>、<span class="nowrap">`R` やり直し</span>、<span class="nowrap">`X` 空中で回転 †</span>、<span class="nowrap">`S` ブレーキ †</span>、<span class="nowrap">`P` ポーズ †</span>、<span class="nowrap">`H` ヘルプ †</span> | <span class="nowrap">← →</span> FLIP <span class="nowrap">JUMP †</span> |
+| Null Vector | <span class="nowrap"><span class="kg">`A` `D`</span> 曲がる</span>、<span class="nowrap">`Space` ブースト</span>、<span class="nowrap">`S` ブレーキ †</span>、<span class="nowrap">`Esc` ポーズ †</span>、<span class="nowrap">`R` やり直し †</span>、<span class="nowrap">`H` ヘルプ †</span>、<span class="nowrap">`M` 消音 †</span> | <span class="nowrap">← → ▾ ↯ †</span> |
+| Last Signal | <span class="nowrap"><span class="kg">`W` `A` `S` `D`</span> 移動</span>、<span class="nowrap">マウスで照準</span>、<span class="nowrap">左クリックで射撃</span>、<span class="nowrap">`Space` ダッシュ</span>、<span class="nowrap">`E` ブレード †</span>、<span class="nowrap">`Q` エネルギー放出 †</span>、<span class="nowrap">`Esc` ポーズ †</span> | マウスとキーボードが必要 |
+| Astra | <span class="nowrap"><span class="kg">`W` `A` `S` `D`</span> 歩く</span>、<span class="nowrap">`E` 調べる</span>、<span class="nowrap">`Esc` マウスの</span>固定を解除、<span class="nowrap">マウスで視点 †</span>、<span class="nowrap">`Shift` 走る †</span> | なし（キーボードが必要との表示） |
+| Ion Rally | <span class="nowrap"><span class="kg">`W` `A` `S` `D`</span> 移動</span>、<span class="nowrap">`Space` 長押し</span>して離すと投げる、<span class="nowrap">`Shift` ダッシュ</span>、<span class="nowrap">`E` 必殺技</span>（OVERDRIVE） | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW <span class="nowrap">SUPER †</span> |
 
 キーボードとマウスの操作は、†を付けたものを除いて、AIの試遊で確認しました。†はゲーム内の説明や画面の表示で見ただけで、試していません。Golden Hourは矢印キーでもアクセル・左右操作ができます。WhiteoutとNull Vectorも説明には矢印キーが載っていますが、試していません。Ion Rallyの2人対戦では、2P側は矢印キー、`Enter`、右`Shift`、`.`と説明されています。こちらも試していません。ロビーにはゲームパッド対応の記載もありますが、試遊では未確認です。
 

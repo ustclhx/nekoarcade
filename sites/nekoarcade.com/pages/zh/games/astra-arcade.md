@@ -292,12 +292,12 @@
 
 | 游戏 | 键盘和鼠标 | 触屏 |
 | --- | --- | --- |
-| Golden Hour | `W` 加速，<span class="kg">`A` `D`</span> 转向，`Space` 漂移，`Esc` 暂停，`S` 刹车 †，`R` 重开 †，`M` 静音 † | 没有触屏按钮 |
-| Whiteout | <span class="kg">`A` `D`</span> 转向，`Space` 跳跃，`R` 重开，`X` 空翻 †，`S` 刹车 †，`P` 暂停 †，`H` 帮助 † | <span class="nowrap">← →</span> FLIP JUMP † |
-| Null Vector | <span class="kg">`A` `D`</span> 转向，`Space` 加速，`S` 刹车 †，`Esc` 暂停 †，`R` 重开 †，`H` 帮助 †，`M` 静音 † | <span class="nowrap">← → ▾ ↯ †</span> |
-| Last Signal | <span class="kg">`W` `A` `S` `D`</span> 移动，鼠标瞄准，左键射击，`Space` 冲刺，`E` 光刃 †，`Q` 能量爆发 †，`Esc` 暂停 † | 需要鼠标和键盘 |
-| Astra | <span class="kg">`W` `A` `S` `D`</span> 行走，`E` 互动，`Esc` 释放鼠标，鼠标转视角 †，`Shift` 奔跑 † | 没有，游戏写明要键盘 |
-| Ion Rally | <span class="kg">`W` `A` `S` `D`</span> 移动，`Space` 按住蓄力、松开投掷，`Shift` 冲刺，`E` 大招（OVERDRIVE） | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER † |
+| Golden Hour | <span class="nowrap">`W` 加速</span>，<span class="nowrap"><span class="kg">`A` `D`</span> 转向</span>，<span class="nowrap">`Space` 漂移</span>，<span class="nowrap">`Esc` 暂停</span>，<span class="nowrap">`S` 刹车 †</span>，<span class="nowrap">`R` 重开 †</span>，<span class="nowrap">`M` 静音 †</span> | 没有触屏按钮 |
+| Whiteout | <span class="nowrap"><span class="kg">`A` `D`</span> 转向</span>，<span class="nowrap">`Space` 跳跃</span>，<span class="nowrap">`R` 重开</span>，<span class="nowrap">`X` 空翻 †</span>，<span class="nowrap">`S` 刹车 †</span>，<span class="nowrap">`P` 暂停 †</span>，<span class="nowrap">`H` 帮助 †</span> | <span class="nowrap">← →</span> FLIP <span class="nowrap">JUMP †</span> |
+| Null Vector | <span class="nowrap"><span class="kg">`A` `D`</span> 转向</span>，<span class="nowrap">`Space` 加速</span>，<span class="nowrap">`S` 刹车 †</span>，<span class="nowrap">`Esc` 暂停 †</span>，<span class="nowrap">`R` 重开 †</span>，<span class="nowrap">`H` 帮助 †</span>，<span class="nowrap">`M` 静音 †</span> | <span class="nowrap">← → ▾ ↯ †</span> |
+| Last Signal | <span class="nowrap"><span class="kg">`W` `A` `S` `D`</span> 移动</span>，<span class="nowrap">鼠标瞄准</span>，<span class="nowrap">左键射击</span>，<span class="nowrap">`Space` 冲刺</span>，<span class="nowrap">`E` 光刃 †</span>，<span class="nowrap">`Q` 能量爆发 †</span>，<span class="nowrap">`Esc` 暂停 †</span> | 需要鼠标和键盘 |
+| Astra | <span class="nowrap"><span class="kg">`W` `A` `S` `D`</span> 行走</span>，<span class="nowrap">`E` 互动</span>，<span class="nowrap">`Esc` 释放鼠标</span>，<span class="nowrap">鼠标转视角 †</span>，<span class="nowrap">`Shift` 奔跑 †</span> | 没有，游戏写明要键盘 |
+| Ion Rally | <span class="nowrap"><span class="kg">`W` `A` `S` `D`</span> 移动</span>，<span class="nowrap">`Space` 按住蓄力</span>、松开投掷，<span class="nowrap">`Shift` 冲刺</span>，<span class="nowrap">`E` 大招</span>（OVERDRIVE） | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW <span class="nowrap">SUPER †</span> |
 
 键盘和鼠标的操作都在 AI 试玩时测过，带 † 的除外。† 表示据官方说明或只在画面上看到，未实测。Golden Hour 用方向键也能加速和转向；Whiteout 和 Null Vector 的说明里也写了方向键，没有测。Ion Rally 双人对战时，说明里 2P 用方向键、`Enter`、右 `Shift` 和 `.`，同样没有测。大厅里还写了支持手柄，也没有实测。
 

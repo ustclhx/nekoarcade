@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { JSDOM } from 'jsdom';
 import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
 import { checkCards, checkDetail, checkModels, checkRendered, LANGS, linksTo, page, site, type Game } from './outlink-page.ts';
 
@@ -16,11 +17,11 @@ const GAME: Game = {
   // 触屏按钮只是看到（†），没有逐个试；Last Signal 靠鼠标瞄准，要电脑键鼠
   touch: [
     ['W A D Space Esc S R M', { en: 'No touch buttons', ja: 'タッチ用ボタンなし', zh: '没有触屏按钮' }],
-    ['A D Space R X S P H', same('<span class="nowrap">← →</span> FLIP JUMP †')],
+    ['A D Space R X S P H', same('<span class="nowrap">← →</span> FLIP <span class="nowrap">JUMP †</span>')],
     ['A D Space S Esc R H M', same('<span class="nowrap">← → ▾ ↯ †</span>')],
     ['W A S D Space E Q Esc', { en: 'Needs a mouse and keyboard', ja: 'マウスとキーボードが必要', zh: '需要鼠标和键盘' }],
     ['W A S D E Esc Shift', { en: 'None; the game asks for a keyboard', ja: 'なし（キーボードが必要との表示）', zh: '没有，游戏写明要键盘' }],
-    ['W A S D Space Shift E', same('<span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER †')],
+    ['W A S D Space Shift E', same('<span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW <span class="nowrap">SUPER †</span>')],
   ],
 };
 const NAMESAKE = 'playastraarcade.com';
@@ -50,6 +51,39 @@ test('ASTRA Arcade 卡片：三语列表和英日筛选索引里模型都显示 
 test('ASTRA Arcade 渲染后：没有播放器和 iframe；首屏大按钮去官网；出站链接都是新标签、noopener noreferrer；没有链接指向同名站', { skip }, () => {
   checkRendered(GAME, rendered!.html);
   for (const prefix of Object.values(LANGS)) assert.deepEqual(linksTo(rendered!.html.get(`${prefix}/games/${GAME.id}`)!, NAMESAKE), [], `${prefix}/games/${GAME.id}：${NAMESAKE} 是无关的同名站，只写名字，去掉链接`);
+});
+// 操作表里拆行的写法（设计验收退回）：每个按键要和它后面的动作开头、每个 † 要和它前面的字，写在同一个 nowrap 组里；
+// 一组只放一个操作，不许把整格包成一组（手机上会把表格撑宽）
+function splitGroups(html: string): string[] {
+  const errors: string[] = [];
+  const table = [...new JSDOM(html).window.document.querySelectorAll('table')].find((t) => /^(Touch|タッチ|触屏)$/.test(t.rows[0]?.cells[2]?.textContent?.trim() ?? ''));
+  if (!table) return ['没找到操作表'];
+  for (const row of [...table.rows].slice(1)) {
+    const where = row.cells[0]!.textContent!.trim();
+    for (const code of row.cells[1]!.querySelectorAll('code')) {
+      const group = code.closest('.nowrap');
+      const after = group ? group.innerHTML.slice(group.innerHTML.lastIndexOf('</code>')).replace(/<[^>]*>/g, '') : '';
+      if (!/[\p{L}]/u.test(after)) errors.push(`${where} 的 ${code.textContent}：按键和后面的动作要包进同一个 <span class="nowrap">`);
+    }
+    for (const cell of [...row.cells].slice(1)) {
+      for (const g of cell.querySelectorAll('.nowrap')) if (/[,、，]/.test(g.textContent!)) errors.push(`${where} 的「${g.textContent}」：一组只放一个操作，组与组之间要能换行`);
+      const grouped = [...cell.querySelectorAll('.nowrap')].map((g) => g.textContent!.match(/[^\s†]\s*†/g)?.length ?? 0).reduce((a, b) => a + b, 0);
+      if (grouped !== (cell.textContent!.match(/†/g)?.length ?? 0)) errors.push(`${where} 的「${cell.textContent}」：† 要和前面的字包进同一个 <span class="nowrap">`);
+    }
+  }
+  return errors;
+}
+test('ASTRA Arcade 操作表：三语每一行，按键和动作、† 和前面的字都不拆行，组与组之间能换行', { skip }, () => {
+  for (const prefix of Object.values(LANGS)) assert.deepEqual(splitGroups(rendered!.html.get(`${prefix}/games/${GAME.id}`)!), [], `${prefix}/games/${GAME.id}`);
+});
+test('拆行检查拦得住：按键没包、按键和动作分开、† 掉在组外、整格包成一组', () => {
+  const N = (s: string) => `<span class="nowrap">${s}</span>`;
+  const errors = (cell: string, touch = '') => splitGroups(`<table><tr><th>Game</th><th>Keys</th><th>Touch</th></tr><tr><td>G</td><td>${cell}</td><td>${touch}</td></tr></table>`).length;
+  const ok = `${N('<code>S</code> brake †')}, ${N('<code>Space</code> hold')} and release`;
+  assert.equal(errors(ok, `FLIP ${N('JUMP †')}`), 0);
+  assert.equal(errors(N('<code>E</code> OVERDRIVE')), 0);
+  for (const bad of ['<code>S</code> brake', `${N('<code>S</code>')} brake`, `${N('<code>S</code> brake')} †`, N('<code>S</code> brake, <code>R</code> restart')]) assert.equal(errors(bad), 1, bad);
+  assert.equal(errors(ok, 'FLIP JUMP †'), 1);
 });
 test('同名站检查拦得住本域、子域、大小写、结尾带点、省略协议的写法，只写名字和名字相似的不误报', () => {
   for (const u of ['https://playastraarcade.com/', 'https://www.playastraarcade.com/a', 'HTTPS://PlayAstraArcade.com', 'https://playastraarcade.com./a', '//playastraarcade.com/a']) assert.equal(linksTo(`<a href="${u}">x</a>`, NAMESAKE).length, 1, u);
