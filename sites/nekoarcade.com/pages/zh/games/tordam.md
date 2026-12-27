@@ -112,8 +112,8 @@
       "text": "更多 Claude 做的游戏"
     },
     "cover_alt": "TORDAM 游戏画面",
-    "cover_w": 672,
-    "cover_h": 420,
+    "cover_w": 884,
+    "cover_h": 552,
     "play_label": "去官网玩",
     "embed_note": "TORDAM 在 Higgsfield 自己的网站上玩，本页只放链接，不放游戏本体。",
     "takedown": "/zh/contact",
@@ -183,7 +183,7 @@
           ]
         }
       ],
-      "cover": "/_a/cover-tordam.f9f2e3b3aa.jpg",
+      "cover": "/_a/cover-tordam.c8c2c3e622.jpg",
       "cover_fill": true,
       "community": "",
       "community_src": "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours"

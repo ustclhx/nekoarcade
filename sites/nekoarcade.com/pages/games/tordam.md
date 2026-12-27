@@ -144,8 +144,8 @@
       "text": "More games made with Claude"
     },
     "cover_alt": "Screenshot of TORDAM",
-    "cover_w": 672,
-    "cover_h": 420,
+    "cover_w": 884,
+    "cover_h": 552,
     "play_label": "Play on Official Site",
     "embed_note": "You play TORDAM on Higgsfield's own site. This page links there and doesn't host the game.",
     "takedown": "/contact",
@@ -230,7 +230,7 @@
           ]
         }
       ],
-      "cover": "/_a/cover-tordam.f9f2e3b3aa.jpg",
+      "cover": "/_a/cover-tordam.c8c2c3e622.jpg",
       "cover_fill": true,
       "community": "",
       "community_src": "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours"

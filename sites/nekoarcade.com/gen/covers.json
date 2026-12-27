@@ -586,13 +586,13 @@
     "card_h": 574
   },
   "tordam": {
-    "src": "/_a/cover-tordam.f9f2e3b3aa.jpg",
+    "src": "/_a/cover-tordam.c8c2c3e622.jpg",
     "from": "我们 2026-12-27 试玩的截图（裁掉顶栏和界面边角，不是作者的封面图）",
-    "card": "/_a/card-tordam.a32d8f4e44.jpg",
+    "card": "/_a/card-tordam.b22b821201.jpg",
     "fit": "cover",
-    "w": 672,
-    "h": 420,
-    "card_w": 528,
-    "card_h": 420
+    "w": 884,
+    "h": 552,
+    "card_w": 696,
+    "card_h": 552
   }
 }
