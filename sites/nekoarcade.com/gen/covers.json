@@ -574,5 +574,25 @@
     "h": 575,
     "card_w": 700,
     "card_h": 556
+  },
+  "astra-arcade": {
+    "src": "/_a/cover-astra-arcade.401addba38.jpg",
+    "from": "我们 2026-12-27 试玩的截图（裁掉顶栏和界面边角，不是作者的封面图）",
+    "card": "/_a/card-astra-arcade.fae939523a.jpg",
+    "fit": "cover",
+    "w": 920,
+    "h": 574,
+    "card_w": 724,
+    "card_h": 574
+  },
+  "tordam": {
+    "src": "/_a/cover-tordam.f9f2e3b3aa.jpg",
+    "from": "我们 2026-12-27 试玩的截图（裁掉顶栏和界面边角，不是作者的封面图）",
+    "card": "/_a/card-tordam.a32d8f4e44.jpg",
+    "fit": "cover",
+    "w": 672,
+    "h": 420,
+    "card_w": 528,
+    "card_h": 420
   }
 }

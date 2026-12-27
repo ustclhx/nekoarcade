@@ -206,6 +206,56 @@
         "save": "SHUTO / EDENFALLをお気に入りに登録"
       },
       {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "ASTRA Arcadeのゲーム画面",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/ja/games/astra-arcade",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "レトロなアーケード筐体から6本の3Dゲームを選んで遊べる。ラリー、スノーボード、反重力レース、メカアクション、美術館の謎解き、ディスク対戦入り。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "ASTRA Arcadeをお気に入りに登録"
+      },
+      {
+        "no": "144",
+        "title": "TORDAM",
+        "author": "Higgsfield",
+        "model": "Claude Opus 5.6",
+        "score": "3.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-tordam.a32d8f4e44.jpg",
+        "alt": "TORDAMのゲーム画面",
+        "cover_w": 528,
+        "cover_h": 420,
+        "href": "/ja/games/tordam",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "巨大なダムのふもとの街で、屋根の上を飛び回りながら拠点Node 09を奪い合う3対3のヒーローシューター。ボット戦とフレンド対戦に対応。パソコン専用。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "tordam",
+        "save": "TORDAMをお気に入りに登録"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

@@ -1,15 +1,27 @@
 // ASTRA Arcade 单页（12-27 主人批准事项 424）：外链不嵌入，共用检查在 test/outlink-page.ts。
+// 作者原帖写的是 GPT-6 Astra，不是 GPT-6.3 Astra：不归 /gpt-6-3-astra-games，三语页面和卡片都不出现 6.3。
 // playastraarcade.com 是另一个无关的同名网站：正文写名字区分，不许加链接。
 import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 import { test } from 'node:test';
 import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
 import { checkCards, checkDetail, checkRendered, LANGS, linksTo, page, site, type Game } from './outlink-page.ts';
 
+const same = (t: string) => ({ en: t, ja: t, zh: t });
 const GAME: Game = {
   id: 'astra-arcade', name: 'ASTRA Arcade', official: 'https://astra-arcade.antonioleivag.chatgpt.site/',
-  author: 'Antonio Leiva', authorUrl: '«待补：作者主页»', model: 'GPT-6.3 Astra', hub: '/gpt-6-3-astra-games', released: '2026-12-27',
-  lists: ['', '/new', '/gpt-6-3-astra-games', '/vibe-coded-games'],
-  touch: [], // «待补：按 evidence 逐行登记»
+  author: 'Antonio Leiva', authorUrl: 'https://x.com/antonioleivag', model: 'GPT-6 Astra', released: '2026-12-27',
+  lists: ['', '/new', '/vibe-coded-games'],
+  // 触屏按钮只是看到（†），没有逐个试；Last Signal 没核对
+  touch: [
+    ['W A D Space Esc S R M', { en: 'No touch buttons', ja: 'タッチ用ボタンなし', zh: '没有触屏按钮' }],
+    ['A D Space R X S P H', same('<span class="nowrap">← →</span> FLIP JUMP †')],
+    ['A D Space S Esc R H M', same('<span class="nowrap">← → ▾ ↯ †</span>')],
+    ['W A S D Space E Q Esc', 'unconfirmed'],
+    ['W A S D E Esc Shift', { en: 'None; the game asks for a keyboard', ja: 'なし（キーボードが必要との表示）', zh: '没有，游戏写明要键盘' }],
+    ['W A S D Space Shift E', same('<span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER †')],
+  ],
 };
 const NAMESAKE = 'playastraarcade.com';
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
@@ -19,7 +31,21 @@ test('ASTRA Arcade 详情页：三语外链官网、不嵌入、署名 Antonio L
   checkDetail(GAME);
   for (const prefix of Object.values(LANGS)) assert.ok(page(`${prefix}/games/${GAME.id}`).body.includes(NAMESAKE), `${prefix}/games/${GAME.id} 正文要说明 ${NAMESAKE} 是另一个网站`);
 });
-test('ASTRA Arcade 卡片：英日首页、新收录、Astra、Vibe coded 第 1 页都有，链站内详情页，没有「站内直玩」小标，手机小标只在 mobile=yes 时出', () => checkCards(GAME));
+test('ASTRA Arcade 卡片：英日首页、新收录、Vibe coded 第 1 页都有，链站内详情页，没有「站内直玩」小标，手机小标只在 mobile=yes 时出', () => checkCards(GAME));
+test('Astra 页只收作者写明用 GPT-6.3 Astra 做的：ASTRA Arcade 写的是 GPT-6 Astra，不归这一页，三语页面和卡片都不出现 6.3', () => {
+  const rows = new Map(['en', 'ja'].flatMap((l) => readFileSync(join(site, `../../catalog/catalog-${l}.jsonl`), 'utf8').split('\n').filter(Boolean).map((x) => JSON.parse(x) as { id: string; model: string })).map((r) => [r.id, r]));
+  for (const f of readdirSync(join(site, 'gen/reviews'))) {
+    const id = f.slice(0, -5), { group } = JSON.parse(readFileSync(join(site, 'gen/reviews', f), 'utf8')) as { group?: string[] };
+    if (group?.includes('astra')) assert.match(rows.get(id)!.model, /GPT-6\.3 Astra(?![\w-])/, `${id}：收录表 model 没写 GPT-6.3 Astra，从 gen/reviews/${f} 的 group 去掉 astra`);
+  }
+  assert.doesNotMatch(readFileSync(join(site, 'gen/reviews', `${GAME.id}.json`), 'utf8'), /6\.3/, '作者写的是 GPT-6 Astra，文案不许写 6.3');
+  for (const prefix of Object.values(LANGS)) {
+    const { meta, body } = page(`${prefix}/games/${GAME.id}`);
+    const { ui: _ui, related: _related, ...own } = meta.content;
+    assert.doesNotMatch(JSON.stringify([meta.title, meta.description, own, body]), /6\.3/, `${prefix}/games/${GAME.id}`);
+    assert.ok(!(page(`${prefix}/gpt-6-3-astra-games`).meta.content.cards as { id?: string; title: string }[]).some((c) => c.title === GAME.name), `${prefix}/gpt-6-3-astra-games 不该有 ${GAME.name}`);
+  }
+});
 test('ASTRA Arcade 渲染后：没有播放器和 iframe；首屏大按钮去官网；出站链接都是新标签、noopener noreferrer；没有链接指向同名站', { skip }, () => {
   checkRendered(GAME, rendered!.html);
   for (const prefix of Object.values(LANGS)) assert.deepEqual(linksTo(rendered!.html.get(`${prefix}/games/${GAME.id}`)!, NAMESAKE), [], `${prefix}/games/${GAME.id}：${NAMESAKE} 是无关的同名站，只写名字，去掉链接`);

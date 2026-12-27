@@ -168,18 +168,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "142 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall",
+      "count": "144 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall /games/astra-arcade /games/tordam",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "SHUTO / EDENFALL"
+        "title": "TORDAM"
       },
       {
         "label": "New",
-        "title": "Highvale"
+        "title": "ASTRA Arcade"
       },
       {
         "label": "Top rated",
@@ -514,6 +514,31 @@
         },
         "id": "neuro-market",
         "save": "Save Neuro-Market"
+      },
+      {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "Screenshot of ASTRA Arcade",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/games/astra-arcade",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Six 3D games behind one retro arcade cabinet: rally driving, snowboarding, a hover race, mech combat, a puzzle museum and a rooftop disc duel.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "Save ASTRA Arcade"
       },
       {
         "no": "17",
@@ -1206,6 +1231,31 @@
         "save": "Save COLA BREAK:SHAKE ＆ SHOT"
       },
       {
+        "no": "144",
+        "title": "TORDAM",
+        "author": "Higgsfield",
+        "model": "Claude Opus 5.6",
+        "score": "3.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-tordam.a32d8f4e44.jpg",
+        "alt": "Screenshot of TORDAM",
+        "cover_w": 528,
+        "cover_h": 420,
+        "href": "/games/tordam",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Fly, hook and glide over the rooftops of an old town below a huge dam, and hold Node 09 in 3v3 fights with bots or friends. Computer only.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "tordam",
+        "save": "Save TORDAM"
+      },
+      {
         "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
@@ -1376,48 +1426,6 @@
         },
         "id": "pipknot",
         "save": "Save Pipknot"
-      },
-      {
-        "no": "21",
-        "title": "Groveyard",
-        "author": "drawlop",
-        "model": "Claude / Claude Code + ChatGPT + Gemini",
-        "score": "",
-        "basis": "Via author & players",
-        "cover": "/_a/cover-groveyard.2f09c40af9.png",
-        "alt": "Screenshot of Groveyard",
-        "href": "/games/groveyard",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Players love the hand-drawn pixel art in this sapling-escort adventure, though a few say they stalled early on unclear goals.",
-        "tags": {
-          "on": true,
-          "play": "On-site"
-        },
-        "id": "groveyard",
-        "save": "Save Groveyard"
-      },
-      {
-        "no": "59",
-        "title": "SNIP",
-        "author": "QuantumWhisker",
-        "model": "Claude Code / Claude",
-        "score": "",
-        "basis": "Via author & players",
-        "cover": "/_a/cover-snip.b3ce029dc5.png",
-        "alt": "Screenshot of SNIP",
-        "href": "/games/snip",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "The maker pitches 12 fold-and-cut paper puzzles; commenters love the unfold reveal, though two wished the target had a grid.",
-        "tags": {
-          "on": true,
-          "play": "On-site"
-        },
-        "id": "snip",
-        "save": "Save SNIP"
       }
     ],
     "pagination": {

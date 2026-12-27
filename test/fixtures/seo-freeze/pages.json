@@ -155,6 +155,26 @@
       "Aftershock: A 3D City Destruction Browser Game Made with GPT-6.3 Astra"
     ]
   },
+  "/games/astra-arcade": {
+    "title": [
+      "ASTRA Arcade: Six Browser Games Built with GPT-6 Astra"
+    ],
+    "description": [
+      "ASTRA Arcade is Antonio Leiva's free set of six 3D browser games, built with GPT-6 Astra. How each game plays, controls, phone play and our AI review."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/astra-arcade"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/astra-arcade",
+      "ja https://nekoarcade.com/ja/games/astra-arcade",
+      "x-default https://nekoarcade.com/games/astra-arcade"
+    ],
+    "h1": [
+      "ASTRA Arcade"
+    ]
+  },
   "/games/bee-positive": {
     "title": [
       "Bee Positive: Cozy Bee Delivery Game Made with Claude"
@@ -1483,6 +1503,26 @@
       "The Director Never Sleeps"
     ]
   },
+  "/games/tordam": {
+    "title": [
+      "TORDAM: 3v3 Browser Shooter Built with Claude Opus 5.6"
+    ],
+    "description": [
+      "TORDAM is Higgsfield's free 3v3 browser hero shooter, built with Claude Opus 5.6. How to play without an invite, heroes, controls and our AI review."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/tordam"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/tordam",
+      "ja https://nekoarcade.com/ja/games/tordam",
+      "x-default https://nekoarcade.com/games/tordam"
+    ],
+    "h1": [
+      "TORDAM"
+    ]
+  },
   "/games/trick-or-logic": {
     "title": [
       "trick or logic!: Nonogram Meets Minesweeper"
@@ -1847,6 +1887,26 @@
     ],
     "h1": [
       "Aftershock：GPT-6.3 Astra製の3D都市破壊ブラウザゲーム"
+    ]
+  },
+  "/ja/games/astra-arcade": {
+    "title": [
+      "ASTRA Arcade｜GPT-6 Astra製ブラウザゲーム6本 - Neko Arcade"
+    ],
+    "description": [
+      "ASTRA Arcadeは、Antonio LeivaさんがGPT-6 Astraで作った3Dブラウザゲーム6本入りのアーケード。各ゲームの遊び方、操作方法、スマホ対応、AIによる試遊レビューをまとめました。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/astra-arcade"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/astra-arcade",
+      "ja https://nekoarcade.com/ja/games/astra-arcade",
+      "x-default https://nekoarcade.com/games/astra-arcade"
+    ],
+    "h1": [
+      "ASTRA Arcade"
     ]
   },
   "/ja/games/bee-positive": {
@@ -3177,6 +3237,26 @@
       "The Director Never Sleeps ─ 追光灯の劇場パズルアクション"
     ]
   },
+  "/ja/games/tordam": {
+    "title": [
+      "TORDAM｜Claude Opus 5.6製の3対3ブラウザFPS - Neko Arcade"
+    ],
+    "description": [
+      "TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS。招待なしでの始め方、3人のヒーロー、操作方法、スマホ対応、AIによる試遊レビューをまとめました。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/tordam"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/tordam",
+      "ja https://nekoarcade.com/ja/games/tordam",
+      "x-default https://nekoarcade.com/games/tordam"
+    ],
+    "h1": [
+      "TORDAM"
+    ]
+  },
   "/ja/games/trick-or-logic": {
     "title": [
       "trick or logic!｜お絵かきロジック×地雷推理 - Neko Arcade"
@@ -3873,6 +3953,24 @@
     "hreflang": [],
     "h1": [
       "Aftershock：GPT-6.3 Astra 做的 3D 城市拆楼网页游戏"
+    ]
+  },
+  "/zh/games/astra-arcade": {
+    "title": [
+      "ASTRA Arcade：用 GPT-6 Astra 做的 6 款网页小游戏 - Neko Arcade"
+    ],
+    "description": [
+      "ASTRA Arcade 是 Antonio Leiva 用 GPT-6 Astra 做的网页街机合集，有 6 款 3D 小游戏。这里有每款的玩法、操作对照、手机能不能玩和 AI 试玩评测。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/astra-arcade"
+    ],
+    "hreflang": [],
+    "h1": [
+      "ASTRA Arcade"
     ]
   },
   "/zh/games/bee-positive": {
@@ -5133,6 +5231,24 @@
     "hreflang": [],
     "h1": [
       "The Director Never Sleeps（不眠导演）"
+    ]
+  },
+  "/zh/games/tordam": {
+    "title": [
+      "TORDAM：用 Claude Opus 5.6 做的 3v3 网页射击游戏 - Neko Arcade"
+    ],
+    "description": [
+      "TORDAM 是 Higgsfield 用 Claude Opus 5.6 做的 3v3 英雄射击网页游戏。这里有不用邀请怎么进、3 个角色和技能、操作对照、手机能不能玩和 AI 试玩评测。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/tordam"
+    ],
+    "hreflang": [],
+    "h1": [
+      "TORDAM"
     ]
   },
   "/zh/games/trick-or-logic": {

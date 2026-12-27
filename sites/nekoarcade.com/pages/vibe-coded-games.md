@@ -206,6 +206,56 @@
         "save": "Save SHUTO / EDENFALL"
       },
       {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "Screenshot of ASTRA Arcade",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/games/astra-arcade",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Six 3D games behind one retro arcade cabinet: rally driving, snowboarding, a hover race, mech combat, a puzzle museum and a rooftop disc duel.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "Save ASTRA Arcade"
+      },
+      {
+        "no": "144",
+        "title": "TORDAM",
+        "author": "Higgsfield",
+        "model": "Claude Opus 5.6",
+        "score": "3.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-tordam.a32d8f4e44.jpg",
+        "alt": "Screenshot of TORDAM",
+        "cover_w": 528,
+        "cover_h": 420,
+        "href": "/games/tordam",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Fly, hook and glide over the rooftops of an old town below a huge dam, and hold Node 09 in 3v3 fights with bots or friends. Computer only.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "tordam",
+        "save": "Save TORDAM"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

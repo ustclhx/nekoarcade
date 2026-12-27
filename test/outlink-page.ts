@@ -20,10 +20,10 @@ const AI: Record<Lang, RegExp> = { en: /AI agent/, ja: /AIエージェント/, z
 export const UNCONFIRMED: Record<Lang, string> = { en: 'Unconfirmed', ja: '未確認', zh: '未确认' };
 const PHONE_OK = /Phone OK|スマホOK/i;
 
-// 触屏列的一行：键盘那一格里的按键（没有按键的写该行三语都一样的标识），和触屏格三语文字。没在触屏上实测到的写 'unconfirmed'，三语都必须是「未确认」
+// 触屏列的一行：键盘那一格里的按键，和触屏格三语文字。没在触屏上实测到的写 'unconfirmed'，三语都必须是「未确认」
 export type TouchRow = [keys: string, cell: 'unconfirmed' | Record<Lang, string>];
 export interface Game {
-  id: string; name: string; official: string; author: string; authorUrl: string; model: string; hub: string; released: string;
+  id: string; name: string; official: string; author: string; authorUrl: string; model: string; hub?: string; released: string;
   lists: string[]; // 卡片要出现在哪些列表第 1 页（英日）
   touch: TouchRow[];
 }
@@ -52,7 +52,7 @@ export function checkDetail(g: Game) {
     assert.equal(c.play_label, ui[l]!.play_official);
     assert.deepEqual([c.g.author, c.g.author_url, c.g.model], [g.author, g.authorUrl, g.model]);
     assert.match(c.g.model_src, /^https:\/\//, `${path}：模型出处要有网址`);
-    assert.equal(c.crumb?.href, `${prefix}${g.hub}`);
+    assert.equal(c.crumb?.href, g.hub && `${prefix}${g.hub}`, `${path}：面包屑中间一级只给归在模型页的游戏`);
     assert.equal(c.h1, g.name, `${path}：H1 只写游戏名`);
     assert.ok(meta.title.length <= 60, `${path} 标题 ${meta.title.length} 字，不超过 60`);
     assert.ok(meta.description.length <= 160, `${path} 描述 ${meta.description.length} 字，不超过 160`);
@@ -70,7 +70,7 @@ export function checkDetail(g: Game) {
   }
 }
 
-// 第 3 列叫 Touch / タッチ / 触屏 的表（可以有几张），逐行取「键盘格里的按键 → 触屏格」；没有按键的行用第 2 列原文
+// 第 3 列叫 Touch / タッチ / 触屏 的表（可以有几张），逐行取「键盘格里的按键 → 触屏格」；触屏格是「—」的行（手柄）不算
 function touchColumn(body: string): [string, string][] {
   const out: [string, string][] = [];
   let on = false;
@@ -78,7 +78,7 @@ function touchColumn(body: string): [string, string][] {
     if (!line.startsWith('| ')) { on = false; continue; }
     const cells = line.slice(2, -2).split(' | ');
     if (/^(Touch|タッチ|触屏)$/.test(cells[2] ?? '')) { on = true; continue; }
-    if (on && !/^-+$/.test(cells[0]!)) out.push([[...cells[1]!.matchAll(/`([^`]+)`/g)].map((m) => m[1]).join(' ') || cells[1]!, cells[2]!]);
+    if (on && !/^-+$/.test(cells[0]!) && cells[2] !== '—') out.push([[...cells[1]!.matchAll(/`([^`]+)`/g)].map((m) => m[1]).join(' '), cells[2]!]);
   }
   return out;
 }

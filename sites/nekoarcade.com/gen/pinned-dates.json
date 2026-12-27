@@ -1,11 +1,11 @@
 {
   "/best": {
     "modified": "2026-12-18",
-    "fingerprint": "426f1b26407a1d5f"
+    "fingerprint": "f27e5b2715dadcc0"
   },
   "/claude-games": {
     "modified": "2026-12-18",
-    "fingerprint": "f28b0caf37060130"
+    "fingerprint": "6713f90525606183"
   },
   "/contact": {
     "modified": "2026-12-18",
@@ -25,19 +25,19 @@
   },
   "/": {
     "modified": "2026-12-18",
-    "fingerprint": "dc4345e972a03051"
+    "fingerprint": "582cc4a1ee9b4d83"
   },
   "/ja": {
     "modified": "2026-12-18",
-    "fingerprint": "eacd884815d107bb"
+    "fingerprint": "b2bb668c61237e77"
   },
   "/ja/best": {
     "modified": "2026-12-18",
-    "fingerprint": "73d0d09cc9adddae"
+    "fingerprint": "119f4554a6f8923c"
   },
   "/ja/claude-games": {
     "modified": "2026-12-18",
-    "fingerprint": "630c8d0fa2ffc8f0"
+    "fingerprint": "5dc9db15b3108895"
   },
   "/ja/contact": {
     "modified": "2026-12-18",
@@ -57,7 +57,7 @@
   },
   "/ja/new": {
     "modified": "2026-12-18",
-    "fingerprint": "c59a88ecf3c313dd"
+    "fingerprint": "9e6e5e490c00cf23"
   },
   "/ja/privacy": {
     "modified": "2026-12-18",
@@ -69,7 +69,7 @@
   },
   "/new": {
     "modified": "2026-12-18",
-    "fingerprint": "f984c5c5917b1c49"
+    "fingerprint": "c5b5def1d76edb55"
   },
   "/privacy": {
     "modified": "2026-12-18",
@@ -101,10 +101,10 @@
   },
   "/vibe-coded-games": {
     "modified": "2026-12-18",
-    "fingerprint": "9073da486b9aa9ac"
+    "fingerprint": "e21c12d0635355ed"
   },
   "/ja/vibe-coded-games": {
     "modified": "2026-12-18",
-    "fingerprint": "b50a954948dd3c39"
+    "fingerprint": "a86e0e15c4c7a523"
   }
 }

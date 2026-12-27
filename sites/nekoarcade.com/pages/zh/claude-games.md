@@ -145,6 +145,23 @@
           "blurb": "漫画描边、夜场灯光的 3D 街头篮球。先在 Open Gym 学动作，再打野球局。据报道是用 Claude Opus 5.6 做的。",
           "source": "https://www.mindstudio.ai/blog/claude-opus-5-6-hands-on-review",
           "source_text": "来源：MindStudio"
+        },
+        {
+          "no": "144",
+          "title": "TORDAM",
+          "author": "Higgsfield",
+          "model": "Claude Opus 5.6",
+          "score": "3.2",
+          "basis": "我们玩过并打了分",
+          "cover": "/_a/card-tordam.a32d8f4e44.jpg",
+          "alt": "TORDAM 游戏画面",
+          "cover_w": 528,
+          "cover_h": 420,
+          "href": "/zh/games/tordam",
+          "external": false,
+          "platform": "官网",
+          "ext": "在 官网",
+          "blurb": "在大坝下的古城屋顶上喷气、抓钩、滑翔，3v3 争夺 Node 09，可以打 Bot，也能和朋友联机。只能用电脑玩。"
         }
       ]
     },

@@ -8,9 +8,10 @@ import { checkCards, checkDetail, checkRendered, LANGS, linksTo, site, type Game
 const OFFICIAL = 'https://tordam.pages.dev/bu7cxgtbff4g/';
 const GAME: Game = {
   id: 'tordam', name: 'TORDAM', official: OFFICIAL,
-  author: 'Higgsfield', authorUrl: '«待补：作者主页»', model: 'Claude Opus 5.6', hub: '/claude-games', released: '2026-12-27',
+  author: 'Higgsfield', authorUrl: 'https://x.com/higgsfield_ai', model: 'Claude Opus 5.6', hub: '/claude-games', released: '2026-12-27',
   lists: ['', '/new', '/claude-games', '/vibe-coded-games'],
-  touch: [], // «待补：按 evidence 逐行登记»
+  // 手机视口打开就是「请用电脑」的提示，没有触屏操作（2026-12-27 模拟屏实测）
+  touch: ['W A S D', 'Space', 'C', 'J', 'K', 'R', 'F', 'Shift', 'E', 'Q', 'X', 'Esc', 'Tab', 'M', '1 2 3'].map((k) => [k, { en: 'None', ja: 'なし', zh: '没有' }]),
 };
 const wrongPath = (html: string) => linksTo(html, 'tordam.pages.dev').filter((u) => u !== OFFICIAL);
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;

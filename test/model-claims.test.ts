@@ -36,7 +36,7 @@ test('作者没明说用它做的：三语标题、描述、H1、导语、正文
 
 test('下定论的模型说法拦得住，照作者强弱写的不误报', () => {
   for (const s of ['GPT-6.3 Astra製ドライブゲーム', 'GPT-6.3 Astraで作られた', 'a driving game made with GPT-6.3 Astra', 'Built with GPT-6.3 Astra', '用 GPT-6.3 Astra 做的驾驶游戏',
-    'Claude Opus 5.6製の3v3シューター', 'Claudeで作られた', 'built with Claude Opus 5.6', 'made by Anthropic\'s Claude Opus 5.6', '用 Claude Opus 5.6 做的射击游戏']) assert.match(s, MADE_WITH);
+    'Claude Opus 5.6製の3v3シューター', 'Claudeで作られた', 'built with Claude Opus 5.6', 'made by Anthropic\'s Claude Opus 5.6', '用 Claude Opus 5.6 做的射击游戏', 'built with GPT-6 Astra', '用 GPT-6 Astra 做的']) assert.match(s, MADE_WITH);
   for (const s of ['GPT-6.3 Astraのドライブゲーム', 'tagged GPT-6.3 Astra by its author', '作者用标签标注了 GPT-6.3 Astra', 'GPT-6.3 Astraに触れている根拠は、このタグだけです', 'tagged Claude Opus 5.6 by its maker', '作者提到了 Claude Opus 5.6', 'Claude Opus 5.6のシューター']) assert.doesNotMatch(s, MADE_WITH);
 });
 
