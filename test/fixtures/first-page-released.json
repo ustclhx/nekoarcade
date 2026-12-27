@@ -26,6 +26,7 @@
     "prompt-panic",
     "ritsu-first-mix",
     "santa-escape",
+    "shuto-edenfall",
     "sketching-fish",
     "sleepwalk-stage",
     "snow-mountain-escape-dipper",
@@ -66,6 +67,7 @@
     "prompt-panic",
     "ritsu-first-mix",
     "santa-escape",
+    "shuto-edenfall",
     "sketching-fish",
     "sleepwalk-stage",
     "snow-mountain-escape-dipper",
@@ -106,6 +108,7 @@
     "prompt-panic",
     "ritsu-first-mix",
     "santa-escape",
+    "shuto-edenfall",
     "sketching-fish",
     "sleepwalk-stage",
     "snow-mountain-escape-dipper",
@@ -130,6 +133,7 @@
     "neuro-market",
     "pop-it-to-the-moon",
     "ritsu-first-mix",
+    "shuto-edenfall",
     "sketching-fish",
     "sleepwalk-stage",
     "splice-the-night",
@@ -170,6 +174,7 @@
   "/gpt-6-3-astra-games": [
     "aftershock",
     "highvale",
+    "shuto-edenfall",
     "strada-passo-sera",
     "swingverse"
   ],
@@ -200,6 +205,7 @@
     "neuro-market",
     "pop-it-to-the-moon",
     "ritsu-first-mix",
+    "shuto-edenfall",
     "splice-the-night",
     "strada-passo-sera",
     "swingverse"
@@ -215,6 +221,7 @@
     "neuro-market",
     "pop-it-to-the-moon",
     "ritsu-first-mix",
+    "shuto-edenfall",
     "sketching-fish",
     "sleepwalk-stage",
     "splice-the-night",
@@ -255,6 +262,7 @@
   "/ja/gpt-6-3-astra-games": [
     "aftershock",
     "highvale",
+    "shuto-edenfall",
     "strada-passo-sera",
     "swingverse"
   ],
@@ -285,6 +293,7 @@
     "neuro-market",
     "pop-it-to-the-moon",
     "ritsu-first-mix",
+    "shuto-edenfall",
     "splice-the-night",
     "strada-passo-sera",
     "swingverse"
@@ -300,6 +309,7 @@
     "neuro-market",
     "pop-it-to-the-moon",
     "ritsu-first-mix",
+    "shuto-edenfall",
     "sketching-fish",
     "sleepwalk-stage",
     "splice-the-night",
@@ -340,6 +350,7 @@
   "/zh/gpt-6-3-astra-games": [
     "aftershock",
     "highvale",
+    "shuto-edenfall",
     "strada-passo-sera",
     "swingverse"
   ],

@@ -280,6 +280,23 @@
         "blurb": "在下层甲板经营黑市梦境摊位、快洗提纯、深洗去 ICE、贿赂巡逻压住热度、撑过三个夜班的赛博朋克模拟经营；第 1 夜还剩 53 秒时我们已超额打到 $762/$500。"
       },
       {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "ASTRA Arcade 游戏画面",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/zh/games/astra-arcade",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "一台复古街机里装了 6 款 3D 小游戏：山地拉力、单板滑雪、反重力竞速、机甲射击、博物馆解谜和屋顶飞盘对战。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -323,21 +340,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "能一键切换普通与烛火恐怖模式的 Three.js 3D 辣妹黑白棋；我们携搭档星咲ルナ中盘一度 33 比 20 领先，却因角旁失手被日向ナツメ抢角以 16 比 48 大翻盘，棋力相当扎实。"
-      },
-      {
-        "no": "126",
-        "title": "Pumpkin by Midnight",
-        "author": "pixel-pineapple",
-        "model": "Claude Code / Nano Banana 2",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
-        "alt": "Pumpkin by Midnight 游戏画面",
-        "href": "/zh/games/pumpkin-by-midnight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "无引擎纯 HTML5 打造的单键灰姑娘万圣节冲刺跑酷，我们在第 1 夜一路跑到 23:43 并收集 109 颗星火，亲历 23:15 变回普通南瓜和大头菜奶奶骑扫帚阻拦。"
       },
       {
         "no": "102",

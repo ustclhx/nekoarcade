@@ -411,6 +411,31 @@
         "save": "Neuro-Marketをお気に入りに登録"
       },
       {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "ASTRA Arcadeのゲーム画面",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/ja/games/astra-arcade",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "レトロなアーケード筐体から選んで遊べる3Dゲーム集。ラリー、スノーボード、反重力レース、メカアクション、美術館の謎解き、屋上のディスク対戦の6本を収録。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "ASTRA Arcadeをお気に入りに登録"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -478,29 +503,6 @@
         },
         "id": "gal-reversi-twilight",
         "save": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)をお気に入りに登録"
-      },
-      {
-        "no": "126",
-        "title": "Pumpkin by Midnight",
-        "author": "pixel-pineapple",
-        "model": "Claude Code / Nano Banana 2",
-        "score": "4.2",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
-        "alt": "Pumpkin by Midnightのゲーム画面",
-        "href": "/ja/games/pumpkin-by-midnight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "ゲームエンジンなしの純HTML5で作られたワンボタンのシンデレラ風ハロウィンランナーで、第1夜を23時43分・星火109個まで走り抜け23時15分のカボチャ変身やカブおばあさんの妨害を体験しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "pumpkin-by-midnight",
-        "save": "Pumpkin by Midnightをお気に入りに登録"
       },
       {
         "no": "102",

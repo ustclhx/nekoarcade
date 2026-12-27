@@ -132,6 +132,56 @@
     "tab": "new",
     "cards": [
       {
+        "no": "144",
+        "title": "TORDAM",
+        "author": "Higgsfield",
+        "model": "Claude Opus 5.6",
+        "score": "3.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-tordam.b22b821201.jpg",
+        "alt": "Screenshot of TORDAM",
+        "cover_w": 696,
+        "cover_h": 552,
+        "href": "/games/tordam",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Fly, hook and glide over the rooftops of an old town below a huge dam, and hold Node 09 in 3v3 fights with bots or friends. Computer only.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "tordam",
+        "save": "Save TORDAM"
+      },
+      {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "Screenshot of ASTRA Arcade",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/games/astra-arcade",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Six 3D games launched from one retro arcade cabinet: rally driving, snowboarding, a hover race, mech combat, a puzzle museum and a rooftop disc duel.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "Save ASTRA Arcade"
+      },
+      {
         "no": "142",
         "title": "SHUTO / EDENFALL",
         "author": "Token Gremlin",
@@ -1088,52 +1138,6 @@
         },
         "id": "fill-to-the-line",
         "save": "Save Fill to the Line"
-      },
-      {
-        "no": "99",
-        "title": "Change Calibur Dream",
-        "author": "Kacchyan",
-        "model": "ChatGPT / Gemini",
-        "score": "2.4",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
-        "alt": "Screenshot of Change Calibur Dream",
-        "href": "/games/change-calibur-dream",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "3D browser action game where you play a living holy sword borrowing a knight's body; we cleared all 15 church enemies to open the door, though keyboard camera and wall clipping get rough.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "change-calibur-dream",
-        "save": "Save Change Calibur Dream"
-      },
-      {
-        "no": "103",
-        "title": "Sleepless Sheep",
-        "author": "vendatta77",
-        "model": "Claude",
-        "score": "3.6",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
-        "alt": "Screenshot of Sleepless Sheep",
-        "href": "/games/sleepless-sheep",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Drum 4-beat lullaby commands to march Sergeant Bleh's sheep, fire the catapult, and raise a guard; in Stage 1 we triggered streak 2 and REM bonus 1.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "sleepless-sheep",
-        "save": "Save Sleepless Sheep"
       },
       {
         "no": "97",

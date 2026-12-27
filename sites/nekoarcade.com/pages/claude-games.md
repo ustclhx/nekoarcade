@@ -189,6 +189,31 @@
             "on": false,
             "play": "Off-site"
           }
+        },
+        {
+          "no": "144",
+          "title": "TORDAM",
+          "author": "Higgsfield",
+          "model": "Claude Opus 5.6",
+          "score": "3.2",
+          "basis": "Played & rated",
+          "cover": "/_a/card-tordam.b22b821201.jpg",
+          "alt": "Screenshot of TORDAM",
+          "cover_w": 696,
+          "cover_h": 552,
+          "href": "/games/tordam",
+          "external": false,
+          "platform": "Official Site",
+          "ext": "on Official Site",
+          "blurb": "Fly, hook and glide over the rooftops of an old town below a huge dam, and hold Node 09 in 3v3 fights with bots or friends. Computer only.",
+          "tags": {
+            "on": false,
+            "play": "Off-site",
+            "play_sr": "Plays on the maker’s site",
+            "arrow": true
+          },
+          "id": "tordam",
+          "save": "Save TORDAM"
         }
       ]
     },

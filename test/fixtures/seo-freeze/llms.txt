@@ -9,6 +9,7 @@
 - [Browser Games Made with Claude | Neko Arcade](https://nekoarcade.com/claude-games): Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play.
 - [Submit or Remove a Game | Neko Arcade](https://nekoarcade.com/contact): Submit an AI browser game, report a broken link, or ask us to remove your game (handled the same day).
 - [Aftershock Game: 3D City Destruction Made with GPT-6.3 Astra](https://nekoarcade.com/games/aftershock): Aftershock browser game review: Matt Shumer's 3D city destruction sandbox made with GPT-6.3 Astra on Spawn. Controls, weapons, modes and our play notes.
+- [ASTRA Arcade: Six Browser Games Built with GPT-6 Astra](https://nekoarcade.com/games/astra-arcade): ASTRA Arcade is Antonio Leiva's free set of six 3D browser games, built with GPT-6 Astra. How each game plays, controls, phone play and our AI review.
 - [Bee Positive: Cozy Bee Delivery Game Made with Claude](https://nekoarcade.com/games/bee-positive): Bee Positive is a free browser game made with Claude where you deliver colored pollen and zap storm clouds with puns. Includes our play notes and ratings.
 - [ChemiPath: Chemical Factory Automation Puzzle (Codex)](https://nekoarcade.com/games/chemipath): ChemiPath is a free browser factory puzzle by readmaster (mostly Codex, possibly some Opus) where you mine elements and synthesize molecules across 10 stages.
 - [Cinderwatch: Tower Defense Made with Claude Fable 5.2](https://nekoarcade.com/games/cinderwatch): Cinderwatch is a free browser tower defense game made with Claude Fable 5.2. Place archers, cannons and storm towers to keep the beacon lit.
@@ -43,6 +44,7 @@
 - [Strada Passo Sera: 3D Driving Game Made with GPT-6.3 Astra](https://nekoarcade.com/games/strada-passo-sera): STRADA · Passo Sera is Leon Lin's 3D mountain road driving game made with GPT-6.3 Astra. Three cars, six stages, four modes, controls and our AI play notes.
 - [Swingverse Game: 3D Swinging Parkour Made with GPT-6.3 Astra](https://nekoarcade.com/games/swingverse): Swingverse browser game review: Jake Fitzgerald's open-world 3D city swinging game made with GPT-6.3 Astra. Controls, maps, racing tips and AI play notes.
 - [Tamagolabo: Creature Hatching Game Made with Claude Code](https://nekoarcade.com/games/tamagolabo): Tamagolabo is a free browser game made with Claude Code: hatch strange creatures, upgrade your lab and send teams exploring. Our play notes and score.
+- [TORDAM: 3v3 Browser Shooter Built with Claude Opus 5.6](https://nekoarcade.com/games/tordam): TORDAM is Higgsfield's free 3v3 browser hero shooter, built with Claude Opus 5.6. PC only: how to play without an invite, heroes, controls and AI review.
 - [We Are Car Carriers: Car Loading Sim Made with Claude Code](https://nekoarcade.com/games/we-are-car-carriers): We Are Car Carriers is a free browser simulator made with Claude Code: load and secure cars on a carrier truck step by step. Our notes and score.
 - [WOBBLY CUP: Physics Football Game Made with Claude](https://nekoarcade.com/games/wobbly-cup-yamamu): WOBBLY CUP is a free browser physics football game made with Claude: one-on-one matches with floppy players. Our play notes after four matches.
 - [Wool done!: Counting-Sheep Sleep Game (Claude & Gemini)](https://nekoarcade.com/games/wool-done): Wool done! is a free counting-sheep browser game made with Claude and hand-cleaned Gemini art: breed sheep, unlock 54 sleep facts. Includes play notes.
@@ -54,6 +56,7 @@
 - [Claudeで作ったAIゲーム - Neko Arcade](https://nekoarcade.com/ja/claude-games): Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。
 - [掲載・削除の依頼とお問い合わせ - Neko Arcade](https://nekoarcade.com/ja/contact): AIゲームの紹介、不具合の報告、掲載停止の依頼はこちら。作者からの削除依頼はその日のうちに対応します。
 - [Aftershock｜GPT-6.3 Astraで作った3D都市破壊ブラウザゲーム - Neko Arcade](https://nekoarcade.com/ja/games/aftershock): AftershockはMatt ShumerさんがGPT-6.3 Astraで作り、Spawnで公開している3D都市破壊ゲーム。ブラウザで遊べます。操作方法、武器、モード、AIによる試遊レビューをまとめました。
+- [ASTRA Arcade｜GPT-6 Astra製ブラウザゲーム6本 - Neko Arcade](https://nekoarcade.com/ja/games/astra-arcade): ASTRA Arcadeは、Antonio LeivaさんがGPT-6 Astraで作った、3Dブラウザゲーム6本を収録した無料アーケードゲーム集。各ゲームの遊び方、操作方法、スマホ対応、AIによる試遊レビューをまとめました。
 - [Bee Positive｜ミツバチの花粉配達ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/bee-positive): Bee PositiveはClaudeで作られた無料のブラウザゲーム。ミツバチになって花粉を届け、ダジャレで雨雲を虹に変えます。試遊メモと評価つき。
 - [ChemiPath｜分子合成の化学工場パズル - Neko Arcade](https://nekoarcade.com/ja/games/chemipath): ChemiPathはreadmasterが主にCodex（一部はOpusの可能性）で制作した無料の化学工場パズル。全10面で鉱脈から元素を運び分子を合成します。試遊メモと評価つき。
 - [Cinderwatch｜Claude Fable 5.2で作ったタワーディフェンス - Neko Arcade](https://nekoarcade.com/ja/games/cinderwatch): CinderwatchはClaude Fable 5.2で作られた無料のブラウザ用タワーディフェンス。弓兵や大砲、嵐の塔でのろしを守ります。プレイメモと評価をまとめました。
@@ -88,6 +91,7 @@
 - [STRADA · Passo Sera｜GPT-6.3 Astra製の3D峠ドライブゲーム - Neko Arcade](https://nekoarcade.com/ja/games/strada-passo-sera): STRADA · Passo SeraはLeon LinさんがGPT-6.3 Astraで作った3D峠ドライブゲーム。ブラウザですぐ遊べます。3台の車、6区間のコース、4つのモード、操作方法、AIによる試遊レビューをまとめました。
 - [Swingverse｜GPT-6.3 Astraで作った3Dスイングブラウザゲーム - Neko Arcade](https://nekoarcade.com/ja/games/swingverse): SwingverseはJake FitzgeraldさんがGPT-6.3 Astraで作った、街をスイングで飛び回る3Dブラウザゲーム。操作方法、マップ、レースのコツ、AIによる試遊レビューをまとめました。
 - [タマゴラボ｜Claude Codeで作ったふしぎ生物の育成ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/tamagolabo): タマゴラボはClaude Codeで作られた無料のブラウザ育成ゲーム。ふしぎな生き物をかえし、研究所を強化して探索へ。プレイメモと評価をまとめました。
+- [TORDAM｜Claude Opus 5.6製の3対3ブラウザFPS - Neko Arcade](https://nekoarcade.com/ja/games/tordam): TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS（PC専用）。招待なしでの始め方、3人のヒーロー、操作方法、AIによる試遊レビューをまとめました。
 - [We Are Car Carriers｜キャリアカー積み込みシミュレーター - Neko Arcade](https://nekoarcade.com/ja/games/we-are-car-carriers): We Are Car CarriersはClaude Codeで作られた無料のブラウザシミュレーター。キャリアカーに車を一台ずつ積んで固定します。プレイメモと評価です。
 - [WOBBLY CUP｜ドタバタ物理サッカー - Neko Arcade](https://nekoarcade.com/ja/games/wobbly-cup-yamamu): WOBBLY CUPはClaudeで作られた無料のブラウザ物理サッカー。ふにゃふにゃの選手で1対1の試合をします。4試合遊んだプレイメモです。
 - [Wool done!｜睡眠段階を巡る羊数えドット絵ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/wool-done): Wool done! (a counting sheep game)はClaudeのコードとGemini原案＋手描きドット絵で制作された無料ブラウザゲーム。羊を育て悪い考えを追い払い、54の睡眠豆知識を集めます。試遊メモと評価つき。

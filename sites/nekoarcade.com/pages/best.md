@@ -411,6 +411,31 @@
         "save": "Save Neuro-Market"
       },
       {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "Screenshot of ASTRA Arcade",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/games/astra-arcade",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Six 3D games launched from one retro arcade cabinet: rally driving, snowboarding, a hover race, mech combat, a puzzle museum and a rooftop disc duel.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "Save ASTRA Arcade"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -478,29 +503,6 @@
         },
         "id": "gal-reversi-twilight",
         "save": "Save ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)"
-      },
-      {
-        "no": "126",
-        "title": "Pumpkin by Midnight",
-        "author": "pixel-pineapple",
-        "model": "Claude Code / Nano Banana 2",
-        "score": "4.2",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
-        "alt": "Screenshot of Pumpkin by Midnight",
-        "href": "/games/pumpkin-by-midnight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "One-button Cinderella Halloween runner built in pure HTML5 without an engine; we dashed to 23:43 on Night 1 with 109 sparks, rolling as a plain pumpkin at 23:15 and dodging Granny Rutabaga.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "pumpkin-by-midnight",
-        "save": "Save Pumpkin by Midnight"
       },
       {
         "no": "102",

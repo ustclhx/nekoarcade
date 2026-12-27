@@ -172,18 +172,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "142本・ダウンロード不要",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall",
+      "count": "144本・ダウンロード不要",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall /ja/games/astra-arcade /ja/games/tordam",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "SHUTO / EDENFALL"
+        "title": "TORDAM"
       },
       {
         "label": "新着",
-        "title": "Highvale"
+        "title": "ASTRA Arcade"
       },
       {
         "label": "最高評価",
@@ -518,6 +518,31 @@
         },
         "id": "neuro-market",
         "save": "Neuro-Marketをお気に入りに登録"
+      },
+      {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "ASTRA Arcadeのゲーム画面",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/ja/games/astra-arcade",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "レトロなアーケード筐体から選んで遊べる3Dゲーム集。ラリー、スノーボード、反重力レース、メカアクション、美術館の謎解き、屋上のディスク対戦の6本を収録。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "ASTRA Arcadeをお気に入りに登録"
       },
       {
         "no": "17",
@@ -1210,6 +1235,31 @@
         "save": "COLA BREAK:SHAKE ＆ SHOTをお気に入りに登録"
       },
       {
+        "no": "144",
+        "title": "TORDAM",
+        "author": "Higgsfield",
+        "model": "Claude Opus 5.6",
+        "score": "3.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-tordam.b22b821201.jpg",
+        "alt": "TORDAMのゲーム画面",
+        "cover_w": 696,
+        "cover_h": 552,
+        "href": "/ja/games/tordam",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "巨大なダムのふもとの街で、屋根の上を飛び回りながら拠点Node 09を奪い合う3対3のヒーローシューター。ボット戦とフレンド対戦に対応。パソコン専用。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "tordam",
+        "save": "TORDAMをお気に入りに登録"
+      },
+      {
         "no": "89",
         "title": "Ikuta '73",
         "author": "plinth",
@@ -1380,48 +1430,6 @@
         },
         "id": "pipknot",
         "save": "Pipknotをお気に入りに登録"
-      },
-      {
-        "no": "21",
-        "title": "Groveyard",
-        "author": "drawlop",
-        "model": "Claude / Claude Code + ChatGPT + Gemini",
-        "score": "",
-        "basis": "作者・プレイヤーの声より",
-        "cover": "/_a/cover-groveyard.2f09c40af9.png",
-        "alt": "Groveyardのゲーム画面",
-        "href": "/ja/games/groveyard",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "苗木と進む手描きドット絵の冒険で、かわいい雰囲気をほめる声が多い一方、序盤で迷ったという感想もあります。",
-        "tags": {
-          "on": true,
-          "play": "サイト内"
-        },
-        "id": "groveyard",
-        "save": "Groveyardをお気に入りに登録"
-      },
-      {
-        "no": "59",
-        "title": "SNIP",
-        "author": "QuantumWhisker",
-        "model": "Claude Code / Claude",
-        "score": "",
-        "basis": "作者・プレイヤーの声より",
-        "cover": "/_a/cover-snip.b3ce029dc5.png",
-        "alt": "SNIPのゲーム画面",
-        "href": "/ja/games/snip",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "紙を折って切って広げる全12面の切り紙パズルらしく、開く瞬間が気持ちいいと好評な一方、マス目希望の声も出ています。",
-        "tags": {
-          "on": true,
-          "play": "サイト内"
-        },
-        "id": "snip",
-        "save": "SNIPをお気に入りに登録"
       }
     ],
     "pagination": {

@@ -132,6 +132,56 @@
     "tab": "new",
     "cards": [
       {
+        "no": "144",
+        "title": "TORDAM",
+        "author": "Higgsfield",
+        "model": "Claude Opus 5.6",
+        "score": "3.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-tordam.b22b821201.jpg",
+        "alt": "TORDAMのゲーム画面",
+        "cover_w": 696,
+        "cover_h": 552,
+        "href": "/ja/games/tordam",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "巨大なダムのふもとの街で、屋根の上を飛び回りながら拠点Node 09を奪い合う3対3のヒーローシューター。ボット戦とフレンド対戦に対応。パソコン専用。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "tordam",
+        "save": "TORDAMをお気に入りに登録"
+      },
+      {
+        "no": "143",
+        "title": "ASTRA Arcade",
+        "author": "Antonio Leiva",
+        "model": "GPT-6 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-astra-arcade.fae939523a.jpg",
+        "alt": "ASTRA Arcadeのゲーム画面",
+        "cover_w": 724,
+        "cover_h": 574,
+        "href": "/ja/games/astra-arcade",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "レトロなアーケード筐体から選んで遊べる3Dゲーム集。ラリー、スノーボード、反重力レース、メカアクション、美術館の謎解き、屋上のディスク対戦の6本を収録。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "astra-arcade",
+        "save": "ASTRA Arcadeをお気に入りに登録"
+      },
+      {
         "no": "142",
         "title": "SHUTO / EDENFALL",
         "author": "Token Gremlin",
@@ -1088,52 +1138,6 @@
         },
         "id": "fill-to-the-line",
         "save": "Fill to the Lineをお気に入りに登録"
-      },
-      {
-        "no": "99",
-        "title": "Change Calibur Dream",
-        "author": "Kacchyan",
-        "model": "ChatGPT / Gemini",
-        "score": "2.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-change-calibur-dream.c9a1c99682.png",
-        "alt": "Change Calibur Dreamのゲーム画面",
-        "href": "/ja/games/change-calibur-dream",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "意思を持つ聖剣として騎士の身体で戦う3Dアクションで、教会の雑魚15体を倒して開門まで進めましたが、キーボード視点や壁のめり込みは粗削りでした。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "change-calibur-dream",
-        "save": "Change Calibur Dreamをお気に入りに登録"
-      },
-      {
-        "no": "103",
-        "title": "Sleepless Sheep",
-        "author": "vendatta77",
-        "model": "Claude",
-        "score": "3.6",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-sleepless-sheep.e358af2865.png",
-        "alt": "Sleepless Sheepのゲーム画面",
-        "href": "/ja/games/sleepless-sheep",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "4拍子の子守唄に合わせて行進・カタパルト発射・ガードを羊部隊へ指示するリズムゲームで、ステージ1でstreak 2とREM bonus 1を発動しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "sleepless-sheep",
-        "save": "Sleepless Sheepをお気に入りに登録"
       },
       {
         "no": "97",

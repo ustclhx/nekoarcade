@@ -154,6 +154,7 @@ test('49 款 Astra 游戏：分两页，第一页 48 张，第二页 1 张、不
 test('Astra 游戏缺出处或打不开时生成报错，并说明怎么改', () => {
   const review = (change: Record<string, unknown>) => ({ review: { ...fixture.review, ...change } });
   const cases: [string, Record<string, unknown>, RegExp][] = [
+    ['gpt-6-astra', { model: 'GPT-6 Astra' }, /写明 GPT-6\.3 Astra/],
     ['no-model', { model: 'GPT-6.3' }, /写明 GPT-6\.3 Astra/],
     ['astral', { model: 'GPT-6.3 Astral' }, /写明 GPT-6\.3 Astra/],
     ['astra-x', { model: 'GPT-6.3 Astra-X' }, /写明 GPT-6\.3 Astra/],
