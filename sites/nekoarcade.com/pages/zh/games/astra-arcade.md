@@ -278,7 +278,7 @@
 
 ### Last Signal
 
-卡通描边的俯视角机甲射击。带盾、带枪、拿剑的敌人一波波涌来，Boss 叫 COLOSSUS。敌人开火前有红色激光预警线。清得慢了，敌人容易在场地中间堆成一团。
+卡通描边的俯视角机甲射击。带盾、带枪、拿剑的敌人一波波涌来，Boss 叫 COLOSSUS。敌人开火前有激光预警线。清得慢了，敌人容易在场地中间堆成一团。
 
 ### Astra
 
@@ -295,16 +295,15 @@
 | Golden Hour | `W` 加速，<span class="kg">`A` `D`</span> 转向，`Space` 漂移，`Esc` 暂停，`S` 刹车 †，`R` 重开 †，`M` 静音 † | 没有触屏按钮 |
 | Whiteout | <span class="kg">`A` `D`</span> 转向，`Space` 跳跃，`R` 重开，`X` 空翻 †，`S` 刹车 †，`P` 暂停 †，`H` 帮助 † | <span class="nowrap">← →</span> FLIP JUMP † |
 | Null Vector | <span class="kg">`A` `D`</span> 转向，`Space` 加速，`S` 刹车 †，`Esc` 暂停 †，`R` 重开 †，`H` 帮助 †，`M` 静音 † | <span class="nowrap">← → ▾ ↯ †</span> |
-| Last Signal | <span class="kg">`W` `A` `S` `D`</span> 移动，鼠标瞄准，左键射击，`Space` 冲刺，`E` 光刃 †，`Q` 能量爆发 †，`Esc` 暂停 † | 未确认 |
+| Last Signal | <span class="kg">`W` `A` `S` `D`</span> 移动，鼠标瞄准，左键射击，`Space` 冲刺，`E` 光刃 †，`Q` 能量爆发 †，`Esc` 暂停 † | 需要鼠标和键盘 |
 | Astra | <span class="kg">`W` `A` `S` `D`</span> 行走，`E` 互动，`Esc` 释放鼠标，鼠标转视角 †，`Shift` 奔跑 † | 没有，游戏写明要键盘 |
-| Ion Rally | <span class="kg">`W` `A` `S` `D`</span> 移动，`Space` 按住蓄力、松开投掷，`Shift` 冲刺，`E` OVERDRIVE | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER † |
-| 手柄 | 大厅里有写，未实测 | — |
+| Ion Rally | <span class="kg">`W` `A` `S` `D`</span> 移动，`Space` 按住蓄力、松开投掷，`Shift` 冲刺，`E` 大招（OVERDRIVE） | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER † |
 
-键盘和鼠标的操作都在 AI 试玩时测过，带 † 的除外。† 表示据官方说明或只在画面上看到，未实测。「未确认」表示没有核对过。Golden Hour 用方向键也能转向；Whiteout 和 Null Vector 的说明里也写了方向键，没有测。Ion Rally 双人对战时，说明里 2P 用方向键、`Enter`、右 `Shift` 和 `.`，同样没有测。
+键盘和鼠标的操作都在 AI 试玩时测过，带 † 的除外。† 表示据官方说明或只在画面上看到，未实测。Golden Hour 用方向键也能加速和转向；Whiteout 和 Null Vector 的说明里也写了方向键，没有测。Ion Rally 双人对战时，说明里 2P 用方向键、`Enter`、右 `Shift` 和 `.`，同样没有测。大厅里还写了支持手柄，也没有实测。
 
 ## 手机能玩吗
 
-只有一部分适合。我们用的是模拟的手机屏幕，不是真机。大厅竖屏显示正常，Ion Rally、Whiteout 和 Null Vector 竖着拿就会出现触屏按钮，不用横过来。这些按钮只是看到，没有逐个试。Golden Hour 没有触屏按钮，Astra 写明需要电脑键盘。大厅也建议用键盘和鼠标，只写了 Ion Rally 支持触屏，手机上可以先从这款开始。
+只有一部分适合。我们用的是模拟的手机屏幕，不是真机。大厅竖屏显示正常，Ion Rally、Whiteout 和 Null Vector 竖着拿就会出现触屏按钮，不用横过来。这些按钮只是看到，没有逐个试。Golden Hour 没有触屏按钮，Last Signal 要用鼠标瞄准、配键盘，Astra 写明需要电脑键盘。大厅也建议用键盘和鼠标，只写了 Ion Rally 支持触屏，手机上可以先从这款开始。
 
 ## 不足的地方
 

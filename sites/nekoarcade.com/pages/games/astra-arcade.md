@@ -335,7 +335,7 @@ A hover race against the clock: 4.2 km in 90 seconds, with ramps high above the 
 
 ### Last Signal
 
-A mech shooter with cartoon outlines, seen from above. Waves of enemies come at you with shields, guns and swords, and the boss is called COLOSSUS. Red laser lines warn you before a shot. If you don't clear enemies quickly, they bunch up in the middle of the arena.
+A mech shooter with cartoon outlines, seen from above. Waves of enemies come at you with shields, guns and swords, and the boss is called COLOSSUS. Laser warning lines appear before a shot. If you don't clear enemies quickly, they bunch up in the middle of the arena.
 
 ### Astra
 
@@ -343,7 +343,7 @@ A quiet first-person puzzle in a museum that's bigger inside than outside. There
 
 ### Ion Rally
 
-A one-on-one disc duel on a Tokyo rooftop in 2091, in the style of Windjammers. The center goal is worth 5 points and the sides 3. The first to 15 wins, or whoever leads after 90 seconds. Play the computer on Rookie or Rival, or a friend on the same keyboard. Rival hits back hard: we were soon down 0–9.
+A one-on-one disc duel on a Tokyo rooftop in 2091, in the style of Windjammers. The center goal is worth 5 points and the sides 3. The first to 15 wins, or whoever leads after 90 seconds. Play the computer on Rookie or Rival, or a friend on the same keyboard. Rival hits back hard: in our AI playtest, the score was soon 0–9.
 
 ## Controls
 
@@ -352,16 +352,15 @@ A one-on-one disc duel on a Tokyo rooftop in 2091, in the style of Windjammers. 
 | Golden Hour | `W` accelerate, <span class="kg">`A` `D`</span> steer, `Space` drift, `Esc` pause, `S` brake †, `R` restart †, `M` mute † | No touch buttons |
 | Whiteout | <span class="kg">`A` `D`</span> steer, `Space` jump, `R` restart, `X` flip †, `S` brake †, `P` pause †, `H` help † | <span class="nowrap">← →</span> FLIP JUMP † |
 | Null Vector | <span class="kg">`A` `D`</span> steer, `Space` boost, `S` brake †, `Esc` pause †, `R` restart †, `H` help †, `M` mute † | <span class="nowrap">← → ▾ ↯ †</span> |
-| Last Signal | <span class="kg">`W` `A` `S` `D`</span> move, mouse to aim, left click to shoot, `Space` dash, `E` blade †, `Q` energy burst †, `Esc` pause † | Unconfirmed |
+| Last Signal | <span class="kg">`W` `A` `S` `D`</span> move, mouse to aim, left click to shoot, `Space` dash, `E` blade †, `Q` energy burst †, `Esc` pause † | Needs a mouse and keyboard |
 | Astra | <span class="kg">`W` `A` `S` `D`</span> walk, `E` interact, `Esc` release the mouse, mouse to look †, `Shift` run † | None; the game asks for a keyboard |
-| Ion Rally | <span class="kg">`W` `A` `S` `D`</span> move, `Space` hold and release to throw, `Shift` dash, `E` OVERDRIVE | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER † |
-| Gamepad | Listed in the lobby, not tested | — |
+| Ion Rally | <span class="kg">`W` `A` `S` `D`</span> move, `Space` hold and release to throw, `Shift` dash, `E` OVERDRIVE (super) | <span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER † |
 
-The AI agent tested the keyboard and mouse controls in our play session, except those marked †. That mark means the control comes from the game's own help or was only seen on screen, and wasn't tested. "Unconfirmed" means we didn't check it. Arrow keys also steer in Golden Hour. The help lists them for Whiteout and Null Vector too, but we didn't test that. For two players in Ion Rally, the help gives player 2 the arrow keys, `Enter`, right `Shift` and `.`; we didn't test that either.
+The AI agent tested the keyboard and mouse controls in our play session, except those marked †. That mark means the control comes from the game's own help or was only seen on screen, and wasn't tested. Arrow keys also accelerate and steer in Golden Hour. The help lists them for Whiteout and Null Vector too, but we didn't test that. For two players in Ion Rally, the help gives player 2 the arrow keys, `Enter`, right `Shift` and `.`; we didn't test that either. The lobby also lists gamepad support, which wasn't tested.
 
 ## On phones
 
-Some of it works. We checked on a simulated phone screen, not a real phone. The lobby fits an upright screen, and Ion Rally, Whiteout and Null Vector show touch buttons there without asking you to turn the phone. We saw those buttons but didn't test each one. Golden Hour has no touch buttons, and Astra says it needs a desktop keyboard. The lobby itself recommends a keyboard and mouse and names only Ion Rally as supporting touch, so start with that one.
+Some of it works. We checked on a simulated phone screen, not a real phone. The lobby fits an upright screen, and Ion Rally, Whiteout and Null Vector show touch buttons there without asking you to turn the phone. We saw those buttons but didn't test each one. Golden Hour has no touch buttons, Last Signal needs a mouse to aim and a keyboard, and Astra says it needs a desktop keyboard. The lobby itself recommends a keyboard and mouse and names only Ion Rally as supporting touch, so start with that one.
 
 ## What could be better
 

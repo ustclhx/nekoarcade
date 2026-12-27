@@ -220,7 +220,7 @@
         "external": false,
         "platform": "Official Site",
         "ext": "on Official Site",
-        "blurb": "Six 3D games behind one retro arcade cabinet: rally driving, snowboarding, a hover race, mech combat, a puzzle museum and a rooftop disc duel.",
+        "blurb": "Six 3D games launched from one retro arcade cabinet: rally driving, snowboarding, a hover race, mech combat, a puzzle museum and a rooftop disc duel.",
         "tags": {
           "on": false,
           "play": "Off-site",

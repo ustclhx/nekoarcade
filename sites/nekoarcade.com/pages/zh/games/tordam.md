@@ -1,7 +1,7 @@
 ---
 {
   "title": "TORDAM：用 Claude Opus 5.6 做的 3v3 网页射击游戏 - Neko Arcade",
-  "description": "TORDAM 是 Higgsfield 用 Claude Opus 5.6 做的 3v3 英雄射击网页游戏。这里有不用邀请怎么进、3 个角色和技能、操作对照、手机能不能玩和 AI 试玩评测。",
+  "description": "TORDAM 是 Higgsfield 用 Claude Opus 5.6 做的 3v3 英雄射击网页游戏，只能用电脑玩。这里有不用邀请怎么进、3 个角色和技能、操作对照和 AI 试玩评测。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -127,7 +127,7 @@
       "platform": "官网",
       "model": "Claude Opus 5.6",
       "model_src": "https://x.com/higgsfield_ai/status/2136174087902748699",
-      "mobile_text": "建议用电脑",
+      "mobile_text": "仅限电脑",
       "played": "2026-12-27",
       "is_played": true,
       "score": "3.2",
@@ -258,7 +258,7 @@
 
 最好玩的是移动。用 SKIRR 时，按住 `Space` 用喷气翼往上飞，按 `E` 把抓钩挂到塔楼上，还能在空中急停，再往另一个方向冲出去。古城里屋顶、拱廊和台阶层层叠叠，很适合这样飞来飞去，四周是一圈石砌大坝，瀑布从上面落下。试玩时用默认的 75% 渲染比例，帧率在 86～114 FPS。
 
-Bot 很积极，会抢点、上屋顶开火，还会报敌人的位置，比如「I SEE ENEMY SKIRR ON THE ROOFS」。HARD 难度下，我们刚冲上台阶几秒就被打倒。射击不如移动出彩：有换弹动作和伤害数字，但枪的模型和开火反馈有点生硬。
+Bot 很积极，会抢点、上屋顶开火，还会报敌人的位置，比如「I SEE ENEMY SKIRR ON THE ROOFS」。HARD 难度下，AI 试玩时刚冲上台阶几秒就被打倒。射击不如移动出彩：有换弹动作和伤害数字，但枪的模型和开火反馈有点生硬。
 
 ## 没有邀请能玩吗
 
@@ -288,26 +288,25 @@ Bot 很积极，会抢点、上屋顶开火，还会报敌人的位置，比如�
 
 ## 操作对照
 
-| 操作 | 键盘和鼠标 | 触屏 |
-| --- | --- | --- |
-| 移动 | <span class="kg">`W` `A` `S` `D`</span> | 没有 |
-| 跳跃；空中喷气、滑墙或滑翔 | `Space` | 没有 |
-| 滑铲；空中急降 | `C` | 没有 |
-| 开火 | `J` 或鼠标左键 † | 没有 |
-| 瞄准 | `K` 或鼠标右键 † | 没有 |
-| 换弹 | `R` | 没有 |
-| 近战 | `F` | 没有 |
-| 技能 1 | `Shift` | 没有 |
-| 技能 2 | `E` | 没有 |
-| 技能 3（只有 OSSIA） | `Q` | 没有 |
-| 大招 | `X` | 没有 |
-| 暂停 | `Esc` | 没有 |
-| 计分板 | `Tab` † | 没有 |
-| 地图 | `M` † | 没有 |
-| 阵亡时选下一个角色 | <span class="kg">`1` `2` `3`</span> † | 没有 |
-| 手柄 | 设置里有写，未实测 | — |
+| 操作 | 键盘和鼠标 |
+| --- | --- |
+| 移动 | <span class="kg">`W` `A` `S` `D`</span> |
+| 跳跃；空中喷气、滑墙或滑翔 | `Space` |
+| 滑铲；空中急降 | `C` |
+| 开火 | 鼠标左键 † 或 `J` |
+| 瞄准 | 鼠标右键 † 或 `K` |
+| 换弹 | `R` |
+| 近战 | `F` |
+| 技能 1 | `Shift` |
+| 技能 2 | `E` |
+| 技能 3（只有 OSSIA） | `Q` |
+| 大招 | `X` |
+| 暂停 | `Esc` |
+| 计分板 | `Tab` † |
+| 地图 | `M` † |
+| 阵亡时选下一个角色 | <span class="kg">`1` `2` `3`</span> † |
 
-除了带 † 的，都在 AI 试玩时测过。† 表示据官方说明（游戏里的按键表），未实测。开火和瞄准测的是 `J` 和 `K`，它们是鼠标左右键的备用键。设置里可以改键，也有触控板模式。
+除了带 † 的，都在 AI 试玩时测过。† 表示据官方说明（游戏里的按键表），未实测。开火和瞄准测的是 `J` 和 `K`，它们是鼠标左右键的备用键。设置里可以改键，也有触控板模式。不支持触屏。设置里还列了手柄按键，没有实测。
 
 ## 手机能玩吗
 
@@ -315,7 +314,7 @@ Bot 很积极，会抢点、上屋顶开火，还会报敌人的位置，比如�
 
 ## 不足的地方
 
-- 第一次要加载 73 MB，我们等了大约 29 秒。
+- 第一次要加载 73 MB，AI 试玩时等了大约 29 秒。
 - 中央钟楼的绿色尖顶悬在塔身上方，有些窗户是一片黑，贴墙太近时画面会被墙面占满。
 - 浏览器松开鼠标锁定后，屏幕中间会出现 CLICK TO CONTINUE 挡住视线。偏大的新手提示可以在 **Settings → Controls** 里关掉。
 - 目前只有一张地图、3 个角色。
@@ -324,7 +323,7 @@ Bot 很积极，会抢点、上屋顶开火，还会报敌人的位置，比如�
 
 做 AI 图像和视频工具的 Higgsfield（<a href="https://x.com/higgsfield_ai" target="_blank" rel="noopener noreferrer">@higgsfield_ai</a>）2026 年 12 月 24 日在 X 上发布了 TORDAM。<a href="https://x.com/higgsfield_ai/status/2136174087902748699" target="_blank" rel="noopener noreferrer">帖子</a>里说，他们用 Claude Opus 5.6 和 Higgsfield MCP，约 3 小时做出了这款能玩的 3v3 射击游戏。官方称 Opus 写了游戏逻辑、移动物理和战斗机制，Three.js 负责在浏览器里实时渲染。<a href="https://x.com/higgsfield_ai/status/2136174558537527657" target="_blank" rel="noopener noreferrer">后续帖子</a>把公开版称作「轻量网页版」。
 
-「约 3 小时」是 Higgsfield 自己的说法。<a href="https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours" target="_blank" rel="noopener noreferrer">Inven Global</a> 指出，公开资料没有说明提前准备了多少素材、人工改了多少，还提到有玩家觉得网页版不如宣传片那么快、那么刺激。实际玩过的 <a href="https://www.gamebusiness.jp/article/2026/12/26/29371.html" target="_blank" rel="noopener noreferrer">GameBusiness.jp</a> 评价好一些，认为队友 Bot 比较聪明。
+「约 3 小时」是 Higgsfield 自己的说法。<a href="https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours" target="_blank" rel="noopener noreferrer">Inven Global</a> 指出，公开资料没有说明提前准备了多少素材、人工改了多少，还提到有玩家觉得网页版不如宣传片那么快、那么刺激。<a href="https://www.gamebusiness.jp/article/2026/12/26/29371.html" target="_blank" rel="noopener noreferrer">GameBusiness.jp</a> 实际玩过，认为队友 Bot 比较聪明。
 
 游戏网页上没有开源许可，也没有允许嵌入的说明，还禁止别的网站用框架显示，所以本站不存放游戏，只链接到<a href="https://tordam.pages.dev/bu7cxgtbff4g/" target="_blank" rel="noopener noreferrer">Higgsfield 的网站</a>。Neko Arcade 和 Higgsfield、Anthropic 都没有关系。
 

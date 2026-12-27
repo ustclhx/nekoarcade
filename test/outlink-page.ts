@@ -25,7 +25,8 @@ export type TouchRow = [keys: string, cell: 'unconfirmed' | Record<Lang, string>
 export interface Game {
   id: string; name: string; official: string; author: string; authorUrl: string; model: string; hub?: string; released: string;
   lists: string[]; // 卡片要出现在哪些列表第 1 页（英日）
-  touch: TouchRow[];
+  touch: TouchRow[] | 'computer-only'; // computer-only：手机上完全不能玩，操作表没有触屏列，资料栏写「仅限电脑」
+  never?: RegExp; // 卡片的标题、短评、模型里不许出现的写法
 }
 export const rowOf = (id: string) => read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === id);
 
@@ -65,7 +66,8 @@ export function checkDetail(g: Game) {
     assert.doesNotMatch(body, /<iframe|\bMIT\b|open[- ]source game|オープンソースのゲーム|开源游戏/i, `${path}：不嵌入，也不能写成开源`);
     assert.doesNotMatch(`${meta.title} ${c.h1}`, /official|公式|官方|官网/i, `${path} 的标题不能写得像官方页面`);
     if (row.mobile !== 'yes') assert.doesNotMatch(all, PHONE_OK, `${path}：mobile=${row.mobile}，不能写 Phone OK / スマホOK`);
-    assert.deepEqual(touchColumn(body), g.touch.map(([k, cell]) => [k, cell === 'unconfirmed' ? UNCONFIRMED[l] : cell[l]]),
+    if (g.touch === 'computer-only') assert.deepEqual(touchColumn(body), [], `${path}：手机上完全不能玩，操作表不要触屏列，表下写一句不支持触屏`);
+    else assert.deepEqual(touchColumn(body), g.touch.map(([k, cell]) => [k, cell === 'unconfirmed' ? UNCONFIRMED[l] : cell[l]]),
       `${path} 操作表的触屏列：没在触屏上实测到的一律写「${UNCONFIRMED[l]}」；有了触屏证据，先改 test/${g.id}-page.test.ts 的登记`);
   }
 }
@@ -95,6 +97,36 @@ export function checkCards(g: Game) {
     }
 }
 
+// 三语渲染后的每一页列表和英日筛选索引：用详情链接认出这款的卡片，显示的模型必须是登记的那个
+export function checkModels(g: Game, rendered: Map<string, string>) {
+  const seen = new Set<string>();
+  const check = (where: string, model: string, texts: string[]) => {
+    assert.equal(model, g.model, `${where} 的 ${g.name} 卡片：模型必须显示 ${g.model}`);
+    if (g.never) for (const t of [model, ...texts]) assert.doesNotMatch(t, g.never, `${where} 的 ${g.name} 卡片`);
+  };
+  for (const [path, html] of rendered) {
+    if (!html.includes(`/games/${g.id}"`)) continue;
+    for (const c of new JSDOM(html).window.document.querySelectorAll('article.card')) {
+      const a = c.querySelector('.card-title a')!;
+      if (!new RegExp(`^(/ja|/zh)?/games/${g.id}$`).test(a.getAttribute('href')!)) continue;
+      check(path, c.querySelector('.card-model')!.textContent!.trim(), [a.textContent!, c.querySelector('.card-blurb')!.textContent!]);
+      seen.add(path);
+    }
+  }
+  for (const prefix of Object.values(LANGS)) for (const list of g.lists) {
+    const path = `${prefix}${list}` || '/';
+    if (rendered.has(path)) assert.ok(seen.has(path), `${path} 没认出 ${g.name} 的卡片：卡片模板改了就跟着改这里的选择器`);
+  }
+  for (const [l, prefix] of [['en', ''], ['ja', '/ja']] as const) {
+    const rows = (JSON.parse(read(join(site, `data/catalog/${l}.json`))).value as { h: string; t: string; m: string; b: string }[]).filter((x) => x.h === `${prefix}/games/${g.id}`);
+    assert.equal(rows.length, 1, `data/catalog/${l}.json 要正好有一条 ${g.name}`);
+    check(`data/catalog/${l}.json`, rows[0]!.m, [rows[0]!.t, rows[0]!.b]);
+  }
+}
+
+// 资料栏「手机」那一格，三语
+const COMPUTER_ONLY: Record<Lang, [label: string, text: string]> = { en: ['On phones', 'Computer only'], ja: ['スマホ', 'パソコン専用'], zh: ['手机', '仅限电脑'] };
+
 export function checkRendered(g: Game, rendered: Map<string, string>) {
   const cover = JSON.parse(read(join(site, 'gen/covers.json')))[g.id] as { src: string; w: number; h: number };
   for (const [l, prefix] of Object.entries(LANGS) as [Lang, string][]) {
@@ -107,6 +139,11 @@ export function checkRendered(g: Game, rendered: Map<string, string>) {
     const img = d.querySelector('a.outshot img')!;
     assert.deepEqual([img.getAttribute('src'), img.getAttribute('width'), img.getAttribute('height')], [cover.src, String(cover.w), String(cover.h)], `${path}：封面宽高要等于图片真实宽高（gen/covers.json 的 w、h）`);
     assert.equal(img.getAttribute('alt'), ui[l]!.cover_alt!.replace('{t}', g.name), `${path}：封面 alt`);
+    if (g.touch === 'computer-only') {
+      const [label, text] = COMPUTER_ONLY[l];
+      const cells = [...d.querySelectorAll('.facts > div')].filter((x) => x.querySelector('dt')?.textContent?.trim() === label).map((x) => x.querySelector('dd')?.textContent?.trim());
+      assert.deepEqual(cells, [text], `${path} 资料栏的「${label}」：手机上完全不能玩，要写「${text}」（gen/reviews/${g.id}.json 的 computer_only）`);
+    }
     const out = [...d.querySelectorAll('.d-head a, .d-play a, .d-prose a, .d-facts a')].filter((a) => /^https?:/.test(a.getAttribute('href') ?? ''));
     assert.ok(out.length >= 5, path);
     for (const a of out) assert.deepEqual([a.getAttribute('target'), a.getAttribute('rel')], ['_blank', 'noopener noreferrer'], `${path} 的 ${a.getAttribute('href')}：正文里的写成 <a href="…" target="_blank" rel="noopener noreferrer">`);

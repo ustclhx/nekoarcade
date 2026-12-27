@@ -6,19 +6,19 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
-import { checkCards, checkDetail, checkRendered, LANGS, linksTo, page, site, type Game } from './outlink-page.ts';
+import { checkCards, checkDetail, checkModels, checkRendered, LANGS, linksTo, page, site, type Game } from './outlink-page.ts';
 
 const same = (t: string) => ({ en: t, ja: t, zh: t });
 const GAME: Game = {
   id: 'astra-arcade', name: 'ASTRA Arcade', official: 'https://astra-arcade.antonioleivag.chatgpt.site/',
   author: 'Antonio Leiva', authorUrl: 'https://x.com/antonioleivag', model: 'GPT-6 Astra', released: '2026-12-27',
-  lists: ['', '/new', '/vibe-coded-games'],
-  // 触屏按钮只是看到（†），没有逐个试；Last Signal 没核对
+  lists: ['', '/new', '/vibe-coded-games'], never: /6\.3/,
+  // 触屏按钮只是看到（†），没有逐个试；Last Signal 靠鼠标瞄准，要电脑键鼠
   touch: [
     ['W A D Space Esc S R M', { en: 'No touch buttons', ja: 'タッチ用ボタンなし', zh: '没有触屏按钮' }],
     ['A D Space R X S P H', same('<span class="nowrap">← →</span> FLIP JUMP †')],
     ['A D Space S Esc R H M', same('<span class="nowrap">← → ▾ ↯ †</span>')],
-    ['W A S D Space E Q Esc', 'unconfirmed'],
+    ['W A S D Space E Q Esc', { en: 'Needs a mouse and keyboard', ja: 'マウスとキーボードが必要', zh: '需要鼠标和键盘' }],
     ['W A S D E Esc Shift', { en: 'None; the game asks for a keyboard', ja: 'なし（キーボードが必要との表示）', zh: '没有，游戏写明要键盘' }],
     ['W A S D Space Shift E', same('<span class="nowrap">▲ ◀ ▼ ▶</span> DASH THROW SUPER †')],
   ],
@@ -46,6 +46,7 @@ test('Astra 页只收作者写明用 GPT-6.3 Astra 做的：ASTRA Arcade 写的�
     assert.ok(!(page(`${prefix}/gpt-6-3-astra-games`).meta.content.cards as { id?: string; title: string }[]).some((c) => c.title === GAME.name), `${prefix}/gpt-6-3-astra-games 不该有 ${GAME.name}`);
   }
 });
+test('ASTRA Arcade 卡片：三语列表和英日筛选索引里模型都显示 GPT-6 Astra，标题、短评、模型不出现 6.3', { skip }, () => checkModels(GAME, rendered!.html));
 test('ASTRA Arcade 渲染后：没有播放器和 iframe；首屏大按钮去官网；出站链接都是新标签、noopener noreferrer；没有链接指向同名站', { skip }, () => {
   checkRendered(GAME, rendered!.html);
   for (const prefix of Object.values(LANGS)) assert.deepEqual(linksTo(rendered!.html.get(`${prefix}/games/${GAME.id}`)!, NAMESAKE), [], `${prefix}/games/${GAME.id}：${NAMESAKE} 是无关的同名站，只写名字，去掉链接`);

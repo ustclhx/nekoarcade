@@ -1,7 +1,7 @@
 ---
 {
   "title": "TORDAM｜Claude Opus 5.6製の3対3ブラウザFPS - Neko Arcade",
-  "description": "TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS。招待なしでの始め方、3人のヒーロー、操作方法、スマホ対応、AIによる試遊レビューをまとめました。",
+  "description": "TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS（PC専用）。招待なしでの始め方、3人のヒーロー、操作方法、AIによる試遊レビューをまとめました。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -174,7 +174,7 @@
       "platform": "公式サイト",
       "model": "Claude Opus 5.6",
       "model_src": "https://x.com/higgsfield_ai/status/2136174087902748699",
-      "mobile_text": "パソコン向き",
+      "mobile_text": "パソコン専用",
       "played": "2026-12-27",
       "is_played": true,
       "score": "3.2",
@@ -325,7 +325,7 @@
 
 ## 試合の流れ
 
-味方2人と組み、3人の敵チームと戦います。マップはWind Damの1つだけ。街の中央にあるNode 09は、開始から12秒後に解放されます。上に立って確保すると毎秒1%ずつたまり、先に100%にしたチームの勝ち。試合の残り時間は6:00から始まります。倒されても3～5秒ほどで復帰できます。
+味方2人と組み、3人の敵チームと戦います。マップはWind Damの1つだけ。街の中央にあるNode 09は、開始から12秒後に解放されます。上に立って確保すると毎秒1%ずつたまり、先に100%にしたチームの勝ち。試合の制限時間は6分です。倒されても3～5秒ほどで復帰できます。
 
 ## モード
 
@@ -337,7 +337,7 @@
 
 | ヒーロー | 役割 | 体力／シールド | 武器 |
 | --- | --- | --- | --- |
-| SKIRR | フライヤー | 140／60 | RIPRAP（オート、45発） |
+| SKIRR | フライヤー | 140／60 | RIPRAP（フルオート、45発） |
 | BRUNT | アンカー | 380／70 | TAMPER（スラグ弾ショットガン、6発） |
 | OSSIA | サポート | 170／60 | DATUM（バーストライフル、30発） |
 
@@ -347,26 +347,25 @@
 
 ## 操作方法
 
-| 操作 | キーボード・<wbr><span class="nowrap">マウス</span> | タッチ |
-| --- | --- | --- |
-| 移動 | <span class="kg">`W` `A` `S` `D`</span> | なし |
-| ジャンプ／空中では噴射・壁すべり・滑空 | `Space` | なし |
-| スライディング／空中では急降下 | `C` | なし |
-| 射撃 | `J`／左クリック † | なし |
-| エイム | `K`／右クリック † | なし |
-| リロード | `R` | なし |
-| 近接攻撃 | `F` | なし |
-| スキル1 | `Shift` | なし |
-| スキル2 | `E` | なし |
-| スキル3（OSSIAのみ） | `Q` | なし |
-| 必殺技 | `X` | なし |
-| ポーズ | `Esc` | なし |
-| スコアボード | `Tab` † | なし |
-| マップ | `M` † | なし |
-| 倒れている間に次のヒーローを選ぶ | <span class="kg">`1` `2` `3`</span> † | なし |
-| ゲームパッド | 設定に記載あり、未確認 | — |
+| 操作 | キーボード・<wbr><span class="nowrap">マウス</span> |
+| --- | --- |
+| 移動 | <span class="kg">`W` `A` `S` `D`</span> |
+| ジャンプ／空中では噴射・壁すべり・滑空 | `Space` |
+| スライディング／空中では急降下 | `C` |
+| 射撃 | 左クリック †／`J` |
+| エイム | 右クリック †／`K` |
+| リロード | `R` |
+| 近接攻撃 | `F` |
+| スキル1 | `Shift` |
+| スキル2 | `E` |
+| スキル3（OSSIAのみ） | `Q` |
+| 必殺技 | `X` |
+| ポーズ | `Esc` |
+| スコアボード | `Tab` † |
+| マップ | `M` † |
+| やられたあと次のヒーローを選ぶ | <span class="kg">`1` `2` `3`</span> † |
 
-†を付けたものを除いて、AIの試遊で確認しました。†はゲーム内のキー一覧によるもので、試していません。射撃とエイムは、マウスボタンの代わりに使える`J`と`K`で確認しました。キーは設定で変更でき、トラックパッド用のモードもあります。
+†を付けたものを除いて、AIの試遊で確認しました。†はゲーム内のキー一覧によるもので、試していません。射撃とエイムは、マウスボタンの代わりに使える`J`と`K`で確認しました。キーは設定で変更でき、トラックパッド用のモードもあります。タッチ操作には対応していません。設定画面にはゲームパッドの割り当てもありますが、試遊では未確認です。
 
 ## スマホで遊べる？
 
@@ -385,7 +384,7 @@ AIの画像・動画ツールを手がけるHiggsfield（<a href="https://x.com/
 
 「約3時間」はHiggsfield自身の説明です。<a href="https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours" target="_blank" rel="noopener noreferrer">Inven Global</a>は、事前に用意した素材や手作業で直した量が公開情報ではわからないと指摘し、ウェブ版は予告映像ほど速くも刺激的でもないというプレイヤーの声も伝えています。一方、実際に遊んだ<a href="https://www.gamebusiness.jp/article/2026/12/26/29371.html" target="_blank" rel="noopener noreferrer">GameBusiness.jp</a>は、味方のボットがなかなか賢いと評価しています。
 
-ゲームのページにはオープンソースライセンスや埋め込みを許可する記載がなく、ほかのサイトの枠内での表示も禁止されています。そのため、このサイトではゲームを置かず、<a href="https://tordam.pages.dev/bu7cxgtbff4g/" target="_blank" rel="noopener noreferrer">Higgsfieldのサイト</a>へのリンクだけを載せています。Neko ArcadeはHiggsfield、Anthropicとは関係ありません。
+ゲームのページにはオープンソースライセンスや埋め込みを許可する記載がなく、外部サイトへの埋め込み表示も技術的に制限されています。そのため、このサイトではゲームを置かず、<a href="https://tordam.pages.dev/bu7cxgtbff4g/" target="_blank" rel="noopener noreferrer">Higgsfieldのサイト</a>へのリンクだけを載せています。Neko ArcadeはHiggsfieldやAnthropicとは関係ありません。
 
 ## このレビューについて
 

@@ -38,6 +38,7 @@ interface Review {
     single_play_link?: boolean; // 封面按钮已经够用：作者框里不再重复「去某某玩」
     noreferrer?: boolean; // 去原页玩的链接加 rel="noopener noreferrer"（不把本站地址带给对方）
     noreferrer_all?: boolean; // 作者、模型出处、玩家评论的链接也加 noreferrer（事项 404 起的新页面；旧页面输出不改）
+    computer_only?: boolean; // 手机上打不开、完全不能玩的：资料栏「手机」写「仅限电脑」，不用 mobile=no 通用的「建议用电脑」（事项 424 起；旧页面输出不改）
     title: Record<Lang, string>; description: Record<Lang, string>; lead: Record<Lang, string>; body: Record<Lang, string>;
   };
   cover?: string; // 卡片图（素材地址），不写用作者封面
@@ -332,11 +333,11 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
   writeFileSync(f, serializePage(meta, body));
 };
 const uiFor = (l: Lang) => {
-  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示只写进需要它的详情页。
+  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示、「仅限电脑」只写进需要它的详情页。
   // 招牌补充语（日文「ダウンロード不要」）只写进首页第一页的招牌，面包屑和侧栏分类链接按游戏单独写进 content。
   // 首页工具条、徽章、详情页分享、模型页专区的文字（t_、g_、m_、b_、sh_、hl_ 开头）只写进用到的地方；
   // 卡片小标（tag_）和收藏抽屉（sv_）的文字页头抽屉要用，英日每页都带（中文没有这些字段，页面不变）
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, source_code, source_nolicense, platform_official, play_official, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, mobile_computer_only, source_code, source_nolicense, platform_official, play_official, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
   const common = Object.fromEntries(Object.entries(rest).filter(([k]) => !/^(t|g|m|b|sh|hl)_/.test(k)));
   // 收藏抽屉读首页同一份轻量索引（只在打开抽屉时读）
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/', ...(TAGGED(l) ? { sv_src: `/_d/catalog/${l}`, sv_max: String(SAVED_MAX) } : {}) };
@@ -529,7 +530,7 @@ for (const l of LANGS) {
       g: {
         id: e.id, no: e.no, title: e.p.title, author: e.p.author, author_url: e.p.author_url, url: e.p.url, platform: platformName(e.p, l),
         model: modelText(e.r.model ?? e.p.model, l), model_src: sourceOf(e.p),
-        mobile_text: e.played ? ui[l][`mobile_${e.p.mobile ?? 'no'}`] : '', played: e.played ? (e.p.played_at ?? '').slice(0, 10) : ui[l].not_played_yet,
+        mobile_text: d.computer_only ? ui[l].mobile_computer_only : e.played ? ui[l][`mobile_${e.p.mobile ?? 'no'}`] : '', played: e.played ? (e.p.played_at ?? '').slice(0, 10) : ui[l].not_played_yet,
         is_played: e.played, score: e.score, scores: e.p.scores,
         // 详情页记分牌：四项各一条五格分段条
         parts: e.p.scores ? ([['s_fun', e.p.scores.fun], ['s_polish', e.p.scores.polish], ['s_mobile', e.p.scores.mobile], ['s_ai', e.p.scores.ai_use]] as const).map(([k, v]) => ({ label: ui[l][k], value: v, segs: [1, 2, 3, 4, 5].map((j) => (j <= v ? 'f' : '')) })) : [], cover: coverOf(e.id),
@@ -544,6 +545,7 @@ for (const l of LANGS) {
       // 收藏和分享（英日）：中文详情页保持原来的点赞 + 分享
       ...(TAGGED(l) ? { share: shareOf(e, l) } : {}),
     };
+    if (d.computer_only && e.p.mobile !== 'no') throw new Error(`${e.id} 写了 computer_only，收录表 mobile 却是 ${e.p.mobile}：手机上完全不能玩才写 computer_only，两处要一致`);
     if ('iframe' in d) throw new Error(`${e.id} 的详情页手写了 iframe：站内玩只按收录表（embed=yes）生成`);
     const meta: Record<string, unknown> = { title: d.title[l], description: d.description[l], kind: frame ? 'game' : 'page', status: 'ready', template: frame ? 'game.html' : 'detail.html', content };
     if (frame) meta.game_id = gameIds[e.id] ?? '';

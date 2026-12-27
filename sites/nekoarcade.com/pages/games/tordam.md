@@ -1,7 +1,7 @@
 ---
 {
   "title": "TORDAM: 3v3 Browser Shooter Built with Claude Opus 5.6",
-  "description": "TORDAM is Higgsfield's free 3v3 browser hero shooter, built with Claude Opus 5.6. How to play without an invite, heroes, controls and our AI review.",
+  "description": "TORDAM is Higgsfield's free 3v3 browser hero shooter, built with Claude Opus 5.6. PC only: how to play without an invite, heroes, controls and AI review.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -174,7 +174,7 @@
       "platform": "Official Site",
       "model": "Claude Opus 5.6",
       "model_src": "https://x.com/higgsfield_ai/status/2136174087902748699",
-      "mobile_text": "Best on a computer",
+      "mobile_text": "Computer only",
       "played": "2026-12-27",
       "is_played": true,
       "score": "3.2",
@@ -313,13 +313,13 @@
 ---
 ## What playing it is like
 
-Moving around is the best part. As SKIRR you hold `Space` to climb on wing jets, hook a tower with `E`, then stop dead in the air and dash off another way. The old town is built for it, with stacked roofs, arcades and stairs, a ring of stone dam around it and waterfalls coming down. It ran at 86 to 114 FPS in our session at the default 75% render scale.
+Moving around is the best part. As SKIRR you hold `Space` to climb on wing jets, hook a tower with `E`, then stop dead in the air and dash off another way. The old town is built for it, with stacked roofs, arcades and stairs, a ring of stone dam around it and waterfalls coming down. It ran at 86 to 114 FPS in the AI playtest at the default 75% render scale.
 
-The bots keep you busy. They race to the point, shoot from rooftops and call out enemies, with lines like "I SEE ENEMY SKIRR ON THE ROOFS". On HARD we were down within seconds of climbing the stairs. The shooting is less convincing than the flying: each gun reloads and shows damage numbers, but the weapon models and the kick of each shot feel a little stiff.
+The bots keep you busy. They race to the point, shoot from rooftops and call out enemies, with lines like "I SEE ENEMY SKIRR ON THE ROOFS". On HARD, the AI agent was down within seconds of climbing the stairs. The shooting is less convincing than the flying: each gun reloads and shows damage numbers, but the weapon models and the kick of each shot feel a little stiff.
 
 ## Can you play without an invite?
 
-Yes. The site's front page says "Invitation only", but the full link that Higgsfield posted works for anyone, and it's the one our button uses. We didn't sign in, type a name or enter a code. The first load was 73 MB and took about 29 seconds. After that we pressed **PLAY** and were in a 3v3 match against bots about two seconds later.
+Yes. The site's front page says "Invitation only", but the full link that Higgsfield posted works for anyone, and it's the one our button uses. No sign-in, name or code was needed. The first load was 73 MB and took about 29 seconds. After that, pressing **PLAY** started a 3v3 match against bots in about two seconds.
 
 ## How a match works
 
@@ -328,7 +328,7 @@ You and two teammates face a crew of three in Wind Dam, the only map. Node 09 si
 ## Modes
 
 - **PLAY**: you and two bots against three bots, on EASY, NORMAL or HARD.
-- **PLAY WITH FRIENDS**: 3v3 online in a room you share by link. We didn't test this one.
+- **PLAY WITH FRIENDS**: 3v3 online in a room you share by link. This one wasn't tested.
 - **FREE FLIGHT**: fly around and shoot targets with no enemy fire. Start here to learn the movement.
 
 ## Three heroes and their skills
@@ -345,34 +345,33 @@ You and two teammates face a crew of three in Wind Dam, the only map. Node 09 si
 
 ## Controls
 
-| Action | Keyboard and mouse | Touch |
-| --- | --- | --- |
-| Move | <span class="kg">`W` `A` `S` `D`</span> | None |
-| Jump; in the air: jets, wall slide or glide | `Space` | None |
-| Slide; in the air: drop fast | `C` | None |
-| Fire | `J` or left click † | None |
-| Aim | `K` or right click † | None |
-| Reload | `R` | None |
-| Melee | `F` | None |
-| Skill 1 | `Shift` | None |
-| Skill 2 | `E` | None |
-| Skill 3 (OSSIA only) | `Q` | None |
-| Ultimate | `X` | None |
-| Pause | `Esc` | None |
-| Scoreboard | `Tab` † | None |
-| Map | `M` † | None |
-| Pick the next hero while you are down | <span class="kg">`1` `2` `3`</span> † | None |
-| Gamepad | Listed in the settings, not tested | — |
+| Action | Keyboard and mouse |
+| --- | --- |
+| Move | <span class="kg">`W` `A` `S` `D`</span> |
+| Jump; in the air: jets, wall slide or glide | `Space` |
+| Slide; in the air: drop fast | `C` |
+| Fire | Left click † or `J` |
+| Aim | Right click † or `K` |
+| Reload | `R` |
+| Melee | `F` |
+| Skill 1 | `Shift` |
+| Skill 2 | `E` |
+| Skill 3 (OSSIA only) | `Q` |
+| Ultimate | `X` |
+| Pause | `Esc` |
+| Scoreboard | `Tab` † |
+| Map | `M` † |
+| Pick the next hero while you are down | <span class="kg">`1` `2` `3`</span> † |
 
-The AI agent tested these keys in our play session, except those marked †, which come from the game's own key list. We fired and aimed with `J` and `K`, the game's second keys for the mouse buttons. You can change the keys in the settings, where there's also a trackpad mode.
+The AI agent tested these keys in our play session, except those marked †, which come from the game's own key list. Firing and aiming were tested with `J` and `K`, the game's second keys for the mouse buttons. You can change the keys in the settings, where there's also a trackpad mode. Touch isn't supported. The settings list gamepad buttons too, but those weren't tested.
 
 ## On phones
 
-It doesn't work on phones. On a simulated phone screen (not a real phone), a message said TORDAM is played with a keyboard and a mouse and asked us to open the link on a computer. There are no touch controls.
+It doesn't work on phones. On a simulated phone screen (not a real phone), a message said TORDAM is played with a keyboard and a mouse and asked for the link to be opened on a computer. There are no touch controls.
 
 ## What could be better
 
-- The first load is big, at 73 MB and about 29 seconds for us.
+- The first load is big, at 73 MB and about 29 seconds in the AI playtest.
 - The green roof of the central clock tower floats above the tower, some windows are plain black, and walls fill the view when you get too close.
 - When the browser lets go of the mouse, a CLICK TO CONTINUE box covers the middle of the screen. The large beginner hints can be turned off under **Settings → Controls**.
 - There's one map and three heroes so far.
@@ -381,7 +380,7 @@ It doesn't work on phones. On a simulated phone screen (not a real phone), a mes
 
 Higgsfield (<a href="https://x.com/higgsfield_ai" target="_blank" rel="noopener noreferrer">@higgsfield_ai</a>), a company that makes AI image and video tools, posted TORDAM on X on December 24, 2026. <a href="https://x.com/higgsfield_ai/status/2136174087902748699" target="_blank" rel="noopener noreferrer">The post</a> says "We built a playable 3v3 shooter in around 3 hours with Claude Opus 5.6 and Higgsfield MCP". According to Higgsfield, Opus wrote the game logic, movement physics and combat, and Three.js draws the 3D world in the browser. <a href="https://x.com/higgsfield_ai/status/2136174558537527657" target="_blank" rel="noopener noreferrer">A follow-up post</a> calls the public build "a light web version".
 
-Take the three hours as Higgsfield's own claim. <a href="https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours" target="_blank" rel="noopener noreferrer">Inven Global</a> notes that the public material doesn't say how much was prepared in advance or changed by hand, and reports that some players found the web version slower and less exciting than the trailer. <a href="https://www.gamebusiness.jp/article/2026/12/26/29371.html" target="_blank" rel="noopener noreferrer">GameBusiness.jp</a> was kinder after trying it, and found the bot teammates fairly smart.
+Take the three hours as Higgsfield's own claim. <a href="https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours" target="_blank" rel="noopener noreferrer">Inven Global</a> notes that the public material doesn't say how much was prepared in advance or changed by hand, and reports that some players found the web version slower and less exciting than the trailer. <a href="https://www.gamebusiness.jp/article/2026/12/26/29371.html" target="_blank" rel="noopener noreferrer">GameBusiness.jp</a> tried it and found the bot teammates fairly smart.
 
 The game's page has no open-source license or permission to embed, and it blocks other sites from showing it in a frame, so we link to <a href="https://tordam.pages.dev/bu7cxgtbff4g/" target="_blank" rel="noopener noreferrer">Higgsfield's site</a> and don't host the game. Neko Arcade isn't affiliated with Higgsfield or Anthropic.
 

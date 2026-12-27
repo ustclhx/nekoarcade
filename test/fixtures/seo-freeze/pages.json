@@ -1508,7 +1508,7 @@
       "TORDAM: 3v3 Browser Shooter Built with Claude Opus 5.6"
     ],
     "description": [
-      "TORDAM is Higgsfield's free 3v3 browser hero shooter, built with Claude Opus 5.6. How to play without an invite, heroes, controls and our AI review."
+      "TORDAM is Higgsfield's free 3v3 browser hero shooter, built with Claude Opus 5.6. PC only: how to play without an invite, heroes, controls and AI review."
     ],
     "robots": [],
     "canonical": [
@@ -1894,7 +1894,7 @@
       "ASTRA Arcade｜GPT-6 Astra製ブラウザゲーム6本 - Neko Arcade"
     ],
     "description": [
-      "ASTRA Arcadeは、Antonio LeivaさんがGPT-6 Astraで作った3Dブラウザゲーム6本入りのアーケード。各ゲームの遊び方、操作方法、スマホ対応、AIによる試遊レビューをまとめました。"
+      "ASTRA Arcadeは、Antonio LeivaさんがGPT-6 Astraで作った、3Dブラウザゲーム6本を収録した無料アーケードゲーム集。各ゲームの遊び方、操作方法、スマホ対応、AIによる試遊レビューをまとめました。"
     ],
     "robots": [],
     "canonical": [
@@ -3242,7 +3242,7 @@
       "TORDAM｜Claude Opus 5.6製の3対3ブラウザFPS - Neko Arcade"
     ],
     "description": [
-      "TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS。招待なしでの始め方、3人のヒーロー、操作方法、スマホ対応、AIによる試遊レビューをまとめました。"
+      "TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS（PC専用）。招待なしでの始め方、3人のヒーロー、操作方法、AIによる試遊レビューをまとめました。"
     ],
     "robots": [],
     "canonical": [
@@ -5238,7 +5238,7 @@
       "TORDAM：用 Claude Opus 5.6 做的 3v3 网页射击游戏 - Neko Arcade"
     ],
     "description": [
-      "TORDAM 是 Higgsfield 用 Claude Opus 5.6 做的 3v3 英雄射击网页游戏。这里有不用邀请怎么进、3 个角色和技能、操作对照、手机能不能玩和 AI 试玩评测。"
+      "TORDAM 是 Higgsfield 用 Claude Opus 5.6 做的 3v3 英雄射击网页游戏，只能用电脑玩。这里有不用邀请怎么进、3 个角色和技能、操作对照和 AI 试玩评测。"
     ],
     "robots": [
       "noindex"
