@@ -52,11 +52,11 @@ test('swingverse.app 判定按主机名：本域和子域算，名字相似的�
 // 空着、「无许可」、名单外的写法都不行。名单和判定和生成脚本共用 gen/license.ts 一份
 const rows = files.flatMap((f) => readFileSync(join(dir, f), 'utf8').split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l)));
 
-test('仓库没有开源许可的条目：embed 不许为 yes；standing-rain、highvale、shuto-edenfall 归这条管', () => {
+test('仓库没有开源许可的条目：embed 不许为 yes；standing-rain、highvale、shuto-edenfall、astra-arcade、tordam 归这条管', () => {
   for (const r of rows.filter(unlicensedRepo)) assert.notEqual(r.embed, 'yes', `收录表里的 ${r.id}：仓库没有开源许可（license 是「${r.license ?? '空'}」）：${LICENSE_FIX}`);
   const sr = rows.find((r) => r.id === 'standing-rain');
   assert.ok(sr && unlicensedRepo(sr), 'standing-rain 的仓库 RezAIT00/agent-demos 没有许可证，license 要写「无许可」');
-  for (const id of ['highvale', 'shuto-edenfall']) {
+  for (const id of ['highvale', 'shuto-edenfall', 'astra-arcade', 'tordam']) {
     const r = rows.find((x) => x.id === id);
     assert.ok(r && unlicensedRepo(r), `${id} 没有公开许可，license 要写「无许可」`);
   }
