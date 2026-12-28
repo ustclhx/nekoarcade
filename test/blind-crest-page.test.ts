@@ -24,7 +24,7 @@ const GAME: Game = {
     ['W ↑', same('GAS')],
     ['S ↓', same('BRAKE')],
     ['A D ← →', same('<span class="nowrap">‹ ›</span>')],
-    ['Q E', { en: 'Slide between <span class="nowrap">‹ and ›</span>', ja: '<span class="nowrap">‹ と ›</span> の間をスライド', zh: '在 <span class="nowrap">‹ 和 ›</span> 之间滑动' }],
+    ['Q E', { en: 'Slide between <span class="nowrap">‹ and ›</span>', ja: '<span class="nowrap">‹ と ›</span> の間を<span class="nowrap">スライド</span>', zh: '在 <span class="nowrap">‹ 和 ›</span> 之间滑动' }],
     ['Esc P', same('<span class="nowrap">Ⅱ</span>')],
     ['R', 'unconfirmed'],
     ['H', 'unconfirmed'],
@@ -48,7 +48,7 @@ const CREDIT_LINKS = [
   ['licenses.txt', LICENSES],
 ];
 const AI = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
-const PHONE_TIP = { en: 'On a phone, tap "Play on Official Site" and turn the screen sideways', ja: 'スマホでは「公式サイトで遊ぶ」から開き、横向きで', zh: '手机上请点「去官网玩」，横屏更好' };
+const PHONE_TIP = { en: 'On a phone, tap "Play on Official Site" and turn it sideways.', ja: 'スマホでは「公式サイトで遊ぶ」から開き、横向きで', zh: '手机上请点「去官网玩」，把手机横过来' };
 const PHONE_OK = /Phone OK|スマホOK/i;
 const ui = JSON.parse(readFileSync(join(site, 'gen/ui.json'), 'utf8')) as Record<string, Record<string, string>>;
 const row = rowOf(GAME.id);
@@ -72,7 +72,7 @@ test('Blind Crest 详情页：三语站内直玩官网、署名 zavrenn、写明
     assert.ok(meta.description.length <= 160, `${path} 描述 ${meta.description.length} 字，不超过 160`);
     for (const [where, text] of Object.entries({ 标题: meta.title, 描述: meta.description, 正文: `${c.lead} ${body}` })) for (const name of [GAME.name, GAME.model]) assert.ok(text.includes(name), `${path} 的${where}要有 ${name}`);
     assert.equal(c.crumb?.href, `${prefix}${GAME.hub}`, path);
-    assert.ok(c.embed_note.includes(PHONE_TIP[l]), `${path}：播放区说明要提示手机去官网玩、横屏（本页窄框里菜单会重叠、没有触屏按钮）`);
+    assert.ok(c.lead.includes(PHONE_TIP[l]), `${path}：简介（在 Play 按钮上面）要提示手机去官网、横屏玩（本页窄框里菜单会重叠、没有触屏按钮）`);
     const all = [meta.title, meta.description, c.lead, c.embed_note, body].join('\n');
     assert.match(body, AI[l], `${path} 正文要写明是 AI 试玩`);
     assert.doesNotMatch(all, HUMAN, `${path}：试玩是 AI 做的，不能写人工实测`);

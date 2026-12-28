@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "Blind Crest",
-    "lead": "Blind Crest is a free motorcycle racing game you can play in your browser. You ride from inside the helmet on the 60.72 km Isle of Man TT Mountain Course, against three AI riders. The first load can take up to a minute.",
+    "lead": "Blind Crest is a free motorcycle racing game you can play in your browser. You ride from inside the helmet on the 60.72 km Isle of Man TT Mountain Course, against three AI riders. The first load can take up to a minute. On a phone, tap \"Play on Official Site\" and turn it sideways.",
     "prose_class": "keys",
     "single_play_link": true,
     "noreferrer": true,
@@ -147,7 +147,7 @@
     "cover_w": 1200,
     "cover_h": 675,
     "play_label": "Play on Official Site",
-    "embed_note": "This game loads from zavrenn's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a phone, tap \"Play on Official Site\" and turn the screen sideways: in the small frame here, the menu can overlap and the touch buttons may not appear.",
+    "embed_note": "This game loads from zavrenn's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a phone, the menu can overlap in the small frame here and the touch buttons may not appear.",
     "takedown": "/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/games/blind-crest&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-en.ea52bd36f8.svg&quot; alt=&quot;Featured on Neko Arcade&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",
@@ -348,7 +348,7 @@ The scenery changes as you go: the grandstand and town streets at Bray Hill, a n
 | --- | --- | --- | --- |
 | Throttle | `W` or `↑` | GAS | `RT` |
 | Brake | `S` or `↓` | BRAKE | `LT` |
-| Steer | <span class="kg">`A` `D`</span> or <span class="kg">`←` `→`</span> | <span class="nowrap">‹ ›</span> | Left stick or D-pad |
+| Steer | <span class="kg">`A` `D`</span> or <span class="kg">`←` `→`</span> | <span class="nowrap">‹ ›</span> | Left stick or <span class="nowrap">D-pad</span> |
 | Fine steering | <span class="kg">`Q`<i class="ks">/</i>`E`</span> | Slide between <span class="nowrap">‹ and ›</span> | — |
 | Pause | `Esc` or `P` | <span class="nowrap">Ⅱ</span> | `Menu` |
 | Back to the race menu | `R` | Unconfirmed | `Y` |

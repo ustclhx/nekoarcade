@@ -221,7 +221,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.2",
         "basis": "Played & rated",
-        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
         "alt": "Screenshot of Blind Crest",
         "cover_w": 756,
         "cover_h": 600,

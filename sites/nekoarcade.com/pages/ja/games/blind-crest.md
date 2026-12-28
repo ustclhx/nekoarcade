@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "Blind Crest",
-    "lead": "Blind Crestは、ブラウザで遊べる無料のバイクレースゲーム。ヘルメット視点で、全長60.72kmのマン島TTマウンテンコースを走り、3人のAIライダーと競います。初回の読み込みには1分近くかかることがあります。",
+    "lead": "Blind Crestは、ブラウザで遊べる無料のバイクレースゲーム。ヘルメット視点で、全長60.72kmのマン島TTマウンテンコースを走り、3人のAIライダーと競います。初回の読み込みには1分近くかかることがあります。スマホでは「公式サイトで遊ぶ」から開き、横向きで遊ぶのがおすすめです。",
     "prose_class": "keys",
     "single_play_link": true,
     "noreferrer": true,
@@ -147,7 +147,7 @@
     "cover_w": 1200,
     "cover_h": 675,
     "play_label": "公式サイトで遊ぶ",
-    "embed_note": "zavrennさんの公式サイトにあるゲームを、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。スマホでは「公式サイトで遊ぶ」から開き、横向きで遊ぶのがおすすめです。このページの小さな枠では、メニューが重なったり、タッチ用のボタンが出なかったりすることがあります。",
+    "embed_note": "zavrennさんの公式サイトにあるゲームを、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。スマホの場合、このページの小さな枠では、メニューが重なったり、タッチ用のボタンが出なかったりすることがあります。",
     "takedown": "/ja/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/ja/games/blind-crest&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-ja.e4a536104c.svg&quot; alt=&quot;Neko Arcade 掲載&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",
@@ -346,22 +346,22 @@
 
 ## 操作方法
 
-| 操作 | キーボード | タッチ | ゲームパッド |
+| 操作 | キーボード | タッチ | <span class="nowrap">ゲームパッド</span> |
 | --- | --- | --- | --- |
 | アクセル | `W`か`↑` | GAS | `RT` |
 | ブレーキ | `S`か`↓` | BRAKE | `LT` |
-| バイクを左右に倒す | <span class="kg">`A` `D`</span>か<span class="kg">`←` `→`</span> | <span class="nowrap">‹ ›</span> | 左スティックか十字キー |
-| ラインの微調整 | <span class="kg">`Q`<i class="ks">／</i>`E`</span> | <span class="nowrap">‹ と ›</span> の間をスライド | — |
+| <span class="nowrap">バイクを</span><span class="nowrap">左右に</span><span class="nowrap">倒す</span> | <span class="kg">`A` `D`</span>か<span class="kg">`←` `→`</span> | <span class="nowrap">‹ ›</span> | <span class="nowrap">左スティックか</span><span class="nowrap">十字キー</span> |
+| <span class="nowrap">ラインの</span><span class="nowrap">微調整</span> | <span class="kg">`Q`<i class="ks">／</i>`E`</span> | <span class="nowrap">‹ と ›</span> の間を<span class="nowrap">スライド</span> | — |
 | ポーズ | `Esc`か`P` | <span class="nowrap">Ⅱ</span> | `Menu` |
-| レース選択に戻る | `R` | 未確認 | `Y` |
-| HUD表示のオン／オフ | `H` | 未確認 | `View` |
-| レースを選ぶ | <span class="kg">`←` `→`</span> | 未確認 | <span class="kg">`↑` `↓`</span> |
-| レースを始める | `Enter`か`Space` | QUICK RACE | `A` |
-| 開始演出のスキップ | `Enter`か`Space` | 未確認 | `A` |
-| 練習区間を選ぶ | `M` | 未確認 | `X`（レース選択画面） |
-| 練習区間の開始／やり直し | `B` | 未確認 | `X`（やり直しのみ） |
-| リプレイを見る（結果画面） | `V` | 未確認 | `LB` |
-| リプレイを終える | `Esc` | 未確認 | `B` |
+| <span class="nowrap">レース</span><span class="nowrap">選択に</span><span class="nowrap">戻る</span> | `R` | 未確認 | `Y` |
+| <span class="nowrap">HUD表示の</span><span class="nowrap">オン／オフ</span> | `H` | 未確認 | `View` |
+| <span class="nowrap">レースを</span><span class="nowrap">選ぶ</span> | <span class="kg">`←` `→`</span> | 未確認 | <span class="kg">`↑` `↓`</span> |
+| <span class="nowrap">レースを</span><span class="nowrap">始める</span> | `Enter`か`Space` | QUICK RACE | `A` |
+| <span class="nowrap">開始演出の</span><span class="nowrap">スキップ</span> | `Enter`か`Space` | 未確認 | `A` |
+| <span class="nowrap">練習区間を</span><span class="nowrap">選ぶ</span> | `M` | 未確認 | `X`<span class="nowrap">（レース</span><span class="nowrap">選択画面）</span> |
+| <span class="nowrap">練習区間の</span><span class="nowrap">開始／</span><span class="nowrap">やり直し</span> | `B` | 未確認 | `X`<span class="nowrap">（やり直し</span><span class="nowrap">のみ）</span> |
+| <span class="nowrap">リプレイを</span><span class="nowrap">見る</span><span class="nowrap">（結果画面）</span> | `V` | 未確認 | `LB` |
+| <span class="nowrap">リプレイを</span><span class="nowrap">終える</span> | `Esc` | 未確認 | `B` |
 
 キーボードはパソコンで、タッチボタンはスマホ画面のシミュレーションで確認しました。「未確認」は、タッチでできるかどうかを確かめていない操作です。ゲームパッドの列はゲーム側の説明によるもので、試していません。
 

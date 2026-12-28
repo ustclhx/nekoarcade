@@ -223,7 +223,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.2",
         "basis": "プレイして評価済み",
-        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
         "alt": "Blind Crestのゲーム画面",
         "cover_w": 756,
         "cover_h": 600,
@@ -231,7 +231,7 @@
         "external": false,
         "platform": "公式サイト",
         "ext": "公式サイト",
-        "blurb": "ヘルメット視点のバイクで、全長60.72kmのマン島のコースを疾走。3人のAIライダーと競う10レースと、区間練習が楽しめる。",
+        "blurb": "ヘルメット視点のバイクで、全長60.72kmのマン島のコースを疾走。AIライダー3人と競う10レースと、区間練習つき。",
         "tags": {
           "on": true,
           "play": "サイト内"

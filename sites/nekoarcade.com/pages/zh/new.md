@@ -106,7 +106,7 @@
         "model": "GPT-6.3 Astra",
         "score": "4.2",
         "basis": "我们玩过并打了分",
-        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
         "alt": "Blind Crest 游戏画面",
         "cover_w": 756,
         "cover_h": 600,

@@ -1,7 +1,7 @@
 {
   "/best": {
     "modified": "2026-12-18",
-    "fingerprint": "fdf55122b50cd794"
+    "fingerprint": "2dabdfa70bcd271c"
   },
   "/claude-games": {
     "modified": "2026-12-18",
@@ -17,7 +17,7 @@
   },
   "/gpt-6-3-astra-games": {
     "modified": "2026-12-28",
-    "fingerprint": "0f620e9440fb0583"
+    "fingerprint": "0c23afc65702366a"
   },
   "/how-we-rate": {
     "modified": "2026-12-28",
@@ -25,15 +25,15 @@
   },
   "/": {
     "modified": "2026-12-18",
-    "fingerprint": "4f95a1c9e07c6456"
+    "fingerprint": "aae964ec96524bbb"
   },
   "/ja": {
     "modified": "2026-12-18",
-    "fingerprint": "a1888177529e637d"
+    "fingerprint": "40dd5f46d8928162"
   },
   "/ja/best": {
     "modified": "2026-12-18",
-    "fingerprint": "bc7115a731351990"
+    "fingerprint": "201258450129fbed"
   },
   "/ja/claude-games": {
     "modified": "2026-12-18",
@@ -49,7 +49,7 @@
   },
   "/ja/gpt-6-3-astra-games": {
     "modified": "2026-12-28",
-    "fingerprint": "0e6f8c45a2693bdf"
+    "fingerprint": "7856f6688f51aff9"
   },
   "/ja/how-we-rate": {
     "modified": "2026-12-28",
@@ -57,7 +57,7 @@
   },
   "/ja/new": {
     "modified": "2026-12-18",
-    "fingerprint": "6658192963a3f846"
+    "fingerprint": "49a59f0144b73115"
   },
   "/ja/privacy": {
     "modified": "2026-12-18",
@@ -69,7 +69,7 @@
   },
   "/new": {
     "modified": "2026-12-18",
-    "fingerprint": "b6baaf33f2794921"
+    "fingerprint": "cc4d57d74ff1a2e1"
   },
   "/privacy": {
     "modified": "2026-12-18",
@@ -101,10 +101,10 @@
   },
   "/vibe-coded-games": {
     "modified": "2026-12-18",
-    "fingerprint": "e0d4b409d0821a06"
+    "fingerprint": "dad509fc92974281"
   },
   "/ja/vibe-coded-games": {
     "modified": "2026-12-18",
-    "fingerprint": "36ae62487d0ea8d9"
+    "fingerprint": "2a0e1f2b41691415"
   }
 }
