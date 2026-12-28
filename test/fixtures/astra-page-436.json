@@ -1,0 +1,74 @@
+{
+  "/gpt-6-3-astra-games": {
+    "title": "GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade",
+    "description": "Browser games made with GPT-6.3 Astra, picked from the authors' own posts, with links to play on their pages. Not affiliated with OpenAI.",
+    "h1": "Games Made with GPT-6.3 Astra",
+    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site, or read our review first.",
+    "grid_label": "Games made with GPT-6.3 Astra",
+    "faq": [
+      {
+        "q": "Is this an official OpenAI page?",
+        "a": "No. Neko Arcade is an independent game directory, not affiliated with OpenAI."
+      },
+      {
+        "q": "Which games make the list?",
+        "a": "The author has to say publicly that they made the game with GPT-6.3 Astra, and the author has to share a working browser link. Demos that are only a video don't count."
+      },
+      {
+        "q": "Why do some games have no score?",
+        "a": "We only score games we've played ourselves. A card without a score shows what the author said in their own public post, with a link to that post."
+      }
+    ],
+    "cards": [
+      "/games/strada-passo-sera",
+      "/games/aftershock",
+      "/games/swingverse",
+      "/games/shuto-edenfall",
+      "/games/highvale",
+      "https://agoeldi.com/alpenrush/",
+      "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
+      "https://1956.litbase.hu/",
+      "https://heisei-game-castle.pages.dev/",
+      "https://www.bubbbly.com/games/konbini.html",
+      "https://games.tslop.org/slopwater/",
+      "https://stillwater-aquarium.vercel.app/"
+    ],
+    "body": "## How we pick these\n\nWe go through the authors' own posts and only list a game when the author says it was made with GPT-6.3 Astra and the author has shared a working browser link. If all we can find is a video, the game isn't listed."
+  },
+  "/ja/gpt-6-3-astra-games": {
+    "title": "GPT-6.3 Astra ゲーム｜ブラウザで遊べる作品 - Neko Arcade",
+    "description": "GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。作者の公開ページで遊べます。OpenAIとは関係のない非公式サイトです。",
+    "h1": "GPT-6.3 Astraで作られたゲーム",
+    "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。先にレビューを読めるものもあります。",
+    "grid_label": "GPT-6.3 Astraで作られたゲーム",
+    "faq": [
+      {
+        "q": "OpenAIの公式ページですか？",
+        "a": "いいえ。Neko Arcadeは独立した非公式のゲーム紹介サイトで、OpenAIとは関係ありません。"
+      },
+      {
+        "q": "どんなゲームを載せていますか？",
+        "a": "作者本人がGPT-6.3 Astraで作ったと公開していて、ブラウザで遊べるリンクが公開されている作品だけです。動画しかないデモは載せません。"
+      },
+      {
+        "q": "スコアがついていない作品があるのはなぜですか？",
+        "a": "自分たちで遊んで確認した作品にだけスコアをつけています。スコアのないカードは作者本人の公開投稿をもとにしていて、その投稿へのリンクを載せています。"
+      }
+    ],
+    "cards": [
+      "/ja/games/strada-passo-sera",
+      "/ja/games/aftershock",
+      "/ja/games/swingverse",
+      "/ja/games/shuto-edenfall",
+      "/ja/games/highvale",
+      "https://agoeldi.com/alpenrush/",
+      "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
+      "https://1956.litbase.hu/",
+      "https://heisei-game-castle.pages.dev/",
+      "https://www.bubbbly.com/games/konbini.html",
+      "https://games.tslop.org/slopwater/",
+      "https://stillwater-aquarium.vercel.app/"
+    ],
+    "body": "## 載せる作品の選び方\n\n作者本人の投稿を見て、GPT-6.3 Astraで作ったと書いてあり、作者がブラウザで遊べるリンクを公開している作品だけを載せています。動画しか見つからない作品は載せません。"
+  }
+}

@@ -1,6 +1,7 @@
 {
   "/": [
     "aftershock",
+    "astra-arcade",
     "bee-positive",
     "chemipath",
     "cinderwatch",
@@ -35,6 +36,7 @@
     "strada-passo-sera",
     "swingverse",
     "tamagolabo",
+    "tordam",
     "we-are-car-carriers",
     "wobbly-cup-yamamu",
     "wool-done",
@@ -42,6 +44,7 @@
   ],
   "/ja": [
     "aftershock",
+    "astra-arcade",
     "bee-positive",
     "chemipath",
     "cinderwatch",
@@ -76,6 +79,7 @@
     "strada-passo-sera",
     "swingverse",
     "tamagolabo",
+    "tordam",
     "we-are-car-carriers",
     "wobbly-cup-yamamu",
     "wool-done",
@@ -83,6 +87,7 @@
   ],
   "/zh": [
     "aftershock",
+    "astra-arcade",
     "bee-positive",
     "chemipath",
     "cinderwatch",
@@ -117,6 +122,7 @@
     "strada-passo-sera",
     "swingverse",
     "tamagolabo",
+    "tordam",
     "we-are-car-carriers",
     "wobbly-cup-yamamu",
     "wool-done",
@@ -124,6 +130,7 @@
   ],
   "/new": [
     "aftershock",
+    "astra-arcade",
     "chemipath",
     "fill-to-the-line",
     "happy-birthday-the-earth",
@@ -140,6 +147,7 @@
     "standing-rain",
     "strada-passo-sera",
     "swingverse",
+    "tordam",
     "wool-done"
   ],
   "/claude-games": [
@@ -179,6 +187,7 @@
     "swingverse"
   ],
   "/best": [
+    "astra-arcade",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -194,6 +203,7 @@
     "swingverse"
   ],
   "/vibe-coded-games": [
+    "astra-arcade",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -208,10 +218,12 @@
     "shuto-edenfall",
     "splice-the-night",
     "strada-passo-sera",
-    "swingverse"
+    "swingverse",
+    "tordam"
   ],
   "/ja/new": [
     "aftershock",
+    "astra-arcade",
     "chemipath",
     "fill-to-the-line",
     "happy-birthday-the-earth",
@@ -228,6 +240,7 @@
     "standing-rain",
     "strada-passo-sera",
     "swingverse",
+    "tordam",
     "wool-done"
   ],
   "/ja/claude-games": [
@@ -267,6 +280,7 @@
     "swingverse"
   ],
   "/ja/best": [
+    "astra-arcade",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -282,6 +296,7 @@
     "swingverse"
   ],
   "/ja/vibe-coded-games": [
+    "astra-arcade",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -296,10 +311,12 @@
     "shuto-edenfall",
     "splice-the-night",
     "strada-passo-sera",
-    "swingverse"
+    "swingverse",
+    "tordam"
   ],
   "/zh/new": [
     "aftershock",
+    "astra-arcade",
     "chemipath",
     "fill-to-the-line",
     "happy-birthday-the-earth",
@@ -316,6 +333,7 @@
     "standing-rain",
     "strada-passo-sera",
     "swingverse",
+    "tordam",
     "wool-done"
   ],
   "/zh/claude-games": [
@@ -355,6 +373,7 @@
     "swingverse"
   ],
   "/zh/best": [
+    "astra-arcade",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",

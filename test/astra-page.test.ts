@@ -57,11 +57,39 @@ test('三语 Astra 页都生成：英日进站点地图、互相 hreflang，中�
   }
 });
 
+// 事项 436：正文最后补一节 Astra Worlds 72 小时挑战赛（英日，中文页不加）。主人只批准加这一节：
+// 标题、描述、H1、导语、列表名、FAQ、原有正文和卡片列表都和 test/fixtures/astra-page-436.json（改动前 main 291fc9e）一致
+const CHALLENGE = 'https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068';
+test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区原帖和站内详情页；页面其余部分一字不改；中文页没有这一节', () => {
+  const pages = join(site, 'pages');
+  const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/astra-page-436.json'))) as Record<string, { title: string; description: string; h1: string; lead: string; grid_label: string; faq: unknown; cards: string[]; body: string }>;
+  const released = new Set((JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[]).flatMap((b) => b.ids));
+  for (const [path, want] of Object.entries(was)) {
+    const { meta, body } = parsePage(read(join(pages, pageFile(path)))) as { meta: Record<string, any>; body: string };
+    const { h1, lead, grid_label, faq, cards } = meta.content;
+    assert.deepEqual({ title: meta.title, description: meta.description, h1, lead, grid_label, faq }, { title: want.title, description: want.description, h1: want.h1, lead: want.lead, grid_label: want.grid_label, faq: want.faq }, `${path}：主人不许改标题、描述、H1、导语、列表名、FAQ`);
+    assert.deepEqual((cards as Card[]).map((c) => c.href), want.cards, `${path}：卡片列表不动`);
+    assert.ok(body.trim().startsWith(`${want.body}\n\n## `), `${path}：原有正文一字不改，新的一节接在后面`);
+    const added = body.trim().slice(want.body.length);
+    assert.deepEqual(added.match(/^## .+$/gm)?.length, 1, `${path}：只加一节`);
+    assert.match(added, /^\s*## .*Astra Worlds/, path);
+    assert.ok(added.includes(`<a href="${CHALLENGE}" target="_blank" rel="noopener noreferrer">`), `${path}：要链到 OpenAI 社区原帖`);
+    const prefix = path.slice(0, -PATH.length);
+    const inner = [...added.matchAll(/\]\((\/[^)]*)\)/g)].map((m) => m[1]!);
+    assert.ok(inner.length > 0, `${path}：要有站内收录作品的索引`);
+    for (const u of inner) {
+      const id = u.slice(`${prefix}/games/`.length);
+      assert.ok(u.startsWith(`${prefix}/games/`) && released.has(id), `${path} 的 ${u}：只链同语言、已放开收录的详情页`);
+    }
+  }
+  assert.doesNotMatch(read(join(pages, pageFile(`/zh${PATH}`))), /Astra Worlds/);
+});
+
 // 隔离样例：在临时目录复制生成器和收录表，去掉真实的 Astra 游戏，换成 n 款假游戏再生成，不碰真实收录表
 const tmp = mkdtempSync(join(tmpdir(), 'neko-astra-'));
 after(() => rmSync(tmp, { recursive: true, force: true }));
 symlinkSync(join(root, '..', 'gefeisites-sites'), join(tmp, 'gefeisites-sites'));
-function build(name: string, games: { play: Record<string, unknown>; review: Record<string, unknown> }[]) {
+function build(name: string, games: { play: Record<string, unknown>; review: Record<string, unknown> }[], mutate?: (gen: string) => void) {
   const repo = join(tmp, name);
   const gen = join(repo, 'sites/nekoarcade.com/gen');
   cpSync(join(root, 'catalog'), join(repo, 'catalog'), { recursive: true });
@@ -83,6 +111,7 @@ function build(name: string, games: { play: Record<string, unknown>; review: Rec
     appendFileSync(join(repo, 'catalog/catalog-en.jsonl'), `${JSON.stringify(play)}\n`);
     writeFileSync(join(gen, 'reviews', `${play.id}.json`), JSON.stringify(review));
   }
+  mutate?.(gen);
   const r = spawnSync(process.execPath, [join(gen, 'build.ts')], { encoding: 'utf8' });
   return { ok: r.status === 0, error: r.stderr, pages: join(repo, 'sites/nekoarcade.com/pages') };
 }
@@ -93,6 +122,12 @@ const fake = (n: number, change: Record<string, unknown> = {}) => Array.from({ l
 // 首页的模型入口：英文、日文在搜索和筛选工具条里（专题链接），中文仍是「按模型找」
 const modelLinks = (meta: Meta) => (meta.content.tools ? meta.content.tools.topics : meta.content.models)?.map((m) => m.href);
 const SOURCE = /https?:\/\/\S+/.exec(fixture.play.model_evidence)![0];
+
+test('手写页面（gen/src）里还有占位：生成报错，写明是哪个文件', () => {
+  const { ok, error } = build('src-hole', [], (gen) => appendFileSync(join(gen, `src/ja${PATH}.md`), '\n«待补：挑战赛说明»\n'));
+  assert.ok(!ok);
+  assert.match(error, /gen\/src\/ja\/gpt-6-3-astra-games\.md 还有占位/);
+});
 
 test('0 款 Astra 游戏：三语页照常生成、空列表、不分页；首页不出「按模型找」', () => {
   const { ok, error, pages } = build('zero', []);

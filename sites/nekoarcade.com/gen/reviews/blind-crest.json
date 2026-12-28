@@ -1,0 +1,47 @@
+{
+  "added": "2026-12-28",
+  "pin": {
+    "vibe": 6
+  },
+  "blurb": {
+    "en": "«待补：卡片一句话 en»",
+    "ja": "«待补：卡片一句话 ja»",
+    "zh": "«待补：卡片一句话 zh»"
+  },
+  "detail": {
+    "title": {
+      "en": "Blind Crest: 3D Motorcycle Road Racing Browser Game",
+      "ja": "Blind Crest｜ブラウザで遊べる3Dバイク公道レースゲーム - Neko Arcade",
+      "zh": "Blind Crest：3D 摩托公路赛网页游戏 - Neko Arcade"
+    },
+    "description": {
+      "en": "«待补：描述 en»",
+      "ja": "«待补：描述 ja»",
+      "zh": "«待补：描述 zh»"
+    },
+    "h1": {
+      "en": "Blind Crest",
+      "ja": "Blind Crest",
+      "zh": "Blind Crest"
+    },
+    "prose_class": "keys",
+    "single_play_link": true,
+    "noreferrer": true,
+    "noreferrer_all": true,
+    "note": {
+      "en": "This game loads from zavrenn's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a narrow screen held upright the game area is short, so turn it sideways or use Fullscreen.",
+      "ja": "zavrennさんの公式サイトにあるゲームを、作者名と元リンク付きで表示しています。作者の明確な許可は得ていません。ご本人から削除の連絡があれば、その日のうちに外します。幅の狭い画面を縦に持つとプレイ画面が低くなるので、横向きか全画面がおすすめです。",
+      "zh": "这里加载的是 zavrenn 官网上的游戏，已标明作者并附原链接。我们未获得作者明确授权；如果你是作者、希望撤下，告诉我们，当天移除。窄屏竖着拿时播放区较矮，建议横屏或全屏。"
+    },
+    "lead": {
+      "en": "«待补：导语 en»",
+      "ja": "«待补：导语 ja»",
+      "zh": "«待补：导语 zh»"
+    },
+    "body": {
+      "en": "«待补：正文 en»",
+      "ja": "«待补：正文 ja»",
+      "zh": "«待补：正文 zh»"
+    }
+  }
+}

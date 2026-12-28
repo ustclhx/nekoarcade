@@ -29,3 +29,7 @@
 ## How we pick these
 
 We go through the authors' own posts and only list a game when the author says it was made with GPT-6.3 Astra and the author has shared a working browser link. If all we can find is a video, the game isn't listed.
+
+## The Astra Worlds 72-hour challenge
+
+«待补：挑战赛说明和站内参赛作品 en»

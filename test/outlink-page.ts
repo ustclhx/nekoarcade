@@ -26,6 +26,7 @@ export interface Game {
   id: string; name: string; official: string; author: string; authorUrl: string; model: string; hub?: string; released: string;
   lists: string[]; // 卡片要出现在哪些列表第 1 页（英日）
   touch: TouchRow[] | 'computer-only'; // computer-only：手机上完全不能玩，操作表没有触屏列，资料栏写「仅限电脑」
+  onsite?: true; // 主人批准站内直玩的（事项 436 起）：卡片带「站内直玩」小标
   never?: RegExp; // 卡片的标题、短评、模型里不许出现的写法
 }
 export const rowOf = (id: string) => read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === id);
@@ -73,7 +74,7 @@ export function checkDetail(g: Game) {
 }
 
 // 第 3 列叫 Touch / タッチ / 触屏 的表（可以有几张），逐行取「键盘格里的按键 → 触屏格」；触屏格是「—」的行（手柄）不算
-function touchColumn(body: string): [string, string][] {
+export function touchColumn(body: string): [string, string][] {
   const out: [string, string][] = [];
   let on = false;
   for (const line of body.split('\n')) {
@@ -93,7 +94,7 @@ export function checkCards(g: Game) {
       const mine = [...(section?.cards ?? []), ...cards].filter((c) => c.id === g.id);
       assert.equal(mine.length, 1, `${prefix}${list || '/'} 第 1 页要正好有一张 ${g.name}`);
       const c = mine[0]!;
-      assert.deepEqual([c.href, c.external, c.tags.on, !!c.tags.phone], [`${prefix}/games/${g.id}`, false, false, row.mobile === 'yes'], `${prefix}${list || '/'}`);
+      assert.deepEqual([c.href, c.external, c.tags.on, !!c.tags.phone], [`${prefix}/games/${g.id}`, false, !!g.onsite, row.mobile === 'yes'], `${prefix}${list || '/'}`);
     }
 }
 

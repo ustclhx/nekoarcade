@@ -432,7 +432,10 @@ for (const l of LANGS) {
     const rel = pagePath(relative(join(srcDir, l), f));
     const local = rel === '/' ? '' : rel;
     const path = `${PREFIX[l]}${local}` || '/';
-    const { meta, body } = parsePage(readFileSync(f, 'utf8'));
+    const source = readFileSync(f, 'utf8');
+    const hole = /«待补[^»]*»/.exec(source);
+    if (hole) throw new Error(`gen/src/${l}/${relative(join(srcDir, l), f)} 还有占位 ${hole[0]}：等核实资料补齐再生成`);
+    const { meta, body } = parsePage(source);
     const content = { ...((meta.content as Record<string, unknown>) ?? {}), ui: uiFor(l) } as Record<string, unknown>;
     const list = LIST[local]?.(l);
     let countText = '';

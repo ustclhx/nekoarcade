@@ -538,5 +538,29 @@
     "description": "SHUTO / EDENFALLは、Token GremlinさんがGPT-6.3 Astraで作った3Dドリフトレースゲーム。東京風のネオン街を走る2台の車、4つのコース、操作方法、スマホ対応、AIによる試遊レビューをまとめました。",
     "h1": "SHUTO / EDENFALL",
     "canonical": "https://nekoarcade.com/ja/games/shuto-edenfall"
+  },
+  "/games/astra-arcade": {
+    "title": "ASTRA Arcade: Six Browser Games Built with GPT-6 Astra",
+    "description": "ASTRA Arcade is Antonio Leiva's free set of six 3D browser games, built with GPT-6 Astra. How each game plays, controls, phone play and our AI review.",
+    "h1": "ASTRA Arcade",
+    "canonical": "https://nekoarcade.com/games/astra-arcade"
+  },
+  "/ja/games/astra-arcade": {
+    "title": "ASTRA Arcade｜GPT-6 Astra製ブラウザゲーム6本 - Neko Arcade",
+    "description": "ASTRA Arcadeは、Antonio LeivaさんがGPT-6 Astraで作った、3Dブラウザゲーム6本を収録した無料アーケードゲーム集。各ゲームの遊び方、操作方法、スマホ対応、AIによる試遊レビューをまとめました。",
+    "h1": "ASTRA Arcade",
+    "canonical": "https://nekoarcade.com/ja/games/astra-arcade"
+  },
+  "/games/tordam": {
+    "title": "TORDAM: 3v3 Browser Shooter Built with Claude Opus 5.6",
+    "description": "TORDAM is Higgsfield's free 3v3 browser hero shooter, built with Claude Opus 5.6. PC only: how to play without an invite, heroes, controls and AI review.",
+    "h1": "TORDAM",
+    "canonical": "https://nekoarcade.com/games/tordam"
+  },
+  "/ja/games/tordam": {
+    "title": "TORDAM｜Claude Opus 5.6製の3対3ブラウザFPS - Neko Arcade",
+    "description": "TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS（PC専用）。招待なしでの始め方、3人のヒーロー、操作方法、AIによる試遊レビューをまとめました。",
+    "h1": "TORDAM",
+    "canonical": "https://nekoarcade.com/ja/games/tordam"
   }
 }
