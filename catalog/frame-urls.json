@@ -5,6 +5,12 @@
       "url": "https://strada-passo-sera.lexn8.chatgpt.site/",
       "approved": "主人批准事项 364：STRADA · Passo Sera 站内直玩（2026-12-20）",
       "checked": "2026-12-20 curl -sIL https://strada-passo-sera.lexn8.chatgpt.site/ ：HTTP/2 200，响应头没有 X-Frame-Options，也没有 Content-Security-Policy frame-ancestors"
+    },
+    {
+      "id": "blind-crest",
+      "url": "https://blind-crest.zavrenn.workers.dev/",
+      "approved": "主人批准事项 436：Blind Crest 站内直玩（2026-12-28）",
+      "checked": "2026-12-28 curl -sIL https://blind-crest.zavrenn.workers.dev/ ：HTTP/2 200，响应头没有 X-Frame-Options，也没有 Content-Security-Policy frame-ancestors"
     }
   ]
 }

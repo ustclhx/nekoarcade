@@ -256,6 +256,29 @@
         "save": "TORDAMをお気に入りに登録"
       },
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
+        "alt": "Blind Crestのゲーム画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/ja/games/blind-crest",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメット視点のバイクで、全長60.72kmのマン島のコースを疾走。AIライダー3人と競う10レースと、区間練習つき。",
+        "tags": {
+          "on": true,
+          "play": "サイト内"
+        },
+        "id": "blind-crest",
+        "save": "Blind Crestをお気に入りに登録"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

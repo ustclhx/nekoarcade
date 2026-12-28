@@ -132,6 +132,29 @@
     "tab": "new",
     "cards": [
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
+        "alt": "Blind Crestのゲーム画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/ja/games/blind-crest",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメット視点のバイクで、全長60.72kmのマン島のコースを疾走。AIライダー3人と競う10レースと、区間練習つき。",
+        "tags": {
+          "on": true,
+          "play": "サイト内"
+        },
+        "id": "blind-crest",
+        "save": "Blind Crestをお気に入りに登録"
+      },
+      {
         "no": "144",
         "title": "TORDAM",
         "author": "Higgsfield",
@@ -1047,29 +1070,6 @@
         "save": "Coat on the Doorをお気に入りに登録"
       },
       {
-        "no": "105",
-        "title": "By the way.",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "3.8",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-by-the-way.9f370ce939.png",
-        "alt": "By the way.のゲーム画面",
-        "href": "/ja/games/by-the-way",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "16×16ドットの小さな画面に説明なしのワンボタンミニゲーム10本を詰めた短編集で、3レーンと落下物ステージを越えたあと、難所の蛇口と鍋の面で詰まりました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "by-the-way",
-        "save": "By the way.をお気に入りに登録"
-      },
-      {
         "no": "104",
         "title": "Splice the Night",
         "author": "pizza-pesto",
@@ -1274,6 +1274,12 @@
           "href": "/ja/new/page/3",
           "number": 3,
           "label": "3ページ目",
+          "current": false
+        },
+        {
+          "href": "/ja/new/page/4",
+          "number": 4,
+          "label": "4ページ目",
           "current": false
         }
       ],

@@ -1,0 +1,76 @@
+{
+  "/gpt-6-3-astra-games": {
+    "title": "GPT-6.3 Astra Games to Play in Your Browser | Neko Arcade",
+    "description": "Browser games made with GPT-6.3 Astra, picked from the authors' own posts, with links to play on their pages. Not affiliated with OpenAI.",
+    "h1": "Games Made with GPT-6.3 Astra",
+    "lead": "Browser games their creators built with GPT-6.3 Astra. Open a card to play on the author's site, or read our review first.",
+    "grid_label": "Games made with GPT-6.3 Astra",
+    "faq": [
+      {
+        "q": "Is this an official OpenAI page?",
+        "a": "No. Neko Arcade is an independent game directory, not affiliated with OpenAI."
+      },
+      {
+        "q": "Which games make the list?",
+        "a": "The author has to say publicly that they made the game with GPT-6.3 Astra, and the author has to share a working browser link. Demos that are only a video don't count."
+      },
+      {
+        "q": "Why do some games have no score?",
+        "a": "We only score games we've played ourselves. A card without a score shows what the author said in their own public post, with a link to that post."
+      }
+    ],
+    "cards": [
+      "/games/strada-passo-sera",
+      "/games/aftershock",
+      "/games/swingverse",
+      "/games/shuto-edenfall",
+      "/games/highvale",
+      "https://agoeldi.com/alpenrush/",
+      "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
+      "https://1956.litbase.hu/",
+      "https://heisei-game-castle.pages.dev/",
+      "https://www.bubbbly.com/games/konbini.html",
+      "https://games.tslop.org/slopwater/",
+      "https://stillwater-aquarium.vercel.app/"
+    ],
+    "body": "## How we pick these\n\nWe go through the authors' own posts and only list a game when the author says it was made with GPT-6.3 Astra and the author has shared a working browser link. If all we can find is a video, the game isn't listed.",
+    "challenge": "## The Astra Worlds 72-hour challenge\n\nAstra Worlds was a 72-hour GPT-6.3 Astra game challenge hosted by OpenAI Developers from December 18 to 21, 2026 (noon to noon PT). Entrants built a playable or explorable world with GPT-6.3 Astra, new or existing, and posted a public video under three minutes. See OpenAI's <a href=\"https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068\" target=\"_blank\" rel=\"noopener noreferrer\">community post</a> and <a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/guidelines\" target=\"_blank\" rel=\"noopener noreferrer\">guidelines</a> for full rules.\n\nAs of December 28, 2026, the <a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery\" target=\"_blank\" rel=\"noopener noreferrer\">official gallery</a> lists 980 entries, and OpenAI has not announced any winners.\n\nTwo games we list are in that gallery, both by Token Gremlin:\n\n- [SHUTO / EDENFALL](/games/shuto-edenfall) (<a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8\" target=\"_blank\" rel=\"noopener noreferrer\">gallery entry</a>)\n- BLACK RAIN | Requiem (<a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-3175669b1a02232e0113aa7f080a1e5bdc2760ff\" target=\"_blank\" rel=\"noopener noreferrer\">gallery entry</a>)\n\nSee the [list above](#grid-h) for more ChatGPT 6.3 Astra games."
+  },
+  "/ja/gpt-6-3-astra-games": {
+    "title": "GPT-6.3 Astra ゲーム｜ブラウザで遊べる作品 - Neko Arcade",
+    "description": "GPT-6.3 Astraで作られたブラウザゲームを、作者本人の投稿をもとに集めました。作者の公開ページで遊べます。OpenAIとは関係のない非公式サイトです。",
+    "h1": "GPT-6.3 Astraで作られたゲーム",
+    "lead": "GPT-6.3 Astraで作られたブラウザゲームをまとめました。カードを開くと、作者のサイトで遊べます。先にレビューを読めるものもあります。",
+    "grid_label": "GPT-6.3 Astraで作られたゲーム",
+    "faq": [
+      {
+        "q": "OpenAIの公式ページですか？",
+        "a": "いいえ。Neko Arcadeは独立した非公式のゲーム紹介サイトで、OpenAIとは関係ありません。"
+      },
+      {
+        "q": "どんなゲームを載せていますか？",
+        "a": "作者本人がGPT-6.3 Astraで作ったと公開していて、ブラウザで遊べるリンクが公開されている作品だけです。動画しかないデモは載せません。"
+      },
+      {
+        "q": "スコアがついていない作品があるのはなぜですか？",
+        "a": "自分たちで遊んで確認した作品にだけスコアをつけています。スコアのないカードは作者本人の公開投稿をもとにしていて、その投稿へのリンクを載せています。"
+      }
+    ],
+    "cards": [
+      "/ja/games/strada-passo-sera",
+      "/ja/games/aftershock",
+      "/ja/games/swingverse",
+      "/ja/games/shuto-edenfall",
+      "/ja/games/highvale",
+      "https://agoeldi.com/alpenrush/",
+      "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
+      "https://1956.litbase.hu/",
+      "https://heisei-game-castle.pages.dev/",
+      "https://www.bubbbly.com/games/konbini.html",
+      "https://games.tslop.org/slopwater/",
+      "https://stillwater-aquarium.vercel.app/"
+    ],
+    "body": "## 載せる作品の選び方\n\n作者本人の投稿を見て、GPT-6.3 Astraで作ったと書いてあり、作者がブラウザで遊べるリンクを公開している作品だけを載せています。動画しか見つからない作品は載せません。",
+    "challenge": "## Astra Worlds 72時間チャレンジ\n\nAstra Worldsは、OpenAI Developersが開催した72時間のGPT-6.3 Astraゲームチャレンジです。期間は米国太平洋時間の2026年12月18日正午から21日正午まで。探索したり遊んだりできる世界を作り、3分未満の紹介動画を一般公開して応募する形式で、既存作も参加できました。詳しくはOpenAIの<a href=\"https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068\" target=\"_blank\" rel=\"noopener noreferrer\">コミュニティ投稿</a>と<a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/guidelines\" target=\"_blank\" rel=\"noopener noreferrer\">ガイドライン</a>をご覧ください。\n\n2026年12月28日時点で<a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery\" target=\"_blank\" rel=\"noopener noreferrer\">公式ギャラリー</a>には980作品が掲載されており、受賞作はまだ発表されていません。\n\nこのサイトで紹介しているうち、公式ギャラリーに載っているのはToken Gremlinさんによる次の2本です。\n\n- [SHUTO / EDENFALL](/ja/games/shuto-edenfall)（<a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8\" target=\"_blank\" rel=\"noopener noreferrer\">公式ギャラリー</a>）\n- BLACK RAIN | Requiem（<a href=\"https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-3175669b1a02232e0113aa7f080a1e5bdc2760ff\" target=\"_blank\" rel=\"noopener noreferrer\">公式ギャラリー</a>）\n\nほかのChatGPT（GPT-6.3 Astra）のゲームは、[上の一覧](#grid-h)からどうぞ。"
+  }
+}

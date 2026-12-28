@@ -168,18 +168,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "144 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall /games/astra-arcade /games/tordam",
+      "count": "145 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall /games/astra-arcade /games/tordam /games/blind-crest",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "TORDAM"
+        "title": "Blind Crest"
       },
       {
         "label": "New",
-        "title": "ASTRA Arcade"
+        "title": "TORDAM"
       },
       {
         "label": "Top rated",
@@ -539,6 +539,29 @@
         },
         "id": "astra-arcade",
         "save": "Save ASTRA Arcade"
+      },
+      {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
+        "alt": "Screenshot of Blind Crest",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/games/blind-crest",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Race a motorcycle around the 60.72 km Isle of Man course from inside the helmet, against three AI riders. Ten races, plus practice.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        },
+        "id": "blind-crest",
+        "save": "Save Blind Crest"
       },
       {
         "no": "17",
@@ -1405,27 +1428,6 @@
         },
         "id": "shifter",
         "save": "Save Shifter"
-      },
-      {
-        "no": "49",
-        "title": "Pipknot",
-        "author": "lative",
-        "model": "Claude",
-        "score": "",
-        "basis": "Via author & players",
-        "cover": "/_a/cover-pipknot.3e5200c1ae.jpg",
-        "alt": "Screenshot of Pipknot",
-        "href": "/games/pipknot",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Commenters say linking touching dot balls in a glass globe to match each die roll is easy to learn and has real depth.",
-        "tags": {
-          "on": true,
-          "play": "On-site"
-        },
-        "id": "pipknot",
-        "save": "Save Pipknot"
       }
     ],
     "pagination": {
@@ -1447,6 +1449,12 @@
           "href": "/page/3",
           "number": 3,
           "label": "Page 3",
+          "current": false
+        },
+        {
+          "href": "/page/4",
+          "number": 4,
+          "label": "Page 4",
           "current": false
         }
       ],

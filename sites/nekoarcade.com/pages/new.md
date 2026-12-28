@@ -132,6 +132,29 @@
     "tab": "new",
     "cards": [
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
+        "alt": "Screenshot of Blind Crest",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/games/blind-crest",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Race a motorcycle around the 60.72 km Isle of Man course from inside the helmet, against three AI riders. Ten races, plus practice.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        },
+        "id": "blind-crest",
+        "save": "Save Blind Crest"
+      },
+      {
         "no": "144",
         "title": "TORDAM",
         "author": "Higgsfield",
@@ -1047,29 +1070,6 @@
         "save": "Save Coat on the Door"
       },
       {
-        "no": "105",
-        "title": "By the way.",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "3.8",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-by-the-way.9f370ce939.png",
-        "alt": "Screenshot of By the way.",
-        "href": "/games/by-the-way",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Ten no-tutorial one-button minigames packed into a 16×16 pixel frame; we cleared the three-track slider and falling-item pot before stalling at the tricky faucet-and-pot stage.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "by-the-way",
-        "save": "Save By the way."
-      },
-      {
         "no": "104",
         "title": "Splice the Night",
         "author": "pizza-pesto",
@@ -1274,6 +1274,12 @@
           "href": "/new/page/3",
           "number": 3,
           "label": "Page 3",
+          "current": false
+        },
+        {
+          "href": "/new/page/4",
+          "number": 4,
+          "label": "Page 4",
           "current": false
         }
       ],

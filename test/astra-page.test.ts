@@ -4,7 +4,11 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, 
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, test } from 'node:test';
+import { JSDOM } from 'jsdom';
+import { marked } from 'marked';
 import { pageFile, pagePath, parsePage } from '../../gefeisites-sites/scripts/lib/layout.ts';
+import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
+import { sectionOf } from './outlink-page.ts';
 
 const root = join(import.meta.dirname, '..');
 const site = join(root, 'sites/nekoarcade.com');
@@ -57,11 +61,112 @@ test('三语 Astra 页都生成：英日进站点地图、互相 hreflang，中�
   }
 });
 
+// 事项 436：正文最后补一节 Astra Worlds 72 小时挑战赛（英日，中文页不加）。主人只批准加这一节：
+// 标题、描述、H1、导语、列表名、FAQ、原有正文都和 test/fixtures/astra-page-436.json（改动前 main 291fc9e）一致，卡片只多 Blind Crest 一张
+const CHALLENGE = 'https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068';
+const WORLDS = 'https://gpt-6-3-astra-worlds.openai.chatgpt.site';
+// 参赛与否以官方画廊为准（2026-12-28 查过全部 980 个过审作品）：本站收录的只有这两款。SHUTO / EDENFALL 链同语言详情页和画廊，BLACK RAIN 只链画廊。
+// 正文整节锁在 fixtures/astra-page-436.json 的 challenge 里：多写一款参赛、获奖都会报错；要改先核实，再两处一起改
+const ENTRIES = [
+  { name: 'SHUTO / EDENFALL', detail: '/games/shuto-edenfall', gallery: `${WORLDS}/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8` },
+  { name: 'BLACK RAIN | Requiem', gallery: `${WORLDS}/projects/world-3175669b1a02232e0113aa7f080a1e5bdc2760ff` },
+];
+const SECTION = {
+  '/gpt-6-3-astra-games': { h2: 'The Astra Worlds 72-hour challenge', link: 'gallery entry', item: (n: string) => `${n} (gallery entry)` },
+  '/ja/gpt-6-3-astra-games': { h2: 'Astra Worlds 72時間チャレンジ', link: '公式ギャラリー', item: (n: string) => `${n}（公式ギャラリー）` },
+};
+// 把正文放进带站点样式的网页，只取看得见的内容：元素自己或上级带 hidden、display:none、visibility:hidden、opacity:0 的都不算，注释也不算
+const css = read(join(site, 'theme/style.css'));
+function visibleParts(body: string) {
+  const { window } = new JSDOM(`<style>${css}</style><main class="prose">${marked.parse(body, { async: false })}</main>`);
+  const main = window.document.querySelector('main')!;
+  const shown = (e: Element) => {
+    if (window.getComputedStyle(e).visibility !== 'visible') return false; // visibility 会继承，下级可以改回可见
+    for (let p: Element | null = e; p; p = p.parentElement) { const c = window.getComputedStyle(p); if (c.display === 'none' || c.opacity === '0') return false; }
+    return true;
+  };
+  const textOf = (root: Element) => {
+    const walk = window.document.createTreeWalker(root, 4 /* 文字 */);
+    let out = '';
+    while (walk.nextNode()) if (shown(walk.currentNode.parentElement!)) out += walk.currentNode.nodeValue;
+    return out.replace(/\s+/g, ' ').trim();
+  };
+  return {
+    text: textOf(main),
+    heads: [...main.querySelectorAll('h1, h2, h3, h4, h5, h6')].map(textOf).filter(Boolean),
+    links: [...main.querySelectorAll('a[href]')].filter(shown).map((a) => a.getAttribute('href')!),
+  };
+}
+// 中文专题两条：不加挑战赛一节（标题写了这场挑战赛，或链到社区原帖、挑战赛官网）；看得见的正文和审定的一致
+const zhBody = (JSON.parse(read(join(import.meta.dirname, 'fixtures/astra-page-zh-436.json'))) as { body: string }).body;
+function zhErrors(body: string): string[] {
+  const { text, heads, links } = visibleParts(body), want = visibleParts(zhBody), errors: string[] = [];
+  const signs = [...heads.filter((t) => /astra\s*worlds|72\s*小时.*挑战/i.test(t)), ...links.filter((u) => [CHALLENGE, WORLDS].some((w) => u.toLowerCase().startsWith(w)))];
+  if (signs.length) errors.push(`挑战赛一节只加在英日页，中文页不加：${signs.join('、')}`);
+  if (text !== want.text || links.join('\n') !== want.links.join('\n')) errors.push('正文和审定的不一致：参赛、获奖先到官方画廊核实，再同时改 gen/src/zh 和 test/fixtures/astra-page-zh-436.json');
+  return errors;
+}
+test('中文 Astra 专题：没有挑战赛一节，看得见的正文和审定的一致', () => {
+  assert.deepEqual(zhErrors(parsePage(read(join(site, 'pages', pageFile(`/zh${PATH}`)))).body), [], `/zh${PATH}`);
+});
+test('中文 Astra 专题的检查：藏起来的内容和注释不误拦；加一节、加链接、普通段落写获奖都报错', () => {
+  const part = `<h2>Astra Worlds 72 小时挑战赛</h2><p><a href="${WORLDS}/gallery">官方画廊</a></p>`;
+  for (const [name, extra] of Object.entries({
+    注释: '<!-- ## Astra Worlds -->',
+    '带 hidden 属性': '<h2 hidden>Astra Worlds 72 小时挑战赛</h2>',
+    '上级带 hidden 属性': `<div hidden>${part}</div>`,
+    'display:none 容器': `<div style="display:none"><section>${part}</section></div>`,
+    'visibility:hidden 容器': `<div style="visibility:hidden">${part}</div>`,
+    'opacity:0 容器': `<div style="opacity:0">${part}</div>`,
+    '站点样式里 display:none 的类': `<div class="loader">${part}</div>`,
+  })) assert.deepEqual(zhErrors(`${zhBody}\n\n${extra}\n`), [], `${name}：不该拦`);
+  const section = /挑战赛一节只加在英日页/, text = /正文和审定的不一致/;
+  for (const [extra, ...want] of [
+    ['## astra worlds 挑战\n\nBlind Crest 获奖。', section, text],
+    [`[画廊](${WORLDS.toUpperCase()}/gallery)`, section, text],
+    [`<div style="visibility:hidden"><div style="visibility:visible">${part}</div></div>`, section, text],
+    ['Blind Crest 赢得了 astra worlds', text],
+  ] as [string, ...RegExp[]][]) {
+    const errors = zhErrors(`${zhBody}\n\n${extra}\n`);
+    assert.equal(errors.length, want.length, extra);
+    want.forEach((w, k) => assert.match(errors[k]!, w, extra));
+  }
+});
+test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区原帖和站内详情页；页面其余部分一字不改', () => {
+  const pages = join(site, 'pages');
+  const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/astra-page-436.json'))) as Record<string, { title: string; description: string; h1: string; lead: string; grid_label: string; faq: unknown; cards: string[]; body: string; challenge: string }>;
+  const released = new Set((JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[]).flatMap((b) => b.ids));
+  for (const [path, want] of Object.entries(was)) {
+    const { meta, body } = parsePage(read(join(pages, pageFile(path)))) as { meta: Record<string, any>; body: string };
+    const { h1, lead, grid_label, faq, cards } = meta.content;
+    assert.deepEqual({ title: meta.title, description: meta.description, h1, lead, grid_label, faq }, { title: want.title, description: want.description, h1: want.h1, lead: want.lead, grid_label: want.grid_label, faq: want.faq }, `${path}：主人不许改标题、描述、H1、导语、列表名、FAQ`);
+    const mine = `${path.slice(0, -PATH.length)}/games/blind-crest`;
+    assert.deepEqual((cards as Card[]).map((c) => c.href).filter((h) => h !== mine), want.cards, `${path}：原有卡片和顺序不动`);
+    assert.equal(cards.length, want.cards.length + 1, `${path}：只多 Blind Crest 一张`);
+    assert.ok(body.trim().startsWith(`${want.body}\n\n## `), `${path}：原有正文一字不改，新的一节接在后面`);
+    assert.equal(body.trim().slice(want.body.length).trim(), want.challenge, `${path}：挑战赛一节和审定的正文不一致。参赛、获奖先到官方画廊核实，再同时改 gen/src 和 test/fixtures/astra-page-436.json 的 challenge`);
+    assert.doesNotMatch(want.challenge, /Blind Crest/i, `${path}：Blind Crest 没有参赛`);
+    for (const e of ENTRIES) if (e.detail) assert.ok(released.has(e.detail.slice('/games/'.length)), `${e.detail}：只链已放开收录的详情页`);
+  }
+});
+
+test('Astra 页渲染后的挑战赛一节：参赛条目正好是 SHUTO / EDENFALL 和 BLACK RAIN | Requiem，全部链接和名单一致', { skip: engineAvailable ? false : `找不到引擎代码 ${engineDir}` }, async () => {
+  const { html } = await renderSite(site);
+  for (const [path, { h2, link, item }] of Object.entries(SECTION)) {
+    const prefix = path.slice(0, -PATH.length);
+    const { items, links } = sectionOf(html.get(path)!, h2);
+    assert.deepEqual(items, ENTRIES.map((e) => item(e.name)), `${path} 的参赛条目`);
+    const entryLinks = ENTRIES.flatMap((e) => [...(e.detail ? [[e.name, prefix + e.detail]] : []), [link, e.gallery]]);
+    assert.deepEqual(links.filter(([, u]) => u.includes('/projects/') || u.includes('/games/')), entryLinks, `${path} 的参赛链接`);
+    assert.deepEqual(links.map(([, u]) => u), [CHALLENGE, `${WORLDS}/guidelines`, `${WORLDS}/gallery`, ...entryLinks.map(([, u]) => u), '#grid-h'], `${path} 这一节的全部链接`);
+  }
+});
+
 // 隔离样例：在临时目录复制生成器和收录表，去掉真实的 Astra 游戏，换成 n 款假游戏再生成，不碰真实收录表
 const tmp = mkdtempSync(join(tmpdir(), 'neko-astra-'));
 after(() => rmSync(tmp, { recursive: true, force: true }));
 symlinkSync(join(root, '..', 'gefeisites-sites'), join(tmp, 'gefeisites-sites'));
-function build(name: string, games: { play: Record<string, unknown>; review: Record<string, unknown> }[]) {
+function build(name: string, games: { play: Record<string, unknown>; review: Record<string, unknown> }[], mutate?: (gen: string) => void) {
   const repo = join(tmp, name);
   const gen = join(repo, 'sites/nekoarcade.com/gen');
   cpSync(join(root, 'catalog'), join(repo, 'catalog'), { recursive: true });
@@ -83,6 +188,7 @@ function build(name: string, games: { play: Record<string, unknown>; review: Rec
     appendFileSync(join(repo, 'catalog/catalog-en.jsonl'), `${JSON.stringify(play)}\n`);
     writeFileSync(join(gen, 'reviews', `${play.id}.json`), JSON.stringify(review));
   }
+  mutate?.(gen);
   const r = spawnSync(process.execPath, [join(gen, 'build.ts')], { encoding: 'utf8' });
   return { ok: r.status === 0, error: r.stderr, pages: join(repo, 'sites/nekoarcade.com/pages') };
 }
@@ -93,6 +199,12 @@ const fake = (n: number, change: Record<string, unknown> = {}) => Array.from({ l
 // 首页的模型入口：英文、日文在搜索和筛选工具条里（专题链接），中文仍是「按模型找」
 const modelLinks = (meta: Meta) => (meta.content.tools ? meta.content.tools.topics : meta.content.models)?.map((m) => m.href);
 const SOURCE = /https?:\/\/\S+/.exec(fixture.play.model_evidence)![0];
+
+test('手写页面（gen/src）里还有占位：生成报错，写明是哪个文件', () => {
+  const { ok, error } = build('src-hole', [], (gen) => appendFileSync(join(gen, `src/ja${PATH}.md`), '\n«待补：挑战赛说明»\n'));
+  assert.ok(!ok);
+  assert.match(error, /gen\/src\/ja\/gpt-6-3-astra-games\.md 还有占位/);
+});
 
 test('0 款 Astra 游戏：三语页照常生成、空列表、不分页；首页不出「按模型找」', () => {
   const { ok, error, pages } = build('zero', []);

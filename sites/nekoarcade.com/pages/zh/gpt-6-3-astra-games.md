@@ -161,6 +161,23 @@
         "blurb": "在 Manhattan 和 Sunset City 的落日高楼间荡绳、俯冲、拉索加速，挑战 17 个光环的计时赛。"
       },
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
+        "alt": "Blind Crest 游戏画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/zh/games/blind-crest",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "从头盔视角骑摩托，在 60.72 公里的曼岛赛道上和 3 名 AI 车手比赛；10 场赛事，还能单独练一段。"
+      },
+      {
         "no": "142",
         "title": "SHUTO / EDENFALL",
         "author": "Token Gremlin",

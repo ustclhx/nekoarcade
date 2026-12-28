@@ -217,6 +217,29 @@
         "save": "Swingverseをお気に入りに登録"
       },
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-blind-crest.e63fb29f18.jpg",
+        "alt": "Blind Crestのゲーム画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/ja/games/blind-crest",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメット視点のバイクで、全長60.72kmのマン島のコースを疾走。AIライダー3人と競う10レースと、区間練習つき。",
+        "tags": {
+          "on": true,
+          "play": "サイト内"
+        },
+        "id": "blind-crest",
+        "save": "Blind Crestをお気に入りに登録"
+      },
+      {
         "no": "142",
         "title": "SHUTO / EDENFALL",
         "author": "Token Gremlin",
@@ -436,7 +459,7 @@
         "go": "stillwater"
       }
     ],
-    "modified": "2026-12-18"
+    "modified": "2026-12-28"
   },
   "noindex": false
 }
@@ -444,3 +467,16 @@
 ## 載せる作品の選び方
 
 作者本人の投稿を見て、GPT-6.3 Astraで作ったと書いてあり、作者がブラウザで遊べるリンクを公開している作品だけを載せています。動画しか見つからない作品は載せません。
+
+## Astra Worlds 72時間チャレンジ
+
+Astra Worldsは、OpenAI Developersが開催した72時間のGPT-6.3 Astraゲームチャレンジです。期間は米国太平洋時間の2026年12月18日正午から21日正午まで。探索したり遊んだりできる世界を作り、3分未満の紹介動画を一般公開して応募する形式で、既存作も参加できました。詳しくはOpenAIの<a href="https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068" target="_blank" rel="noopener noreferrer">コミュニティ投稿</a>と<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/guidelines" target="_blank" rel="noopener noreferrer">ガイドライン</a>をご覧ください。
+
+2026年12月28日時点で<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery" target="_blank" rel="noopener noreferrer">公式ギャラリー</a>には980作品が掲載されており、受賞作はまだ発表されていません。
+
+このサイトで紹介しているうち、公式ギャラリーに載っているのはToken Gremlinさんによる次の2本です。
+
+- [SHUTO / EDENFALL](/ja/games/shuto-edenfall)（<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8" target="_blank" rel="noopener noreferrer">公式ギャラリー</a>）
+- BLACK RAIN | Requiem（<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-3175669b1a02232e0113aa7f080a1e5bdc2760ff" target="_blank" rel="noopener noreferrer">公式ギャラリー</a>）
+
+ほかのChatGPT（GPT-6.3 Astra）のゲームは、[上の一覧](#grid-h)からどうぞ。

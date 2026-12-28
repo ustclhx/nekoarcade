@@ -22,10 +22,11 @@
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
 | source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale、shuto-edenfall、astra-arcade、tordam） |
 | model_basis | 作者对模型的说法有多明确：stated（作者明说用它做的）/ tag（只打了标签）/ mention（只提了一句）。2026-12-24 起放开收录的必须写；不是 stated 的，三语页面和卡片不许写成「用它做的」（test/model-claims.test.ts） |
-| related_urls | 正文里要介绍的同作者其他作品的官网和发布帖（https 地址数组，如 Highvale 页里的姊妹作 Vale Free Drive）；正文只能链收录表记下的网址 |
+| related_urls | 正文里要链接的其他网址（https 地址数组）：同作者其他作品的官网和发布帖（如 Highvale 页里的姊妹作 Vale Free Drive），素材的署名和许可页（如 Blind Crest 仓库里的 licenses.txt）；正文只能链收录表记下的网址 |
 | played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
 | played_end | 结束玩的时间（同上；手机检查在它之后做） |
-| play_minutes | played_end − played_at 的分钟数（一位小数，不估）；同一个 worker 的两条记录时间段不许重叠 |
+| play_sessions | 中途断过、分几段玩的才写：每段 [开始, 结束]，第一段开始 = played_at，最后一段结束 = played_end；play_notes 里也写明分段 |
+| play_minutes | played_end − played_at 的分钟数，分段的按 play_sessions 各段相加（一位小数，不估）；同一个 worker 的两条记录时间段不许重叠 |
 | play_notes | 试玩记录：玩法一句话、做到了哪一步、亮点、毛病、有没有出错（照实写） |
 | shots | 截图文件名（2 张） |
 | scores | { fun, polish, mobile, ai_use } 各 1～5，按评分标准打 |

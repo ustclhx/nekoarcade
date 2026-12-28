@@ -26,6 +26,7 @@ export interface Game {
   id: string; name: string; official: string; author: string; authorUrl: string; model: string; hub?: string; released: string;
   lists: string[]; // 卡片要出现在哪些列表第 1 页（英日）
   touch: TouchRow[] | 'computer-only'; // computer-only：手机上完全不能玩，操作表没有触屏列，资料栏写「仅限电脑」
+  onsite?: true; // 主人批准站内直玩的（事项 436 起）：卡片带「站内直玩」小标
   never?: RegExp; // 卡片的标题、短评、模型里不许出现的写法
 }
 export const rowOf = (id: string) => read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === id);
@@ -72,8 +73,19 @@ export function checkDetail(g: Game) {
   }
 }
 
+// 渲染后网页里某个 h2 到下一个 h2 之间：看得见的文字、每个列表项的文字，和每个链接的 [文字, 地址]
+export function sectionOf(html: string, h2: string): { text: string; items: string[]; links: [string, string][] } {
+  const flat = (e: Element) => (e.textContent ?? '').replace(/\s+/g, ' ').trim();
+  const head = [...new JSDOM(html).window.document.querySelectorAll('h2')].filter((h) => flat(h) === h2);
+  assert.equal(head.length, 1, `网页里要正好有一个「${h2}」标题`);
+  const parts: Element[] = [];
+  for (let e = head[0]!.nextElementSibling; e && e.tagName !== 'H2'; e = e.nextElementSibling) parts.push(e);
+  assert.ok(parts.length && parts.every((e) => !e.querySelector('[hidden]') && !e.hasAttribute('hidden')), `「${h2}」一节要有内容，且不能藏起来`);
+  return { text: parts.map(flat).join('\n'), items: parts.flatMap((e) => [...e.querySelectorAll('li')].map(flat)), links: parts.flatMap((e) => [...e.querySelectorAll('a')].map((a): [string, string] => [flat(a), a.getAttribute('href') ?? ''])) };
+}
+
 // 第 3 列叫 Touch / タッチ / 触屏 的表（可以有几张），逐行取「键盘格里的按键 → 触屏格」；触屏格是「—」的行（手柄）不算
-function touchColumn(body: string): [string, string][] {
+export function touchColumn(body: string): [string, string][] {
   const out: [string, string][] = [];
   let on = false;
   for (const line of body.split('\n')) {
@@ -93,7 +105,7 @@ export function checkCards(g: Game) {
       const mine = [...(section?.cards ?? []), ...cards].filter((c) => c.id === g.id);
       assert.equal(mine.length, 1, `${prefix}${list || '/'} 第 1 页要正好有一张 ${g.name}`);
       const c = mine[0]!;
-      assert.deepEqual([c.href, c.external, c.tags.on, !!c.tags.phone], [`${prefix}/games/${g.id}`, false, false, row.mobile === 'yes'], `${prefix}${list || '/'}`);
+      assert.deepEqual([c.href, c.external, c.tags.on, !!c.tags.phone], [`${prefix}/games/${g.id}`, false, !!g.onsite, row.mobile === 'yes'], `${prefix}${list || '/'}`);
     }
 }
 
