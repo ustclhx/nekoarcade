@@ -477,4 +477,4 @@ Two games we list are in that gallery, both by Token Gremlin:
 - [SHUTO / EDENFALL](/games/shuto-edenfall) (<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8" target="_blank" rel="noopener noreferrer">gallery entry</a>)
 - BLACK RAIN | Requiem (<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-3175669b1a02232e0113aa7f080a1e5bdc2760ff" target="_blank" rel="noopener noreferrer">gallery entry</a>)
 
-The rest of the [list above](#grid-h) covers other ChatGPT 6.3 Astra games made outside the challenge.
+See the [list above](#grid-h) for more ChatGPT 6.3 Astra games.

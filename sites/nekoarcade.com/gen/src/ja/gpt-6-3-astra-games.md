@@ -43,4 +43,4 @@ Astra Worldsは、OpenAI Developersが開催した72時間のGPT-6.3 Astraゲー
 - [SHUTO / EDENFALL](/ja/games/shuto-edenfall)（<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8" target="_blank" rel="noopener noreferrer">公式ギャラリー</a>）
 - BLACK RAIN | Requiem（<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-3175669b1a02232e0113aa7f080a1e5bdc2760ff" target="_blank" rel="noopener noreferrer">公式ギャラリー</a>）
 
-[上の一覧](#grid-h)には、チャレンジとは別に作られたChatGPT（GPT-6.3 Astra）のゲームも載せています。
+ほかのChatGPT（GPT-6.3 Astra）のゲームは、[上の一覧](#grid-h)からどうぞ。

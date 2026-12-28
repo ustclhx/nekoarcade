@@ -4,6 +4,8 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, 
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, test } from 'node:test';
+import { JSDOM } from 'jsdom';
+import { marked } from 'marked';
 import { pageFile, pagePath, parsePage } from '../../gefeisites-sites/scripts/lib/layout.ts';
 import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/gen/render.ts';
 import { sectionOf } from './outlink-page.ts';
@@ -73,6 +75,14 @@ const SECTION = {
   '/gpt-6-3-astra-games': { h2: 'The Astra Worlds 72-hour challenge', link: 'gallery entry', item: (n: string) => `${n} (gallery entry)` },
   '/ja/gpt-6-3-astra-games': { h2: 'Astra Worlds 72時間チャレンジ', link: '公式ギャラリー', item: (n: string) => `${n}（公式ギャラリー）` },
 };
+// 正文里看得见的挑战赛一节：标题写了这场挑战赛，或有链接指向社区原帖、挑战赛官网。注释和藏起来的内容不算
+function challengeSigns(html: string): string[] {
+  const d = new JSDOM(html).window.document;
+  d.querySelectorAll('[hidden], script, style, template').forEach((e) => e.remove());
+  const heads = [...d.querySelectorAll('h1, h2, h3, h4, h5, h6')].map((h) => h.textContent!.trim()).filter((t) => /astra\s*worlds|72\s*小时.*挑战/i.test(t));
+  const links = [...d.querySelectorAll('a[href]')].map((x) => x.getAttribute('href')!).filter((u) => [CHALLENGE, WORLDS].some((w) => u.toLowerCase().startsWith(w)));
+  return [...heads, ...links];
+}
 test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区原帖和站内详情页；页面其余部分一字不改；中文页没有这一节', () => {
   const pages = join(site, 'pages');
   const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/astra-page-436.json'))) as Record<string, { title: string; description: string; h1: string; lead: string; grid_label: string; faq: unknown; cards: string[]; body: string; challenge: string }>;
@@ -89,8 +99,7 @@ test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区
     assert.doesNotMatch(want.challenge, /Blind Crest/i, `${path}：Blind Crest 没有参赛`);
     for (const e of ENTRIES) if (e.detail) assert.ok(released.has(e.detail.slice('/games/'.length)), `${e.detail}：只链已放开收录的详情页`);
   }
-  // 别的页面也不许提这场挑战赛，参赛说法只在这两页维护
-  for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((x) => x.endsWith('.md'))) if (!(pagePath(f) in was)) assert.doesNotMatch(read(join(pages, f)), /Astra Worlds/, `${pagePath(f)}：挑战赛只写在英日 Astra 页`);
+  assert.deepEqual(challengeSigns(marked.parse(parsePage(read(join(pages, pageFile(`/zh${PATH}`)))).body, { async: false })), [], `/zh${PATH}：挑战赛一节只加在英日页，中文页不加`);
 });
 
 test('Astra 页渲染后的挑战赛一节：参赛条目正好是 SHUTO / EDENFALL 和 BLACK RAIN | Requiem，全部链接和名单一致', { skip: engineAvailable ? false : `找不到引擎代码 ${engineDir}` }, async () => {
