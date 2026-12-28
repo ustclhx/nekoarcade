@@ -311,7 +311,7 @@
     },
     "modified": "2026-12-28"
   },
-  "game_id": "",
+  "game_id": "g_5a33231n576e49",
   "noindex": false
 }
 ---

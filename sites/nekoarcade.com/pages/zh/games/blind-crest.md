@@ -252,7 +252,7 @@
       }
     ]
   },
-  "game_id": "",
+  "game_id": "g_5a33231n576e49",
   "noindex": true
 }
 ---
