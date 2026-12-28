@@ -73,6 +73,17 @@ export function checkDetail(g: Game) {
   }
 }
 
+// 渲染后网页里某个 h2 到下一个 h2 之间：看得见的文字、每个列表项的文字，和每个链接的 [文字, 地址]
+export function sectionOf(html: string, h2: string): { text: string; items: string[]; links: [string, string][] } {
+  const flat = (e: Element) => (e.textContent ?? '').replace(/\s+/g, ' ').trim();
+  const head = [...new JSDOM(html).window.document.querySelectorAll('h2')].filter((h) => flat(h) === h2);
+  assert.equal(head.length, 1, `网页里要正好有一个「${h2}」标题`);
+  const parts: Element[] = [];
+  for (let e = head[0]!.nextElementSibling; e && e.tagName !== 'H2'; e = e.nextElementSibling) parts.push(e);
+  assert.ok(parts.length && parts.every((e) => !e.querySelector('[hidden]') && !e.hasAttribute('hidden')), `「${h2}」一节要有内容，且不能藏起来`);
+  return { text: parts.map(flat).join('\n'), items: parts.flatMap((e) => [...e.querySelectorAll('li')].map(flat)), links: parts.flatMap((e) => [...e.querySelectorAll('a')].map((a): [string, string] => [flat(a), a.getAttribute('href') ?? ''])) };
+}
+
 // 第 3 列叫 Touch / タッチ / 触屏 的表（可以有几张），逐行取「键盘格里的按键 → 触屏格」；触屏格是「—」的行（手柄）不算
 export function touchColumn(body: string): [string, string][] {
   const out: [string, string][] = [];

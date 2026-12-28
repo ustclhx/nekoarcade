@@ -1,6 +1,6 @@
 ---
 {
-  "title": "Blind Crest Game: 3D Motorcycle Race Made with GPT-6.3 Astra",
+  "title": "Blind Crest Game: Motorcycle Racing Made with GPT-6.3 Astra",
   "description": "Blind Crest is zavrenn's 3D motorcycle racing browser game made with GPT-6.3 Astra. Play it here: ten Isle of Man races, controls, phone play and our AI review.",
   "kind": "game",
   "status": "ready",
@@ -147,7 +147,7 @@
     "cover_w": 1200,
     "cover_h": 675,
     "play_label": "Play on Official Site",
-    "embed_note": "This game loads from zavrenn's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a phone, use the official site button and turn the screen sideways: in the small frame here, the menu can overlap and the touch buttons may not appear.",
+    "embed_note": "This game loads from zavrenn's official site, with credit and a link back. We didn't get the author's explicit permission; if you're the author and want it taken down, let us know and we'll remove it the same day. On a phone, tap \"Play on Official Site\" and turn the screen sideways: in the small frame here, the menu can overlap and the touch buttons may not appear.",
     "takedown": "/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/games/blind-crest&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-en.ea52bd36f8.svg&quot; alt=&quot;Featured on Neko Arcade&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",
@@ -315,7 +315,7 @@
 ---
 ## What playing it is like
 
-You see the race through the rider's helmet: a scratched, bug-spotted windscreen, gloved hands on the bars and a small dash showing speed, position and gear. Hold `W` as the red lights count down, and the bike launches and shifts gears by itself. By the bottom of Bray Hill we were doing up to 290 km/h between stone houses and garden walls.
+You see the race through the rider's helmet: a bug-spotted windscreen, gloved hands on the bars and a small dash showing speed, position and gear. Hold `W` as the red lights count down, and the bike launches and shifts gears by itself. Down Bray Hill we hit up to 290 km/h between stone houses.
 
 The hard part is slowing down. You have to brake well before you can see the corner, using the roadside boards and the target speed the game shows for each turn. `A` and `D` lean the bike a long way over, while `Q` and `E` make smaller corrections that help at high speed. Run off the tarmac or touch another rider and the race stops, but the results screen tells you what went wrong. Ours said "Brake between the 300 and 250 boards."
 
@@ -352,11 +352,12 @@ The scenery changes as you go: the grandstand and town streets at Bray Hill, a n
 | Fine steering | <span class="kg">`Q`<i class="ks">/</i>`E`</span> | Slide between <span class="nowrap">‹ and ›</span> | — |
 | Pause | `Esc` or `P` | <span class="nowrap">Ⅱ</span> | `Menu` |
 | Back to the race menu | `R` | Unconfirmed | `Y` |
-| Race display on / off | `H` | Unconfirmed | `View` |
+| Toggle race HUD | `H` | Unconfirmed | `View` |
 | Choose a race | <span class="kg">`←` `→`</span> | Unconfirmed | <span class="kg">`↑` `↓`</span> |
-| Start / skip the intro | `Enter` or `Space` | QUICK RACE | `A` |
-| Practice menu | `M` | Unconfirmed | `X` |
-| Start or retry a practice section | `B` | Unconfirmed | — |
+| Start a race | `Enter` or `Space` | QUICK RACE | `A` |
+| Skip the intro | `Enter` or `Space` | Unconfirmed | `A` |
+| Choose a practice section | `M` | Unconfirmed | `X` (from the race menu) |
+| Start or retry a practice section | `B` | Unconfirmed | `X` (retry only) |
 | Watch a replay (results screen) | `V` | Unconfirmed | `LB` |
 | Leave the replay | `Esc` | Unconfirmed | `B` |
 
@@ -366,16 +367,16 @@ Under **Assists** you can turn eight aids on or off, including the minimap, brak
 
 ## On phones
 
-Open the official site if you're on a phone. In our simulated phone test of the small frame used on pages like this one, the menu text overlapped and the touch buttons didn't appear.
+On a phone, tap "Play on Official Site" and hold the screen sideways. In our simulated phone test of the small frame used on pages like this one, the menu text overlapped and the touch buttons didn't appear.
 
 On the official site, a simulated 390-pixel touch screen showed steering arrows, BRAKE, GAS and a pause button. We could speed up, steer while holding GAS, and pause. It ran at about 26 FPS. It works upright, but turning the phone sideways shows much more of the road. This was a simulated screen, not a real phone, and one player has <a href="https://github.com/zavrenn/blind-crest/issues/1" target="_blank" rel="noopener noreferrer">reported on GitHub</a> that the game got stuck loading on theirs. The author replied that the focus is on desktop for now.
 
 ## What could be better
 
 - The first load is slow. It took about 24 seconds on the official site and about 55 seconds inside our test frame before we could start a race. Later loads were quicker.
-- There are no settings for graphics quality, volume or key bindings, and no fullscreen button in the game itself. Use the Fullscreen button on this page. It pauses the game, so choose Resume to carry on.
+- We didn't find volume or key binding settings while playing, and the game itself has no fullscreen button. Use the "Full screen" button on this page. It pauses the game, so choose Resume to carry on.
 - Fast corners leave little room for error, so expect to go off the road a lot at first.
-- It averaged about 41 FPS on our desktop at 1280×720. There's no option to lower the detail if yours runs slower.
+- It averaged about 41 FPS on our desktop at 1280×720. If yours runs slower, we didn't find a graphics setting to lower the detail.
 
 ## What players say
 
@@ -402,4 +403,4 @@ The author's <a href="https://github.com/zavrenn/blind-crest/blob/main/public/li
 
 ## How we played it
 
-This review comes from an AI agent's play session, not a human editor. On December 28, 2026, the agent played on the official site in a desktop browser (1280×720) for 11.1 minutes, split into three parts. It started all ten races without riding every one to the finish, and completed an 0.8 km practice section. It also loaded the game in a test page set up like this one, where riding, sound, fullscreen and saved settings worked on desktop. Scores follow [how we rate games](/how-we-rate).
+This review comes from an AI agent's play session, not a human editor. On December 28, 2026, the agent played on the official site in a desktop browser (1280×720) for 11.1 minutes, split into three parts. It started all ten races for short runs without finishing a full race, and completed a 0.8 km practice section. It also loaded the game in a test page set up like this one, where riding, sound, fullscreen and saved settings worked on desktop. Scores follow [how we rate games](/how-we-rate).

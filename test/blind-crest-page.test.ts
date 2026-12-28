@@ -9,7 +9,7 @@ import { test } from 'node:test';
 import { JSDOM } from 'jsdom';
 import { engineAvailable, engineDir, renderSite, seoOf } from '../sites/nekoarcade.com/gen/render.ts';
 import { HUMAN } from './claims.ts';
-import { checkCards, checkModels, LANGS, page, rowOf, site, touchColumn, UNCONFIRMED, type Game, type TouchRow } from './outlink-page.ts';
+import { checkCards, checkModels, LANGS, page, rowOf, sectionOf, site, touchColumn, UNCONFIRMED, type Game, type TouchRow } from './outlink-page.ts';
 
 const OFFICIAL = 'https://blind-crest.zavrenn.workers.dev/';
 const REPO = 'https://github.com/zavrenn/blind-crest';
@@ -28,17 +28,26 @@ const GAME: Game = {
     ['R', 'unconfirmed'],
     ['H', 'unconfirmed'],
     ['← →', 'unconfirmed'],
-    ['Enter Space', same('QUICK RACE')],
+    ['Enter Space', same('QUICK RACE')], // 开赛
+    ['Enter Space', 'unconfirmed'], // 跳过开场
     ['M', 'unconfirmed'],
     ['B', 'unconfirmed'],
     ['V', 'unconfirmed'],
     ['Esc', 'unconfirmed'],
   ],
 };
-// 素材清单里要求署名的来源（仓库 public/licenses.txt），三语正文都要写到
-const CREDITS = [/Copernicus WorldDEM-30/, /OpenStreetMap/, /ODbL/, /Poly Haven/, /CC0/, /OpenAI/];
+// 素材清单（仓库 public/licenses.txt）要求的署名，三语都写在署名区：版权行照原文整句，链接按「看得见的文字 → 地址」核对
+const CREDITS_H2 = { en: 'Credits and licenses', ja: 'クレジットとライセンス', zh: '署名和许可' };
+const COPERNICUS = 'roduced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.';
+const CREDIT_LINKS = [
+  ['© OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'],
+  ['Open Database License (ODbL) 1.0', 'https://opendatacommons.org/licenses/odbl/1-0/'],
+  ['Poly Haven', 'https://polyhaven.com/license'],
+  ['CC0 1.0', 'https://creativecommons.org/publicdomain/zero/1.0/'],
+  ['licenses.txt', LICENSES],
+];
 const AI = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
-const PHONE_TIP = { en: 'On a phone, use the official site button and turn the screen sideways', ja: 'スマホでは「公式サイトで遊ぶ」から開き、横向きで', zh: '手机上请点「去官网玩」，横屏更好' };
+const PHONE_TIP = { en: 'On a phone, tap "Play on Official Site" and turn the screen sideways', ja: 'スマホでは「公式サイトで遊ぶ」から開き、横向きで', zh: '手机上请点「去官网玩」，横屏更好' };
 const PHONE_OK = /Phone OK|スマホOK/i;
 const ui = JSON.parse(readFileSync(join(site, 'gen/ui.json'), 'utf8')) as Record<string, Record<string, string>>;
 const row = rowOf(GAME.id);
@@ -73,12 +82,11 @@ test('Blind Crest 详情页：三语站内直玩官网、署名 zavrenn、写明
   }
 });
 
-test('Blind Crest 署名和许可：三语正文写 MIT、链到仓库和 licenses.txt，写全 Copernicus、OpenStreetMap、Poly Haven、OpenAI 的素材署名', () => {
+test('Blind Crest 署名和许可：三语正文写 MIT、链到作者、仓库和 licenses.txt', () => {
   for (const [, prefix] of langs) {
     const path = `${prefix}/games/${GAME.id}`, { body } = page(path);
     assert.match(body, /\bMIT\b/, `${path} 要写明 MIT`);
     for (const u of [GAME.authorUrl, REPO, LICENSES]) assert.ok(body.includes(`href="${u}"`), `${path} 正文要链到 ${u}`);
-    for (const c of CREDITS) assert.match(body, c, `${path} 缺素材署名 ${c}：照仓库 public/licenses.txt 补进 gen/reviews/${GAME.id}.json`);
   }
 });
 
@@ -88,6 +96,16 @@ const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把
 // 装上引擎的游戏模块再渲染，播放器地址才会按 game_id 填进去（线上就是这样）；要先普通渲染一次，引擎的模块解析才装好
 const rendered = engineAvailable ? await (async () => { await renderSite(site); await import(pathToFileURL(join(engineDir, 'src/types/game/index.ts')).href); return renderSite(site); })() : undefined;
 test('Blind Crest 卡片：三语列表和英日筛选索引里显示的模型一致', { skip }, () => checkModels(GAME, rendered!.html));
+test('Blind Crest 渲染后的署名区：三语都有完整的 Copernicus 版权行、© OpenStreetMap contributors 和 ODbL 1.0 链接，以及 Poly Haven、CC0、OpenAI Sound、licenses.txt', { skip }, () => {
+  for (const [l, prefix] of langs) {
+    const path = `${prefix}/games/${GAME.id}`;
+    const { text, links } = sectionOf(rendered!.html.get(path)!, CREDITS_H2[l]);
+    const fix = `照仓库 public/licenses.txt 补进 gen/reviews/${GAME.id}.json 的「${CREDITS_H2[l]}」一节（别处提到不算）`;
+    assert.ok(text.includes(COPERNICUS), `${path} 署名区缺完整的 Copernicus 版权行：${fix}`);
+    assert.ok(text.includes('OpenAI Sound'), `${path} 署名区缺 OpenAI Sound：${fix}`);
+    for (const [name, href] of CREDIT_LINKS) assert.ok(links.some((a) => a[0] === name && a[1] === href), `${path} 署名区缺「${name}」→ ${href}：${fix}`);
+  }
+});
 test('Blind Crest 渲染后：只有一个播放器、没有手写 iframe；标题下是去官网的实心按钮；封面真实宽高；出站链接都是新标签、noopener noreferrer；英日互相 hreflang 加 x-default', { skip }, () => {
   const cover = JSON.parse(readFileSync(join(site, 'gen/covers.json'), 'utf8'))[GAME.id] as { src: string; w: number; h: number };
   for (const [l, prefix] of langs) {

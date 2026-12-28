@@ -468,13 +468,13 @@ We go through the authors' own posts and only list a game when the author says i
 
 ## The Astra Worlds 72-hour challenge
 
-Astra Worlds was a 72-hour GPT-6.3 Astra game challenge run by OpenAI Developers. It ran from noon to noon Pacific time, December 18 to 21, 2026. You had to use GPT-6.3 Astra to build a world people can explore or play in, then post a video of it "in under three minutes." Existing projects could enter too. OpenAI's <a href="https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068" target="_blank" rel="noopener noreferrer">community post</a> and <a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/guidelines" target="_blank" rel="noopener noreferrer">guidelines</a> have the details.
+Astra Worlds was a 72-hour GPT-6.3 Astra game challenge hosted by OpenAI Developers from December 18 to 21, 2026 (noon to noon PT). Entrants built a playable or explorable world with GPT-6.3 Astra, new or existing, and posted a public video under three minutes. See OpenAI's <a href="https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068" target="_blank" rel="noopener noreferrer">community post</a> and <a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/guidelines" target="_blank" rel="noopener noreferrer">guidelines</a> for full rules.
 
-The <a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery" target="_blank" rel="noopener noreferrer">official gallery</a> shows about 980 entries. As of December 28, 2026, OpenAI hadn't announced any winners.
+As of December 28, 2026, the <a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery" target="_blank" rel="noopener noreferrer">official gallery</a> lists 980 entries, and OpenAI has not announced any winners.
 
 Two games we list are in that gallery, both by Token Gremlin:
 
-- [SHUTO / EDENFALL](/games/shuto-edenfall), drift racing in a rainy neon city (<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8" target="_blank" rel="noopener noreferrer">gallery entry</a>)
+- [SHUTO / EDENFALL](/games/shuto-edenfall) (<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-51f1ee380c06b9ecf310cb5c90355818aec8adf8" target="_blank" rel="noopener noreferrer">gallery entry</a>)
 - BLACK RAIN | Requiem (<a href="https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/world-3175669b1a02232e0113aa7f080a1e5bdc2760ff" target="_blank" rel="noopener noreferrer">gallery entry</a>)
 
-The [list above](#grid-h) also has ChatGPT 6.3 Astra games made outside the challenge.
+The rest of the [list above](#grid-h) covers other ChatGPT 6.3 Astra games made outside the challenge.
