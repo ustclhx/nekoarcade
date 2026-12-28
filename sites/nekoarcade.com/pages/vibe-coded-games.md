@@ -256,6 +256,29 @@
         "save": "Save TORDAM"
       },
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "alt": "Screenshot of Blind Crest",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/games/blind-crest",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Race a motorcycle around the 60.72 km Isle of Man course from inside the helmet, against three AI riders. Ten races, plus practice.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        },
+        "id": "blind-crest",
+        "save": "Save Blind Crest"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

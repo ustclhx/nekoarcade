@@ -172,18 +172,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "144本・ダウンロード不要",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall /ja/games/astra-arcade /ja/games/tordam",
+      "count": "145本・ダウンロード不要",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall /ja/games/astra-arcade /ja/games/tordam /ja/games/blind-crest",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "TORDAM"
+        "title": "Blind Crest"
       },
       {
         "label": "新着",
-        "title": "ASTRA Arcade"
+        "title": "TORDAM"
       },
       {
         "label": "最高評価",
@@ -543,6 +543,29 @@
         },
         "id": "astra-arcade",
         "save": "ASTRA Arcadeをお気に入りに登録"
+      },
+      {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "alt": "Blind Crestのゲーム画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/ja/games/blind-crest",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメット視点のバイクで、全長60.72kmのマン島のコースを疾走。3人のAIライダーと競う10レースと、区間練習が楽しめる。",
+        "tags": {
+          "on": true,
+          "play": "サイト内"
+        },
+        "id": "blind-crest",
+        "save": "Blind Crestをお気に入りに登録"
       },
       {
         "no": "17",
@@ -1409,27 +1432,6 @@
         },
         "id": "shifter",
         "save": "Shifterをお気に入りに登録"
-      },
-      {
-        "no": "49",
-        "title": "Pipknot",
-        "author": "lative",
-        "model": "Claude",
-        "score": "",
-        "basis": "作者・プレイヤーの声より",
-        "cover": "/_a/cover-pipknot.3e5200c1ae.jpg",
-        "alt": "Pipknotのゲーム画面",
-        "href": "/ja/games/pipknot",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "ガラス玉の中で玉をつなぎサイコロの目を作るパズルで、すぐ分かるのに高得点狙いは奥が深いと好評だそうです。",
-        "tags": {
-          "on": true,
-          "play": "サイト内"
-        },
-        "id": "pipknot",
-        "save": "Pipknotをお気に入りに登録"
       }
     ],
     "pagination": {
@@ -1451,6 +1453,12 @@
           "href": "/ja/page/3",
           "number": 3,
           "label": "3ページ目",
+          "current": false
+        },
+        {
+          "href": "/ja/page/4",
+          "number": 4,
+          "label": "4ページ目",
           "current": false
         }
       ],

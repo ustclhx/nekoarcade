@@ -436,6 +436,29 @@
         "save": "ASTRA Arcadeをお気に入りに登録"
       },
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "alt": "Blind Crestのゲーム画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/ja/games/blind-crest",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメット視点のバイクで、全長60.72kmのマン島のコースを疾走。3人のAIライダーと競う10レースと、区間練習が楽しめる。",
+        "tags": {
+          "on": true,
+          "play": "サイト内"
+        },
+        "id": "blind-crest",
+        "save": "Blind Crestをお気に入りに登録"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -480,29 +503,6 @@
         },
         "id": "pumpoko",
         "save": "PUMPOKOをお気に入りに登録"
-      },
-      {
-        "no": "124",
-        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
-        "author": "haruka_apps",
-        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
-        "score": "4.2",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
-        "alt": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)のゲーム画面",
-        "href": "/ja/games/gal-reversi-twilight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "アニメ調ギャルと対局できワンタップでホラー切替も備えたThree.js製3Dリバーシで、中盤33対20までリードしながら角を奪われ日向ナツメに16対48で逆転負けする歯ごたえを味わいました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "gal-reversi-twilight",
-        "save": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)をお気に入りに登録"
       },
       {
         "no": "102",

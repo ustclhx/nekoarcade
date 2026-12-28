@@ -136,18 +136,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "144 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock /zh/games/swingverse /zh/games/strada-passo-sera /zh/games/standing-rain /zh/games/highvale /zh/games/shuto-edenfall /zh/games/astra-arcade /zh/games/tordam",
+      "count": "145 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock /zh/games/swingverse /zh/games/strada-passo-sera /zh/games/standing-rain /zh/games/highvale /zh/games/shuto-edenfall /zh/games/astra-arcade /zh/games/tordam /zh/games/blind-crest",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "TORDAM"
+        "title": "Blind Crest"
       },
       {
         "label": "新收录",
-        "title": "ASTRA Arcade"
+        "title": "TORDAM"
       },
       {
         "label": "评分最高",
@@ -210,7 +210,7 @@
       },
       {
         "name": "GPT-6.3 Astra",
-        "count": 12,
+        "count": 13,
         "href": "/zh/gpt-6-3-astra-games"
       }
     ],
@@ -351,6 +351,23 @@
         "platform": "官网",
         "ext": "在 官网",
         "blurb": "一台复古街机里装了 6 款 3D 小游戏：山地拉力、单板滑雪、反重力竞速、机甲射击、博物馆解谜和屋顶飞盘对战。"
+      },
+      {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "alt": "Blind Crest 游戏画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/zh/games/blind-crest",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "从头盔视角骑摩托，在 60.72 公里的曼岛赛道上和 3 名 AI 车手比赛；10 场赛事，还能单独练一段。"
       },
       {
         "no": "17",
@@ -925,21 +942,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "能一键切换普通与烛火恐怖模式的 Three.js 3D 辣妹黑白棋；我们携搭档星咲ルナ中盘一度 33 比 20 领先，却因角旁失手被日向ナツメ抢角以 16 比 48 大翻盘，棋力相当扎实。"
-      },
-      {
-        "no": "126",
-        "title": "Pumpkin by Midnight",
-        "author": "pixel-pineapple",
-        "model": "Claude Code / Nano Banana 2",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-pumpkin-by-midnight.f3cbcfedd6.png",
-        "alt": "Pumpkin by Midnight 游戏画面",
-        "href": "/zh/games/pumpkin-by-midnight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "无引擎纯 HTML5 打造的单键灰姑娘万圣节冲刺跑酷，我们在第 1 夜一路跑到 23:43 并收集 109 颗星火，亲历 23:15 变回普通南瓜和大头菜奶奶骑扫帚阻拦。"
       }
     ],
     "pagination": {
@@ -961,6 +963,12 @@
           "href": "/zh/page/3",
           "number": 3,
           "label": "第 3 页",
+          "current": false
+        },
+        {
+          "href": "/zh/page/4",
+          "number": 4,
+          "label": "第 4 页",
           "current": false
         }
       ],

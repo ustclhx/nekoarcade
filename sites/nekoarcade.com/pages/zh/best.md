@@ -297,6 +297,23 @@
         "blurb": "一台复古街机里装了 6 款 3D 小游戏：山地拉力、单板滑雪、反重力竞速、机甲射击、博物馆解谜和屋顶飞盘对战。"
       },
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "alt": "Blind Crest 游戏画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/zh/games/blind-crest",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "从头盔视角骑摩托，在 60.72 公里的曼岛赛道上和 3 名 AI 车手比赛；10 场赛事，还能单独练一段。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -325,21 +342,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽后按回车潜入瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
-      },
-      {
-        "no": "124",
-        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
-        "author": "haruka_apps",
-        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
-        "alt": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT) 游戏画面",
-        "href": "/zh/games/gal-reversi-twilight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "能一键切换普通与烛火恐怖模式的 Three.js 3D 辣妹黑白棋；我们携搭档星咲ルナ中盘一度 33 比 20 领先，却因角旁失手被日向ナツメ抢角以 16 比 48 大翻盘，棋力相当扎实。"
       },
       {
         "no": "102",

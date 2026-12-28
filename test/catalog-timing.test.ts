@@ -23,14 +23,18 @@ for (const f of files) {
       assert.ok(r.played_at && r.played_end, `${where}：要有 played_at 和 played_end（开始和结束时当场跑 date -Iseconds）`);
       const a = Date.parse(r.played_at), b = Date.parse(r.played_end);
       assert.ok(b > a, `${where}：played_end 要晚于 played_at`);
-      const mins = (b - a) / 60000;
-      assert.ok(Math.abs(mins - r.play_minutes) <= 0.15, `${where}：play_minutes 写的 ${r.play_minutes}，按开始结束算是 ${mins.toFixed(1)}，改成算出来的值`);
+      // 中途断过、分几段玩的写 play_sessions（每段 [开始, 结束]）：时长按各段相加，首尾要等于 played_at、played_end；没写的就是一口气玩完的一段
+      const parts = (r.play_sessions ?? [[r.played_at, r.played_end]]).map((s: string[]) => s.map((x) => Date.parse(x))) as [number, number][];
+      assert.ok(parts[0]![0] === a && parts.at(-1)![1] === b, `${where}：play_sessions 第一段的开始和最后一段的结束要等于 played_at、played_end`);
+      parts.forEach(([x, y], i) => assert.ok(y > x && (i === 0 || x >= parts[i - 1]![1]), `${where}：play_sessions 第 ${i + 1} 段要先开始后结束，并接在上一段之后`));
+      const mins = parts.reduce((n, [x, y]) => n + y - x, 0) / 60000;
+      assert.ok(Math.abs(mins - r.play_minutes) <= 0.15, `${where}：play_minutes 写的 ${r.play_minutes}，按开始结束（分段的按各段相加）算是 ${mins.toFixed(1)}，改成算出来的值`);
       if (r.status === 'ok') {
         assert.ok(mins >= 5, `${where}：只玩了 ${mins.toFixed(1)} 分钟，不到 5 分钟要标 short、不评分`);
         assert.ok(r.scores, `${where}：ok 的要有评分`);
       } else assert.equal(r.status, 'short', `${where}：status 只能是 ok / short / broken / skipped`);
       if (r.status === 'short') assert.ok(!r.scores, `${where}：没玩满 5 分钟的不评分（scores 写 null）`);
-      spans.push({ id: r.id, a, b });
+      for (const [x, y] of parts) spans.push({ id: r.id, a: x, b: y });
     }
     spans.sort((x, y) => x.a - y.a);
     for (let i = 1; i < spans.length; i++)

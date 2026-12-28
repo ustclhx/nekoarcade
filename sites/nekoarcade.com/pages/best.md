@@ -436,6 +436,29 @@
         "save": "Save ASTRA Arcade"
       },
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "alt": "Screenshot of Blind Crest",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/games/blind-crest",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Race a motorcycle around the 60.72 km Isle of Man course from inside the helmet, against three AI riders. Ten races, plus practice.",
+        "tags": {
+          "on": true,
+          "play": "On-site"
+        },
+        "id": "blind-crest",
+        "save": "Save Blind Crest"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -480,29 +503,6 @@
         },
         "id": "pumpoko",
         "save": "Save PUMPOKO"
-      },
-      {
-        "no": "124",
-        "title": "ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
-        "author": "haruka_apps",
-        "model": "Claude / ChatGPT / ElevenLabs eleven_v3",
-        "score": "4.2",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-gal-reversi-twilight.fb811c7df4.png",
-        "alt": "Screenshot of ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)",
-        "href": "/games/gal-reversi-twilight",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "3D Three.js Reversi with anime gyaru partners and a one-tap Horror switch; we tested the candlelit Horror menu, used Luna's skill to lead 33–20 midgame, and still lost 16–48 after Natsume swept the corners.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "gal-reversi-twilight",
-        "save": "Save ギャルリバ☆トワイライト (GAL REVERSI TWILIGHT)"
       },
       {
         "no": "102",

@@ -100,6 +100,23 @@
     "tab": "new",
     "cards": [
       {
+        "no": "145",
+        "title": "Blind Crest",
+        "author": "zavrenn",
+        "model": "GPT-6.3 Astra",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-blind-crest.3fbdc260e0.jpg",
+        "alt": "Blind Crest 游戏画面",
+        "cover_w": 756,
+        "cover_h": 600,
+        "href": "/zh/games/blind-crest",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "从头盔视角骑摩托，在 60.72 公里的曼岛赛道上和 3 名 AI 车手比赛；10 场赛事，还能单独练一段。"
+      },
+      {
         "no": "144",
         "title": "TORDAM",
         "author": "Higgsfield",
@@ -708,21 +725,6 @@
         "blurb": "在凌晨三点被迷雾放大的卧室里用手摇手电把高大黑影照回日常衣物的第一人称恐怖小品；到 3:21 时我们已把一件大衣缩回原样，随后被其余四个黑影围住。"
       },
       {
-        "no": "105",
-        "title": "By the way.",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "3.8",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-by-the-way.9f370ce939.png",
-        "alt": "By the way. 游戏画面",
-        "href": "/zh/games/by-the-way",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "把十款无教程单键迷你游戏塞进 16×16 极简像素画框的创意合集；我们连过三轨滑块与落物进锅两关后，卡在了规则颇难摸透的水龙头避水关。"
-      },
-      {
         "no": "104",
         "title": "Splice the Night",
         "author": "pizza-pesto",
@@ -862,6 +864,12 @@
           "href": "/zh/new/page/3",
           "number": 3,
           "label": "第 3 页",
+          "current": false
+        },
+        {
+          "href": "/zh/new/page/4",
+          "number": 4,
+          "label": "第 4 页",
           "current": false
         }
       ],

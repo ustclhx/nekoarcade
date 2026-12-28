@@ -9,19 +9,36 @@ import { test } from 'node:test';
 import { JSDOM } from 'jsdom';
 import { engineAvailable, engineDir, renderSite, seoOf } from '../sites/nekoarcade.com/gen/render.ts';
 import { HUMAN } from './claims.ts';
-import { checkCards, checkModels, LANGS, page, rowOf, site, touchColumn, type Game } from './outlink-page.ts';
+import { checkCards, checkModels, LANGS, page, rowOf, site, touchColumn, UNCONFIRMED, type Game, type TouchRow } from './outlink-page.ts';
 
 const OFFICIAL = 'https://blind-crest.zavrenn.workers.dev/';
 const REPO = 'https://github.com/zavrenn/blind-crest';
 const LICENSES = `${REPO}/blob/main/public/licenses.txt`;
+const same = (t: string) => ({ en: t, ja: t, zh: t });
 const GAME: Game = {
-  id: 'blind-crest', name: 'Blind Crest', official: OFFICIAL, author: 'zavrenn', authorUrl: 'https://github.com/zavrenn', model: '«待补：模型»', released: '2026-12-28',
-  lists: ['', '/new', '/vibe-coded-games'], onsite: true,
-  touch: [], // «待补：按试玩资料逐行登记»
+  id: 'blind-crest', name: 'Blind Crest', official: OFFICIAL, author: 'zavrenn', authorUrl: 'https://x.com/zavrenn', model: 'GPT-6.3 Astra', hub: '/gpt-6-3-astra-games', released: '2026-12-28',
+  lists: ['', '/new', '/gpt-6-3-astra-games', '/vibe-coded-games', '/best'], onsite: true,
+  // 模拟手机屏上直开官网试过的只有这几项，其余写「未确认」
+  touch: [
+    ['W ↑', same('GAS')],
+    ['S ↓', same('BRAKE')],
+    ['A D ← →', same('<span class="nowrap">‹ ›</span>')],
+    ['Q E', { en: 'Slide between <span class="nowrap">‹ and ›</span>', ja: '<span class="nowrap">‹ と ›</span> の間をスライド', zh: '在 <span class="nowrap">‹ 和 ›</span> 之间滑动' }],
+    ['Esc P', same('<span class="nowrap">Ⅱ</span>')],
+    ['R', 'unconfirmed'],
+    ['H', 'unconfirmed'],
+    ['← →', 'unconfirmed'],
+    ['Enter Space', same('QUICK RACE')],
+    ['M', 'unconfirmed'],
+    ['B', 'unconfirmed'],
+    ['V', 'unconfirmed'],
+    ['Esc', 'unconfirmed'],
+  ],
 };
 // 素材清单里要求署名的来源（仓库 public/licenses.txt），三语正文都要写到
 const CREDITS = [/Copernicus WorldDEM-30/, /OpenStreetMap/, /ODbL/, /Poly Haven/, /CC0/, /OpenAI/];
 const AI = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
+const PHONE_TIP = { en: 'On a phone, use the official site button and turn the screen sideways', ja: 'スマホでは「公式サイトで遊ぶ」から開き、横向きで', zh: '手机上请点「去官网玩」，横屏更好' };
 const PHONE_OK = /Phone OK|スマホOK/i;
 const ui = JSON.parse(readFileSync(join(site, 'gen/ui.json'), 'utf8')) as Record<string, Record<string, string>>;
 const row = rowOf(GAME.id);
@@ -43,14 +60,16 @@ test('Blind Crest 详情页：三语站内直玩官网、署名 zavrenn、写明
     assert.deepEqual([c.g.source_url, c.g.source_text], [REPO, ui[l]!.source_code!.replace('{l}', 'MIT')], path);
     assert.ok(meta.title.length <= 60, `${path} 标题 ${meta.title.length} 字，不超过 60`);
     assert.ok(meta.description.length <= 160, `${path} 描述 ${meta.description.length} 字，不超过 160`);
-    for (const [where, text] of Object.entries({ 标题: meta.title, 描述: meta.description, 正文: `${c.lead} ${body}` })) assert.ok(text.includes(GAME.name), `${path} 的${where}要有 ${GAME.name}`);
+    for (const [where, text] of Object.entries({ 标题: meta.title, 描述: meta.description, 正文: `${c.lead} ${body}` })) for (const name of [GAME.name, GAME.model]) assert.ok(text.includes(name), `${path} 的${where}要有 ${name}`);
+    assert.equal(c.crumb?.href, `${prefix}${GAME.hub}`, path);
+    assert.ok(c.embed_note.includes(PHONE_TIP[l]), `${path}：播放区说明要提示手机去官网玩、横屏（本页窄框里菜单会重叠、没有触屏按钮）`);
     const all = [meta.title, meta.description, c.lead, c.embed_note, body].join('\n');
     assert.match(body, AI[l], `${path} 正文要写明是 AI 试玩`);
     assert.doesNotMatch(all, HUMAN, `${path}：试玩是 AI 做的，不能写人工实测`);
     assert.doesNotMatch(body, /<iframe/i, `${path}：正文不手写 iframe`);
     assert.doesNotMatch(meta.title, /official|公式|官方|官网/i, `${path} 的标题不能写得像官方页面`);
     if (row.mobile !== 'yes') assert.doesNotMatch(all, PHONE_OK, `${path}：mobile=${row.mobile}，不能写 Phone OK / スマホOK`);
-    assert.deepEqual(touchColumn(body), GAME.touch, `${path} 操作表的触屏列：只写实测到的，改了先改本文件的登记`);
+    assert.deepEqual(touchColumn(body), (GAME.touch as TouchRow[]).map(([k, cell]) => [k, cell === 'unconfirmed' ? UNCONFIRMED[l] : cell[l]]), `${path} 操作表的触屏列：只写实测到的，改了先改本文件的登记`);
   }
 });
 
@@ -66,8 +85,8 @@ test('Blind Crest 署名和许可：三语正文写 MIT、链到仓库和 licens
 test('Blind Crest 卡片：英日首页、新收录、Vibe coded 第 1 页都有，链站内详情页，带「站内直玩」小标，手机小标只在 mobile=yes 时出', () => checkCards(GAME));
 
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
-// 装上引擎的游戏模块再渲染，播放器地址才会按 game_id 填进去（线上就是这样）
-const rendered = engineAvailable ? await (async () => { await import(pathToFileURL(join(engineDir, 'src/types/game/index.ts')).href); return renderSite(site); })() : undefined;
+// 装上引擎的游戏模块再渲染，播放器地址才会按 game_id 填进去（线上就是这样）；要先普通渲染一次，引擎的模块解析才装好
+const rendered = engineAvailable ? await (async () => { await renderSite(site); await import(pathToFileURL(join(engineDir, 'src/types/game/index.ts')).href); return renderSite(site); })() : undefined;
 test('Blind Crest 卡片：三语列表和英日筛选索引里显示的模型一致', { skip }, () => checkModels(GAME, rendered!.html));
 test('Blind Crest 渲染后：只有一个播放器、没有手写 iframe；标题下是去官网的实心按钮；封面真实宽高；出站链接都是新标签、noopener noreferrer；英日互相 hreflang 加 x-default', { skip }, () => {
   const cover = JSON.parse(readFileSync(join(site, 'gen/covers.json'), 'utf8'))[GAME.id] as { src: string; w: number; h: number };

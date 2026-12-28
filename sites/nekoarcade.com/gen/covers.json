@@ -594,5 +594,14 @@
     "h": 552,
     "card_w": 696,
     "card_h": 552
+  },
+  "blind-crest": {
+    "src": "/_a/cover-blind-crest.5b97592ff6.jpg",
+    "from": "我们 2026-12-28 试玩的截图（关掉了比赛信息，不是作者的封面图）",
+    "card": "/_a/card-blind-crest.3fbdc260e0.jpg",
+    "w": 1200,
+    "h": 675,
+    "card_w": 756,
+    "card_h": 600
   }
 }

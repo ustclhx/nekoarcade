@@ -195,6 +195,26 @@
       "Bee Positive"
     ]
   },
+  "/games/blind-crest": {
+    "title": [
+      "Blind Crest Game: 3D Motorcycle Race Made with GPT-6.3 Astra"
+    ],
+    "description": [
+      "Blind Crest is zavrenn's 3D motorcycle racing browser game made with GPT-6.3 Astra. Play it here: ten Isle of Man races, controls, phone play and our AI review."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/blind-crest"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/blind-crest",
+      "ja https://nekoarcade.com/ja/games/blind-crest",
+      "x-default https://nekoarcade.com/games/blind-crest"
+    ],
+    "h1": [
+      "Blind Crest"
+    ]
+  },
   "/games/by-the-way": {
     "title": [
       "By the way.: Ten 16×16 One-Button Minigames in Browser"
@@ -1929,6 +1949,26 @@
       "Bee Positive ─ ミツバチの花粉配達ゲーム"
     ]
   },
+  "/ja/games/blind-crest": {
+    "title": [
+      "Blind Crest｜GPT-6.3 Astra製の3Dバイクレースゲーム - Neko Arcade"
+    ],
+    "description": [
+      "Blind Crestは、zavrennさんがGPT-6.3 Astraで作った3Dバイクレースのブラウザゲーム。マン島のコースを走る10レースの一覧、操作方法、スマホ対応、AIによる試遊レビューをまとめました。このページで遊べます。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/blind-crest"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/blind-crest",
+      "ja https://nekoarcade.com/ja/games/blind-crest",
+      "x-default https://nekoarcade.com/games/blind-crest"
+    ],
+    "h1": [
+      "Blind Crest"
+    ]
+  },
   "/ja/games/by-the-way": {
     "title": [
       "By the way.｜16×16極小ワンボタンミニゲーム集 - Neko Arcade"
@@ -3523,6 +3563,24 @@
       "新着AIゲーム"
     ]
   },
+  "/ja/new/page/4": {
+    "title": [
+      "新着AIゲーム – 4ページ目 - Neko Arcade"
+    ],
+    "description": [
+      "Neko Arcadeに追加した最新のAIゲーム一覧。起動できる作品だけを、新しい順に並べて載せています。 – 4ページ目"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/ja/new/page/4"
+    ],
+    "hreflang": [],
+    "h1": [
+      "新着AIゲーム"
+    ]
+  },
   "/ja/page/2": {
     "title": [
       "AIゲーム｜ブラウザで遊べるAI製ゲーム – 2ページ目 - Neko Arcade"
@@ -3553,6 +3611,24 @@
     ],
     "canonical": [
       "https://nekoarcade.com/ja/page/3"
+    ],
+    "hreflang": [],
+    "h1": [
+      "AIゲーム"
+    ]
+  },
+  "/ja/page/4": {
+    "title": [
+      "AIゲーム｜ブラウザで遊べるAI製ゲーム – 4ページ目 - Neko Arcade"
+    ],
+    "description": [
+      "Claudeなどで作られたAIゲームをブラウザで遊べるサイト。インストール不要・無料で、遊んだ作品だけ点をつけています。 – 4ページ目"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/ja/page/4"
     ],
     "hreflang": [],
     "h1": [
@@ -3695,6 +3771,24 @@
       "New AI Games"
     ]
   },
+  "/new/page/4": {
+    "title": [
+      "New AI Browser Games – Page 4 | Neko Arcade"
+    ],
+    "description": [
+      "Latest AI browser games added to Neko Arcade, newest first. Every game is checked to load. – Page 4"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/new/page/4"
+    ],
+    "hreflang": [],
+    "h1": [
+      "New AI Games"
+    ]
+  },
   "/page/2": {
     "title": [
       "Play AI Browser Games – Page 2 | Neko Arcade"
@@ -3725,6 +3819,24 @@
     ],
     "canonical": [
       "https://nekoarcade.com/page/3"
+    ],
+    "hreflang": [],
+    "h1": [
+      "AI Browser Games"
+    ]
+  },
+  "/page/4": {
+    "title": [
+      "Play AI Browser Games – Page 4 | Neko Arcade"
+    ],
+    "description": [
+      "Play AI browser games made with Claude and other models. Checked to load, scored only after we play. – Page 4"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/page/4"
     ],
     "hreflang": [],
     "h1": [
@@ -3989,6 +4101,24 @@
     "hreflang": [],
     "h1": [
       "Bee Positive（小蜜蜂送花粉）"
+    ]
+  },
+  "/zh/games/blind-crest": {
+    "title": [
+      "Blind Crest：用 GPT-6.3 Astra 做的 3D 摩托公路赛网页游戏 - Neko Arcade"
+    ],
+    "description": [
+      "Blind Crest 是 zavrenn 用 GPT-6.3 Astra 做的 3D 摩托公路赛网页游戏，本页就能玩。这里有曼岛赛道的 10 场比赛、操作对照、手机能不能玩和 AI 试玩评测。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/blind-crest"
+    ],
+    "hreflang": [],
+    "h1": [
+      "Blind Crest"
     ]
   },
   "/zh/games/by-the-way": {
@@ -5503,6 +5633,24 @@
       "新收录的 AI 游戏"
     ]
   },
+  "/zh/new/page/4": {
+    "title": [
+      "新收录的 AI 游戏 – 第 4 页 - Neko Arcade"
+    ],
+    "description": [
+      "Neko Arcade 最新收录的 AI 网页游戏，按收录时间从新到旧排，每款都确认能打开才放上来。 – 第 4 页"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/new/page/4"
+    ],
+    "hreflang": [],
+    "h1": [
+      "新收录的 AI 游戏"
+    ]
+  },
   "/zh/page/2": {
     "title": [
       "AI 网页游戏 – 第 2 页 - Neko Arcade"
@@ -5533,6 +5681,24 @@
     ],
     "canonical": [
       "https://nekoarcade.com/zh/page/3"
+    ],
+    "hreflang": [],
+    "h1": [
+      "AI 网页游戏"
+    ]
+  },
+  "/zh/page/4": {
+    "title": [
+      "AI 网页游戏 – 第 4 页 - Neko Arcade"
+    ],
+    "description": [
+      "在浏览器里直接玩 Claude 等 AI 做的网页游戏，免费、不用下载。我们玩过的游戏才打分，没玩过的只放介绍。 – 第 4 页"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/page/4"
     ],
     "hreflang": [],
     "h1": [

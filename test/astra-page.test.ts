@@ -58,7 +58,7 @@ test('三语 Astra 页都生成：英日进站点地图、互相 hreflang，中�
 });
 
 // 事项 436：正文最后补一节 Astra Worlds 72 小时挑战赛（英日，中文页不加）。主人只批准加这一节：
-// 标题、描述、H1、导语、列表名、FAQ、原有正文和卡片列表都和 test/fixtures/astra-page-436.json（改动前 main 291fc9e）一致
+// 标题、描述、H1、导语、列表名、FAQ、原有正文都和 test/fixtures/astra-page-436.json（改动前 main 291fc9e）一致，卡片只多 Blind Crest 一张
 const CHALLENGE = 'https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068';
 test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区原帖和站内详情页；页面其余部分一字不改；中文页没有这一节', () => {
   const pages = join(site, 'pages');
@@ -68,13 +68,18 @@ test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区
     const { meta, body } = parsePage(read(join(pages, pageFile(path)))) as { meta: Record<string, any>; body: string };
     const { h1, lead, grid_label, faq, cards } = meta.content;
     assert.deepEqual({ title: meta.title, description: meta.description, h1, lead, grid_label, faq }, { title: want.title, description: want.description, h1: want.h1, lead: want.lead, grid_label: want.grid_label, faq: want.faq }, `${path}：主人不许改标题、描述、H1、导语、列表名、FAQ`);
-    assert.deepEqual((cards as Card[]).map((c) => c.href), want.cards, `${path}：卡片列表不动`);
+    const mine = `${path.slice(0, -PATH.length)}/games/blind-crest`;
+    assert.deepEqual((cards as Card[]).map((c) => c.href).filter((h) => h !== mine), want.cards, `${path}：原有卡片和顺序不动`);
+    assert.equal(cards.length, want.cards.length + 1, `${path}：只多 Blind Crest 一张`);
     assert.ok(body.trim().startsWith(`${want.body}\n\n## `), `${path}：原有正文一字不改，新的一节接在后面`);
     const added = body.trim().slice(want.body.length);
     assert.deepEqual(added.match(/^## .+$/gm)?.length, 1, `${path}：只加一节`);
     assert.match(added, /^\s*## .*Astra Worlds/, path);
     assert.ok(added.includes(`<a href="${CHALLENGE}" target="_blank" rel="noopener noreferrer">`), `${path}：要链到 OpenAI 社区原帖`);
     const prefix = path.slice(0, -PATH.length);
+    // 参赛与否以官方画廊为准（2026-12-28 查过全部 980 个过审作品）：站内只有这两款；Blind Crest 没参赛，不许写进这一节
+    for (const id of ['world-51f1ee380c06b9ecf310cb5c90355818aec8adf8', 'world-3175669b1a02232e0113aa7f080a1e5bdc2760ff']) assert.ok(added.includes(`https://gpt-6-3-astra-worlds.openai.chatgpt.site/projects/${id}`), `${path}：要链到官方画廊的 ${id}`);
+    assert.doesNotMatch(added, /Blind Crest/i, path);
     const inner = [...added.matchAll(/\]\((\/[^)]*)\)/g)].map((m) => m[1]!);
     assert.ok(inner.length > 0, `${path}：要有站内收录作品的索引`);
     for (const u of inner) {
