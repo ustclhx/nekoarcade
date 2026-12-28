@@ -75,15 +75,64 @@ const SECTION = {
   '/gpt-6-3-astra-games': { h2: 'The Astra Worlds 72-hour challenge', link: 'gallery entry', item: (n: string) => `${n} (gallery entry)` },
   '/ja/gpt-6-3-astra-games': { h2: 'Astra Worlds 72時間チャレンジ', link: '公式ギャラリー', item: (n: string) => `${n}（公式ギャラリー）` },
 };
-// 正文里看得见的挑战赛一节：标题写了这场挑战赛，或有链接指向社区原帖、挑战赛官网。注释和藏起来的内容不算
-function challengeSigns(html: string): string[] {
-  const d = new JSDOM(html).window.document;
-  d.querySelectorAll('[hidden], script, style, template').forEach((e) => e.remove());
-  const heads = [...d.querySelectorAll('h1, h2, h3, h4, h5, h6')].map((h) => h.textContent!.trim()).filter((t) => /astra\s*worlds|72\s*小时.*挑战/i.test(t));
-  const links = [...d.querySelectorAll('a[href]')].map((x) => x.getAttribute('href')!).filter((u) => [CHALLENGE, WORLDS].some((w) => u.toLowerCase().startsWith(w)));
-  return [...heads, ...links];
+// 把正文放进带站点样式的网页，只取看得见的内容：元素自己或上级带 hidden、display:none、visibility:hidden、opacity:0 的都不算，注释也不算
+const css = read(join(site, 'theme/style.css'));
+function visibleParts(body: string) {
+  const { window } = new JSDOM(`<style>${css}</style><main class="prose">${marked.parse(body, { async: false })}</main>`);
+  const main = window.document.querySelector('main')!;
+  const shown = (e: Element) => {
+    if (window.getComputedStyle(e).visibility !== 'visible') return false; // visibility 会继承，下级可以改回可见
+    for (let p: Element | null = e; p; p = p.parentElement) { const c = window.getComputedStyle(p); if (c.display === 'none' || c.opacity === '0') return false; }
+    return true;
+  };
+  const textOf = (root: Element) => {
+    const walk = window.document.createTreeWalker(root, 4 /* 文字 */);
+    let out = '';
+    while (walk.nextNode()) if (shown(walk.currentNode.parentElement!)) out += walk.currentNode.nodeValue;
+    return out.replace(/\s+/g, ' ').trim();
+  };
+  return {
+    text: textOf(main),
+    heads: [...main.querySelectorAll('h1, h2, h3, h4, h5, h6')].map(textOf).filter(Boolean),
+    links: [...main.querySelectorAll('a[href]')].filter(shown).map((a) => a.getAttribute('href')!),
+  };
 }
-test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区原帖和站内详情页；页面其余部分一字不改；中文页没有这一节', () => {
+// 中文专题两条：不加挑战赛一节（标题写了这场挑战赛，或链到社区原帖、挑战赛官网）；看得见的正文和审定的一致
+const zhBody = (JSON.parse(read(join(import.meta.dirname, 'fixtures/astra-page-zh-436.json'))) as { body: string }).body;
+function zhErrors(body: string): string[] {
+  const { text, heads, links } = visibleParts(body), want = visibleParts(zhBody), errors: string[] = [];
+  const signs = [...heads.filter((t) => /astra\s*worlds|72\s*小时.*挑战/i.test(t)), ...links.filter((u) => [CHALLENGE, WORLDS].some((w) => u.toLowerCase().startsWith(w)))];
+  if (signs.length) errors.push(`挑战赛一节只加在英日页，中文页不加：${signs.join('、')}`);
+  if (text !== want.text || links.join('\n') !== want.links.join('\n')) errors.push('正文和审定的不一致：参赛、获奖先到官方画廊核实，再同时改 gen/src/zh 和 test/fixtures/astra-page-zh-436.json');
+  return errors;
+}
+test('中文 Astra 专题：没有挑战赛一节，看得见的正文和审定的一致', () => {
+  assert.deepEqual(zhErrors(parsePage(read(join(site, 'pages', pageFile(`/zh${PATH}`)))).body), [], `/zh${PATH}`);
+});
+test('中文 Astra 专题的检查：藏起来的内容和注释不误拦；加一节、加链接、普通段落写获奖都报错', () => {
+  const part = `<h2>Astra Worlds 72 小时挑战赛</h2><p><a href="${WORLDS}/gallery">官方画廊</a></p>`;
+  for (const [name, extra] of Object.entries({
+    注释: '<!-- ## Astra Worlds -->',
+    '带 hidden 属性': '<h2 hidden>Astra Worlds 72 小时挑战赛</h2>',
+    '上级带 hidden 属性': `<div hidden>${part}</div>`,
+    'display:none 容器': `<div style="display:none"><section>${part}</section></div>`,
+    'visibility:hidden 容器': `<div style="visibility:hidden">${part}</div>`,
+    'opacity:0 容器': `<div style="opacity:0">${part}</div>`,
+    '站点样式里 display:none 的类': `<div class="loader">${part}</div>`,
+  })) assert.deepEqual(zhErrors(`${zhBody}\n\n${extra}\n`), [], `${name}：不该拦`);
+  const section = /挑战赛一节只加在英日页/, text = /正文和审定的不一致/;
+  for (const [extra, ...want] of [
+    ['## astra worlds 挑战\n\nBlind Crest 获奖。', section, text],
+    [`[画廊](${WORLDS.toUpperCase()}/gallery)`, section, text],
+    [`<div style="visibility:hidden"><div style="visibility:visible">${part}</div></div>`, section, text],
+    ['Blind Crest 赢得了 astra worlds', text],
+  ] as [string, ...RegExp[]][]) {
+    const errors = zhErrors(`${zhBody}\n\n${extra}\n`);
+    assert.equal(errors.length, want.length, extra);
+    want.forEach((w, k) => assert.match(errors[k]!, w, extra));
+  }
+});
+test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区原帖和站内详情页；页面其余部分一字不改', () => {
   const pages = join(site, 'pages');
   const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/astra-page-436.json'))) as Record<string, { title: string; description: string; h1: string; lead: string; grid_label: string; faq: unknown; cards: string[]; body: string; challenge: string }>;
   const released = new Set((JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[]).flatMap((b) => b.ids));
@@ -99,7 +148,6 @@ test('Astra 页英日正文最后有 Astra Worlds 挑战赛一节，链到社区
     assert.doesNotMatch(want.challenge, /Blind Crest/i, `${path}：Blind Crest 没有参赛`);
     for (const e of ENTRIES) if (e.detail) assert.ok(released.has(e.detail.slice('/games/'.length)), `${e.detail}：只链已放开收录的详情页`);
   }
-  assert.deepEqual(challengeSigns(marked.parse(parsePage(read(join(pages, pageFile(`/zh${PATH}`)))).body, { async: false })), [], `/zh${PATH}：挑战赛一节只加在英日页，中文页不加`);
 });
 
 test('Astra 页渲染后的挑战赛一节：参赛条目正好是 SHUTO / EDENFALL 和 BLACK RAIN | Requiem，全部链接和名单一致', { skip: engineAvailable ? false : `找不到引擎代码 ${engineDir}` }, async () => {
