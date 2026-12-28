@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { test } from 'node:test';
 import { JSDOM } from 'jsdom';
+import { marked } from 'marked';
 import { engineAvailable, engineDir, renderSite, seoOf } from '../sites/nekoarcade.com/gen/render.ts';
 import { HUMAN } from './claims.ts';
 import { checkCards, checkModels, LANGS, page, rowOf, sectionOf, site, touchColumn, UNCONFIRMED, type Game, type TouchRow } from './outlink-page.ts';
@@ -90,22 +91,25 @@ test('Blind Crest 署名和许可：三语正文写 MIT、链到作者、仓库�
   }
 });
 
+function checkCredits(l: keyof typeof LANGS, path: string, html: string) {
+  const { text, links } = sectionOf(html, CREDITS_H2[l]);
+  const fix = `照仓库 public/licenses.txt 补进 gen/reviews/${GAME.id}.json 的「${CREDITS_H2[l]}」一节（别处提到不算）`;
+  assert.ok(text.includes(COPERNICUS), `${path} 署名区缺完整的 Copernicus 版权行：${fix}`);
+  assert.ok(text.includes('OpenAI Sound'), `${path} 署名区缺 OpenAI Sound：${fix}`);
+  for (const [name, href] of CREDIT_LINKS) assert.ok(links.some((a) => a[0] === name && a[1] === href), `${path} 署名区缺「${name}」→ ${href}：${fix}`);
+}
+// 自动检查环境没有引擎，先把正文转成网页核对一遍；装了引擎再核对最终网页
+test('Blind Crest 署名区：三语都有完整的 Copernicus 版权行、© OpenStreetMap contributors 和 ODbL 1.0 链接，以及 Poly Haven、CC0、OpenAI Sound、licenses.txt', () => {
+  for (const [l, prefix] of langs) { const path = `${prefix}/games/${GAME.id}`; checkCredits(l, path, marked.parse(page(path).body, { async: false })); }
+});
+
 test('Blind Crest 卡片：英日首页、新收录、Vibe coded 第 1 页都有，链站内详情页，带「站内直玩」小标，手机小标只在 mobile=yes 时出', () => checkCards(GAME));
 
 const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把 ustclhx/GeFeiSites 克隆到本仓库同级目录 ../GeFeiSites（或设 GEFEISITES_ENGINE）再跑`;
 // 装上引擎的游戏模块再渲染，播放器地址才会按 game_id 填进去（线上就是这样）；要先普通渲染一次，引擎的模块解析才装好
 const rendered = engineAvailable ? await (async () => { await renderSite(site); await import(pathToFileURL(join(engineDir, 'src/types/game/index.ts')).href); return renderSite(site); })() : undefined;
 test('Blind Crest 卡片：三语列表和英日筛选索引里显示的模型一致', { skip }, () => checkModels(GAME, rendered!.html));
-test('Blind Crest 渲染后的署名区：三语都有完整的 Copernicus 版权行、© OpenStreetMap contributors 和 ODbL 1.0 链接，以及 Poly Haven、CC0、OpenAI Sound、licenses.txt', { skip }, () => {
-  for (const [l, prefix] of langs) {
-    const path = `${prefix}/games/${GAME.id}`;
-    const { text, links } = sectionOf(rendered!.html.get(path)!, CREDITS_H2[l]);
-    const fix = `照仓库 public/licenses.txt 补进 gen/reviews/${GAME.id}.json 的「${CREDITS_H2[l]}」一节（别处提到不算）`;
-    assert.ok(text.includes(COPERNICUS), `${path} 署名区缺完整的 Copernicus 版权行：${fix}`);
-    assert.ok(text.includes('OpenAI Sound'), `${path} 署名区缺 OpenAI Sound：${fix}`);
-    for (const [name, href] of CREDIT_LINKS) assert.ok(links.some((a) => a[0] === name && a[1] === href), `${path} 署名区缺「${name}」→ ${href}：${fix}`);
-  }
-});
+test('Blind Crest 引擎渲染后的署名区：和上面同一套核对', { skip }, () => { for (const [l, prefix] of langs) checkCredits(l, `${prefix}/games/${GAME.id}`, rendered!.html.get(`${prefix}/games/${GAME.id}`)!); });
 test('Blind Crest 渲染后：只有一个播放器、没有手写 iframe；标题下是去官网的实心按钮；封面真实宽高；出站链接都是新标签、noopener noreferrer；英日互相 hreflang 加 x-default', { skip }, () => {
   const cover = JSON.parse(readFileSync(join(site, 'gen/covers.json'), 'utf8'))[GAME.id] as { src: string; w: number; h: number };
   for (const [l, prefix] of langs) {
