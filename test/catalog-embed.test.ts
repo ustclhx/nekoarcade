@@ -93,6 +93,23 @@ for (const f of files) {
   });
 }
 
+// 站内玩多一款，这两页的统计数字就过时（事项 364、436 都要跟着改）
+test('评分说明页和版权页三语写的站内玩数量（合计、itch.io、官网）和 games.json 一致', () => {
+  const site = join(import.meta.dirname, '../sites/nekoarcade.com');
+  const urls = (JSON.parse(readFileSync(join(site, 'games/games.json'), 'utf8')) as { iframe_url: string }[]).map((g) => g.iframe_url);
+  const itch = urls.filter((u) => u.startsWith('https://itch.io/embed-upload/')).length, own = urls.length - itch;
+  const word = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][own] ?? String(own);
+  const want: Record<string, RegExp[]> = {
+    en: [new RegExp(`\\bfor ${urls.length} games\\b`, 'i'), new RegExp(`\\b${itch} (itch\\.io )?uploads\\b`), new RegExp(`\\b${word} (games?['’]s? official sites?|official game sites?)`)],
+    ja: [new RegExp(`(?<!\\d)${urls.length}作品`), new RegExp(`アップロード${itch}作品`), new RegExp(`公式サイト${own}作品`)],
+    zh: [new RegExp(`有 ${urls.length} 款`), new RegExp(`(?<!\\d)${itch} 款(是)? itch\\.io`), new RegExp(`(?<!\\d)${own} 款(是)?游戏官网`)],
+  };
+  for (const [l, res] of Object.entries(want)) for (const p of ['how-we-rate', 'copyright']) {
+    const text = readFileSync(join(site, `gen/src/${l}/${p}.md`), 'utf8');
+    for (const re of res) assert.match(text, re, `gen/src/${l}/${p}.md 的站内玩数量过时了：现在共 ${urls.length} 款，itch.io ${itch} 款，官网 ${own} 款`);
+  }
+});
+
 test('允许站内嵌入的官方地址名单：每条有主人批准原文和响应头实测，不能是 Spawn 或 swingverse.app，一款只登记一次', () => {
   const ids = new Set<string>();
   for (const f of frameUrls) {
