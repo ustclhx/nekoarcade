@@ -32,6 +32,7 @@ const MADE_H2 = { en: 'How Dice Party Royale was made', ja: 'Dice Party Royale�
 const TOOLS = ['Claude Code', 'ChatGPT', 'Google Gemini', 'FastWan2.2', 'ElevenLabs'];
 const AI = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
 const NO_LOGIN_ADS = { en: /no sign-in and no ads/, ja: /ログイン(不要で、|も)広告も/, zh: /不用登录，也没有广告/ };
+const PHONE_TIP = { en: 'On a phone, tap "Play on Official Site"', ja: 'スマホでは「公式サイトで遊ぶ」から開くと', zh: '手机上请点「去官网玩」' };
 const ui = JSON.parse(readFileSync(join(site, 'gen/ui.json'), 'utf8')) as Record<string, Record<string, string>>;
 const row = rowOf(GAME.id);
 const game = () => (JSON.parse(readFileSync(join(site, 'games/games.json'), 'utf8')) as { id?: string; title: string; iframe_url: string }[]).filter((g) => g.title === row.title);
@@ -56,6 +57,7 @@ test('Dice Party Royale 详情页：三语站内直玩作者的嵌入版、署�
     const all = [meta.title, meta.description, c.lead, c.embed_note, body].join('\n');
     assert.match(body, AI[l], `${path} 正文要写明是 AI 试玩`);
     assert.match(c.lead, NO_LOGIN_ADS[l], `${path} 简介要说明本页的版本没有登录和广告`);
+    assert.ok(c.lead.includes(PHONE_TIP[l]), `${path}：简介（在 Play 按钮上面）要提示手机去官网玩（390 宽时本页的框只有 358×224，游戏缩到约 160 像素宽，点不准）`);
     assert.doesNotMatch(all, HUMAN, `${path}：试玩是 AI 做的，不能写人工实测`);
     assert.doesNotMatch(body, /<iframe|utm_/i, `${path}：正文不手写 iframe，链接不带 utm`);
     assert.doesNotMatch(all, /\bMIT\b|open[- ]source game|オープンソースのゲーム|开源游戏/i, `${path}：没有公开源码，不能写成开源`);

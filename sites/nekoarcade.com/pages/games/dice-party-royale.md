@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "Dice Party Royale",
-    "lead": "Dice Party Royale is a free online Ludo game for two to four players. Race your pawns home against other people, computer players or friends sharing your screen. This version has no sign-in and no ads.",
+    "lead": "Dice Party Royale is a free online Ludo game for two to four players. Race your pawns home against other people, computer players or friends sharing your screen. This version has no sign-in and no ads. On a phone, tap \"Play on Official Site\" for a bigger board.",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -319,11 +319,11 @@ We played a two-player Bolt match at an online Free Table. Nobody joined in the 
 
 ## Classic, Rush and Bolt
 
-| Mode | How it works | Players | Match length |
-| --- | --- | --- | --- |
-| Classic | Bring all four pawns home first. A 6 brings a pawn out, and one pawn starts on the board. | 2–4 | About 11–30 min |
-| Rush | A smaller board with every pawn in play. Each capture scores a point, and the most points wins. | 1 vs 1 or 2 vs 2 | 7 min |
-| Bolt | Bring two pawns home first. A 1 or a 6 brings a pawn out. | 2–4 | About 5–12 min |
+| Mode | How it works | Players and time |
+| --- | --- | --- |
+| Classic | Bring all four pawns home first. A 6 brings a pawn out, and one pawn starts on the board. | 2–4 players, about 11–30 min |
+| Rush | A smaller board with every pawn in play. Each capture scores a point, and the most points wins. | 1 vs 1 or 2 vs 2, 7 min |
+| Bolt | Bring two pawns home first. A 1 or a 6 brings a pawn out. | 2–4 players, about 5–12 min |
 
 A few rules catch new players out. You need the exact number to bring a pawn home. A third six in a row doesn't count, and the turn passes on. If you step away, the computer plays for you until you return. The <a href="https://diceparty.eu/how-to-play/" target="_blank" rel="noopener noreferrer">official rules</a> cover all three modes, and they are our source for Classic and Rush, which we didn't play.
 
@@ -346,7 +346,9 @@ The mouse column comes from our desktop match and the touch column from a simula
 
 ## On phones
 
-Yes, it works on a phone. On a simulated 390-pixel touch screen, the game switched to its own upright layout with nothing cut off. We started an offline Bolt match, rolled a six with a tap and got a pawn out. This was a simulated screen, not a real phone.
+Yes, but not in the small frame on this page: there the whole board shrinks to under half the width of the screen. Tap "Play on Official Site" and choose "Play as guest" instead. You don't need an account.
+
+We opened the embed version on its own, filling a simulated 390-pixel touch screen. The game switched to its own upright layout with nothing cut off. We started an offline Bolt match, rolled a six with a tap and got a pawn out. This was a simulated screen, not a real phone.
 
 ## What could be better
 
