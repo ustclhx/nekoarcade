@@ -10,7 +10,7 @@
   }
 }
 ---
-We respect the rights of game authors. Neko Arcade does not host copies of games. It links to the author's page, and for 19 games shows the author's own version (17 itch.io uploads and two official game sites) inside our page with credit; those authors have not explicitly given permission, so we remove any of them the same day on request.
+We respect the rights of game authors. Neko Arcade does not host copies of games. It links to the author's page, and for 20 games shows the author's own version (17 itch.io uploads and three official game sites) inside our page with credit; apart from Dice Party Royale, whose submission to us says its creator allows embedding, those authors have not explicitly given permission, and we remove any of them the same day on request.
 
 ## Asking for removal
 

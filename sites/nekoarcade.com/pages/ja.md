@@ -172,18 +172,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "145本・ダウンロード不要",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall /ja/games/astra-arcade /ja/games/tordam /ja/games/blind-crest",
+      "count": "146本・ダウンロード不要",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall /ja/games/astra-arcade /ja/games/tordam /ja/games/blind-crest /ja/games/dice-party-royale",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "Blind Crest"
+        "title": "Dice Party Royale"
       },
       {
         "label": "新着",
-        "title": "TORDAM"
+        "title": "Blind Crest"
       },
       {
         "label": "最高評価",
@@ -891,6 +891,30 @@
         "save": "Highvaleをお気に入りに登録"
       },
       {
+        "no": "146",
+        "title": "Dice Party Royale",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+        "alt": "Dice Party Royaleのゲーム画面",
+        "cover_w": 794,
+        "cover_h": 630,
+        "href": "/ja/games/dice-party-royale",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "2～4人で遊べるオンラインのルドー。コマ2個の短期戦、7分間の点取り勝負、じっくり遊べる定番ルールの3モード。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "dice-party-royale",
+        "save": "Dice Party Royaleをお気に入りに登録"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -1411,27 +1435,6 @@
         },
         "id": "minimal-rogue",
         "save": "Minimal Rogueをお気に入りに登録"
-      },
-      {
-        "no": "56",
-        "title": "Shifter",
-        "author": "themanuelshift",
-        "model": "Claude Code + ElevenLabs",
-        "score": "",
-        "basis": "作者・プレイヤーの声より",
-        "cover": "/_a/cover-shifter.cb5c548663.png",
-        "alt": "Shifterのゲーム画面",
-        "href": "/ja/games/shifter",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "作者いわくおもちゃの重機で砂場を作り変える全19ステージで、コメント欄では作者自身の口で当てた効果音が大ウケ。",
-        "tags": {
-          "on": true,
-          "play": "サイト内"
-        },
-        "id": "shifter",
-        "save": "Shifterをお気に入りに登録"
       }
     ],
     "pagination": {

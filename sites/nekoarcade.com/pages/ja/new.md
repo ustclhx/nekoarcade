@@ -132,6 +132,30 @@
     "tab": "new",
     "cards": [
       {
+        "no": "146",
+        "title": "Dice Party Royale",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+        "alt": "Dice Party Royaleのゲーム画面",
+        "cover_w": 794,
+        "cover_h": 630,
+        "href": "/ja/games/dice-party-royale",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "2～4人で遊べるオンラインのルドー。コマ2個の短期戦、7分間の点取り勝負、じっくり遊べる定番ルールの3モード。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "dice-party-royale",
+        "save": "Dice Party Royaleをお気に入りに登録"
+      },
+      {
         "no": "145",
         "title": "Blind Crest",
         "author": "zavrenn",
@@ -1045,29 +1069,6 @@
         },
         "id": "skybird",
         "save": "SKYBIRDをお気に入りに登録"
-      },
-      {
-        "no": "107",
-        "title": "Coat on the Door",
-        "author": "CocolitoCollective",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-coat-on-the-door.97060af5bf.png",
-        "alt": "Coat on the Doorのゲーム画面",
-        "href": "/ja/games/coat-on-the-door",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "霧に沈んだ3時の寝室で手回し懐中電灯の光を当てて巨大な影を元の服へ戻す一人称ホラーで、3時21分時点でコートを1体戻せていましたが残る4体に囲まれました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "coat-on-the-door",
-        "save": "Coat on the Doorをお気に入りに登録"
       },
       {
         "no": "104",

@@ -467,6 +467,23 @@
         "blurb": "把真实睡眠四阶段做成像素风数羊增量游戏，我们在牧场剪羊毛、赶走捣蛋大猫 Bigio，并看着小羊在深睡期一只只跳过栅栏。"
       },
       {
+        "no": "146",
+        "title": "Dice Party Royale",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+        "alt": "Dice Party Royale 游戏画面",
+        "cover_w": 794,
+        "cover_h": 630,
+        "href": "/zh/games/dice-party-royale",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "2～4 人的网页飞行棋。可以来一局两枚棋子的快棋，抢 7 分钟积分，也可以慢慢下完整的一盘。"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -870,21 +887,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "作者用 Claude 在约 3 小时内搭出的俯视角像素机甲肉鸽射击，首局我们带着霰弹枪僚机出击废道公路，第二局换乘这台机体转战海上关卡。"
-      },
-      {
-        "no": "120",
-        "title": "Lucidity",
-        "author": "Toas-Tuh",
-        "model": "Claude / ChatGPT",
-        "score": "3.4",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
-        "alt": "Lucidity 游戏画面",
-        "href": "/zh/games/lucidity",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "从青草祭坛穿过六座无缝透明石拱门进入六个梦境的第一人称 3D 跳台游戏，我们无缝走入糖果天空与巨人图书馆，实测了浮空云台、弹跳垫和存档点。"
       }
     ],
     "pagination": {

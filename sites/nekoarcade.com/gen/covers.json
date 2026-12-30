@@ -603,5 +603,14 @@
     "h": 675,
     "card_w": 756,
     "card_h": 600
+  },
+  "dice-party-royale": {
+    "src": "/_a/cover-dice-party-royale.b1a7ceecc1.jpg",
+    "from": "https://diceparty.eu/a/og-b1a7ceecc1.jpg",
+    "card": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+    "w": 1200,
+    "h": 630,
+    "card_w": 794,
+    "card_h": 630
   }
 }

@@ -11,6 +11,16 @@
       "url": "https://blind-crest.zavrenn.workers.dev/",
       "approved": "主人批准事项 436：Blind Crest 站内直玩（2026-12-28）",
       "checked": "2026-12-28 curl -sIL https://blind-crest.zavrenn.workers.dev/ ：HTTP/2 200，响应头没有 X-Frame-Options，也没有 Content-Security-Policy frame-ancestors"
+    },
+    {
+      "id": "dice-party-royale",
+      "url": "https://diceparty.eu/embed/?lang=en",
+      "approved": "主人批准事项 TBD：Dice Party Royale 站内直玩（2026-12-31）",
+      "checked": "2026-12-31 curl -sIL https://diceparty.eu/embed/?lang=en ：HTTP/2 200，没有 X-Frame-Options，CSP frame-ancestors https: http://localhost:* http://127.0.0.1:*",
+      "author_consent": {
+        "quote": "Embed: creator allows embedding (https://diceparty.eu/embed/?lang=en&utm_campaign=w_neko)",
+        "source": "本站 /submit 投稿，2026-12-31"
+      }
     }
   ]
 }

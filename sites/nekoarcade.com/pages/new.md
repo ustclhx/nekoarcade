@@ -132,6 +132,30 @@
     "tab": "new",
     "cards": [
       {
+        "no": "146",
+        "title": "Dice Party Royale",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "Played & rated",
+        "cover": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+        "alt": "Screenshot of Dice Party Royale",
+        "cover_w": 794,
+        "cover_h": 630,
+        "href": "/games/dice-party-royale",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "A bright online Ludo game for two to four players. Play a quick two-pawn match, race for points or settle in for the full board.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        },
+        "id": "dice-party-royale",
+        "save": "Save Dice Party Royale"
+      },
+      {
         "no": "145",
         "title": "Blind Crest",
         "author": "zavrenn",
@@ -1045,29 +1069,6 @@
         },
         "id": "skybird",
         "save": "Save SKYBIRD"
-      },
-      {
-        "no": "107",
-        "title": "Coat on the Door",
-        "author": "CocolitoCollective",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-coat-on-the-door.97060af5bf.png",
-        "alt": "Screenshot of Coat on the Door",
-        "href": "/games/coat-on-the-door",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "First-person foggy-bedroom horror where a wind-up torch shrinks looming coats back into clothes; by 3:21 we had put one coat back before four remaining shapes ended the run.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "coat-on-the-door",
-        "save": "Save Coat on the Door"
       },
       {
         "no": "104",

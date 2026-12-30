@@ -680,6 +680,30 @@
         "save": "Save Wool done! (a counting sheep game)"
       },
       {
+        "no": "146",
+        "title": "Dice Party Royale",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "Played & rated",
+        "cover": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+        "alt": "Screenshot of Dice Party Royale",
+        "cover_w": 794,
+        "cover_h": 630,
+        "href": "/games/dice-party-royale",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "A bright online Ludo game for two to four players. Play a quick two-pawn match, race for points or settle in for the full board.",
+        "tags": {
+          "on": true,
+          "play": "On-site",
+          "phone": "Phone OK"
+        },
+        "id": "dice-party-royale",
+        "save": "Save Dice Party Royale"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -1293,29 +1317,6 @@
         },
         "id": "echo-noein-battlefront",
         "save": "Save ECHO NOEIN: 残響戦線"
-      },
-      {
-        "no": "120",
-        "title": "Lucidity",
-        "author": "Toas-Tuh",
-        "model": "Claude / ChatGPT",
-        "score": "3.4",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
-        "alt": "Screenshot of Lucidity",
-        "href": "/games/lucidity",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "First-person 3D dream-portal platformer with six see-through stone arches in a grassy hub; we crossed seamlessly into The Candy Sky and The Giant's Library to test cloud pads and checkpoints.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "lucidity",
-        "save": "Save Lucidity"
       }
     ],
     "pagination": {

@@ -562,5 +562,17 @@
     "description": "TORDAMは、HiggsfieldがClaude Opus 5.6で作った無料の3対3ブラウザFPS（PC専用）。招待なしでの始め方、3人のヒーロー、操作方法、AIによる試遊レビューをまとめました。",
     "h1": "TORDAM",
     "canonical": "https://nekoarcade.com/ja/games/tordam"
+  },
+  "/games/blind-crest": {
+    "title": "Blind Crest Game: Motorcycle Racing Made with GPT-6.3 Astra",
+    "description": "Blind Crest is zavrenn's 3D motorcycle racing browser game made with GPT-6.3 Astra. Play it here: ten Isle of Man races, controls, phone play and our AI review.",
+    "h1": "Blind Crest",
+    "canonical": "https://nekoarcade.com/games/blind-crest"
+  },
+  "/ja/games/blind-crest": {
+    "title": "Blind Crest｜GPT-6.3 Astra製の3Dバイクレースゲーム - Neko Arcade",
+    "description": "Blind Crestは、zavrennさんがGPT-6.3 Astraで作った3Dバイクレースのブラウザゲーム。マン島のコースを走る10レースの一覧、操作方法、スマホ対応、AIによる試遊レビューをまとめました。このページで遊べます。",
+    "h1": "Blind Crest",
+    "canonical": "https://nekoarcade.com/ja/games/blind-crest"
   }
 }
