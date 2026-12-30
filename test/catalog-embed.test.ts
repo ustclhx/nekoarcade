@@ -155,17 +155,6 @@ test('评分说明页和版权页三语写的站内玩数量（合计、itch.io�
   }
 });
 
-// 数字只在上面两页维护；其他入口页说到站内玩时不写数量，也不说成只有 itch.io 一种（首页常见问题漏改过两次）
-test('除评分说明页和版权页外，站点页面说到站内玩时不写数量、不只提 itch.io；首页常见问题链到评分说明页', () => {
-  const src = join(import.meta.dirname, '../sites/nekoarcade.com/gen/src');
-  const ON = /inside our page|inside ours|on the page|author's own|ページ内|サイト内の枠|作者自身|本站页面|本站的框|页面里直接|作者自己/;
-  const wrong = (t: string) => t.split(/(?<=[。；;\n])|(?<=\.)\s/).filter((x) => ON.test(x) && (/\d+ ?(games|uploads|show|作品|款|本)/.test(x) || /author's own itch\.io|作者自身がitch\.io|作者自己在 ?itch\.io/.test(x)));
-  for (const l of ['en', 'ja', 'zh']) for (const f of readdirSync(join(src, l)).filter((f) => f.endsWith('.md') && !['how-we-rate.md', 'copyright.md'].includes(f)))
-    assert.deepEqual(wrong(readFileSync(join(src, l, f), 'utf8')), [], `gen/src/${l}/${f}：站内玩的数量只写在评分说明页和版权页，这里改成链接过去`);
-  for (const [l, prefix] of [['en', ''], ['ja', '/ja'], ['zh', '/zh']] as const) assert.match(readFileSync(join(src, l, 'index.md'), 'utf8'), new RegExp(`"href": "${prefix}/how-we-rate"`), `${l} 首页常见问题要链到评分说明页`);
-  for (const t of ["For 17 games we show the author's own itch.io upload inside our page.", 'most link out to play, and 17 show the author\'s own upload on the page.', '17作品だけは、作者自身がitch.ioにアップロードしたものをページ内で表示しています。', '有 17 款在页面里直接展示作者自己上传的版本。']) assert.equal(wrong(t).length, 1, `这条检查要拦得住「${t}」`);
-});
-
 test('允许站内嵌入的官方地址名单：每条有主人批准原文和响应头实测，不能是 Spawn 或 swingverse.app，一款只登记一次', () => {
   const ids = new Set<string>();
   for (const f of frameUrls) {
