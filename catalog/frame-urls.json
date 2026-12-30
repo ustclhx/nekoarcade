@@ -18,8 +18,11 @@
       "approved": "主人批准事项 TBD：Dice Party Royale 站内直玩（2026-12-31）",
       "checked": "2026-12-31 curl -sIL https://diceparty.eu/embed/?lang=en ：HTTP/2 200，没有 X-Frame-Options，CSP frame-ancestors https: http://localhost:* http://127.0.0.1:*",
       "author_consent": {
-        "quote": "Embed: creator allows embedding (https://diceparty.eu/embed/?lang=en&utm_campaign=w_neko)",
-        "source": "本站 /submit 投稿，2026-12-31"
+        "via": "本站 /submit 投稿",
+        "date": "2026-12-31",
+        "embed": "creator allows embedding",
+        "allowed_url": "https://diceparty.eu/embed/?lang=en",
+        "quote": "Embed: creator allows embedding (https://diceparty.eu/embed/?lang=en&utm_campaign=w_neko)"
       }
     }
   ]
