@@ -367,10 +367,10 @@
   },
   "/games/dice-party-royale": {
     "title": [
-      "Dice Party Royale: Online Ludo Game Made with Claude Code"
+      "Dice Party Royale Game: Online Ludo Made with Claude Code"
     ],
     "description": [
-      "Play Dice Party Royale, a free online Ludo game for 2–4 players made with Claude Code. Rules for all three modes, controls, phone play and our AI review."
+      "Play the Dice Party Royale game free in your browser: online Ludo for 2–4 players made with Claude Code. Classic, Rush & Bolt modes, controls and AI review."
     ],
     "robots": [],
     "canonical": [
@@ -2141,10 +2141,10 @@
   },
   "/ja/games/dice-party-royale": {
     "title": [
-      "Dice Party Royale｜Claude Code製のオンラインルドー - Neko Arcade"
+      "Dice Party Royale｜Claude Code製オンラインルドーゲーム - Neko Arcade"
     ],
     "description": [
-      "Dice Party Royaleは、Claude Codeで作られた無料のオンラインルドー。2～4人で遊べる3つのモードのルール、操作方法、スマホ対応、AIによる試遊レビューをまとめました。このページで遊べます。"
+      "Dice Party RoyaleはClaude Code製の無料オンラインルドーゲーム。登録不要でブラウザからすぐ遊べ、日本語表示にも対応。2～4人用のClassic・Rush・Bolt、操作方法、AI試遊レビューをまとめました。"
     ],
     "robots": [],
     "canonical": [
@@ -4307,10 +4307,10 @@
   },
   "/zh/games/dice-party-royale": {
     "title": [
-      "Dice Party Royale：用 Claude Code 做的网页飞行棋 - Neko Arcade"
+      "Dice Party Royale：用 Claude Code 做的免费网页飞行棋 - Neko Arcade"
     ],
     "description": [
-      "Dice Party Royale 是用 Claude Code 做的免费网页飞行棋，2～4 人玩，本页就能开局。这里有三种模式的规则、操作对照、手机能不能玩和 AI 试玩评测。"
+      "Dice Party Royale 是用 Claude Code 做的免费网页飞行棋，2～4 人玩，免登录、本页就能开局，支持中文界面。含 Classic、Rush、Bolt 三种模式、操作对照和 AI 试玩评测。"
     ],
     "robots": [
       "noindex"

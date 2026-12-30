@@ -18,12 +18,13 @@ const EMBED = 'https://diceparty.eu/embed/?lang=en';
 const GAME: Game = {
   id: 'dice-party-royale', name: 'Dice Party Royale', official: OFFICIAL, author: 'Where2Go LTD', authorUrl: 'https://where2go.bg/en', model: 'Claude Code', hub: '/claude-games', released: '2026-12-31',
   lists: ['', '/new', '/claude-games'], onsite: true,
-  // 出处是 2026-12-31 的试玩和补充核查。这款没有键盘操作，第一格都是空的
+  // 出处是 2026-12-31 的试玩和补充核查；键盘能用的只有 Esc（返回）
   touch: [
-    ['', { en: 'Swipe or tap the arrows', ja: 'スワイプか矢印をタップ', zh: '滑动或点箭头' }],
-    ['', { en: 'Tap your dice', ja: '自分のサイコロをタップ', zh: '点自己的骰子' }],
-    ['', { en: 'Tap a pawn that is lit up', ja: '光っているコマをタップ', zh: '点亮起来的棋子' }],
-    ['', { en: 'Tap the icons', ja: 'アイコンをタップ', zh: '点图标' }],
+    ['', { en: 'Swipe or tap arrows', ja: 'スワイプか矢印をタップ', zh: '滑动或点箭头' }],
+    ['≡ Auto Roll', { en: 'Tap bottom-left 3D dice', ja: '左下の3Dサイコロをタップ', zh: '点左下角 3D 骰子' }],
+    ['', { en: 'Tap a glowing pawn', ja: '白く光ったコマをタップ', zh: '点发白光的棋子' }],
+    ['', { en: 'Tap the icons', ja: 'アイコンをタップ', zh: '点对应图标' }],
+    ['< Esc', { en: 'Tap top-left `<`', ja: '左上の`<`をタップ', zh: '点左上角 `<`' }],
   ],
 };
 // 不许提的虚拟货币、商城、内购、会员（saas总管 2026-12-31 定），三语一起查
@@ -31,8 +32,8 @@ const MONEY = /\bcoins?\b|\bdiamonds?\b|\bshops?\b|\bstores?\b|\bVIP\b|in-app|pu
 const MADE_H2 = { en: 'How Dice Party Royale was made', ja: 'Dice Party Royaleはどう作られたか', zh: 'Dice Party Royale 是怎么做出来的' };
 const TOOLS = ['Claude Code', 'ChatGPT', 'Google Gemini', 'FastWan2.2', 'ElevenLabs'];
 const AI = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
-const NO_LOGIN_ADS = { en: /no sign-in and no ads/, ja: /ログイン(不要で、|も)広告も/, zh: /不用登录，也没有广告/ };
-const PHONE_TIP = { en: 'On a phone, tap "Play on Official Site"', ja: 'スマホでは「公式サイトで遊ぶ」から開くと', zh: '手机上请点「去官网玩」' };
+const NO_LOGIN_ADS = { en: /no sign-in and no ads/, ja: /ログイン・広告なし/, zh: /不用登录、没有广告/ };
+const PHONE_TIP = { en: 'On a phone, tap "Play on Official Site"', ja: 'スマホでは「公式サイトで遊ぶ」から', zh: '手机上请点「去官网玩」' };
 const ui = JSON.parse(readFileSync(join(site, 'gen/ui.json'), 'utf8')) as Record<string, Record<string, string>>;
 const row = rowOf(GAME.id);
 const game = () => (JSON.parse(readFileSync(join(site, 'games/games.json'), 'utf8')) as { id?: string; title: string; iframe_url: string }[]).filter((g) => g.title === row.title);
@@ -72,7 +73,7 @@ test('Dice Party Royale 怎么做出来的：三语都写全作者列出的工�
     const { text, links } = sectionOf(marked.parse(page(path).body, { async: false }), MADE_H2[l]);
     for (const t of TOOLS) assert.ok(text.includes(t), `${path}：作者的 AI 说明页列了 ${t}，这一节也要写`);
     for (const u of [GAME.authorUrl, 'https://diceparty.eu/ai/']) assert.ok(links.some((a) => a[1] === u), `${path} 这一节要链到 ${u}`);
-    assert.match(text, { en: /No AI model runs while you play/, ja: /プレイ中にAIモデルは動いていません/, zh: /游玩时没有 AI 模型在运行/ }[l]);
+    assert.match(text, { en: /No AI model runs while you play/, ja: /対局中にAIモデルは動いていません/, zh: /对局过程中不会运行 AI 模型/ }[l]);
   }
 });
 

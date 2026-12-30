@@ -1,7 +1,7 @@
 ---
 {
-  "title": "Dice Party Royale: Online Ludo Game Made with Claude Code",
-  "description": "Play Dice Party Royale, a free online Ludo game for 2–4 players made with Claude Code. Rules for all three modes, controls, phone play and our AI review.",
+  "title": "Dice Party Royale Game: Online Ludo Made with Claude Code",
+  "description": "Play the Dice Party Royale game free in your browser: online Ludo for 2–4 players made with Claude Code. Classic, Rush & Bolt modes, controls and AI review.",
   "kind": "game",
   "status": "ready",
   "template": "game.html",
@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "Dice Party Royale",
-    "lead": "Dice Party Royale is a free online Ludo game for two to four players. Race your pawns home against other people, computer players or friends sharing your screen. This version has no sign-in and no ads. On a phone, tap \"Play on Official Site\" for a bigger board.",
+    "lead": "Dice Party Royale is a free online Ludo game for 2–4 players you can play right here in Classic, Rush, or Bolt mode—against computer players, on one screen, or at a free online table. This embedded version has no sign-in and no ads. On a phone, tap \"Play on Official Site\" for a full-screen board.",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -311,51 +311,54 @@
 ---
 ## What playing it is like
 
-Dice Party Royale is a take on Ludo: roll the dice, bring your pawns out, run them around the board and get them home before anyone else. You click the 3D dice in the corner to roll. If more than one pawn can move, the ones you can pick light up. If there is only one, it moves by itself.
+Dice Party Royale plays like classic Ludo: roll the 3D dice in the bottom-left corner, bring your pawns onto the board, race them around the track, and get them home first. When more than one pawn can move, the playable ones glow white so you can pick one; when only one can move, it advances on its own.
 
-The star squares are where most of the decisions happen. A pawn on a star is safe, even right next to a rival's. Anywhere else, landing on an opponent sends that pawn back to base. A six gives you another roll, so a quiet turn can suddenly become a long one.
+Rolling a six brings a pawn out of base onto the starting star and gives you an extra roll ("Roll again!"). Star squares are safe—your pawn can share one with an opponent without getting captured. On any regular square, landing on a rival pawn knocks it back to base.
 
-We played a two-player Bolt match at an online Free Table. Nobody joined in the first ten seconds or so, and a computer player took the seat. Its name was Leo BOT, so there was no doubt about who we were playing. We won, after a few turns near the end that simply read "No move."
+In our AI play session, we finished a two-player Bolt match at an online Free Table. When no one joined within about ten seconds, the game filled the seat with a computer player clearly labeled Leo BOT. Rolling and animations ran smoothly, though needing the exact number to enter the home triangle led to a few consecutive "No move" turns before we won.
 
 ## Classic, Rush and Bolt
 
 | Mode | How it works | Players and time |
 | --- | --- | --- |
-| Classic | Bring all four pawns home first. A 6 brings a pawn out, and one pawn starts on the board. | 2–4 players, about 11–30 min |
-| Rush | A smaller board with every pawn in play. Each capture scores a point, and the most points wins. | 1 vs 1 or 2 vs 2, 7 min |
-| Bolt | Bring two pawns home first. A 1 or a 6 brings a pawn out. | 2–4 players, about 5–12 min |
+| Classic | Full four-pawn Ludo match. A 6 brings a pawn out, and one pawn starts on the board | 2–4 players, about 11–30 min |
+| Rush | Timed points match on a smaller board. Every pawn starts in play, and each capture scores 1 point | 1 vs 1 or 2 vs 2, 7 min |
+| Bolt | Fast two-pawn match. A 1 or a 6 brings a pawn out | 2–4 players, about 5–12 min |
 
-A few rules catch new players out. You need the exact number to bring a pawn home. A third six in a row doesn't count, and the turn passes on. If you step away, the computer plays for you until you return. The <a href="https://diceparty.eu/how-to-play/" target="_blank" rel="noopener noreferrer">official rules</a> cover all three modes, and they are our source for Classic and Rush, which we didn't play.
+Our AI session only played **Bolt** (we estimate 5–7 minutes for a two-player match without pauses). The Classic and Rush details come from the <a href="https://diceparty.eu/how-to-play/" target="_blank" rel="noopener noreferrer">official rules</a>, which add two more worth knowing: a third six in a row isn't played and the turn passes on, and if you step away, the computer plays for you until you return.
 
-There are three free ways to start a match:
+You can start a free match in three ways:
 
-- **Online**: choose Play Online, a mode, the number of players and Free Table. Computer players fill any empty seats.
+- **Online (Free Table)**: pick **Play Online**, choose a mode and player count, then select **Free Table**. Labeled **BOT** players fill empty seats after about ten seconds.
 - **Against computer**: an offline match against computer players.
 - **On one phone**: two to four people take turns on the same screen.
 
 ## Controls
 
-| Action | Mouse | Touch |
+| Action | Mouse & keyboard | Touch |
 | --- | --- | --- |
-| Browse the ways to play | Click the arrows | Swipe or tap the arrows |
-| Roll the dice | Click your dice | Tap your dice |
-| Choose a pawn | Click a pawn that is lit up | Tap a pawn that is lit up |
-| Send an emoji or a quick phrase | Click the icons beside the board | Tap the icons |
+| Browse modes and menus | Click arrows; scroll wheel for lists | Swipe or tap arrows |
+| Roll the dice | Click bottom-left 3D dice (or open `≡` and turn on `Auto Roll`) | Tap bottom-left 3D dice |
+| Choose a pawn (when several can move) | Click a glowing pawn | Tap a glowing pawn |
+| Emoji, quick phrases, menu | Click the icons on the right | Tap the icons |
+| Go back | Click top-left `<` or press `Esc` | Tap top-left `<` |
 
-If you would rather not roll by hand, open the ≡ menu during a match and turn on Auto Roll. We didn't use a real phone to check the touch column.
+The mouse & keyboard column comes from our desktop sessions (`Space`, `Enter`, and `F` do nothing), and we tried swiping and rolling on a simulated 390×844 phone screen. None of the touch controls were checked on a real phone.
+
+Under **Settings** (gear icon or `≡` → **Settings**), you can switch sound, music, visual effects, and the six-roll creature clips on or off, or pick from 34 languages under **Settings → Language**. The game on this page starts in English. The embedded game has no fullscreen button of its own—use the **Full screen** button below the frame on this page.
 
 ## On phones
 
-Yes, but not in the small frame on this page: there the whole board shrinks to under half the width of the screen. Tap "Play on Official Site" and choose "Play as guest" instead. You don't need an account.
+Yes—on a phone, tap **Play on Official Site** instead of playing inside the smaller frame on this page so the upright board fills your screen. At a phone width of 390 pixels the frame here is only 358×224, and the game inside shrinks to less than half the screen width. On the official site, choose **Play as guest**; you don't need an account.
 
-We opened the embed version on its own, filling a simulated 390-pixel touch screen. The game switched to its own upright layout with nothing cut off. We started an offline Bolt match, rolled a six with a tap and got a pawn out. This was a simulated screen, not a real phone.
+When we opened the embed version standalone on a simulated 390×844 touch screen (not a real phone), the game automatically switched to a dedicated portrait layout with no clipping or horizontal scroll. Swiping through modes, starting an offline two-player Bolt match, and tapping the dice to roll a six and bring out a pawn all worked cleanly.
 
 ## What could be better
 
-- Luck decides a lot. You choose which pawn to move, but the dice choose how far.
-- The exact roll at the end can leave you stuck for several turns in a row.
-- The first load is about 14 MB, so give it a moment on a slow connection.
-- A few pictures arrive late. The Classic icon was blank the first time we opened the mode list on desktop.
+- Luck weighs heavily, and needing the exact number to enter the home triangle can stall the endgame with several "No move" turns in a row.
+- The first load downloads about 14.3 MB of Unity WebGL data (4–16 seconds cold in our desktop iframe test; 2–3 seconds cached), so slower connections will wait a moment.
+- There is no fullscreen button inside the game, no keyboard key to roll (`Space` and `Enter` do nothing), and sound and music are on/off switches without a volume slider.
+- Minor visual quirks showed up during play: the **Classic** card icon briefly appeared blank on desktop, **Collection** thumbnails took 1–2 seconds to load, and after a win the lobby's **Winter Season** bar still showed `0 / 20` instead of `52 / 200`.
 
 ## What players say
 
@@ -363,16 +366,16 @@ The game is new, and none of the platforms and game directories we checked had a
 
 ## How Dice Party Royale was made
 
-<a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> describes it as "an AI-built game by a small team in Bulgaria" and says the idea, the rules and the decisions are the team's own. Its <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">page on how AI was used</a> lists the tools:
+<a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> (a small team in Sofia, Bulgaria; tested on Version 0.5.3) describes Dice Party Royale as "an AI-built game by a small team in Bulgaria" where the idea, rules, and decisions are the team's own. Its <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AI disclosure page</a> breaks down the tools:
 
 - **Code**: written with Claude Code.
-- **Pictures**: made with ChatGPT and Google Gemini. The short creature clips you see on a six are the same pictures, animated with FastWan2.2, an open video model, or with the team's own code.
-- **Sound**: some effects were made with ElevenLabs. Others come from free sound libraries or the team's own code.
+- **Art and clips**: made with ChatGPT and Google Gemini; the short creature clips on a six animate those pictures with the open video model FastWan2.2 or the team's own code.
+- **Sound**: some effects from ElevenLabs; the rest from free sound libraries or the team's own code.
 
-No AI model runs while you play. Computer players are ordinary code with fixed rules and always carry the BOT sign. In online matches the server rolls, and "Check the dice" on the results screen lets you go back over every roll.
+No AI model runs while you play. Computer players use fixed-rule code and always carry the **BOT** label. In online matches the server rolls the dice, and **Check the dice** on the results screen lets you review every roll afterward.
 
-The game on this page loads from the team's own embed version, which has no sign-in and no ads. We don't host a copy, and Neko Arcade isn't affiliated with Where2Go LTD.
+This page embeds the team's own embed version, which has no sign-in and no ads. Neko Arcade does not host a copy and is not affiliated with Where2Go LTD.
 
 ## How we played it
 
-This review comes from an AI agent's play session, not a human editor. On December 31, 2026, the agent opened the embed version in a desktop browser without signing in and played one two-player Bolt match to the end. The session took 12.9 minutes, including menus and pauses for screenshots. The phone check was separate. Scores follow [how we rate games](/how-we-rate).
+This review comes from an AI agent's play sessions, not a human editor. On December 31, 2026, the agent opened the embed version in a desktop browser without signing in and finished one two-player Bolt match at an online Free Table against Leo BOT (12 min 55 sec including lobby browsing and screenshot pauses; we estimate 5–7 minutes without them). It also tested the embed inside a local desktop iframe against Lucky BOT with no gameplay-blocking errors, and checked the standalone embed on a simulated 390×844 touch screen. Scores follow [how we rate games](/how-we-rate).

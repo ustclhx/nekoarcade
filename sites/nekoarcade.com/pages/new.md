@@ -146,7 +146,7 @@
         "external": false,
         "platform": "Official Site",
         "ext": "on Official Site",
-        "blurb": "A bright online Ludo game for two to four players. Play a quick two-pawn match, race for points or settle in for the full board.",
+        "blurb": "Free online Ludo for 2–4 players. Play Classic, 7-minute Rush, or two-pawn Bolt against bots, on one screen, or at a free online table.",
         "tags": {
           "on": true,
           "play": "On-site",
