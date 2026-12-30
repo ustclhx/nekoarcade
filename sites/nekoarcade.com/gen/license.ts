@@ -16,6 +16,8 @@ export const SUBMIT_VIA = '本站 /submit 投稿';
 export const SUBMIT_ALLOWS = 'creator allows embedding';
 // 作者同意嵌入的投稿记录：via、date 是投稿出处和日期，embed 是投稿里选的嵌入选项，allowed_url 是投稿允许嵌入的地址（去掉追踪参数），quote 是投稿那一行的原话
 export interface AuthorConsent { via: string; date: string; embed: string; allowed_url: string; quote: string }
+// 主人逐款批准原文的写法：编号后面要有原文，只写编号、留空或占位都不算
+export const OWNER_APPROVED = /^主人批准事项 \d+：\S/;
 // 站内嵌入名单（catalog/frame-urls.json）里的一条
 export interface FrameEntry { id: string; url: string; approved: string; checked: string; author_consent?: AuthorConsent }
 // 去掉网址里的追踪参数（utm_ 开头的、gclid、fbclid），其余不动；不是 https 网址返回空字符串
@@ -45,11 +47,15 @@ function consentProblems(c: AuthorConsent | undefined, url: string): string[] {
 // 唯一的例外：没有公开仓库、license 写「无许可」的游戏，frame-urls.json 同一条里既有主人逐款批准原文、又有作者同意嵌入这个地址的投稿记录，才可以站内嵌入。
 // 公开了仓库却没有开源许可的，批准和投稿都齐了也不行
 export function embedProblem(p: { id: string; url?: string; source_url?: string; license?: string }, f?: FrameEntry): string {
+  // 官网名单里的条目要先写明许可状态：空着的不能当成「没有仓库、不归这条管」放过去。名单外的（itch.io 上传）照旧
+  const listed = f?.id === p.id;
+  if (listed && !(p.license ?? '').trim()) return `它在 catalog/frame-urls.json 名单里，收录表却没写 license：有公开许可证的写 source_url 和 SPDX 名（如 MIT）；没有的写「${NO_LICENSE}」，再补 author_consent（作者同意嵌入的投稿记录）。补不齐就把 embed 改回 no（外链去原页玩）`;
+  if (listed && OPEN_LICENSES.includes(p.license!) && !/^https:\/\/\S+$/.test(p.source_url ?? '')) return `它在 catalog/frame-urls.json 名单里，收录表写了 license「${p.license}」却没写 source_url（许可证所在的仓库地址）：补上能查证的地址，查不到就写「${NO_LICENSE}」`;
   if (!unlicensedRepo(p)) return '';
   if (p.source_url || hostIs(p.url ?? '', 'github.io') || hostIs(p.url ?? '', 'github.com') || p.license !== NO_LICENSE) return `它的仓库没有开源许可（收录表 license 是「${p.license ?? '空'}」）：${LICENSE_FIX}`;
-  const entry = f?.id === p.id ? f : undefined;
+  const entry = listed ? f : undefined;
   const missing = [
-    ...(/^主人批准事项 \d+：\S/.test(entry?.approved ?? '') ? [] : ['approved（主人逐款批准原文「主人批准事项 N：…」）']),
+    ...(OWNER_APPROVED.test(entry?.approved ?? '') ? [] : ['approved（主人逐款批准原文「主人批准事项 N：…」）']),
     ...consentProblems(entry?.author_consent, entry?.url ?? ''),
   ];
   return missing.length ? `它没有公开许可（license「${NO_LICENSE}」），catalog/frame-urls.json 这一款缺少或对不上：${missing.join('、')}。补齐真实记录，补不齐就把 embed 改回 no（外链去原页玩）` : '';

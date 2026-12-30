@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { SUBMIT_ALLOWS, embedProblem, unlicensedRepo, type AuthorConsent, type FrameEntry } from '../sites/nekoarcade.com/gen/license.ts';
+import { OWNER_APPROVED, SUBMIT_ALLOWS, embedProblem, unlicensedRepo, type AuthorConsent, type FrameEntry } from '../sites/nekoarcade.com/gen/license.ts';
 
 const dir = join(import.meta.dirname, '..', 'catalog');
 const files = existsSync(dir) ? readdirSync(dir).filter((f) => /^catalog-.*\.jsonl$/.test(f)) : [];
@@ -98,6 +98,17 @@ test('没有许可也能站内嵌入的例外拦得住：公开了仓库的、�
   ] as [string, FrameEntry | undefined, RegExp][]) assert.match(embedProblem(p, bad), want, name);
 });
 
+test('官网名单里的条目必须写明许可状态：空着的不放行，写了开源许可证却没写仓库地址的也不放行；名单外的 itch.io 上传照旧', () => {
+  const f: FrameEntry = { id: 'g', url: 'https://example.com/embed/', approved: '主人批准事项 1：示例站内直玩（2026-12-31）', checked: '' };
+  const p = { id: 'g', url: 'https://example.com/play' };
+  for (const license of [undefined, '', ' ', null as unknown as undefined]) assert.match(embedProblem({ ...p, license }, f), /收录表却没写 license/, `license 是 ${JSON.stringify(license)}，也没有投稿记录`);
+  assert.match(embedProblem({ ...p, license: 'MIT' }, f), /没写 source_url/);
+  for (const source_url of ['', '仓库地址待补']) assert.match(embedProblem({ ...p, license: 'MIT', source_url }, f), /没写 source_url/);
+  assert.equal(embedProblem({ ...p, license: 'MIT', source_url: 'https://github.com/a/b' }, f), '', '有公开许可证的走原流程');
+  assert.match(embedProblem({ ...p, license: '无许可' }, f), /author_consent/, '写了「无许可」的要有投稿记录');
+  assert.equal(embedProblem({ id: 'i', url: 'https://a.itch.io/g' }), '', '名单外的 itch.io 上传不用写 license');
+});
+
 test('投稿里「允许嵌入」的写法和表单一致：表单改了字，gen/license.ts 的 SUBMIT_ALLOWS 要跟着改', () => {
   assert.ok(readFileSync(join(import.meta.dirname, '../sites/nekoarcade.com/theme/script.js'), 'utf8').includes(`'Embed: ' + (allow ? '${SUBMIT_ALLOWS}' : 'link only')`));
 });
@@ -114,7 +125,7 @@ for (const f of files) {
       assert.ok(BASIS.includes(r.embed_basis), `${where}：embed=yes 要写 embed_basis（${BASIS.join(' / ')}）；只是能在框架里加载的，embed 写 no，加载情况记在 frame_loads`);
       if (r.embed_basis === 'owner_approved') {
         const listed = listedFrame(r.id);
-        assert.ok((approvals.embed?.date && approvals.embed.ids.includes(r.id)) || /主人批准事项 \d+/.test(listed?.approved ?? ''), `${where}：owner_approved 只给 catalog/owner-approvals.json 名单里的游戏（主人逐款同意、写了日期），或 catalog/frame-urls.json 里登记了主人批准原文的官方地址；都不在的要先问主人`);
+        assert.ok((approvals.embed?.date && approvals.embed.ids.includes(r.id)) || OWNER_APPROVED.test(listed?.approved ?? ''), `${where}：owner_approved 只给 catalog/owner-approvals.json 名单里的游戏（主人逐款同意、写了日期），或 catalog/frame-urls.json 里登记了主人批准原文的官方地址；都不在的要先问主人`);
         if (listed) assert.ok(urlsIn(r.frame_loads_evidence ?? '').some((u) => u.replace(/[，。；]+$/, '') === listed.url), `${where}：frame_loads_evidence 要写名单里这个地址（${listed.url}）的实测结果`);
         assert.equal(r.frame_loads, 'yes', `${where}：主人同意站内玩的也要实测能在框架里加载（frame_loads=yes）`);
         continue;
@@ -163,7 +174,8 @@ test('允许站内嵌入的官方地址名单：每条有主人批准原文和�
     ids.add(f.id);
     assert.match(f.url, /^https:\/\//, `${where}：地址要 https`);
     assert.ok(!isHost(f.url, 'spawn.co') && !isHost(f.url, 'swingverse.app'), `${where}：Spawn 条款禁止 frame，swingverse.app 只许自己和 X 嵌入，不能进名单`);
-    assert.match(f.approved, /主人批准事项 \d+/, `${where}：approved 照抄主人的批准记录`);
+    assert.match(f.approved, OWNER_APPROVED, `${where}：approved 照抄主人的批准记录，编号后面要有原文`);
+    for (const r of rows.filter((x) => x.id === f.id)) assert.ok(r.license, `${where}：收录表要写明 license（SPDX 名或「无许可」）`);
     assert.ok(/X-Frame-Options/.test(f.checked) && /frame-ancestors/.test(f.checked), `${where}：checked 要写 X-Frame-Options 和 CSP frame-ancestors 的实测`);
   }
 });

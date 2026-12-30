@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, relative } from 'node:path';
-import { NO_LICENSE, OPEN_LICENSES, embedProblem, hostIs, type FrameEntry } from './license.ts';
+import { NO_LICENSE, OPEN_LICENSES, OWNER_APPROVED, embedProblem, hostIs, type FrameEntry } from './license.ts';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
@@ -228,7 +228,7 @@ function officialCheck(f: (typeof frameUrls)[number], p: Play): string {
   if (bad) throw new Error(`${where}：${bad}${EMBED_FIX}`);
   for (const b of FRAME_BANNED) if (hostIs(f.url, b.host)) throw new Error(`${where}：${b.host} 不许站内嵌入（${b.why}）。把 embed 改回 no，并从名单删掉这一条`);
   if (urlProblem(p.url) || new URL(p.url).origin !== new URL(f.url).origin) throw new Error(`${where}：名单地址要在这款游戏收录表 url（${p.url}）的同一个官网上（同一个 https 主机）${EMBED_FIX}`);
-  if (!/主人批准事项 \d+/.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」）${EMBED_FIX}`);
+  if (!OWNER_APPROVED.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」）${EMBED_FIX}`);
   if (p.embed_basis !== 'owner_approved') throw new Error(`${where}：官网名单只收主人批准的，收录表 embed_basis 要是 owner_approved（现在是 ${p.embed_basis ?? '空'}）${EMBED_FIX}`);
   if (p.embed_quote !== f.approved || p.embed_source !== 'catalog/frame-urls.json') throw new Error(`${where}：收录表 embed_quote 要一字不差照抄名单里的批准原文，embed_source 写 catalog/frame-urls.json${EMBED_FIX}`);
   const checked = f.checked ?? '';

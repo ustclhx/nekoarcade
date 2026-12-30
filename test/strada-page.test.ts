@@ -180,7 +180,7 @@ const fakeGame = (id: string, play: Record<string, unknown> = {}, review: Record
   play: {
     id, title: `Frame Fixture ${id}`, author: 'fixture-author', author_url: 'https://example.com/', url: `https://example.org/${id}/`, platform: '官网', lang: 'en',
     model: 'Claude', model_evidence: '“Made with Claude” — https://example.com/post', embed: 'yes', embed_basis: 'owner_approved', embed_quote: '主人批准事项 999：测试站内直玩',
-    embed_source: 'catalog/frame-urls.json', embed_evidence: '测试数据', frame_loads: 'yes', frame_loads_evidence: `2026-12-20 实测 https://example.org/${id}/ 能在 iframe 里加载`,
+    embed_source: 'catalog/frame-urls.json', embed_evidence: '测试数据', license: 'MIT', source_url: `https://github.com/fixture/${id}`, frame_loads: 'yes', frame_loads_evidence: `2026-12-20 实测 https://example.org/${id}/ 能在 iframe 里加载`,
     cover_url: '', mobile: 'yes', played_at: null, play_minutes: 0, scores: null, status: 'ok', played: false, genres: ['action'], ...play,
   },
   review: {
@@ -255,7 +255,9 @@ test('没有短评的 Voxelcraft 写 embed=yes、Due Shift 在官网名单多登
   assert.match(vox.error, /voxelcraft 写了 embed=yes，但没有合格的站内嵌入地址/);
   assert.match(vox.error, /改回 embed=no/);
   assert.match(vox.error, /补齐 catalog\/frame-urls\.json/);
-  const due = build('itch-plus-list-due-shift', [], [{ id: 'due-shift', url: 'https://example.org/due-shift/', approved: '', checked: '' }]);
+  const due = build('itch-plus-list-due-shift', [], [{ id: 'due-shift', url: 'https://example.org/due-shift/', approved: '', checked: '' }], (rows) => {
+    Object.assign(rows.find((x) => x.id === 'due-shift')!, { license: 'MIT', source_url: 'https://github.com/fixture/due-shift' });
+  });
   assert.ok(!due.ok, '官网名单的记录要单独核对，不能因为这一款证据里有 itch.io 地址就跳过');
   assert.match(due.error, /catalog\/frame-urls\.json 里 due-shift/);
   assert.match(due.error, /改回 embed=no/);
@@ -267,6 +269,10 @@ test('站内嵌入名单写错时生成报错：收录表没写这个地址、�
   const cases: [string, ReturnType<typeof fakeGame>[], Record<string, unknown>, RegExp][] = [
     ['not-in-evidence', [g], entry('frame-bad', 'https://example.org/elsewhere/'), /frame_loads_evidence 里要写着这个地址/],
     ['no-approval', [g], { ...entry('frame-bad'), approved: '同意' }, /approved 要照抄主人的批准记录/],
+    ['approval-number-only', [g], { ...entry('frame-bad'), approved: '主人批准事项 999：' }, /approved 要照抄主人的批准记录/],
+    ['no-license-no-consent', [fakeGame('frame-bad', { license: undefined, source_url: undefined })], entry('frame-bad'), /收录表却没写 license/],
+    ['no-license-only', [fakeGame('frame-bad', { license: '无许可', source_url: undefined })], entry('frame-bad'), /author_consent/],
+    ['license-no-repo', [fakeGame('frame-bad', { source_url: undefined })], entry('frame-bad'), /没写 source_url/],
     ['no-headers', [g], { ...entry('frame-bad'), checked: '能加载' }, /checked 要写对这个地址/],
     ['embed-no', [fakeGame('frame-bad', { embed: 'no' })], entry('frame-bad'), /要 embed=yes/],
   ];
