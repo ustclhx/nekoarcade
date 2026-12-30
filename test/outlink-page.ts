@@ -109,19 +109,19 @@ export function checkCards(g: Game) {
     }
 }
 
-// 三语渲染后的每一页列表和英日筛选索引：用详情链接认出这款的卡片，显示的模型必须是登记的那个
-export function checkModels(g: Game, rendered: Map<string, string>) {
-  const seen = new Set<string>();
-  const check = (where: string, model: string, texts: string[]) => {
-    assert.equal(model, g.model, `${where} 的 ${g.name} 卡片：模型必须显示 ${g.model}`);
-    if (g.never) for (const t of [model, ...texts]) assert.doesNotMatch(t, g.never, `${where} 的 ${g.name} 卡片`);
-  };
+type IndexRow = { h: string; t: string; m: string; b: string };
+const catalogIndex = (l: 'en' | 'ja') => JSON.parse(read(join(site, `data/catalog/${l}.json`))).value as IndexRow[];
+// 三语渲染后的每一页列表和英日筛选索引：用详情链接认出这款的卡片。text 是访客看到的整张卡（含图片替代文字和读屏说明），索引是这一条的全部文字
+export interface OwnCard { where: string; model: string; texts: string[]; text: string }
+export function ownCards(g: Game, rendered: Map<string, string>, index: (l: 'en' | 'ja') => IndexRow[] = catalogIndex): OwnCard[] {
+  const found: OwnCard[] = [], seen = new Set<string>();
   for (const [path, html] of rendered) {
     if (!html.includes(`/games/${g.id}"`)) continue;
     for (const c of new JSDOM(html).window.document.querySelectorAll('article.card')) {
       const a = c.querySelector('.card-title a')!;
       if (!new RegExp(`^(/ja|/zh)?/games/${g.id}$`).test(a.getAttribute('href')!)) continue;
-      check(path, c.querySelector('.card-model')!.textContent!.trim(), [a.textContent!, c.querySelector('.card-blurb')!.textContent!]);
+      const spoken = [c, ...c.querySelectorAll('*')].flatMap((e) => ['alt', 'aria-label', 'title'].map((n) => e.getAttribute(n) ?? ''));
+      found.push({ where: path, model: c.querySelector('.card-model')!.textContent!.trim(), texts: [a.textContent!, c.querySelector('.card-blurb')!.textContent!], text: [c.textContent!, ...spoken].join(' ') });
       seen.add(path);
     }
   }
@@ -130,9 +130,18 @@ export function checkModels(g: Game, rendered: Map<string, string>) {
     if (rendered.has(path)) assert.ok(seen.has(path), `${path} 没认出 ${g.name} 的卡片：卡片模板改了就跟着改这里的选择器`);
   }
   for (const [l, prefix] of [['en', ''], ['ja', '/ja']] as const) {
-    const rows = (JSON.parse(read(join(site, `data/catalog/${l}.json`))).value as { h: string; t: string; m: string; b: string }[]).filter((x) => x.h === `${prefix}/games/${g.id}`);
+    const rows = index(l).filter((x) => x.h === `${prefix}/games/${g.id}`);
     assert.equal(rows.length, 1, `data/catalog/${l}.json 要正好有一条 ${g.name}`);
-    check(`data/catalog/${l}.json`, rows[0]!.m, [rows[0]!.t, rows[0]!.b]);
+    found.push({ where: `data/catalog/${l}.json`, model: rows[0]!.m, texts: [rows[0]!.t, rows[0]!.b], text: Object.values(rows[0]!).filter((v) => typeof v === 'string').join(' ') });
+  }
+  return found;
+}
+
+// 卡片和索引显示的模型必须是登记的那个
+export function checkModels(g: Game, rendered: Map<string, string>) {
+  for (const { where, model, texts } of ownCards(g, rendered)) {
+    assert.equal(model, g.model, `${where} 的 ${g.name} 卡片：模型必须显示 ${g.model}`);
+    if (g.never) for (const t of [model, ...texts]) assert.doesNotMatch(t, g.never, `${where} 的 ${g.name} 卡片`);
   }
 }
 

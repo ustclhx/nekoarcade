@@ -11,7 +11,7 @@ import { JSDOM } from 'jsdom';
 import { marked } from 'marked';
 import { engineAvailable, engineDir, renderSite, seoOf } from '../sites/nekoarcade.com/gen/render.ts';
 import { HUMAN } from './claims.ts';
-import { checkCards, checkModels, LANGS, page, rowOf, sectionOf, site, touchColumn, UNCONFIRMED, type Game, type TouchRow } from './outlink-page.ts';
+import { checkCards, checkModels, LANGS, ownCards, page, rowOf, sectionOf, site, touchColumn, UNCONFIRMED, type Game, type TouchRow } from './outlink-page.ts';
 
 const OFFICIAL = 'https://diceparty.eu/play/?lang=en';
 const EMBED = 'https://diceparty.eu/embed/?lang=en';
@@ -34,12 +34,14 @@ const TOOLS = ['Claude Code', 'ChatGPT', 'Google Gemini', 'FastWan2.2', 'ElevenL
 const AI = { en: /AI agent/, ja: /AIエージェント/, zh: /AI 试玩/ };
 const NO_LOGIN_ADS = { en: /no sign-in and no ads/, ja: /ログイン・広告なし/, zh: /不用登录、没有广告/ };
 const PHONE_TIP = { en: 'On a phone, tap "Play on Official Site"', ja: 'スマホでは「公式サイトで遊ぶ」から', zh: '手机上请点「去官网玩」' };
+const ALT = { en: 'Screenshot of Dice Party Royale', ja: 'Dice Party Royaleのゲーム画面', zh: 'Dice Party Royale 游戏画面' };
 const ui = JSON.parse(readFileSync(join(site, 'gen/ui.json'), 'utf8')) as Record<string, Record<string, string>>;
 const row = rowOf(GAME.id);
 const game = () => (JSON.parse(readFileSync(join(site, 'games/games.json'), 'utf8')) as { id?: string; title: string; iframe_url: string }[]).filter((g) => g.title === row.title);
 const langs = Object.entries(LANGS) as [keyof typeof LANGS, string][];
 
 test('Dice Party Royale 详情页：三语站内直玩作者的嵌入版、署名 Where2Go LTD、写明 AI 试玩、没有登录和广告；英日收录，中文 noindex；H1 只写游戏名', () => {
+  assert.match(game()[0]?.id ?? '', /^g_[a-z0-9]+$/, 'games.json 里这一款要有引擎游戏编号：先在引擎登记游戏，编号写回 games.json，再 npm run build');
   assert.deepEqual(game().map((g) => g.iframe_url), [EMBED], 'games.json 要正好有这一款，地址是 catalog/frame-urls.json 登记的嵌入页（不带 utm）');
   assert.deepEqual([row.url, row.source_url, row.license], [OFFICIAL, undefined, '无许可']);
   for (const [l, prefix] of langs) {
@@ -47,7 +49,7 @@ test('Dice Party Royale 详情页：三语站内直玩作者的嵌入版、署�
     const { meta, body } = page(path);
     const c = meta.content;
     assert.deepEqual([meta.template, meta.kind, meta.noindex], ['game.html', 'game', l === 'zh'], path);
-    assert.equal(meta.game_id, game()[0]!.id ?? '', `${path}：引擎编号写回 games.json 后要重新 npm run build`);
+    assert.equal(meta.game_id, game()[0]!.id, `${path}：引擎编号写回 games.json 后要重新 npm run build`);
     if (l !== 'zh') assert.equal(c.modified, GAME.released);
     assert.deepEqual([c.g.url, c.play_label, c.single_play_link, c.h1], [OFFICIAL, ui[l]!.play_official, true, GAME.name], path);
     assert.deepEqual([c.g.author, c.g.author_url, c.g.model, c.g.source_url], [GAME.author, GAME.authorUrl, GAME.model, undefined], path);
@@ -98,21 +100,32 @@ const skip = engineAvailable ? false : `找不到引擎代码 ${engineDir}：把
 // 装上引擎的游戏模块再渲染，播放器地址才会按 game_id 填进去（线上就是这样）；要先普通渲染一次，引擎的模块解析才装好
 const rendered = engineAvailable ? await (async () => { await renderSite(site); await import(pathToFileURL(join(engineDir, 'src/types/game/index.ts')).href); return renderSite(site); })() : undefined;
 test('Dice Party Royale 卡片：三语列表和英日筛选索引里显示的模型一致', { skip }, () => checkModels(GAME, rendered!.html));
+test('Dice Party Royale 卡片：访客看到的三语卡片和英日筛选索引都不提虚拟货币、商城、内购和会员', { skip }, () => {
+  const check = (...a: Parameters<typeof ownCards> extends [unknown, ...infer R] ? R : never) => { for (const c of ownCards(GAME, ...a)) noMoney(`${c.where} 的卡片`, c.text); };
+  check(rendered!.html);
+  // 反例：只在渲染后的卡片或索引里多出禁词，也要拦住
+  for (const [path, word] of [['/', '500 coins.'], ['/ja', 'コイン500枚'], ['/zh', '500 金币']] as const) {
+    const d = new JSDOM(rendered!.html.get(path)!), a = d.window.document.querySelector(`article.card .card-title a[href$="/games/${GAME.id}"]`)!;
+    a.closest('article')!.querySelector('.card-blurb')!.append(` ${word}`);
+    assert.throws(() => check(new Map([...rendered!.html, [path, d.serialize()]])), new RegExp(`${path} 的卡片`), `${path} 卡片里的「${word}」要拦住`);
+  }
+  for (const l of ['en', 'ja'] as const) {
+    const index = (x: 'en' | 'ja') => (JSON.parse(readFileSync(join(site, `data/catalog/${x}.json`), 'utf8')).value as { h: string; t: string; m: string; b: string }[]).map((r) => (x === l && r.h.endsWith(`/games/${GAME.id}`) ? { ...r, b: `${r.b} 500 coins.` } : r));
+    assert.throws(() => check(rendered!.html, index), new RegExp(`${l}\\.json 的卡片`), `${l} 筛选索引里的禁词要拦住`);
+  }
+});
 test('Dice Party Royale 渲染后：只有一个播放器、没有手写 iframe；标题下是去官网的实心按钮；封面真实宽高；出站链接都是新标签、noopener noreferrer；英日互相 hreflang 加 x-default', { skip }, () => {
-  const cover = JSON.parse(readFileSync(join(site, 'gen/covers.json'), 'utf8'))[GAME.id] as { src: string; w: number; h: number };
+  const cover = JSON.parse(readFileSync(join(site, 'gen/covers.json'), 'utf8'))[GAME.id] as { src: string };
   for (const [l, prefix] of langs) {
     const path = `${prefix}/games/${GAME.id}`, html = rendered!.html.get(path)!;
     const d = new JSDOM(html).window.document;
     assert.equal(d.querySelectorAll('iframe').length, 0, `${path}：游戏框由引擎脚本点击后创建`);
     const frames = d.querySelectorAll('[data-gf-frame]');
     assert.equal(frames.length, 1, path);
-    // 引擎编号要推一次草稿才有；有了编号，播放器地址必须是登记的嵌入页
-    if (game()[0]!.id) {
-      assert.equal(frames[0]!.getAttribute('data-gf-src'), EMBED, path);
-      const img = frames[0]!.querySelector('img')!;
-      assert.deepEqual([img.getAttribute('src'), img.getAttribute('width'), img.getAttribute('height')], [cover.src, String(cover.w), String(cover.h)], `${path}：封面宽高要等于图片真实宽高`);
-      assert.equal(img.getAttribute('alt'), ui[l]!.cover_alt!.replace('{t}', GAME.name));
-    }
+    assert.equal(frames[0]!.getAttribute('data-gf-src'), EMBED, `${path}：播放器地址要等于 catalog/frame-urls.json 登记的嵌入页`);
+    const img = frames[0]!.querySelector('img')!;
+    assert.deepEqual([img.getAttribute('src'), img.getAttribute('width'), img.getAttribute('height')], [cover.src, '1200', '630'], `${path}：封面宽高要等于图片真实宽高（gen/covers.json 的 w、h）`);
+    assert.equal(img.getAttribute('alt'), ALT[l], `${path}：封面替代文字要用这一页的语言`);
     const btn = d.querySelector('.d-head .d-out a')!;
     assert.deepEqual([btn.className, btn.getAttribute('href'), btn.textContent!.trim()], ['btn', OFFICIAL, `${ui[l]!.play_official} ↗`], path);
     // 网页上这一款自己的内容（标题区、播放区、正文、资料栏）也查一遍

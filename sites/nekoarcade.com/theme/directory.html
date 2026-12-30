@@ -84,5 +84,5 @@
 </section>
 {{#if content.faq}}<section class="wrap faq">
   <h2><span class="idx">02</span>{{ content.ui.faq_h2 }}</h2>
-  {{#each content.faq as f}}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{{/each}}
+  {{#each content.faq as f}}<details><summary>{{ f.q }}</summary><p>{{ f.a }}{{#if f.href}} <a href="{{ f.href }}">{{ f.link }} →</a>{{/if}}</p></details>{{/each}}
 </section>{{/if}}
