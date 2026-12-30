@@ -189,6 +189,12 @@ test('主题不引外部样式和字体；style.css gzip 后不超过 10KB', () 
   const size = gzipSync(css).length;
   assert.ok(size <= 10 * 1024, `style.css gzip 后 ${size} 字节，超过 10KB：页面专用的样式只内联在那一页的模板里`);
 });
+test('标题字体的许可说明：全站每个网页都留着（SIL OFL 1.1 要求随字体附上版权和许可）', { skip }, () => {
+  const line = read(join(site, 'theme/style.css')).split('\n').find((x) => x.includes('Space Grotesk Copyright © 2020 The Space Grotesk Project Authors. SIL OFL 1.1'));
+  assert.ok(line, 'theme/style.css 里要有 Space Grotesk 的版权和许可说明');
+  const lost = [...rendered!.html].filter(([, html]) => !html.includes(line)).map(([p]) => p);
+  assert.deepEqual(lost, [], '这些网页丢了字体许可说明：引擎会删掉开发注释，theme/style.css 里要写成 /*! 开头才会留给访客');
+});
 test('首页网页（gzip 后）不超过改动前加 8KB', { skip }, () => {
   for (const [p, before] of Object.entries(HOME_GZIP_BEFORE)) {
     const size = gzipSync(rendered!.html.get(p)!).length;

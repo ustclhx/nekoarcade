@@ -160,6 +160,7 @@ test('渲染后：三语页绑上引擎游戏编号，播放器地址是名单�
 // 2026-12-23 事项 399：Lantern Inn 作者改名 Lemon Burrow、嵌入编号换成 21804134，只刷新这款三语三条
 // 2026-12-26 事项 418：引擎更新到 49564083，网页里公共脚本的文件名编号变了（rt.8d648e5ee514.js → rt.b35914c56c92.js），main 上 51 条都对不上；逐页比过只差这一处，按新引擎重新生成
 // 2026-12-31 刷新：引擎更新到 136796ae，#988 起网页不带开发注释、主题脚本文件名倒过来写（local.js → lacol.js），#976 改了公共脚本（rt.b35914c56c92.js → rt.138d253980e1.js），main 上 51 条都对不上；全部页面逐页比过只差这三处，按新引擎重新生成
+// 2026-12-31 再刷新：theme/style.css 里 Space Grotesk 的许可说明改成 /*! 开头，引擎 #988 起才会留给访客；全部页面逐页比过只多这一句，仍用引擎 136796ae
 test('原有 17 款站内玩详情页：去掉「更多游戏」侧栏后，三语网页输出和 main 逐字节一致', { skip }, () => {
   const want = JSON.parse(read(join(import.meta.dirname, 'fixtures/onsite-detail-main.json'))) as Record<string, string>;
   assert.equal(Object.keys(want).length, 51);
