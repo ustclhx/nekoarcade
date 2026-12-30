@@ -196,10 +196,11 @@ test('首页网页（gzip 后）不超过改动前加 8KB', { skip }, () => {
   }
 });
 
-// 主题脚本在网页里是 <script defer src="/_s/….js">（引擎打包的 theme/script.js）：模拟浏览器里换成同一份脚本，放在 </body> 前按 defer 的时机执行
+// 主题脚本在网页里是 <script defer src="/_s/….js">（引擎打包的 theme/script.js）：模拟浏览器里换成同一份脚本，放在 </body> 前按 defer 的时机执行。
+// 引擎 #988（9a2b829e）起访客拿到的是去掉注释的那份，文件名倒过来写：本机渲染的 local.js 变成 lacol.js
 const themeJs = read(join(site, 'theme/script.js'));
 function withTheme(html: string) {
-  const tag = /<script defer src="\/_s\/local\.js"><\/script>/;
+  const tag = /<script defer src="\/_s\/(?:local|lacol)\.js"><\/script>/;
   assert.match(html, tag, '网页里没有主题脚本');
   return html.replace(tag, '').replace('</body>', `<script>${themeJs}</script></body>`);
 }
