@@ -16,14 +16,14 @@ import { checkCards, checkModels, LANGS, page, rowOf, sectionOf, site, touchColu
 const OFFICIAL = 'https://diceparty.eu/play/?lang=en';
 const EMBED = 'https://diceparty.eu/embed/?lang=en';
 const GAME: Game = {
-  id: 'dice-party-royale', name: 'Dice Party Royale', official: OFFICIAL, author: 'Where2Go LTD', authorUrl: 'https://diceparty.eu/', model: 'Claude Code', hub: '/claude-games', released: '2026-12-31',
+  id: 'dice-party-royale', name: 'Dice Party Royale', official: OFFICIAL, author: 'Where2Go LTD', authorUrl: 'https://where2go.bg/en', model: 'Claude Code', hub: '/claude-games', released: '2026-12-31',
   lists: ['', '/new', '/claude-games'], onsite: true,
-  // 模拟手机屏上试过的只有前两项，其余写「未确认」。这款没有键盘操作，第一格都是空的
+  // 出处是 2026-12-31 的试玩和补充核查。这款没有键盘操作，第一格都是空的
   touch: [
     ['', { en: 'Swipe or tap the arrows', ja: 'スワイプか矢印をタップ', zh: '滑动或点箭头' }],
     ['', { en: 'Tap your dice', ja: '自分のサイコロをタップ', zh: '点自己的骰子' }],
-    ['', 'unconfirmed'], // 选棋子
-    ['', 'unconfirmed'], // 发表情或快捷短语
+    ['', { en: 'Tap a pawn that is lit up', ja: '光っているコマをタップ', zh: '点亮起来的棋子' }],
+    ['', { en: 'Tap the icons', ja: 'アイコンをタップ', zh: '点图标' }],
   ],
 };
 // 不许提的虚拟货币、商城、内购、会员（saas总管 2026-12-31 定），三语一起查

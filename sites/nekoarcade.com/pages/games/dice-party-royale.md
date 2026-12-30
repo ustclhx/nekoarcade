@@ -167,7 +167,7 @@
       "no": "146",
       "title": "Dice Party Royale",
       "author": "Where2Go LTD",
-      "author_url": "https://diceparty.eu/",
+      "author_url": "https://where2go.bg/en",
       "url": "https://diceparty.eu/play/?lang=en",
       "platform": "Official Site",
       "model": "Claude Code",
@@ -230,7 +230,7 @@
       ],
       "cover": "/_a/cover-dice-party-royale.b1a7ceecc1.jpg",
       "community": "",
-      "community_src": ""
+      "community_src": "https://www.hejto.pl/wpis/zrobilismy-przegladarkowy-wyscig-z-kostka-dla-2-4-osob-w-stylu-chinczyka-na-18-m"
     },
     "related": [
       {
@@ -339,10 +339,10 @@ There are three free ways to start a match:
 | --- | --- | --- |
 | Browse the ways to play | Click the arrows | Swipe or tap the arrows |
 | Roll the dice | Click your dice | Tap your dice |
-| Choose a pawn | Click a pawn that is lit up | Unconfirmed |
-| Send an emoji or a quick phrase | Click the icons beside the board | Unconfirmed |
+| Choose a pawn | Click a pawn that is lit up | Tap a pawn that is lit up |
+| Send an emoji or a quick phrase | Click the icons beside the board | Tap the icons |
 
-The mouse column comes from our desktop match and the touch column from a simulated phone screen. "Unconfirmed" means we didn't check it by touch.
+If you would rather not roll by hand, open the ≡ menu during a match and turn on Auto Roll. We didn't use a real phone to check the touch column.
 
 ## On phones
 
@@ -357,9 +357,13 @@ We opened the embed version on its own, filling a simulated 390-pixel touch scre
 - The first load is about 14 MB, so give it a moment on a slow connection.
 - A few pictures arrive late. The Classic icon was blank the first time we opened the mode list on desktop.
 
+## What players say
+
+The game is new, and none of the platforms and game directories we checked had a player rating yet. The only public replies we found came from three people under <a href="https://www.hejto.pl/wpis/zrobilismy-przegladarkowy-wyscig-z-kostka-dla-2-4-osob-w-stylu-chinczyka-na-18-m" target="_blank" rel="noopener noreferrer">the team's own post on Hejto.pl</a>, a Polish community site. They were skeptical of a promotional post for an AI-made game, and one complained that the main site goes full screen by itself. Nobody commented on how the game plays.
+
 ## How Dice Party Royale was made
 
-<a href="https://diceparty.eu/" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> describes it as "an AI-built game by a small team in Bulgaria" and says the idea, the rules and the decisions are the team's own. Its <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">page on how AI was used</a> lists the tools:
+<a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> describes it as "an AI-built game by a small team in Bulgaria" and says the idea, the rules and the decisions are the team's own. Its <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">page on how AI was used</a> lists the tools:
 
 - **Code**: written with Claude Code.
 - **Pictures**: made with ChatGPT and Google Gemini. The short creature clips you see on a six are the same pictures, animated with FastWan2.2, an open video model, or with the team's own code.

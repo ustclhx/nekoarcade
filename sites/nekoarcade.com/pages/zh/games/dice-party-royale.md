@@ -120,7 +120,7 @@
       "no": "146",
       "title": "Dice Party Royale",
       "author": "Where2Go LTD",
-      "author_url": "https://diceparty.eu/",
+      "author_url": "https://where2go.bg/en",
       "url": "https://diceparty.eu/play/?lang=en",
       "platform": "官网",
       "model": "Claude Code",
@@ -183,7 +183,7 @@
       ],
       "cover": "/_a/cover-dice-party-royale.b1a7ceecc1.jpg",
       "community": "",
-      "community_src": ""
+      "community_src": "https://www.hejto.pl/wpis/zrobilismy-przegladarkowy-wyscig-z-kostka-dla-2-4-osob-w-stylu-chinczyka-na-18-m"
     },
     "related": [
       {
@@ -282,10 +282,12 @@ Dice Party Royale 就是网页版飞行棋（Ludo）：掷骰子、出棋子、�
 | --- | --- | --- |
 | 切换玩法入口 | 点左右箭头 | 滑动或点箭头 |
 | 掷骰子 | 点自己的骰子 | 点自己的骰子 |
-| 选棋子 | 点亮起来的棋子 | 未确认 |
-| 发表情或快捷短语 | 点棋盘旁的图标 | 未确认 |
+| 选棋子 | 点亮起来的棋子 | 点亮起来的棋子 |
+| 发表情或快捷短语 | 点棋盘旁的图标 | 点图标 |
 
-鼠标一列来自电脑上的对局，触屏一列来自模拟手机屏。「未确认」是指没在触屏上试过。
+不想每次自己掷，可以在对局里打开「≡」菜单，勾上 Auto Roll 自动掷骰。触屏一列没有用真机试过。
+
+本页的游戏打开时是英文。点大厅右上角的齿轮，进 Settings → Language 选简体中文，再点 Continue 就能切换。
 
 ## 手机能玩吗
 
@@ -300,9 +302,13 @@ Dice Party Royale 就是网页版飞行棋（Ludo）：掷骰子、出棋子、�
 - 首次加载约 14 MB，网速慢时要等一会儿。
 - 个别图片出来得慢。在电脑上第一次打开模式列表时，Classic 的图标是空白的。
 
+## 玩家评价
+
+游戏刚上线，我们查过的应用平台和游戏目录里都还没有玩家评分。找到的公开回复只有 3 位网友，都在<a href="https://www.hejto.pl/wpis/zrobilismy-przegladarkowy-wyscig-z-kostka-dla-2-4-osob-w-stylu-chinczyka-na-18-m" target="_blank" rel="noopener noreferrer">作者在波兰社区 Hejto.pl 发的介绍帖</a>下面：他们质疑这类 AI 游戏的推广帖，其中 1 人抱怨主站会自动全屏。没有人评价玩法。
+
 ## Dice Party Royale 是怎么做出来的
 
-<a href="https://diceparty.eu/" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> 说这是保加利亚一个小团队用 AI 做的游戏，创意、规则和决策都由团队自己定。用了哪些工具，写在官网的 <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AI 使用说明</a>里：
+<a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> 说这是保加利亚一个小团队用 AI 做的游戏，创意、规则和决策都由团队自己定。用了哪些工具，写在官网的 <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AI 使用说明</a>里：
 
 - **代码**：用 Claude Code 写。
 - **图片**：用 ChatGPT 和 Google Gemini 做。掷出 6 点时的生物小动画，是同一批图片用开源视频模型 FastWan2.2 或团队自己的代码动起来的。

@@ -167,7 +167,7 @@
       "no": "146",
       "title": "Dice Party Royale",
       "author": "Where2Go LTD",
-      "author_url": "https://diceparty.eu/",
+      "author_url": "https://where2go.bg/en",
       "url": "https://diceparty.eu/play/?lang=en",
       "platform": "公式サイト",
       "model": "Claude Code",
@@ -230,7 +230,7 @@
       ],
       "cover": "/_a/cover-dice-party-royale.b1a7ceecc1.jpg",
       "community": "",
-      "community_src": ""
+      "community_src": "https://www.hejto.pl/wpis/zrobilismy-przegladarkowy-wyscig-z-kostka-dla-2-4-osob-w-stylu-chinczyka-na-18-m"
     },
     "related": [
       {
@@ -341,10 +341,12 @@ Dice Party Royaleは、すごろくに近い定番ボードゲーム「ルドー
 | --- | --- | --- |
 | 遊び方を選ぶ | 矢印をクリック | スワイプか矢印をタップ |
 | サイコロを振る | 自分のサイコロをクリック | 自分のサイコロをタップ |
-| コマを選ぶ | 光っているコマをクリック | 未確認 |
-| 絵文字や定型文を送る | ボード横のアイコンをクリック | 未確認 |
+| コマを選ぶ | 光っているコマをクリック | 光っているコマをタップ |
+| 絵文字や定型文を送る | ボード横のアイコンをクリック | アイコンをタップ |
 
-マウスはパソコンでの対戦で、タッチはスマホ画面のシミュレーションで確認しました。「未確認」は、タッチでは確かめていない操作です。
+サイコロを毎回振るのが面倒なら、対戦中に「≡」メニューの「Auto Roll」をオンにすると自動で振れます。タッチの欄は、スマホの実機では確かめていません。
+
+このページのゲームは英語で始まります。ロビー右上の歯車から「Settings」→「Language」と進んで「日本語」を選び、「Continue」を押すと日本語に切り替わります。
 
 ## スマホで遊べる？
 
@@ -359,9 +361,13 @@ Dice Party Royaleは、すごろくに近い定番ボードゲーム「ルドー
 - 初回は約14MBを読み込みます。回線が遅いと少し待つかもしれません。
 - 一部の画像は表示が遅れます。パソコンで最初にモード一覧を開いたときは、Classicのアイコンが空白でした。
 
+## プレイヤーの声
+
+公開されたばかりの作品で、調べた配信サイトやゲーム紹介サイトには、まだプレイヤーの評価がありませんでした。見つかった反応は、ポーランドのコミュニティサイト<a href="https://www.hejto.pl/wpis/zrobilismy-przegladarkowy-wyscig-z-kostka-dla-2-4-osob-w-stylu-chinczyka-na-18-m" target="_blank" rel="noopener noreferrer">Hejto.plに開発元が書いた紹介記事</a>への3人の返信だけです。内容はAIで作ったゲームの宣伝を疑問視するもので、うち1人は公式サイトが自動で全画面になることに不満を述べていました。遊んだ感想はありません。
+
 ## Dice Party Royaleはどう作られたか
 
-開発した<a href="https://diceparty.eu/" target="_blank" rel="noopener noreferrer">Where2Go LTD</a>は、この作品を「ブルガリアの小さなチームがAIで作ったゲーム」と紹介しています。アイデアもルールも判断も、チーム自身のものだそうです。使ったツールは<a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AIの使い方を説明したページ（英語）</a>に書かれています。
+開発した<a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a>は、この作品を「ブルガリアの小さなチームがAIで作ったゲーム」と紹介しています。アイデアもルールも判断も、チーム自身のものだそうです。使ったツールは<a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AIの使い方を説明したページ（英語）</a>に書かれています。
 
 - **コード**：Claude Codeで作成。
 - **絵**：ChatGPTとGoogle Geminiで作成。6が出たときに流れる生き物の短い動画は、同じ絵をオープンな動画モデルFastWan2.2か自作のコードで動かしたものです。
