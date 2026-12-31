@@ -473,7 +473,7 @@
         "external": false,
         "platform": "Official Site",
         "ext": "on Official Site",
-        "blurb": "Ride a mountain bike downhill as if through a helmet camera: a canyon ridge, a pine forest, the stairs of a hillside town. Race the clock, or a friend by private link.",
+        "blurb": "Ride a mountain bike downhill from a helmet-camera view: a canyon ridge, a pine forest and the stairs of a hillside town. Race the clock, or a friend by private link.",
         "tags": {
           "on": false,
           "play": "Off-site",

@@ -1,7 +1,7 @@
 ---
 {
   "title": "Ridgeline MTB：用 OpenAI Codex 做的山地车速降网页游戏 - Neko Arcade",
-  "description": "Ridgeline MTB 是用 OpenAI Codex 做的免费山地车速降网页游戏。这里有三条赛道的 AI 试玩评测、Manual 和 Assisted 的区别、操作对照、手机能不能玩，以及怎么和朋友 1v1。",
+  "description": "Ridgeline MTB 是用 OpenAI Codex 做的免费第一人称山地车速降网页游戏。这里有三条赛道的 AI 试玩评测、Manual 和 Assisted 的区别、操作对照、手机能不能玩，以及怎么和朋友 1v1。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -96,7 +96,7 @@
     },
     "tab": "",
     "h1": "Ridgeline MTB",
-    "lead": "Ridgeline MTB 是一款免费的山地车速降游戏，画面像 GoPro 拍的第一人称录像，不用注册，浏览器里就能骑。官网现有 7 条赛道，我们实测了其中三条。",
+    "lead": "Ridgeline MTB 是一款免费的山地车速降网页游戏，画面像 GoPro 第一人称录像，免注册、无广告，浏览器打开就能骑。支持单人计时和发链接 1v1；官网现有 7 条赛道，我们实测了其中三条。",
     "prose_class": "keys",
     "single_play_link": true,
     "noreferrer": true,
@@ -252,20 +252,20 @@
 ---
 ## 玩起来怎么样
 
-镜头就在头盔摄像机的位置：眼前是手套、车把和迎面冲来的土路，落地时车身往下一沉，路面颠簸时车把跟着抖。车骑起来有分量，速度也真的会惹麻烦，进弯太快就会冲出赛道或撞墙。
+镜头就在头盔摄像机的位置：眼前是手套、车把和迎面冲来的路面，落地时车身往下一沉，路面颠簸时车把跟着抖。车骑起来有分量，速度太快真的会出事：进弯收不住就会冲出赛道或撞墙。
 
-每条赛道都是计时赛。摔车后可以从最近的检查点重来，加罚 3 秒，也可以整条重跑，游戏还会针对这次摔车给一句提示。急弯前，屏幕上方会提醒你刹车。
+每条赛道都是计时赛。摔车后可以从最近的检查点重来，加罚 3 秒，也可以整条重跑，游戏还会针对这次摔车给一句提示。急弯前，屏幕上方会弹出 BRAKE 提示。
 
 不用注册，试玩时也没有看到广告。
 
 ## 选 Manual 还是 Assisted
 
-- **Manual** 转向和刹车全靠自己，容错很低。试玩时在 Red Ridge 骑到 <span class="nowrap">29 米</span>就撞上石头，在 Morro do Sol 骑到 <span class="nowrap">18 米</span>就撞了墙。
-- **Assisted** 会在弯道帮你转向，蹬车、刹车和起跳还是自己来，太快照样冲出去。试玩时用它跑完了三条赛道，一次没摔。
+- **Manual** 转向和刹车全靠自己，容错很低。AI 试玩时在 Red Ridge 骑到 <span class="nowrap">29 米</span>就撞上石头，在 Morro do Sol 骑到 <span class="nowrap">18 米</span>就撞了墙。
+- **Assisted** 会在弯道帮你转向，蹬车、刹车和起跳还是自己来，速度太快照样冲出赛道或撞墙。试玩时用它跑完了三条赛道，一次没摔。
 
 建议先用 Assisted 摸清什么时候该刹车，再换 Manual。
 
-## 实测了其中三条赛道
+## 实测的三条赛道
 
 官网现在有 7 条赛道：Red Ridge、Val di Sole、Leogang、Pine Forest、Fort William、Ares Rift、Morro do Sol。我们实测了其中三条。表里的长度、落差和跳台数是官网标称的。
 
@@ -281,7 +281,7 @@
 
 ## 和朋友 1v1
 
-点 **RACE A FRIEND** 会开一个两人的私人房间，填个昵称（只存在你的设备上），把链接发给朋友就行。官网说，手机和电脑可以同场实时比赛，两辆车会互相穿过去，摔车加罚 3 秒；朋友不在线时，也可以把自己单人跑出的成绩发过去让对方挑战。我们只看了房间界面，没有实际联机。
+点 **RACE A FRIEND** 会开一个两人的私人房间，填个昵称（只存在你的设备上），把链接发给朋友就行。据官网介绍，手机和电脑可以同场实时比赛，两车不会碰撞，会直接穿过彼此，摔车加罚 3 秒；朋友不在线时，也可以把自己单人跑出的成绩发过去让对方挑战。我们只看了房间界面，没有实际联机。
 
 ## 操作对照
 
@@ -289,7 +289,7 @@
 | --- | --- | --- |
 | 蹬车 | <span class="kg">`W`<i class="ks">／</i>`↑`</span> | 自动 |
 | 转向 | <span class="kg">`A` `D`</span> 或 <span class="kg">`←` `→`</span> | 左下角拖动 |
-| 前后一起刹车 | <span class="kg">`S`<i class="ks">／</i>`↓`</span> | 按住 BRAKE |
+| 前后同时刹车 | <span class="kg">`S`<i class="ks">／</i>`↓`</span> | 按住 BRAKE |
 | 前刹 | `B` | — |
 | 后刹 | `Shift` | — |
 | 起跳／压抬 | 按住 `Space` 再松开 | 按住 JUMP 再松开 |
@@ -306,24 +306,24 @@
 | 静音 | `M` | — |
 | 全屏 | `F` | — |
 
-这是游戏自带的操作，我们没有逐个键核对。「—」表示没有核对触屏上能不能做。鼠标只用来点菜单。游戏也列了手柄按键，我们没有实测。
+表里是游戏自带的按键，我们没有逐个键核对。「—」表示未核对触屏是否有对应操作。鼠标只用来点菜单。游戏也列了手柄按键，我们没有实测。
 
 ## 手机能玩吗
 
-能玩。我们是在模拟的手机屏幕（宽 390 像素、竖屏，不是真机）上检查的。菜单放得下，骑起来会自动蹬车，左下角拖动转向，右下角是 JUMP 和 BRAKE。按住 BRAKE 一秒半，车速从 <span class="nowrap">50 km/h</span> 降到 <span class="nowrap">14 km/h</span>。
+能玩。我们是在模拟的手机屏幕（宽 390 像素、竖屏，不是真机）上检查的。主菜单显示完整，骑起来会自动蹬车，左下角拖动转向，右下角是 JUMP 和 BRAKE。按住 BRAKE 1.5 秒，车速从 <span class="nowrap">50 km/h</span> 降到 <span class="nowrap">14 km/h</span>。
 
-竖屏左右视野窄，车身还会占掉屏幕底部一块。在 Morro do Sol 这种窄巷里，细调方向和车速比用键盘吃力。
+竖屏左右视野窄，车身会占掉屏幕底部一块。在 Morro do Sol 这种窄巷里，细调方向和车速比用键盘吃力。
 
-## 不足的地方
+## 不足
 
-- Manual 刚上手很难，可能骑出去没多远就连摔几次。
-- 第一次进一条新赛道，有 2～4 秒的加载转场。转场结束时车已经在往下溜，容易手忙脚乱。
-- Pine Forest 的帧率比另外两条低一些，不过还是流畅的。
+- Manual 刚上手容错很低，起步没多远就可能连摔几次。
+- 第一次进新赛道有 2～4 秒加载转场，转场结束时车已经顺坡往下溜了，容易手忙脚乱。
+- 植被更密的 Pine Forest 帧率比另外两条低一些，实测平均 67 FPS，不过依然流畅。
 - 手机竖屏时，能看到的赛道范围比较窄。
 
 ## Ridgeline MTB 是怎么做出来的
 
-作者在 Reddit 上的名字是 <a href="https://www.reddit.com/user/Chipatama/" target="_blank" rel="noopener noreferrer">u/Chipatama</a>。在<a href="https://www.reddit.com/r/playmygame/comments/1yoamye/i_built_a_downhill_mtb_game_and_need_actual/" target="_blank" rel="noopener noreferrer">一篇请车手提意见的帖子</a>里，作者说这是一款第一人称山地车速降模拟游戏，用 Three.js 和 OpenAI Codex 开发；<a href="https://www.reddit.com/r/buildinpublic/comments/1ywc0va/my_browser_game_hit_100000_runs_my_brother_found/" target="_blank" rel="noopener noreferrer">后来的帖子</a>也写了是用 Codex 做的。官网没有写作者是谁，也没有提到 Codex，所以本页的说法以这两篇帖子为准。我们看到的帖子没有说明作者和 AI 各做了哪些部分。
+作者在 Reddit 上的账号是 <a href="https://www.reddit.com/user/Chipatama/" target="_blank" rel="noopener noreferrer">u/Chipatama</a>。在<a href="https://www.reddit.com/r/playmygame/comments/1yoamye/i_built_a_downhill_mtb_game_and_need_actual/" target="_blank" rel="noopener noreferrer">一篇请车手提意见的帖子</a>里，作者说这是一款第一人称山地车速降模拟游戏，用 Three.js 和 OpenAI Codex 开发；<a href="https://www.reddit.com/r/buildinpublic/comments/1ywc0va/my_browser_game_hit_100000_runs_my_brother_found/" target="_blank" rel="noopener noreferrer">后来的帖子</a>也写了是用 Codex 做的。官网没有写作者是谁，也没有提到 Codex，所以本页的说法以这两篇帖子为准。我们看到的帖子没有说明作者和 AI 各做了哪些部分。
 
 我们没有找到公开的源码、许可或允许嵌入的说明，所以本站不存放游戏，只链接到<a href="https://ridgeline-mtb.com/" target="_blank" rel="noopener noreferrer">官网</a>。Neko Arcade 和作者、OpenAI、GoPro 都没有关系。
 

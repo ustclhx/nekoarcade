@@ -1,7 +1,7 @@
 ---
 {
   "title": "Ridgeline MTB Game: Downhill Racing Made with OpenAI Codex",
-  "description": "Ridgeline MTB is a free browser downhill MTB game made with OpenAI Codex. Our AI review covers three trails, controls, playing on a phone and racing a friend.",
+  "description": "Ridgeline MTB is a free first-person browser downhill MTB game made with OpenAI Codex. Our AI review covers 3 trails, controls, mobile play and 1v1 races.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "Ridgeline MTB",
-    "lead": "Ridgeline MTB is a free downhill mountain bike game that looks like GoPro footage and runs in your browser, with no sign-up. Its official site has seven trails; we rode three of them.",
+    "lead": "Ridgeline MTB is a free downhill mountain bike game for your browser, styled like GoPro footage, with no sign-up or ads. Race solo against the clock or 1v1 by private link. Its official site has seven trails; we rode three of them.",
     "prose_class": "keys",
     "single_play_link": true,
     "noreferrer": true,
@@ -309,24 +309,24 @@
 ---
 ## What playing it is like
 
-The camera sits where a helmet camera would. You see your gloves, the bars and the trail rushing up, and the bike dips when it lands and shakes over rough ground. It feels weighty, and speed is a real problem: carry too much into a bend and you leave the trail or hit a wall.
+The camera sits where a helmet camera would. You see your gloves, the handlebars and the trail rushing up, and the bike dips when it lands and shakes over rough ground. It feels weighty, and speed is a real problem: carry too much into a bend and you leave the trail or hit a wall.
 
-Each run is a race against the clock. If you crash, you can retry from the last checkpoint with a 3-second penalty or restart the run, and the game gives you a tip about what went wrong. Warnings to brake appear at the top of the screen before sharp bends.
+Each run is a race against the clock. If you crash, you can retry from the last checkpoint with a 3-second penalty or restart the run, and the game gives you a tip about what went wrong. BRAKE prompts appear at the top of the screen before sharp bends.
 
-There was no sign-up and there were no ads.
+In our test, there was no sign-up and there were no ads.
 
 ## Manual or Assisted?
 
 - **Manual** leaves the steering and braking to you, and it forgives very little. On Red Ridge the AI agent hit a rock <span class="nowrap">29 m</span> in, and on Morro do Sol it hit a wall after <span class="nowrap">18 m</span>.
-- **Assisted** helps you steer through the bends. You still pedal, brake and jump, and you can still go off if you're too fast. The AI agent finished all three trails this way without a crash.
+- **Assisted** helps you steer through the bends. You still pedal, brake and jump, and you'll still go off the trail or hit a wall if you're too fast. The AI agent finished all three trails this way without a crash.
 
 Start with Assisted to learn when to brake, then switch.
 
-## The three trails we rode
+## The three trails we tested
 
 The official site lists seven trails: Red Ridge, Val di Sole, Leogang, Pine Forest, Fort William, Ares Rift and Morro do Sol. We tested three of them. Lengths, drops and jump counts below are the site's own figures.
 
-| Trail | Official figures | Our Assisted run | Average frame rate |
+| Trail | Official figures | AI test run (Assisted) | Average frame rate |
 | --- | --- | --- | --- |
 | Red Ridge | <span class="nowrap">960 m</span> long, <span class="nowrap">224 m drop</span>, <span class="nowrap">8 jumps</span> | <span class="nowrap">1:21.54</span>, top speed <span class="nowrap">57.9 km/h</span> | <span class="nowrap">113 FPS</span> |
 | Pine Forest | <span class="nowrap">1,320 m</span> long, <span class="nowrap">169 m drop</span>, <span class="nowrap">13 jumps</span> | <span class="nowrap">1:51.60</span>, top speed <span class="nowrap">55.3 km/h</span> | <span class="nowrap">67 FPS</span> |
@@ -367,15 +367,15 @@ This is the game's own control scheme; we didn't check every key one by one. A d
 
 ## On phones
 
-It's playable on a phone. We checked it on a simulated phone screen (390 pixels wide, held upright), not a real phone. The menu fits, and once you ride, the bike pedals by itself. You drag at the lower left to steer, with JUMP and BRAKE at the lower right. Holding BRAKE for a second and a half took the bike from <span class="nowrap">50 km/h</span> down to <span class="nowrap">14 km/h</span>.
+It's playable on a phone. We checked it on a simulated phone screen (390 pixels wide, held upright), not a real phone. The menu fits, and once you ride, the bike pedals by itself. You drag at the lower left to steer, with JUMP and BRAKE at the lower right. Holding BRAKE for 1.5 seconds took the bike from <span class="nowrap">50 km/h</span> down to <span class="nowrap">14 km/h</span>.
 
 The upright view is narrow, and the bike takes up part of the bottom of the screen. On a trail like Morro do Sol, steering and braking precisely is harder than with a keyboard.
 
 ## What could be better
 
 - Manual is tough at first. Expect to crash several times just after the start before it clicks.
-- The first time you open a trail, there's a loading transition of about 2 to 4 seconds. The bike is already rolling by the end of it, which can catch you out.
-- Pine Forest ran slower than the other two trails in our test, though it stayed smooth.
+- The first time you open a trail, there's a loading transition of about 2 to 4 seconds. The bike is already rolling by the end of it, which can catch you off guard.
+- Pine Forest ran at a lower frame rate than the other two trails, averaging 67 FPS in our test, though it stayed smooth.
 - On a phone held upright, you see less of the trail.
 
 ## How Ridgeline MTB was made
