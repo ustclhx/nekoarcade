@@ -95,7 +95,7 @@ test('Vibe coded 专题页英日第 1 张是 STRADA，链站内详情页；其�
 });
 
 // 硬性要求（事项 364）：加这一款之前已放开收录、排在各列表第 1 页的详情页，加了以后仍在第 1 页（不被挤到 /page/2，也不被挤出不分页的精选列表）。
-// 对照表 test/fixtures/first-page-released.json 是 main 上各列表第 1 页里的已放开详情页（事项 436 加 Blind Crest 之前刷新，多了 ASTRA Arcade、TORDAM）
+// 对照表 test/fixtures/first-page-released.json 是 main 上各列表第 1 页里的已放开详情页（加 Dice Party Royale 之前刷新，多了 Blind Crest）
 test('原有已放开的详情页在首页、/new、各模型页和精选页都还在第 1 页', () => {
   const was = JSON.parse(read(join(import.meta.dirname, 'fixtures/first-page-released.json'))) as Record<string, string[]>;
   for (const [path, ids] of Object.entries(was)) {
@@ -159,6 +159,8 @@ test('渲染后：三语页绑上引擎游戏编号，播放器地址是名单�
 // （页头标签栏渐隐、收藏抽屉模板 data-t-alt、内联的 style.css）。按引擎 78770c1 + PR #48 重新生成，之后其他改动影响这些页面仍会报错
 // 2026-12-23 事项 399：Lantern Inn 作者改名 Lemon Burrow、嵌入编号换成 21804134，只刷新这款三语三条
 // 2026-12-26 事项 418：引擎更新到 49564083，网页里公共脚本的文件名编号变了（rt.8d648e5ee514.js → rt.b35914c56c92.js），main 上 51 条都对不上；逐页比过只差这一处，按新引擎重新生成
+// 2026-12-31 刷新：引擎更新到 136796ae，#988 起网页不带开发注释、主题脚本文件名倒过来写（local.js → lacol.js），#976 改了公共脚本（rt.b35914c56c92.js → rt.138d253980e1.js），main 上 51 条都对不上；全部页面逐页比过只差这三处，按新引擎重新生成
+// 2026-12-31 再刷新：theme/style.css 里 Space Grotesk 的许可说明改成 /*! 开头，引擎 #988 起才会留给访客；全部页面逐页比过只多这一句，仍用引擎 136796ae
 test('原有 17 款站内玩详情页：去掉「更多游戏」侧栏后，三语网页输出和 main 逐字节一致', { skip }, () => {
   const want = JSON.parse(read(join(import.meta.dirname, 'fixtures/onsite-detail-main.json'))) as Record<string, string>;
   assert.equal(Object.keys(want).length, 51);
@@ -178,7 +180,7 @@ const fakeGame = (id: string, play: Record<string, unknown> = {}, review: Record
   play: {
     id, title: `Frame Fixture ${id}`, author: 'fixture-author', author_url: 'https://example.com/', url: `https://example.org/${id}/`, platform: '官网', lang: 'en',
     model: 'Claude', model_evidence: '“Made with Claude” — https://example.com/post', embed: 'yes', embed_basis: 'owner_approved', embed_quote: '主人批准事项 999：测试站内直玩',
-    embed_source: 'catalog/frame-urls.json', embed_evidence: '测试数据', frame_loads: 'yes', frame_loads_evidence: `2026-12-20 实测 https://example.org/${id}/ 能在 iframe 里加载`,
+    embed_source: 'catalog/frame-urls.json', embed_evidence: '测试数据', license: 'MIT', source_url: `https://github.com/fixture/${id}`, frame_loads: 'yes', frame_loads_evidence: `2026-12-20 实测 https://example.org/${id}/ 能在 iframe 里加载`,
     cover_url: '', mobile: 'yes', played_at: null, play_minutes: 0, scores: null, status: 'ok', played: false, genres: ['action'], ...play,
   },
   review: {
@@ -253,7 +255,9 @@ test('没有短评的 Voxelcraft 写 embed=yes、Due Shift 在官网名单多登
   assert.match(vox.error, /voxelcraft 写了 embed=yes，但没有合格的站内嵌入地址/);
   assert.match(vox.error, /改回 embed=no/);
   assert.match(vox.error, /补齐 catalog\/frame-urls\.json/);
-  const due = build('itch-plus-list-due-shift', [], [{ id: 'due-shift', url: 'https://example.org/due-shift/', approved: '', checked: '' }]);
+  const due = build('itch-plus-list-due-shift', [], [{ id: 'due-shift', url: 'https://example.org/due-shift/', approved: '', checked: '' }], (rows) => {
+    Object.assign(rows.find((x) => x.id === 'due-shift')!, { license: 'MIT', source_url: 'https://github.com/fixture/due-shift' });
+  });
   assert.ok(!due.ok, '官网名单的记录要单独核对，不能因为这一款证据里有 itch.io 地址就跳过');
   assert.match(due.error, /catalog\/frame-urls\.json 里 due-shift/);
   assert.match(due.error, /改回 embed=no/);
@@ -265,6 +269,10 @@ test('站内嵌入名单写错时生成报错：收录表没写这个地址、�
   const cases: [string, ReturnType<typeof fakeGame>[], Record<string, unknown>, RegExp][] = [
     ['not-in-evidence', [g], entry('frame-bad', 'https://example.org/elsewhere/'), /frame_loads_evidence 里要写着这个地址/],
     ['no-approval', [g], { ...entry('frame-bad'), approved: '同意' }, /approved 要照抄主人的批准记录/],
+    ['approval-number-only', [g], { ...entry('frame-bad'), approved: '主人批准事项 999：' }, /approved 要照抄主人的批准记录/],
+    ['no-license-no-consent', [fakeGame('frame-bad', { license: undefined, source_url: undefined })], entry('frame-bad'), /收录表却没写 license/],
+    ['no-license-only', [fakeGame('frame-bad', { license: '无许可', source_url: undefined })], entry('frame-bad'), /author_consent/],
+    ['license-no-repo', [fakeGame('frame-bad', { source_url: undefined })], entry('frame-bad'), /没写 source_url/],
     ['no-headers', [g], { ...entry('frame-bad'), checked: '能加载' }, /checked 要写对这个地址/],
     ['embed-no', [fakeGame('frame-bad', { embed: 'no' })], entry('frame-bad'), /要 embed=yes/],
   ];

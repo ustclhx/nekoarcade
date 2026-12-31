@@ -365,6 +365,26 @@
       "Counting Sheep of SPLORR!!"
     ]
   },
+  "/games/dice-party-royale": {
+    "title": [
+      "Dice Party Royale Game: Online Ludo Made with Claude Code"
+    ],
+    "description": [
+      "Play the Dice Party Royale game free in your browser: online Ludo for 2–4 players made with Claude Code. Classic, Rush & Bolt modes, controls and AI review."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/dice-party-royale"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/dice-party-royale",
+      "ja https://nekoarcade.com/ja/games/dice-party-royale",
+      "x-default https://nekoarcade.com/games/dice-party-royale"
+    ],
+    "h1": [
+      "Dice Party Royale"
+    ]
+  },
   "/games/dream-flora": {
     "title": [
       "DREAM FLORA: 10-Stage Evolution Roguelike Made with Claude"
@@ -2117,6 +2137,26 @@
     "hreflang": [],
     "h1": [
       "Counting Sheep of SPLORR!! ─ カード羊の四目並べ放置"
+    ]
+  },
+  "/ja/games/dice-party-royale": {
+    "title": [
+      "Dice Party Royale｜Claude Code製オンラインルドーゲーム - Neko Arcade"
+    ],
+    "description": [
+      "Dice Party RoyaleはClaude Code製の無料オンラインルドーゲーム。登録不要でブラウザからすぐ遊べ、日本語表示にも対応。2～4人用のClassic・Rush・Bolt、操作方法、AI試遊レビューをまとめました。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/dice-party-royale"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/dice-party-royale",
+      "ja https://nekoarcade.com/ja/games/dice-party-royale",
+      "x-default https://nekoarcade.com/games/dice-party-royale"
+    ],
+    "h1": [
+      "Dice Party Royale"
     ]
   },
   "/ja/games/dream-flora": {
@@ -4263,6 +4303,24 @@
     "hreflang": [],
     "h1": [
       "Counting Sheep of SPLORR!!（斯普洛尔数羊）"
+    ]
+  },
+  "/zh/games/dice-party-royale": {
+    "title": [
+      "Dice Party Royale：用 Claude Code 做的免费网页飞行棋 - Neko Arcade"
+    ],
+    "description": [
+      "Dice Party Royale 是用 Claude Code 做的免费网页飞行棋，2～4 人玩，免登录、本页就能开局，支持中文界面。含 Classic、Rush、Bolt 三种模式、操作对照和 AI 试玩评测。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/dice-party-royale"
+    ],
+    "hreflang": [],
+    "h1": [
+      "Dice Party Royale"
     ]
   },
   "/zh/games/dream-flora": {

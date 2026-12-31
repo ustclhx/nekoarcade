@@ -27,13 +27,13 @@ const details = [...metas.keys()].filter((p) => /^(\/(ja|zh))?\/games\/[^/]+$/.t
 const langOf = (p: string) => (p.startsWith('/ja') ? 'ja' : p.startsWith('/zh') ? 'zh' : 'en');
 const canonicalOf = (p: string) => seoOf(rendered!.html.get(p)!).canonical[0];
 
-// 模拟浏览器：主题脚本换成本地这份（网页里是引擎打包的 /_s/local.js），引擎自己的脚本不加载；对话框补上 showModal/close
+// 模拟浏览器：主题脚本换成本地这份（网页里是引擎打包的 /_s/local.js，引擎 #988 起文件名倒过来写成 lacol.js），引擎自己的脚本不加载；对话框补上 showModal/close
 async function run(p: string, opts: { answer?: (u: string) => Promise<Response>; before?: (w: any) => void; player?: boolean } = {}) {
   const requests: string[] = [], errors: string[] = [];
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => { if (!/navigation/i.test(String(e.message))) errors.push(String(e.message)); });
   // 本地渲染没有游戏地址（线上由游戏数据填）：要跑播放器时补一个，不然 start() 直接返回
-  const html = rendered!.html.get(p)!.replace('data-gf-src=""', opts.player ? 'data-gf-src="https://example.invalid/game/"' : 'data-gf-src=""').replace(/<script defer src="\/_s\/local\.js"><\/script>/, '').replace('</body>', `${opts.player ? `<script>${gameRuntime}</script>` : ''}<script>${themeJs}</script></body>`);
+  const html = rendered!.html.get(p)!.replace('data-gf-src=""', opts.player ? 'data-gf-src="https://example.invalid/game/"' : 'data-gf-src=""').replace(/<script defer src="\/_s\/(?:local|lacol)\.js"><\/script>/, '').replace('</body>', `${opts.player ? `<script>${gameRuntime}</script>` : ''}<script>${themeJs}</script></body>`);
   const win = new JSDOM(html, {
     url: SITE + p, runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w: any) {

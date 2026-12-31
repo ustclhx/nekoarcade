@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { LICENSE_FIX, unlicensedRepo } from '../sites/nekoarcade.com/gen/license.ts';
+import { OWNER_APPROVED, SUBMIT_ALLOWS, embedProblem, unlicensedRepo, type AuthorConsent, type FrameEntry } from '../sites/nekoarcade.com/gen/license.ts';
 
 const dir = join(import.meta.dirname, '..', 'catalog');
 const files = existsSync(dir) ? readdirSync(dir).filter((f) => /^catalog-.*\.jsonl$/.test(f)) : [];
@@ -12,7 +12,7 @@ const BASIS = ['author_words', 'author_embed_code', 'platform_terms', 'owner_app
 // 主人逐款同意的名单：只有名单里的才能写 owner_approved（2026-12-04 主人同意原预览里的 17 款）
 const approvals = existsSync(join(dir, 'owner-approvals.json')) ? (JSON.parse(readFileSync(join(dir, 'owner-approvals.json'), 'utf8')) as { embed?: { date: string; ids: string[] } }) : {};
 // 允许站内嵌入的官方地址名单（事项 364 起）：每条是主人逐款批准的一款游戏的官网地址，写了批准原文和响应头实测；gen/build.ts 的 frameOf 只认名单里的地址和 itch.io embed-upload
-const frameUrls = (JSON.parse(readFileSync(join(dir, 'frame-urls.json'), 'utf8')) as { urls: { id: string; url: string; approved: string; checked: string }[] }).urls;
+const frameUrls = (JSON.parse(readFileSync(join(dir, 'frame-urls.json'), 'utf8')) as { urls: FrameEntry[] }).urls;
 const listedFrame = (id: string) => frameUrls.find((f) => f.id === id);
 
 // Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（12-16 saas总管 定）：原页或框架地址的主机是 spawn.co 或它的子域，就不许 embed=yes。
@@ -49,16 +49,17 @@ test('swingverse.app 判定按主机名：本域和子域算，名字相似的�
 });
 
 // 仓库没有开源许可的不许站内嵌入（12-23 事项 392）：公开了仓库的（写了 source_url 或 license，或游戏就放在 GitHub 上），license 是开源许可证的 SPDX 名才可以 embed=yes；
-// 空着、「无许可」、名单外的写法都不行。名单和判定和生成脚本共用 gen/license.ts 一份
+// 空着、「无许可」、名单外的写法都不行。唯一的例外：没有公开仓库的，主人逐款批准、又有作者同意嵌入这个地址的投稿记录。名单和判定和生成脚本共用 gen/license.ts 一份
 const rows = files.flatMap((f) => readFileSync(join(dir, f), 'utf8').split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l)));
 
-test('仓库没有开源许可的条目：embed 不许为 yes；standing-rain、highvale、shuto-edenfall、astra-arcade、tordam 归这条管', () => {
-  for (const r of rows.filter(unlicensedRepo)) assert.notEqual(r.embed, 'yes', `收录表里的 ${r.id}：仓库没有开源许可（license 是「${r.license ?? '空'}」）：${LICENSE_FIX}`);
+test('没有开源许可的条目：embed 不许为 yes（没有公开仓库、主人批准和作者投稿都齐的除外）；standing-rain、highvale、shuto-edenfall、astra-arcade、tordam 归这条管', () => {
+  for (const r of rows.filter((r) => r.embed === 'yes')) assert.equal(embedProblem(r, listedFrame(r.id)), '', `收录表里的 ${r.id} 写了 embed=yes`);
   const sr = rows.find((r) => r.id === 'standing-rain');
   assert.ok(sr && unlicensedRepo(sr), 'standing-rain 的仓库 RezAIT00/agent-demos 没有许可证，license 要写「无许可」');
   for (const id of ['highvale', 'shuto-edenfall', 'astra-arcade', 'tordam']) {
     const r = rows.find((x) => x.id === id);
     assert.ok(r && unlicensedRepo(r), `${id} 没有公开许可，license 要写「无许可」`);
+    assert.equal(r.embed, 'no', `${id} 没有作者同意嵌入的原话，只能外链`);
   }
   // 写法变体：空、无许可、随手写的都算没有；有 SPDX 名的、没有仓库的不归这条管
   const src = 'https://github.com/a/b';
@@ -66,6 +67,50 @@ test('仓库没有开源许可的条目：embed 不许为 yes；standing-rain、
   assert.ok(unlicensedRepo({ url: 'https://a.github.io/g/' }), '放在 GitHub Pages、没记许可证的也算');
   assert.ok(!unlicensedRepo({ url: 'https://a.github.io/g/', source_url: src, license: 'MIT' }));
   assert.ok(!unlicensedRepo({ url: 'https://a.itch.io/g' }));
+});
+
+test('没有许可也能站内嵌入的例外拦得住：公开了仓库的、投稿记录不全或对不上的、缺主人批准的，都不行', () => {
+  const p = { id: 'g', url: 'https://example.com/play', license: '无许可' };
+  const consent: AuthorConsent = { via: '本站 /submit 投稿', date: '2026-12-31', embed: 'creator allows embedding', allowed_url: 'https://example.com/embed/?lang=en', quote: 'Embed: creator allows embedding (https://example.com/embed/?lang=en&utm_campaign=x)' };
+  const f: FrameEntry = { id: 'g', url: 'https://example.com/embed/?lang=en', approved: '主人批准事项 1：示例站内直玩（2026-12-31）', checked: '', author_consent: consent };
+  assert.equal(embedProblem(p, f), '', '三样都齐的放行');
+  // 公开了仓库却没有许可：批准和投稿都齐也拦
+  for (const repo of [{ source_url: 'https://github.com/a/b' }, { url: 'https://a.github.io/g/' }, { url: 'https://github.com/a/b' }, { license: 'All rights reserved' }]) assert.match(embedProblem({ ...p, ...repo }, f), /仓库没有开源许可/, JSON.stringify(repo));
+  const { author_consent, ...noConsent } = f;
+  const c = (x: Partial<AuthorConsent>): FrameEntry => ({ ...f, author_consent: { ...consent, ...x } });
+  for (const [name, bad, want] of [
+    ['没有投稿记录', noConsent, /author_consent（/],
+    ['原话是拒绝嵌入', c({ quote: 'The creator refuses external embedding.' }), /author_consent\.quote/],
+    ['原话把允许改成不允许', c({ quote: 'Embed: not creator allows embedding (https://example.com/embed/?lang=en)' }), /author_consent\.quote/],
+    ['投稿选的是只要链接', c({ embed: 'link only', quote: 'Embed: link only' }), /author_consent\.embed.*author_consent\.quote/],
+    ['原话没写允许哪个地址', c({ quote: 'Embed: creator allows embedding' }), /author_consent\.quote/],
+    ['出处只写日期', c({ via: '2026-12-31' }), /author_consent\.via/],
+    ['没有投稿日期', c({ date: '' }), /author_consent\.date/],
+    ['投稿日期不存在', c({ date: '2026-02-30' }), /author_consent\.date/],
+    ['原话同意的是另一个地址', c({ quote: 'Embed: creator allows embedding (https://example.com/other/)' }), /原话里同意的是 https:\/\/example\.com\/other\//],
+    ['记录里同意的是另一个地址', c({ allowed_url: 'https://example.com/other/' }), /author_consent\.allowed_url/],
+    ['登记的地址带追踪参数', { ...c({ allowed_url: 'https://example.com/embed/?lang=en&utm_campaign=x' }), url: 'https://example.com/embed/?lang=en&utm_campaign=x' }, /author_consent\.allowed_url/],
+    ['没有主人批准', { ...f, approved: '' }, /approved（/],
+    ['主人批准还是占位', { ...f, approved: '主人批准事项 TBD：示例站内直玩' }, /approved（/],
+    ['批准只有编号没有原文', { ...f, approved: '主人批准事项 1：' }, /approved（/],
+    ['名单里没有这一款', undefined, /approved（.*author_consent/],
+    ['拿别的游戏的批准来用', { ...f, id: 'other' }, /approved（.*author_consent/],
+  ] as [string, FrameEntry | undefined, RegExp][]) assert.match(embedProblem(p, bad), want, name);
+});
+
+test('官网名单里的条目必须写明许可状态：空着的不放行，写了开源许可证却没写仓库地址的也不放行；名单外的 itch.io 上传照旧', () => {
+  const f: FrameEntry = { id: 'g', url: 'https://example.com/embed/', approved: '主人批准事项 1：示例站内直玩（2026-12-31）', checked: '' };
+  const p = { id: 'g', url: 'https://example.com/play' };
+  for (const license of [undefined, '', ' ', null as unknown as undefined]) assert.match(embedProblem({ ...p, license }, f), /收录表却没写 license/, `license 是 ${JSON.stringify(license)}，也没有投稿记录`);
+  assert.match(embedProblem({ ...p, license: 'MIT' }, f), /没写 source_url/);
+  for (const source_url of ['', '仓库地址待补']) assert.match(embedProblem({ ...p, license: 'MIT', source_url }, f), /没写 source_url/);
+  assert.equal(embedProblem({ ...p, license: 'MIT', source_url: 'https://github.com/a/b' }, f), '', '有公开许可证的走原流程');
+  assert.match(embedProblem({ ...p, license: '无许可' }, f), /author_consent/, '写了「无许可」的要有投稿记录');
+  assert.equal(embedProblem({ id: 'i', url: 'https://a.itch.io/g' }), '', '名单外的 itch.io 上传不用写 license');
+});
+
+test('投稿里「允许嵌入」的写法和表单一致：表单改了字，gen/license.ts 的 SUBMIT_ALLOWS 要跟着改', () => {
+  assert.ok(readFileSync(join(import.meta.dirname, '../sites/nekoarcade.com/theme/script.js'), 'utf8').includes(`'Embed: ' + (allow ? '${SUBMIT_ALLOWS}' : 'link only')`));
 });
 
 for (const f of files) {
@@ -80,7 +125,7 @@ for (const f of files) {
       assert.ok(BASIS.includes(r.embed_basis), `${where}：embed=yes 要写 embed_basis（${BASIS.join(' / ')}）；只是能在框架里加载的，embed 写 no，加载情况记在 frame_loads`);
       if (r.embed_basis === 'owner_approved') {
         const listed = listedFrame(r.id);
-        assert.ok((approvals.embed?.date && approvals.embed.ids.includes(r.id)) || /主人批准事项 \d+/.test(listed?.approved ?? ''), `${where}：owner_approved 只给 catalog/owner-approvals.json 名单里的游戏（主人逐款同意、写了日期），或 catalog/frame-urls.json 里登记了主人批准原文的官方地址；都不在的要先问主人`);
+        assert.ok((approvals.embed?.date && approvals.embed.ids.includes(r.id)) || OWNER_APPROVED.test(listed?.approved ?? ''), `${where}：owner_approved 只给 catalog/owner-approvals.json 名单里的游戏（主人逐款同意、写了日期），或 catalog/frame-urls.json 里登记了主人批准原文的官方地址；都不在的要先问主人`);
         if (listed) assert.ok(urlsIn(r.frame_loads_evidence ?? '').some((u) => u.replace(/[，。；]+$/, '') === listed.url), `${where}：frame_loads_evidence 要写名单里这个地址（${listed.url}）的实测结果`);
         assert.equal(r.frame_loads, 'yes', `${where}：主人同意站内玩的也要实测能在框架里加载（frame_loads=yes）`);
         continue;
@@ -118,7 +163,8 @@ test('允许站内嵌入的官方地址名单：每条有主人批准原文和�
     ids.add(f.id);
     assert.match(f.url, /^https:\/\//, `${where}：地址要 https`);
     assert.ok(!isHost(f.url, 'spawn.co') && !isHost(f.url, 'swingverse.app'), `${where}：Spawn 条款禁止 frame，swingverse.app 只许自己和 X 嵌入，不能进名单`);
-    assert.match(f.approved, /主人批准事项 \d+/, `${where}：approved 照抄主人的批准记录`);
+    assert.match(f.approved, OWNER_APPROVED, `${where}：approved 照抄主人的批准记录，编号后面要有原文`);
+    for (const r of rows.filter((x) => x.id === f.id)) assert.ok(r.license, `${where}：收录表要写明 license（SPDX 名或「无许可」）`);
     assert.ok(/X-Frame-Options/.test(f.checked) && /frame-ancestors/.test(f.checked), `${where}：checked 要写 X-Frame-Options 和 CSP frame-ancestors 的实测`);
   }
 });

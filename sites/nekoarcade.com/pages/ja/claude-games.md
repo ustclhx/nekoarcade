@@ -680,6 +680,30 @@
         "save": "Wool done! (a counting sheep game)をお気に入りに登録"
       },
       {
+        "no": "146",
+        "title": "Dice Party Royale",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+        "alt": "Dice Party Royaleのゲーム画面",
+        "cover_w": 794,
+        "cover_h": 630,
+        "href": "/ja/games/dice-party-royale",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "2～4人で遊べる無料のオンラインルドー。Classic・7分間のRush・2コマ戦のBoltを、CPU対戦・1画面対戦・オンライン無料卓でプレイ可能。",
+        "tags": {
+          "on": true,
+          "play": "サイト内",
+          "phone": "スマホOK"
+        },
+        "id": "dice-party-royale",
+        "save": "Dice Party Royaleをお気に入りに登録"
+      },
+      {
         "no": "19",
         "title": "Grandma's Tech Support",
         "author": "Kawalight Studio",
@@ -1293,29 +1317,6 @@
         },
         "id": "echo-noein-battlefront",
         "save": "ECHO NOEIN: 残響戦線をお気に入りに登録"
-      },
-      {
-        "no": "120",
-        "title": "Lucidity",
-        "author": "Toas-Tuh",
-        "model": "Claude / ChatGPT",
-        "score": "3.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-lucidity.2ed2146cb4.png",
-        "alt": "Lucidityのゲーム画面",
-        "href": "/ja/games/lucidity",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "草原の祭壇を囲む6つの透過アーチから夢世界へシームレスに入れる一人称3Dアスレチックで、キャンディの空と巨人の図書館へ渡り雲の足場やチェックポイントを試しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "lucidity",
-        "save": "Lucidityをお気に入りに登録"
       }
     ],
     "pagination": {

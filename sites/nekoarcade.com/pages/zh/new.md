@@ -100,6 +100,23 @@
     "tab": "new",
     "cards": [
       {
+        "no": "146",
+        "title": "Dice Party Royale",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.8",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-dice-party-royale.b48a410ea6.jpg",
+        "alt": "Dice Party Royale 游戏画面",
+        "cover_w": 794,
+        "cover_h": 630,
+        "href": "/zh/games/dice-party-royale",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "2～4 人免费网页飞行棋。提供 Classic、7 分钟 Rush、两棋快局 Bolt 三种规则，支持人机、同屏轮流和联机免费桌。"
+      },
+      {
         "no": "145",
         "title": "Blind Crest",
         "author": "zavrenn",
@@ -708,21 +725,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "操控可爱黄色小鸟踩着飘动云朵向上跳并能跨局保留金币的纵版跳跃动作游戏；我们爬到 2/50F 并攒下 560 金币，但全程无声且手感偏硬。"
-      },
-      {
-        "no": "107",
-        "title": "Coat on the Door",
-        "author": "CocolitoCollective",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-coat-on-the-door.97060af5bf.png",
-        "alt": "Coat on the Door 游戏画面",
-        "href": "/zh/games/coat-on-the-door",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "在凌晨三点被迷雾放大的卧室里用手摇手电把高大黑影照回日常衣物的第一人称恐怖小品；到 3:21 时我们已把一件大衣缩回原样，随后被其余四个黑影围住。"
       },
       {
         "no": "104",

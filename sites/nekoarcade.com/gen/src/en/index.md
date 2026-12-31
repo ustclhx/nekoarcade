@@ -35,7 +35,9 @@
       },
       {
         "q": "Where do I play them?",
-        "a": "Most games are played on the page where their author published it, so Play takes you there. For 17 games we show the author's own itch.io upload inside our page, with the author's name and a link to the original; the authors did not explicitly give permission, and we remove any of them the same day if asked. We do not copy any game."
+        "a": "Most games are played on the page where their author published it, so Play takes you there. Some load the author's own version inside our page, with the author's name and a link to the original. The submission for Dice Party Royale says its creator allows embedding; the other authors did not explicitly give permission, and we remove any of these games the same day if asked. We do not copy any game.",
+        "href": "/how-we-rate",
+        "link": "How many games, and how we decide"
       },
       {
         "q": "Do you play every game?",
@@ -60,7 +62,7 @@ Neko Arcade is an AI games website for people who want to play, not just read ab
 - **[New](/new)** shows the latest additions first.
 - **[Best](/best)** is our pick from the games we have played and scored.
 
-Cards with a ↗ go straight to the author's page. The others open a page here with a summary, player ratings and comments; most link out to play, and 17 show the author's own upload on the page.
+Cards with a ↗ go straight to the author's page. The others open a page here with a summary, player ratings and comments; most link out to play, and some load the author's own version on the page.
 
 ## How we check games
 

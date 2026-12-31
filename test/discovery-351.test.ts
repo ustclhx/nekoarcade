@@ -81,9 +81,9 @@ const expectedHome = (() => {
 // 事项 424 改：以前还要求 18 款站内玩的全在第 1 页，放开到 41 个详情页后 41 + 9 款没放开的站内玩 = 50 张，48 个位置放不下。
 // 现在已放开的必须全在第 1 页，剩下的位置先给站内玩；放不下的站内玩排在第 2 页最前，从第 1 页的翻页链接能到。
 // 两页都逐张按顺序比对：合成一组再排序比，会放过第 1 页末尾和第 2 页开头互换（PR #53 审查退回）
-test('英日首页第 1 页（前 48 张）包含全部 42 个已放开收录的详情页，剩下的位置先给站内玩的；放不下的站内玩排在第 2 页最前，翻页链接能到', { skip }, () => {
-  assert.equal(released.length, 42, '放开收录的详情页数量变了：核对 catalog/index-batches.json，再改这里的数字');
-  assert.equal(onIds.size, 19, 'games.json 的站内玩游戏对不上收录表：核对 games.json 的标题');
+test('英日首页第 1 页（前 48 张）包含全部 43 个已放开收录的详情页，剩下的位置先给站内玩的；放不下的站内玩排在第 2 页最前，翻页链接能到', { skip }, () => {
+  assert.equal(released.length, 43, '放开收录的详情页数量变了：核对 catalog/index-batches.json，再改这里的数字');
+  assert.equal(onIds.size, 20, 'games.json 的站内玩游戏对不上收录表：核对 games.json 的标题');
   for (const p of ['/', '/ja']) {
     const pre = p === '/' ? '' : '/ja';
     const cards = cardsIn(homeGrid(p));
@@ -104,7 +104,7 @@ test('英日首页第 1 页（前 48 张）包含全部 42 个已放开收录的
 });
 
 // 2
-test('渲染后的卡片小标：站内玩只给 games.json 的 19 款，手机只给 mobile=yes；中文卡片没有小标；每个小标都有文字名称', { skip }, () => {
+test('渲染后的卡片小标：站内玩只给 games.json 的 20 款，手机只给 mobile=yes；中文卡片没有小标；每个小标都有文字名称', { skip }, () => {
   for (const g of games) assert.doesNotMatch(g.iframe_url, /spawn\.co|swingverse/i, `${g.title} 的站内玩地址不能是 Spawn 或 Swingverse`);
   const spawnOrSwing = listed.filter((g) => /spawn\.co|swingverse\.app/i.test(g.url)).map((g) => g.id);
   assert.ok(spawnOrSwing.length > 0);
@@ -141,8 +141,8 @@ const allowedPage = (p: string) => WHITELIST.includes(p) || ZH_STATIC.includes(p
   /^(?:\/(?:ja|zh))?(?:\/new|\/claude-games)?\/page\/\d+$/.test(p) ||
   (/^(?:\/(?:ja|zh))?\/games\/([^/]+)$/.test(p) && LISTED_IDS.has(/\/games\/([^/]+)$/.exec(p)![1]!));
 const noindexOf = (p: string) => seoOf(rendered!.html.get(p)!).robots.some((r) => /noindex/i.test(r));
-test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页 + 事项 364 Strada 英日 2 页 + 事项 392 Standing Rain 英日 2 页 + 事项 404 Highvale 英日 2 页 + 事项 418 SHUTO / EDENFALL 英日 2 页 + 事项 424 ASTRA Arcade、TORDAM 英日 4 页 + 事项 436 Blind Crest 英日 2 页）', { skip }, () => {
-  assert.equal(WHITELIST.length, 108);
+test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页 + 事项 364 Strada 英日 2 页 + 事项 392 Standing Rain 英日 2 页 + 事项 404 Highvale 英日 2 页 + 事项 418 SHUTO / EDENFALL 英日 2 页 + 事项 424 ASTRA Arcade、TORDAM 英日 4 页 + 事项 436 Blind Crest 英日 2 页 + Dice Party Royale 英日 2 页）', { skip }, () => {
+  assert.equal(WHITELIST.length, 110);
   for (const p of rendered!.html.keys()) assert.ok(allowedPage(p), `生成了 ${p}：不到放开批次的页（分类页、作者页、收藏页、中文新页面等）先别生成，noindex 也不行`);
   assert.deepEqual([...rendered!.html.keys()].filter((p) => !noindexOf(p)).sort(), WHITELIST, '收录的页面（网页里没有 noindex 的）和批次白名单不一致');
   const sm = [...rendered!.sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => normPath(new URL(m[1]!))).sort();
@@ -189,6 +189,12 @@ test('主题不引外部样式和字体；style.css gzip 后不超过 10KB', () 
   const size = gzipSync(css).length;
   assert.ok(size <= 10 * 1024, `style.css gzip 后 ${size} 字节，超过 10KB：页面专用的样式只内联在那一页的模板里`);
 });
+test('标题字体的许可说明：全站每个网页都留着（SIL OFL 1.1 要求随字体附上版权和许可）', { skip }, () => {
+  const line = read(join(site, 'theme/style.css')).split('\n').find((x) => x.includes('Space Grotesk Copyright © 2020 The Space Grotesk Project Authors. SIL OFL 1.1'));
+  assert.ok(line, 'theme/style.css 里要有 Space Grotesk 的版权和许可说明');
+  const lost = [...rendered!.html].filter(([, html]) => !html.includes(line)).map(([p]) => p);
+  assert.deepEqual(lost, [], '这些网页丢了字体许可说明：引擎会删掉开发注释，theme/style.css 里要写成 /*! 开头才会留给访客');
+});
 test('首页网页（gzip 后）不超过改动前加 8KB', { skip }, () => {
   for (const [p, before] of Object.entries(HOME_GZIP_BEFORE)) {
     const size = gzipSync(rendered!.html.get(p)!).length;
@@ -196,10 +202,11 @@ test('首页网页（gzip 后）不超过改动前加 8KB', { skip }, () => {
   }
 });
 
-// 主题脚本在网页里是 <script defer src="/_s/….js">（引擎打包的 theme/script.js）：模拟浏览器里换成同一份脚本，放在 </body> 前按 defer 的时机执行
+// 主题脚本在网页里是 <script defer src="/_s/….js">（引擎打包的 theme/script.js）：模拟浏览器里换成同一份脚本，放在 </body> 前按 defer 的时机执行。
+// 引擎 #988（9a2b829e）起访客拿到的是去掉注释的那份，文件名倒过来写：本机渲染的 local.js 变成 lacol.js
 const themeJs = read(join(site, 'theme/script.js'));
 function withTheme(html: string) {
-  const tag = /<script defer src="\/_s\/local\.js"><\/script>/;
+  const tag = /<script defer src="\/_s\/(?:local|lacol)\.js"><\/script>/;
   assert.match(html, tag, '网页里没有主题脚本');
   return html.replace(tag, '').replace('</body>', `<script>${themeJs}</script></body>`);
 }

@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, relative } from 'node:path';
-import { LICENSE_FIX, NO_LICENSE, OPEN_LICENSES, hostIs, unlicensedRepo } from './license.ts';
+import { NO_LICENSE, OPEN_LICENSES, OWNER_APPROVED, embedProblem, hostIs, type FrameEntry } from './license.ts';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
@@ -198,7 +198,7 @@ const byNew = (a: Entry, b: Entry) => b.r.added.localeCompare(a.r.added) || Numb
 // 框架地址用收录表 frame_loads_evidence 里实测能加载的那个地址，不手写，而且要在「允许站内嵌入的地址」名单里：
 //   itch.io 作者本人上传的 embed-upload 地址；或 catalog/frame-urls.json 给这一款登记的官方地址（主人逐款批准、记了响应头实测，事项 364 起）。
 // 名单外的地址一律不出站内框，卡片小标「站内直玩」和 games.json 都只按这里判断
-const frameUrls = (JSON.parse(readFileSync(join(root, 'catalog', 'frame-urls.json'), 'utf8')) as { urls: { id: string; url: string; approved: string; checked: string }[] }).urls;
+const frameUrls = (JSON.parse(readFileSync(join(root, 'catalog', 'frame-urls.json'), 'utf8')) as { urls: FrameEntry[] }).urls;
 // 证据里的网址：协议大小写都认（禁止嵌入的主机按解析后的主机名判断）
 const urlsIn = (text: string): string[] => text.match(/https?:\/\/[^\s"'<>)）」”，。；]+/gi) ?? [];
 // 不许站内嵌入的平台：原页或证据里的地址在这些主机或子域上，embed=yes 直接报错
@@ -228,7 +228,7 @@ function officialCheck(f: (typeof frameUrls)[number], p: Play): string {
   if (bad) throw new Error(`${where}：${bad}${EMBED_FIX}`);
   for (const b of FRAME_BANNED) if (hostIs(f.url, b.host)) throw new Error(`${where}：${b.host} 不许站内嵌入（${b.why}）。把 embed 改回 no，并从名单删掉这一条`);
   if (urlProblem(p.url) || new URL(p.url).origin !== new URL(f.url).origin) throw new Error(`${where}：名单地址要在这款游戏收录表 url（${p.url}）的同一个官网上（同一个 https 主机）${EMBED_FIX}`);
-  if (!/主人批准事项 \d+/.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」）${EMBED_FIX}`);
+  if (!OWNER_APPROVED.test(f.approved ?? '')) throw new Error(`${where}：approved 要照抄主人的批准记录（「主人批准事项 N：…」）${EMBED_FIX}`);
   if (p.embed_basis !== 'owner_approved') throw new Error(`${where}：官网名单只收主人批准的，收录表 embed_basis 要是 owner_approved（现在是 ${p.embed_basis ?? '空'}）${EMBED_FIX}`);
   if (p.embed_quote !== f.approved || p.embed_source !== 'catalog/frame-urls.json') throw new Error(`${where}：收录表 embed_quote 要一字不差照抄名单里的批准原文，embed_source 写 catalog/frame-urls.json${EMBED_FIX}`);
   const checked = f.checked ?? '';
@@ -240,12 +240,13 @@ function officialCheck(f: (typeof frameUrls)[number], p: Play): string {
 // 每行 embed=yes 的收录在这里定下站内框地址，找不到合格地址就报错（不再悄悄退回外链）
 function frameCheck(p: Play): string {
   if (p.embed !== 'yes') return '';
-  // 公开了仓库的（写了 source_url，或游戏就放在 GitHub 上）：仓库没有开源许可就不许站内嵌入（事项 392）
-  if (unlicensedRepo(p)) throw new Error(`${p.id} 写了 embed=yes，但它的仓库没有开源许可（收录表 license 是「${p.license ?? '空'}」）：${LICENSE_FIX}`);
+  const f = frameUrls.find((x) => x.id === p.id);
+  // 没有开源许可的不许站内嵌入（事项 392），唯一的例外见 gen/license.ts 的 embedProblem
+  const blocked = embedProblem(p, f);
+  if (blocked) throw new Error(`${p.id} 写了 embed=yes，但${blocked}`);
   const evidence = p.frame_loads_evidence ?? '';
   for (const b of FRAME_BANNED)
     if ([p.url, ...urlsIn(evidence)].some((u) => hostIs(u, b.host))) throw new Error(`${p.id} 写了 embed=yes，但原页或证据地址在 ${b.host}：${b.why}。把 embed 改回 no`);
-  const f = frameUrls.find((x) => x.id === p.id);
   if (f) return officialCheck(f, p);
   const itch = /https:\/\/itch\.io\/embed-upload\/\d+/.exec(evidence);
   if (itch) return itch[0];

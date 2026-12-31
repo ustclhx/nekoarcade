@@ -3,6 +3,7 @@
     "aftershock",
     "astra-arcade",
     "bee-positive",
+    "blind-crest",
     "chemipath",
     "cinderwatch",
     "cola-break-shake-shot",
@@ -46,6 +47,7 @@
     "aftershock",
     "astra-arcade",
     "bee-positive",
+    "blind-crest",
     "chemipath",
     "cinderwatch",
     "cola-break-shake-shot",
@@ -89,6 +91,7 @@
     "aftershock",
     "astra-arcade",
     "bee-positive",
+    "blind-crest",
     "chemipath",
     "cinderwatch",
     "cola-break-shake-shot",
@@ -131,6 +134,7 @@
   "/new": [
     "aftershock",
     "astra-arcade",
+    "blind-crest",
     "chemipath",
     "fill-to-the-line",
     "happy-birthday-the-earth",
@@ -181,6 +185,7 @@
   ],
   "/gpt-6-3-astra-games": [
     "aftershock",
+    "blind-crest",
     "highvale",
     "shuto-edenfall",
     "strada-passo-sera",
@@ -188,6 +193,7 @@
   ],
   "/best": [
     "astra-arcade",
+    "blind-crest",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -204,6 +210,7 @@
   ],
   "/vibe-coded-games": [
     "astra-arcade",
+    "blind-crest",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -224,6 +231,7 @@
   "/ja/new": [
     "aftershock",
     "astra-arcade",
+    "blind-crest",
     "chemipath",
     "fill-to-the-line",
     "happy-birthday-the-earth",
@@ -274,6 +282,7 @@
   ],
   "/ja/gpt-6-3-astra-games": [
     "aftershock",
+    "blind-crest",
     "highvale",
     "shuto-edenfall",
     "strada-passo-sera",
@@ -281,6 +290,7 @@
   ],
   "/ja/best": [
     "astra-arcade",
+    "blind-crest",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -297,6 +307,7 @@
   ],
   "/ja/vibe-coded-games": [
     "astra-arcade",
+    "blind-crest",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",
@@ -317,6 +328,7 @@
   "/zh/new": [
     "aftershock",
     "astra-arcade",
+    "blind-crest",
     "chemipath",
     "fill-to-the-line",
     "happy-birthday-the-earth",
@@ -367,6 +379,7 @@
   ],
   "/zh/gpt-6-3-astra-games": [
     "aftershock",
+    "blind-crest",
     "highvale",
     "shuto-edenfall",
     "strada-passo-sera",
@@ -374,6 +387,7 @@
   ],
   "/zh/best": [
     "astra-arcade",
+    "blind-crest",
     "cinderwatch",
     "due-shift",
     "fill-to-the-line",

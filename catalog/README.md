@@ -20,7 +20,7 @@
 | cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
 | mobile | yes / no / partial（390 宽触屏实测） |
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
-| source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale、shuto-edenfall、astra-arcade、tordam） |
+| source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale、shuto-edenfall、astra-arcade、tordam）；唯一的例外是 `catalog/frame-urls.json` 这一款既有主人逐款批准原文、又有作者在本站 /submit 同意嵌入这个地址的投稿记录（author_consent）。公开了仓库却没有许可的没有例外 |
 | model_basis | 作者对模型的说法有多明确：stated（作者明说用它做的）/ tag（只打了标签）/ mention（只提了一句）。2026-12-24 起放开收录的必须写；不是 stated 的，三语页面和卡片不许写成「用它做的」（test/model-claims.test.ts） |
 | related_urls | 正文里要链接的其他网址（https 地址数组）：同作者其他作品的官网和发布帖（如 Highvale 页里的姊妹作 Vale Free Drive），素材的署名和许可页（如 Blind Crest 仓库里的 licenses.txt）；正文只能链收录表记下的网址 |
 | played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
@@ -56,7 +56,7 @@
 | frame_loads | 技术上能不能在框架里加载（yes / no）；这不是许可 |
 | frame_loads_evidence | 加载测试的地址和结果 |
 
-站内框只用「允许站内嵌入的地址」名单里的地址（gen/build.ts 的 frameCheck，两份收录表每一行 embed=yes 都查，没有短评的也查；名单里登记了的那款一律按名单核对；卡片小标「站内直玩」和 games.json 都按它）：itch.io 作者本人上传的 embed-upload 地址；或 `catalog/frame-urls.json` 给某一款登记的游戏官网地址——每条写 id、url、approved（主人批准原文）、checked（对这个地址的 X-Frame-Options 和 CSP frame-ancestors 响应头实测，写上地址）。官网地址要是规范写法（https、不带用户名密码、主机名小写不带结尾的点），和收录表这一款的 url 在同一个官网上；收录表要 embed=yes、embed_basis=owner_approved、frame_loads=yes，embed_quote 照抄 approved、embed_source 写 catalog/frame-urls.json，frame_loads_evidence 一字不差写着这个地址的浏览器实测。名单外的地址不出站内框；改回外链的游戏把名单里那条删掉。apex-formula 是加这条检查时已有的欠账（embed=yes 但没测框架加载，照旧外链），记在 gen/build.ts 的 EMBED_DEBT，只许减少。
+站内框只用「允许站内嵌入的地址」名单里的地址（gen/build.ts 的 frameCheck，两份收录表每一行 embed=yes 都查，没有短评的也查；名单里登记了的那款一律按名单核对；卡片小标「站内直玩」和 games.json 都按它）：itch.io 作者本人上传的 embed-upload 地址；或 `catalog/frame-urls.json` 给某一款登记的游戏官网地址——每条写 id、url、approved（主人批准原文）、checked（对这个地址的 X-Frame-Options 和 CSP frame-ancestors 响应头实测，写上地址）；名单里的游戏收录表必须写 license：有公开许可证的写 SPDX 名和 source_url，没有的写「无许可」，空着直接报错；没有公开许可（license「无许可」、没有公开仓库）的还要写 author_consent：via 写「本站 /submit 投稿」，date 是投稿日期，embed 照抄投稿选的「creator allows embedding」，allowed_url 是投稿允许嵌入的地址（去掉 utm 等追踪参数，和 url 一字不差），quote 整行照抄投稿原话。生成脚本能核对的只有：这几项写全、选的是允许、原话是表单写出的那一句、原话里的地址去掉追踪参数后就是登记的地址；它核对不了投稿是不是真的收到、投稿人是不是作者，这两样登记前要人工看原信。别处来的作者原话暂不算，要先人工核对，再改 gen/license.ts 放行。官网地址要是规范写法（https、不带用户名密码、主机名小写不带结尾的点），和收录表这一款的 url 在同一个官网上；收录表要 embed=yes、embed_basis=owner_approved、frame_loads=yes，embed_quote 照抄 approved、embed_source 写 catalog/frame-urls.json，frame_loads_evidence 一字不差写着这个地址的浏览器实测。名单外的地址不出站内框；改回外链的游戏把名单里那条删掉。apex-formula 是加这条检查时已有的欠账（embed=yes 但没测框架加载，照旧外链），记在 gen/build.ts 的 EMBED_DEBT，只许减少。
 
 Spawn 上的游戏一律 embed=no：Spawn 服务条款 4(j) 禁止 frame、4(o) 禁止聚合站（https://www.spawn.co/terms-of-service）。
 
