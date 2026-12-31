@@ -14,8 +14,8 @@ const rows = new Map(['en', 'ja'].flatMap((l) => read(join(root, `catalog/catalo
 const ids = (JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { date: string; ids: string[] }[]).filter((b) => b.date >= '2026-12-24').flatMap((b) => b.ids);
 const page = (path: string) => parsePage(read(join(site, 'pages', pageFile(path)))) as { meta: Record<string, any>; body: string };
 
-test('2026-12-24 起放开的每一款都写了 model_basis；highvale、shuto-edenfall、astra-arcade、tordam、blind-crest、dice-party-royale 归这条管', () => {
-  for (const id of ['highvale', 'shuto-edenfall', 'astra-arcade', 'tordam', 'blind-crest', 'dice-party-royale']) assert.ok(ids.includes(id), id);
+test('2026-12-24 起放开的每一款都写了 model_basis；highvale、shuto-edenfall、astra-arcade、tordam、blind-crest、dice-party-royale、ridgeline-mtb 归这条管', () => {
+  for (const id of ['highvale', 'shuto-edenfall', 'astra-arcade', 'tordam', 'blind-crest', 'dice-party-royale', 'ridgeline-mtb']) assert.ok(ids.includes(id), id);
   for (const id of ids) assert.ok(['stated', 'tag', 'mention'].includes(rows.get(id)?.model_basis ?? ''), `收录表里的 ${id} 要写 model_basis：stated（作者明说用它做的）、tag（只打了标签）、mention（只提了一句）`);
 });
 

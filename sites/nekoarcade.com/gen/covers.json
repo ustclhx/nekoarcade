@@ -612,5 +612,15 @@
     "h": 630,
     "card_w": 794,
     "card_h": 630
+  },
+  "ridgeline-mtb": {
+    "src": "/_a/cover-ridgeline-mtb.3e80e95013.jpg",
+    "from": "我们 2026-12-31 试玩的截图（裁掉了界面数字，不是作者的封面图）",
+    "card": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+    "fit": "cover",
+    "w": 930,
+    "h": 581,
+    "card_w": 863,
+    "card_h": 685
   }
 }

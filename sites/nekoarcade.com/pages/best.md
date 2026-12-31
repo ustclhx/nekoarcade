@@ -459,6 +459,32 @@
         "save": "Save Blind Crest"
       },
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Screenshot of Ridgeline MTB",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/games/ridgeline-mtb",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Ride a mountain bike downhill from a helmet-camera view: a canyon ridge, a pine forest and the stairs of a hillside town. Race the clock, or a friend by private link.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Save Ridgeline MTB"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -479,30 +505,6 @@
         },
         "id": "due-shift",
         "save": "Save Due Shift: 30 Days Between Swipe and Pay"
-      },
-      {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "alt": "Screenshot of PUMPOKO",
-        "href": "/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Minimalist physics platformer with no jump button where a pumpkin slice zooms into rolling hills on Enter; we popped its seeds, rolled across slopes, and launched off a cliff ramp on native 390px portrait.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true,
-          "phone": "Phone OK"
-        },
-        "id": "pumpoko",
-        "save": "Save PUMPOKO"
       },
       {
         "no": "102",

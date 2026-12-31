@@ -279,6 +279,32 @@
         "save": "Save Blind Crest"
       },
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Screenshot of Ridgeline MTB",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/games/ridgeline-mtb",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Ride a mountain bike downhill from a helmet-camera view: a canyon ridge, a pine forest and the stairs of a hillside town. Race the clock, or a friend by private link.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Save Ridgeline MTB"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

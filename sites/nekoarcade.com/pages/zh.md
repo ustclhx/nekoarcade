@@ -138,18 +138,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "146 款游戏",
-      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock /zh/games/swingverse /zh/games/strada-passo-sera /zh/games/standing-rain /zh/games/highvale /zh/games/shuto-edenfall /zh/games/astra-arcade /zh/games/tordam /zh/games/blind-crest /zh/games/dice-party-royale",
+      "count": "147 款游戏",
+      "random": "/zh/games/cinderwatch /zh/games/claude-code-quest /zh/games/due-shift /zh/games/grandmas-tech-support /zh/games/gravy-quest /zh/games/groveyard /zh/games/growblocks-gp /zh/games/heir-guitar /zh/games/jinsei-builder /zh/games/lantern-inn-demo /zh/games/little-heros-dungeon-asobiai /zh/games/melody-search /zh/games/minimal-rogue /zh/games/monkyupe /zh/games/neon-pinball-hide /zh/games/pipknot /zh/games/prism-tower-yamamu /zh/games/prompt-panic /zh/games/shifter /zh/games/snip /zh/games/snow-mountain-escape-dipper /zh/games/stockroom /zh/games/tamagolabo /zh/games/we-are-car-carriers /zh/games/wobbly-cup-yamamu /zh/games/zestville /zh/games/bee-positive /zh/games/fernfind /zh/games/galatea-neptune-vi /zh/games/glyphstrike /zh/games/onigiri-clicker /zh/games/santa-escape /zh/games/cola-break-shake-shot /zh/games/escape-the-everyday-rooms /zh/games/ikuta-73 /zh/games/nandemo-cannon-asobiai /zh/games/sketching-fish /zh/games/zero-charge /zh/games/echo-noein-battlefront /zh/games/happy-birthday-the-earth /zh/games/pop-it-to-the-moon /zh/games/sleepwalk-stage /zh/games/wool-done /zh/games/yurei-no-iru-heya /zh/games/change-calibur-dream /zh/games/dreamstravaganza /zh/games/fill-to-the-line /zh/games/ritsu-first-mix /zh/games/sleepless-sheep /zh/games/splice-the-night /zh/games/by-the-way /zh/games/chemipath /zh/games/coat-on-the-door /zh/games/neuro-market /zh/games/skybird /zh/games/the-director-never-sleeps /zh/games/counting-sheep-of-splorr /zh/games/dream-flora /zh/games/im-a-white-wagtail /zh/games/jack-o-lantern-drop /zh/games/little-dreamer /zh/games/oracle-isle /zh/games/dream-guardian /zh/games/dreamofdeadman /zh/games/humanoid-zero /zh/games/lucidity /zh/games/pumpoko /zh/games/trick-or-rutabaga /zh/games/dwarf-breaks-out /zh/games/gal-reversi-twilight /zh/games/neko-hado-exodus /zh/games/pumpkin-by-midnight /zh/games/trick-or-logic /zh/games/wardian /zh/games/aftershock /zh/games/swingverse /zh/games/strada-passo-sera /zh/games/standing-rain /zh/games/highvale /zh/games/shuto-edenfall /zh/games/astra-arcade /zh/games/tordam /zh/games/blind-crest /zh/games/dice-party-royale /zh/games/ridgeline-mtb",
       "random_first": "/zh/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新收录",
-        "title": "Dice Party Royale"
+        "title": "Ridgeline MTB"
       },
       {
         "label": "新收录",
-        "title": "Blind Crest"
+        "title": "Dice Party Royale"
       },
       {
         "label": "评分最高",
@@ -370,6 +370,23 @@
         "platform": "官网",
         "ext": "在 官网",
         "blurb": "从头盔视角骑摩托，在 60.72 公里的曼岛赛道上和 3 名 AI 车手比赛；10 场赛事，还能单独练一段。"
+      },
+      {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Ridgeline MTB 游戏画面",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/zh/games/ridgeline-mtb",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "用头盔摄像机视角骑山地车速降：峡谷山脊、松林、山城台阶，一路往下冲。可以自己刷计时，也能发链接和朋友 1v1。"
       },
       {
         "no": "17",
@@ -931,21 +948,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "纯代码着色的 3D 玻璃生态瓶微缩世界点击放置游戏；我们点按 406 次将「The Verdant Cathedral」修复到 57%，花 24 生命值召来雨精灵并结识了长尾水青蛾。"
-      },
-      {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "alt": "PUMPOKO 游戏画面",
-        "href": "/zh/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽后按回车潜入瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
       }
     ],
     "pagination": {

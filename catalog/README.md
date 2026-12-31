@@ -20,7 +20,7 @@
 | cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
 | mobile | yes / no / partial（390 宽触屏实测） |
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
-| source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale、shuto-edenfall、astra-arcade、tordam）；唯一的例外是 `catalog/frame-urls.json` 这一款既有主人逐款批准原文、又有作者在本站 /submit 同意嵌入这个地址的投稿记录（author_consent）。公开了仓库却没有许可的没有例外 |
+| source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale、shuto-edenfall、astra-arcade、tordam、ridgeline-mtb）；唯一的例外是 `catalog/frame-urls.json` 这一款既有主人逐款批准原文、又有作者在本站 /submit 同意嵌入这个地址的投稿记录（author_consent）。公开了仓库却没有许可的没有例外 |
 | model_basis | 作者对模型的说法有多明确：stated（作者明说用它做的）/ tag（只打了标签）/ mention（只提了一句）。2026-12-24 起放开收录的必须写；不是 stated 的，三语页面和卡片不许写成「用它做的」（test/model-claims.test.ts） |
 | related_urls | 正文里要链接的其他网址（https 地址数组）：同作者其他作品的官网和发布帖（如 Highvale 页里的姊妹作 Vale Free Drive），素材的署名和许可页（如 Blind Crest 仓库里的 licenses.txt）；正文只能链收录表记下的网址 |
 | played_at | 开始玩的时间（开始那一刻 `date -Iseconds`，带时区） |
@@ -43,6 +43,17 @@
 | intro_notes | 作者简介的中文要点 3～5 条（我们自己的概括，不复制原文） |
 | intro_url | 作者简介出处 |
 | community | { rating, rating_count, comments_count（按人数：同一个人发几条算 1，不算作者本人、广告，也不算到处留一句画面描述的账号，如 Foundry Bell；notes 里的人数同样算）, notes（玩家普遍好评 / 差评的中文概括，带依据条数）, quote（可选，最多一句短原话）, quote_url, sources（看过的评论页） } |
+
+## 放开收录的批次
+
+`catalog/index-batches.json` 列出哪天放开哪几款的详情页（英日成对放开，中文版全部不收录）；第一批固定是 2026-12-04 的原 5 款。
+
+- 普通批次：日期比前一批晚（严格递增），每批 2～4 款，不写 approved。
+- 主人逐项批准的批次：日期、游戏 ID 和批准原文（approved）都和固定名单（test/index-pace.test.ts 的 OWNER_BATCHES）完全一致，才可以只放一款。
+- 同日并列：只有同一天的每一批都是上面这种主人逐项批准的批次才放行；普通批次不能和任何一批同一天。
+- 一款只放开一次。
+
+检查：test/index-pace.test.ts。
 
 ## 能否嵌入（12-04 改定，12-20 事项 364 加官网名单）
 

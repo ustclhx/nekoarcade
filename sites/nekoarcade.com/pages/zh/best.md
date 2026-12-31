@@ -314,6 +314,23 @@
         "blurb": "从头盔视角骑摩托，在 60.72 公里的曼岛赛道上和 3 名 AI 车手比赛；10 场赛事，还能单独练一段。"
       },
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Ridgeline MTB 游戏画面",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/zh/games/ridgeline-mtb",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "用头盔摄像机视角骑山地车速降：峡谷山脊、松林、山城台阶，一路往下冲。可以自己刷计时，也能发链接和朋友 1v1。"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -327,21 +344,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "一款卡还款日的理财模拟，我们第一轮因付款早于发薪直接翻车，挪晚账单和公交卡才拿三星。"
-      },
-      {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "alt": "PUMPOKO 游戏画面",
-        "href": "/zh/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "没有跳跃键、只靠左右方向借势滚坡的极简物理闯关游戏；我们在标题页震出瓜籽后按回车潜入瓜皮山坡，一路摇摆蓄力冲上陡崖跳台腾空跃出，手机竖屏原生满屏适配。"
       },
       {
         "no": "102",
