@@ -79,6 +79,43 @@ test('Dice Party Royale 怎么做出来的：三语都写全作者列出的工�
   }
 });
 
+// 模式表最后一列（设计验收退回）：窄屏里「2 vs 2」「7 min」被拆成两行。对战人数、人数、时长连同单位各自写在一个 nowrap 组里，组与组之间能换行
+const MODES = ['Classic', 'Rush', 'Bolt'];
+const GROUP = /\d+\s*(?:vs|対|对)\s*\d+|(?:\d+\s*[–～~-]\s*)?\d+\s*(?:players?|min(?:utes?)?|人|分钟|分)/g;
+const splitGroups = (html: string): string[] => {
+  const errors: string[] = [], rows = [...new JSDOM(html).window.document.querySelectorAll('tr')].filter((r) => MODES.includes(r.cells[0]!.textContent!.trim()));
+  if (rows.map((r) => r.cells[0]!.textContent!.trim()).join() !== MODES.join()) errors.push(`模式表要正好有 ${MODES.join('、')} 三行`);
+  for (const r of rows) {
+    if (r.cells.length !== 3) errors.push(`${r.cells[0]!.textContent} 这一行要保留三列`);
+    const cell = r.cells[r.cells.length - 1]!, kept = [...cell.querySelectorAll('.nowrap')].map((g) => g.textContent!);
+    const groups = cell.textContent!.match(GROUP) ?? [];
+    if (groups.length < 2) errors.push(`${r.cells[0]!.textContent} 的「${cell.textContent}」：人数和时长至少各一组`);
+    for (const k of kept) if ((k.match(GROUP) ?? []).length !== 1) errors.push(`「${k}」：一个 nowrap 里只放一组，组与组之间要能换行`);
+    // 按顺序一一对上：每组都要整个落在自己的 nowrap 里
+    groups.forEach((g, i) => { if (!kept[i]?.includes(g)) errors.push(`${r.cells[0]!.textContent} 的「${g}」会被拆成两行：写成 <span class="nowrap">${g}</span>`); });
+  }
+  return errors;
+};
+test('Dice Party Royale 模式表：三语的对战人数、人数、时长连同单位各自不拆行，组与组之间能换行', () => {
+  assert.match(readFileSync(join(site, 'theme/style.css'), 'utf8'), /\.nowrap\{white-space:nowrap\}/);
+  for (const [l, prefix] of langs) {
+    const path = `${prefix}/games/${GAME.id}`, html = marked.parse(page(path).body, { async: false });
+    assert.deepEqual(splitGroups(html), [], `${path}：改 gen/reviews/${GAME.id}.json 再 npm run build`);
+    // 反例：任意一组去掉 nowrap，或把整格包成一组，都要拦住
+    const spans = html.match(/<span class="nowrap">[^<]*<\/span>/g)!.filter((s) => s.match(GROUP));
+    assert.equal(spans.length, 7, path);
+    for (const [i, s] of spans.entries()) {
+      let n = -1;
+      const bare = html.replace(/<span class="nowrap">([^<]*)<\/span>/g, (all, x: string) => (all.match(GROUP) && ++n === i ? x : all));
+      assert.notDeepEqual(splitGroups(bare), [], `${path}：「${s}」去掉 nowrap 要拦住`);
+    }
+    const rush = { en: '1 vs 1 or 2 vs 2, 7 min', ja: '1対1か2対2、7分', zh: '1 对 1 或 2 对 2，7 分钟' }[l];
+    const whole = html.replace(/(<td>Rush<\/td>\s*<td>[^]*?<\/td>\s*<td>)[^]*?(<\/td>)/, `$1<span class="nowrap">${rush}</span>$2`);
+    assert.notEqual(whole, html);
+    assert.notDeepEqual(splitGroups(whole), [], `${path}：整格包成一组也要拦住，窄屏会撑宽表格`);
+  }
+});
+
 const visible = (html: string) => { const d = new JSDOM(html).window.document; d.querySelectorAll('script,style').forEach((e) => e.remove()); return (d.body.textContent ?? '').replace(/\s+/g, ' '); };
 const noMoney = (where: string, text: string) => assert.doesNotMatch(text, MONEY, `${where}：只介绍免费玩法，不提虚拟货币、商城、内购和会员，改 gen/reviews/${GAME.id}.json`);
 test('Dice Party Royale 看得见的文字：三语标题、描述、简介、说明、正文、短评都不提虚拟货币、商城、内购和会员', () => {

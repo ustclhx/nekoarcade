@@ -264,9 +264,9 @@ AI 试玩时，我们在联机免费桌（Free Table）完整打完了一局 2 �
 
 | 模式 | 玩法 | 人数和时长 |
 | --- | --- | --- |
-| Classic | 完整 4 枚棋子的标准飞行棋。掷出 6 点出棋，开局已有 1 枚在棋盘上 | 2～4 人，约 11～30 分钟 |
-| Rush | 小棋盘上限时抢分的积分赛。棋子一开始全在场上，每吃一枚得 1 分 | 1 对 1 或 2 对 2，7 分钟 |
-| Bolt | 两枚棋子的快节奏对局。掷出 1 点或 6 点出棋 | 2～4 人，约 5～12 分钟 |
+| Classic | 完整 4 枚棋子的标准飞行棋。掷出 6 点出棋，开局已有 1 枚在棋盘上 | <span class="nowrap">2～4 人</span>，<span class="nowrap">约 11～30 分钟</span> |
+| Rush | 小棋盘上限时抢分的积分赛。棋子一开始全在场上，每吃一枚得 1 分 | <span class="nowrap">1 对 1</span> 或 <span class="nowrap">2 对 2</span>，<span class="nowrap">7 分钟</span> |
+| Bolt | 两枚棋子的快节奏对局。掷出 1 点或 6 点出棋 | <span class="nowrap">2～4 人</span>，<span class="nowrap">约 5～12 分钟</span> |
 
 本次 AI 试玩只打了 **Bolt**（2 人局不停顿的话，估计 5～7 分钟一局）。Classic 和 Rush 的说明取自<a href="https://diceparty.eu/zh-hans/how-to-play/" target="_blank" rel="noopener noreferrer">官网玩法说明</a>。另外两条规则也值得先知道：连掷三个 6，第三个不算，轮到下一位；中途离开时电脑会替你走，直到你回来。
 

@@ -321,9 +321,9 @@ In our AI play session, we finished a two-player Bolt match at an online Free Ta
 
 | Mode | How it works | Players and time |
 | --- | --- | --- |
-| Classic | Full four-pawn Ludo match. A 6 brings a pawn out, and one pawn starts on the board | 2–4 players, about 11–30 min |
-| Rush | Timed points match on a smaller board. Every pawn starts in play, and each capture scores 1 point | 1 vs 1 or 2 vs 2, 7 min |
-| Bolt | Fast two-pawn match. A 1 or a 6 brings a pawn out | 2–4 players, about 5–12 min |
+| Classic | Full four-pawn Ludo match. A 6 brings a pawn out, and one pawn starts on the board | <span class="nowrap">2–4 players</span>, <span class="nowrap">about 11–30 min</span> |
+| Rush | Timed points match on a smaller board. Every pawn starts in play, and each capture scores 1 point | <span class="nowrap">1 vs 1</span> or <span class="nowrap">2 vs 2</span>, <span class="nowrap">7 min</span> |
+| Bolt | Fast two-pawn match. A 1 or a 6 brings a pawn out | <span class="nowrap">2–4 players</span>, <span class="nowrap">about 5–12 min</span> |
 
 Our AI session only played **Bolt** (we estimate 5–7 minutes for a two-player match without pauses). The Classic and Rush details come from the <a href="https://diceparty.eu/how-to-play/" target="_blank" rel="noopener noreferrer">official rules</a>, which add two more worth knowing: a third six in a row isn't played and the turn passes on, and if you step away, the computer plays for you until you return.
 
