@@ -32,6 +32,7 @@ const OWNER_BATCHES = [
   { date: '2026-12-27', ids: ['astra-arcade', 'tordam'], approved: '主人批准事项 424：ASTRA Arcade 与 TORDAM 英日单页上线（2026-12-27）' },
   { date: '2026-12-28', ids: ['blind-crest'], approved: '主人批准事项 436：Blind Crest 英日单页与站内直玩上线（2026-12-28）' },
   { date: '2026-12-31', ids: ['dice-party-royale'], approved: '主人批准事项 490：Dice Party Royale 英日单页与站内直玩上线（2026-12-31）' },
+  { date: '2026-12-31', ids: ['ridgeline-mtb'], approved: '主人批准事项 495：Ridgeline MTB 英日实测外链评测页上线（2026-12-31）' },
 ];
 const EXCEPTION_TEXT = OWNER_BATCHES.map((x) => `${x.date} 的 ${x.ids.join(' 和 ')}（${/事项 \d+/.exec(x.approved)![0]}）`).join('、');
 type Batch = { date: string; ids: string[]; approved?: string };
@@ -42,8 +43,10 @@ function batchErrors(list: Batch[]): string[] {
     if (i === 0) {
       if (b.date !== FIRST_BATCH.date || JSON.stringify(b.ids) !== JSON.stringify(FIRST_BATCH.ids) || b.approved !== undefined) errors.push(`第一批固定是 ${FIRST_BATCH.date} 的原 5 款（${FIRST_BATCH.ids.join('、')}），不能改；要放开新的往后加批次`);
     } else {
-      if (!(b.date > list[i - 1]!.date)) errors.push(`${b.date}：批次日期要递增`);
-      const exception = OWNER_BATCHES.find((x) => b.date === x.date && JSON.stringify(b.ids) === JSON.stringify(x.ids));
+      const ownerBatch = (y: Batch) => OWNER_BATCHES.find((x) => y.date === x.date && JSON.stringify(y.ids) === JSON.stringify(x.ids));
+      const exception = ownerBatch(b), prev = list[i - 1]!;
+      // 同一天只许主人逐项批准的几批并列（2026-12-31 的事项 490 和 495）；其他批次日期必须递增
+      if (!(b.date > prev.date || (b.date === prev.date && exception && ownerBatch(prev)))) errors.push(`${b.date}：批次日期要递增；同一天开两批，两批都要是主人逐项批准的名单`);
       if (exception) {
         if (b.approved !== exception.approved) errors.push(`${b.date}：${exception.ids.join('、')} 批次的 approved 要照抄批准记录「${exception.approved}」`);
       } else if (b.ids.length < 2 || b.ids.length > 4) errors.push(`${b.date} 放开了 ${b.ids.length} 款，要 2～4 款；例外只有固定名单里的 ${EXCEPTION_TEXT}，写了 approved 也不能再开新的单款批次——要开先请主人批准，再把日期、id 和批准原文加进 test/index-pace.test.ts 的 OWNER_BATCHES`);
@@ -53,21 +56,24 @@ function batchErrors(list: Batch[]): string[] {
   });
   return errors;
 }
-test(`批次：日期递增、一款只放开一次；第一批之后每批 2～4 款，主人逐项批准的名单是 ${EXCEPTION_TEXT}`, () => {
+test(`批次：日期递增（同一天只许主人逐项批准的几批并列）、一款只放开一次；第一批之后每批 2～4 款，主人逐项批准的名单是 ${EXCEPTION_TEXT}`, () => {
   assert.deepEqual(batchErrors(batches.batches), []);
 });
 test('批次检查拦得住：名单外再开单款批次（写了 approved 也一样）、例外批次的批准原文不对、例外换了日期或 id，都失败', () => {
   const extra = [...batches.batches, { date: '2099-01-01', ids: ['by-the-way'], approved: '主人批准（2099-01-01）' }];
   assert.ok(batchErrors(extra).some((e) => e.startsWith('2099-01-01 放开了 1 款')), '名单外再开一个单款批次应该失败');
+  const sameDay = [...batches.batches, { date: batches.batches.at(-1)!.date, ids: ['by-the-way', 'by-the-way-2'] }];
+  assert.ok(batchErrors(sameDay).some((e) => e.includes('批次日期要递增')), '名单外的批次不能和前一批同一天');
   for (const x of OWNER_BATCHES) {
+    const isX = (b: Batch) => b.date === x.date && b.ids.join() === x.ids.join();
     const no = /事项 \d+/.exec(x.approved)![0];
-    const noApproval = batches.batches.map((b) => (b.date === x.date ? { date: b.date, ids: b.ids } : b));
+    const noApproval = batches.batches.map((b) => (isX(b) ? { date: b.date, ids: b.ids } : b));
     assert.ok(batchErrors(noApproval).some((e) => e.includes(no)), `${x.ids[0]} 例外批次没写批准应该失败`);
-    const bareApproval = batches.batches.map((b) => (b.date === x.date ? { ...b, approved: `${no.slice(3)} ${x.date}` } : b));
+    const bareApproval = batches.batches.map((b) => (isX(b) ? { ...b, approved: `${no.slice(3)} ${x.date}` } : b));
     assert.ok(batchErrors(bareApproval).some((e) => e.includes(no)), `${x.ids[0]} 批准只剩事项编号和日期应该失败`);
-    const twoGames = batches.batches.map((b) => (b.date === x.date ? { ...b, ids: [...b.ids, 'by-the-way'] } : b));
+    const twoGames = batches.batches.map((b) => (isX(b) ? { ...b, ids: [...b.ids, 'by-the-way'] } : b));
     assert.ok(batchErrors(twoGames).some((e) => e.startsWith(`${x.date}：approved 只用于`)), `${x.ids[0]} 例外批次加了别的游戏就不再是例外`);
-    const otherId = batches.batches.map((b) => (b.date === x.date ? { ...b, ids: ['by-the-way'] } : b));
+    const otherId = batches.batches.map((b) => (isX(b) ? { ...b, ids: ['by-the-way'] } : b));
     assert.ok(batchErrors(otherId).some((e) => e.startsWith(`${x.date} 放开了 1 款`)), `${x.date} 换成别的 id 就不在名单里，应该失败`);
   }
   // 事项 424 的两款要一起放开：少一款就不算

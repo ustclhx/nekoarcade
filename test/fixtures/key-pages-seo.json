@@ -574,5 +574,17 @@
     "description": "Blind Crestは、zavrennさんがGPT-6.3 Astraで作った3Dバイクレースのブラウザゲーム。マン島のコースを走る10レースの一覧、操作方法、スマホ対応、AIによる試遊レビューをまとめました。このページで遊べます。",
     "h1": "Blind Crest",
     "canonical": "https://nekoarcade.com/ja/games/blind-crest"
+  },
+  "/games/dice-party-royale": {
+    "title": "Dice Party Royale Game: Online Ludo Made with Claude Code",
+    "description": "Play the Dice Party Royale game free in your browser: online Ludo for 2–4 players made with Claude Code. Classic, Rush & Bolt modes, controls and AI review.",
+    "h1": "Dice Party Royale",
+    "canonical": "https://nekoarcade.com/games/dice-party-royale"
+  },
+  "/ja/games/dice-party-royale": {
+    "title": "Dice Party Royale｜Claude Code製オンラインルドーゲーム - Neko Arcade",
+    "description": "Dice Party RoyaleはClaude Code製の無料オンラインルドーゲーム。登録不要でブラウザからすぐ遊べ、日本語表示にも対応。2～4人用のClassic・Rush・Bolt、操作方法、AI試遊レビューをまとめました。",
+    "h1": "Dice Party Royale",
+    "canonical": "https://nekoarcade.com/ja/games/dice-party-royale"
   }
 }

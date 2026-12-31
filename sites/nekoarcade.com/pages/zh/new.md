@@ -100,6 +100,23 @@
     "tab": "new",
     "cards": [
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Ridgeline MTB 游戏画面",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/zh/games/ridgeline-mtb",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "像戴着头盔摄像机一样骑山地车速降：峡谷山脊、松林、山城的台阶，一路往下冲。可以自己刷计时，也能发链接和朋友 1v1。"
+      },
+      {
         "no": "146",
         "title": "Dice Party Royale",
         "author": "Where2Go LTD",
@@ -710,21 +727,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "在三道追光灯注视下按 X 切换现实舞台与梦境寻路找钥匙的剧场横版解谜平台；我们探索了第一幕和大地图，但前期找两把钥匙容易兜圈。"
-      },
-      {
-        "no": "109",
-        "title": "SKYBIRD",
-        "author": "JAPAN_NINJA",
-        "model": "Gemini",
-        "score": "2.4",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-skybird.400ea5a404.png",
-        "alt": "SKYBIRD 游戏画面",
-        "href": "/zh/games/skybird",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "操控可爱黄色小鸟踩着飘动云朵向上跳并能跨局保留金币的纵版跳跃动作游戏；我们爬到 2/50F 并攒下 560 金币，但全程无声且手感偏硬。"
       },
       {
         "no": "104",

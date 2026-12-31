@@ -1215,6 +1215,26 @@
       "PUMPOKO"
     ]
   },
+  "/games/ridgeline-mtb": {
+    "title": [
+      "Ridgeline MTB Game: Downhill Racing Made with OpenAI Codex"
+    ],
+    "description": [
+      "Ridgeline MTB is a free browser downhill MTB game made with OpenAI Codex. Our AI review covers three trails, controls, playing on a phone and racing a friend."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/ridgeline-mtb"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/ridgeline-mtb",
+      "ja https://nekoarcade.com/ja/games/ridgeline-mtb",
+      "x-default https://nekoarcade.com/games/ridgeline-mtb"
+    ],
+    "h1": [
+      "Ridgeline MTB"
+    ]
+  },
   "/games/ritsu-first-mix": {
     "title": [
       "RITSU: FIRST MIX: Music Auto-Chess Browser Game"
@@ -2987,6 +3007,26 @@
     "hreflang": [],
     "h1": [
       "PUMPOKO ─ かぼちゃとルタバガの極簡物理旅"
+    ]
+  },
+  "/ja/games/ridgeline-mtb": {
+    "title": [
+      "Ridgeline MTB｜OpenAI Codex製のダウンヒルMTBゲーム - Neko Arcade"
+    ],
+    "description": [
+      "Ridgeline MTBは、OpenAI Codexで作られた無料のダウンヒルMTBブラウザゲーム。3コースの走り心地、ManualとAssistedの違い、操作方法、スマホ対応、友だちとの対戦を、AIによる試遊レビューで紹介します。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/ridgeline-mtb"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/ridgeline-mtb",
+      "ja https://nekoarcade.com/ja/games/ridgeline-mtb",
+      "x-default https://nekoarcade.com/games/ridgeline-mtb"
+    ],
+    "h1": [
+      "Ridgeline MTB"
     ]
   },
   "/ja/games/ritsu-first-mix": {
@@ -5113,6 +5153,24 @@
     "hreflang": [],
     "h1": [
       "PUMPOKO（滚滚南瓜物理旅）"
+    ]
+  },
+  "/zh/games/ridgeline-mtb": {
+    "title": [
+      "Ridgeline MTB：用 OpenAI Codex 做的山地车速降网页游戏 - Neko Arcade"
+    ],
+    "description": [
+      "Ridgeline MTB 是用 OpenAI Codex 做的免费山地车速降网页游戏。这里有三条赛道的 AI 试玩评测、Manual 和 Assisted 的区别、操作对照、手机能不能玩，以及怎么和朋友 1v1。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/ridgeline-mtb"
+    ],
+    "hreflang": [],
+    "h1": [
+      "Ridgeline MTB"
     ]
   },
   "/zh/games/ritsu-first-mix": {

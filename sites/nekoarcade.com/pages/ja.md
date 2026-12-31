@@ -174,18 +174,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "146本・ダウンロード不要",
-      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall /ja/games/astra-arcade /ja/games/tordam /ja/games/blind-crest /ja/games/dice-party-royale",
+      "count": "147本・ダウンロード不要",
+      "random": "/ja/games/cinderwatch /ja/games/claude-code-quest /ja/games/due-shift /ja/games/grandmas-tech-support /ja/games/gravy-quest /ja/games/groveyard /ja/games/growblocks-gp /ja/games/heir-guitar /ja/games/jinsei-builder /ja/games/lantern-inn-demo /ja/games/little-heros-dungeon-asobiai /ja/games/melody-search /ja/games/minimal-rogue /ja/games/monkyupe /ja/games/neon-pinball-hide /ja/games/pipknot /ja/games/prism-tower-yamamu /ja/games/prompt-panic /ja/games/shifter /ja/games/snip /ja/games/snow-mountain-escape-dipper /ja/games/stockroom /ja/games/tamagolabo /ja/games/we-are-car-carriers /ja/games/wobbly-cup-yamamu /ja/games/zestville /ja/games/bee-positive /ja/games/fernfind /ja/games/galatea-neptune-vi /ja/games/glyphstrike /ja/games/onigiri-clicker /ja/games/santa-escape /ja/games/cola-break-shake-shot /ja/games/escape-the-everyday-rooms /ja/games/ikuta-73 /ja/games/nandemo-cannon-asobiai /ja/games/sketching-fish /ja/games/zero-charge /ja/games/echo-noein-battlefront /ja/games/happy-birthday-the-earth /ja/games/pop-it-to-the-moon /ja/games/sleepwalk-stage /ja/games/wool-done /ja/games/yurei-no-iru-heya /ja/games/change-calibur-dream /ja/games/dreamstravaganza /ja/games/fill-to-the-line /ja/games/ritsu-first-mix /ja/games/sleepless-sheep /ja/games/splice-the-night /ja/games/by-the-way /ja/games/chemipath /ja/games/coat-on-the-door /ja/games/neuro-market /ja/games/skybird /ja/games/the-director-never-sleeps /ja/games/counting-sheep-of-splorr /ja/games/dream-flora /ja/games/im-a-white-wagtail /ja/games/jack-o-lantern-drop /ja/games/little-dreamer /ja/games/oracle-isle /ja/games/dream-guardian /ja/games/dreamofdeadman /ja/games/humanoid-zero /ja/games/lucidity /ja/games/pumpoko /ja/games/trick-or-rutabaga /ja/games/dwarf-breaks-out /ja/games/gal-reversi-twilight /ja/games/neko-hado-exodus /ja/games/pumpkin-by-midnight /ja/games/trick-or-logic /ja/games/wardian /ja/games/aftershock /ja/games/swingverse /ja/games/strada-passo-sera /ja/games/standing-rain /ja/games/highvale /ja/games/shuto-edenfall /ja/games/astra-arcade /ja/games/tordam /ja/games/blind-crest /ja/games/dice-party-royale /ja/games/ridgeline-mtb",
       "random_first": "/ja/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "新着",
-        "title": "Dice Party Royale"
+        "title": "Ridgeline MTB"
       },
       {
         "label": "新着",
-        "title": "Blind Crest"
+        "title": "Dice Party Royale"
       },
       {
         "label": "最高評価",
@@ -568,6 +568,32 @@
         },
         "id": "blind-crest",
         "save": "Blind Crestをお気に入りに登録"
+      },
+      {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Ridgeline MTBのゲーム画面",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/ja/games/ridgeline-mtb",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメットに付けたカメラの視点で、マウンテンバイクのダウンヒルに挑戦。峡谷の尾根、松林、坂の街の階段を駆け下りてタイムを競い、リンクを送れば友だちとも1対1で走れる。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true,
+          "phone": "スマホOK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Ridgeline MTBをお気に入りに登録"
       },
       {
         "no": "17",
@@ -1416,27 +1442,6 @@
         },
         "id": "gravy-quest",
         "save": "Quest for Gravy I: So You Want to Be a Thiefをお気に入りに登録"
-      },
-      {
-        "no": "38",
-        "title": "Minimal Rogue",
-        "author": "Hirotaka Adachi（乙一）",
-        "model": "Claude Code / Suno AI",
-        "score": "",
-        "basis": "作者・プレイヤーの声より",
-        "cover": "/_a/cover-minimal-rogue.8227323206.png",
-        "alt": "Minimal Rogueのゲーム画面",
-        "href": "/ja/games/minimal-rogue",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "文字と記号のローグライクで目安は3〜5時間とのこと、100階まで夢中になった声と101階でのデータ消失報告あり。",
-        "tags": {
-          "on": true,
-          "play": "サイト内"
-        },
-        "id": "minimal-rogue",
-        "save": "Minimal Rogueをお気に入りに登録"
       }
     ],
     "pagination": {

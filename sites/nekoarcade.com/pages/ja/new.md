@@ -132,6 +132,32 @@
     "tab": "new",
     "cards": [
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Ridgeline MTBのゲーム画面",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/ja/games/ridgeline-mtb",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメットに付けたカメラの視点で、マウンテンバイクのダウンヒルに挑戦。峡谷の尾根、松林、坂の街の階段を駆け下りてタイムを競い、リンクを送れば友だちとも1対1で走れる。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true,
+          "phone": "スマホOK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Ridgeline MTBをお気に入りに登録"
+      },
+      {
         "no": "146",
         "title": "Dice Party Royale",
         "author": "Where2Go LTD",
@@ -1046,29 +1072,6 @@
         },
         "id": "the-director-never-sleeps",
         "save": "The Director Never Sleepsをお気に入りに登録"
-      },
-      {
-        "no": "109",
-        "title": "SKYBIRD",
-        "author": "JAPAN_NINJA",
-        "model": "Gemini",
-        "score": "2.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-skybird.400ea5a404.png",
-        "alt": "SKYBIRDのゲーム画面",
-        "href": "/ja/games/skybird",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "可愛い黄色いひよこで流れる雲を登りリトライ時もコインを持ち越せる縦スクロールアクションで、2/50Fまで登り560コインを貯めましたが、無音と硬めの操作感は素朴でした。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "skybird",
-        "save": "SKYBIRDをお気に入りに登録"
       },
       {
         "no": "104",

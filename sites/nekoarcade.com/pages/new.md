@@ -132,6 +132,32 @@
     "tab": "new",
     "cards": [
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Screenshot of Ridgeline MTB",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/games/ridgeline-mtb",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Ride a mountain bike downhill as if through a helmet camera: a canyon ridge, a pine forest, the stairs of a hillside town. Race the clock, or a friend by private link.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Save Ridgeline MTB"
+      },
+      {
         "no": "146",
         "title": "Dice Party Royale",
         "author": "Where2Go LTD",
@@ -1046,29 +1072,6 @@
         },
         "id": "the-director-never-sleeps",
         "save": "Save The Director Never Sleeps"
-      },
-      {
-        "no": "109",
-        "title": "SKYBIRD",
-        "author": "JAPAN_NINJA",
-        "model": "Gemini",
-        "score": "2.4",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-skybird.400ea5a404.png",
-        "alt": "Screenshot of SKYBIRD",
-        "href": "/games/skybird",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Vertical cloud-jumping action game with a cute yellow chick and saved coins across retries; we reached 2/50F and banked 560 coins, though total silence and stiff jumps feel bare.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "skybird",
-        "save": "Save SKYBIRD"
       },
       {
         "no": "104",

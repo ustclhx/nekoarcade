@@ -459,6 +459,32 @@
         "save": "Blind Crestをお気に入りに登録"
       },
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Ridgeline MTBのゲーム画面",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/ja/games/ridgeline-mtb",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメットに付けたカメラの視点で、マウンテンバイクのダウンヒルに挑戦。峡谷の尾根、松林、坂の街の階段を駆け下りてタイムを競い、リンクを送れば友だちとも1対1で走れる。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true,
+          "phone": "スマホOK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Ridgeline MTBをお気に入りに登録"
+      },
+      {
         "no": "17",
         "title": "Due Shift: 30 Days Between Swipe and Pay",
         "author": "coo001",
@@ -479,30 +505,6 @@
         },
         "id": "due-shift",
         "save": "Due Shift: 30 Days Between Swipe and Payをお気に入りに登録"
-      },
-      {
-        "no": "121",
-        "title": "PUMPOKO",
-        "author": "SukimaStock",
-        "model": "ChatGPT",
-        "score": "4.2",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-pumpoko.bdb49fe07a.png",
-        "alt": "PUMPOKOのゲーム画面",
-        "href": "/ja/games/pumpoko",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "ジャンプボタンなしの左右操作だけで進む極簡物理アクションで、種を弾いたあとEnterで丘陵ステージへ潜り込み、起伏を越えて断崖ジャンプ台から飛び出しました。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true,
-          "phone": "スマホOK"
-        },
-        "id": "pumpoko",
-        "save": "PUMPOKOをお気に入りに登録"
       },
       {
         "no": "102",

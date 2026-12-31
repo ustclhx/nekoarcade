@@ -279,6 +279,32 @@
         "save": "Blind Crestをお気に入りに登録"
       },
       {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Ridgeline MTBのゲーム画面",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/ja/games/ridgeline-mtb",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "ヘルメットに付けたカメラの視点で、マウンテンバイクのダウンヒルに挑戦。峡谷の尾根、松林、坂の街の階段を駆け下りてタイムを競い、リンクを送れば友だちとも1対1で走れる。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true,
+          "phone": "スマホOK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Ridgeline MTBをお気に入りに登録"
+      },
+      {
         "no": "114",
         "title": "Jack-o’-Lantern Drop",
         "author": "nekodaman",

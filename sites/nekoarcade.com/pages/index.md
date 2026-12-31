@@ -170,18 +170,18 @@
     },
     "tab": "all",
     "sign": {
-      "count": "146 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall /games/astra-arcade /games/tordam /games/blind-crest /games/dice-party-royale",
+      "count": "147 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall /games/astra-arcade /games/tordam /games/blind-crest /games/dice-party-royale /games/ridgeline-mtb",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "Dice Party Royale"
+        "title": "Ridgeline MTB"
       },
       {
         "label": "New",
-        "title": "Blind Crest"
+        "title": "Dice Party Royale"
       },
       {
         "label": "Top rated",
@@ -564,6 +564,32 @@
         },
         "id": "blind-crest",
         "save": "Save Blind Crest"
+      },
+      {
+        "no": "147",
+        "title": "Ridgeline MTB",
+        "author": "u/Chipatama",
+        "model": "OpenAI Codex",
+        "score": "4.2",
+        "basis": "Played & rated",
+        "cover": "/_a/card-ridgeline-mtb.51a7c9d0cc.jpg",
+        "alt": "Screenshot of Ridgeline MTB",
+        "cover_w": 863,
+        "cover_h": 685,
+        "href": "/games/ridgeline-mtb",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Ride a mountain bike downhill as if through a helmet camera: a canyon ridge, a pine forest, the stairs of a hillside town. Race the clock, or a friend by private link.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        },
+        "id": "ridgeline-mtb",
+        "save": "Save Ridgeline MTB"
       },
       {
         "no": "17",
@@ -1412,27 +1438,6 @@
         },
         "id": "gravy-quest",
         "save": "Save Quest for Gravy I: So You Want to Be a Thief"
-      },
-      {
-        "no": "38",
-        "title": "Minimal Rogue",
-        "author": "Hirotaka Adachi（乙一）",
-        "model": "Claude Code / Suno AI",
-        "score": "",
-        "basis": "Via author & players",
-        "cover": "/_a/cover-minimal-rogue.8227323206.png",
-        "alt": "Screenshot of Minimal Rogue",
-        "href": "/games/minimal-rogue",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "A symbol-map roguelike the author puts at 3–5 hours; both commenters stayed hooked, one reaching floor 100 before losing a save on 101.",
-        "tags": {
-          "on": true,
-          "play": "On-site"
-        },
-        "id": "minimal-rogue",
-        "save": "Save Minimal Rogue"
       }
     ],
     "pagination": {
