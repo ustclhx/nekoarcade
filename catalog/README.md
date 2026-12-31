@@ -44,6 +44,17 @@
 | intro_url | 作者简介出处 |
 | community | { rating, rating_count, comments_count（按人数：同一个人发几条算 1，不算作者本人、广告，也不算到处留一句画面描述的账号，如 Foundry Bell；notes 里的人数同样算）, notes（玩家普遍好评 / 差评的中文概括，带依据条数）, quote（可选，最多一句短原话）, quote_url, sources（看过的评论页） } |
 
+## 放开收录的批次
+
+`catalog/index-batches.json` 列出哪天放开哪几款的详情页（英日成对放开，中文版全部不收录）；第一批固定是 2026-12-04 的原 5 款。
+
+- 普通批次：日期比前一批晚（严格递增），每批 2～4 款，不写 approved。
+- 主人逐项批准的批次：日期、游戏 ID 和批准原文（approved）都和固定名单（test/index-pace.test.ts 的 OWNER_BATCHES）完全一致，才可以只放一款。
+- 同日并列：只有同一天的每一批都是上面这种主人逐项批准的批次才放行；普通批次不能和任何一批同一天。
+- 一款只放开一次。
+
+检查：test/index-pace.test.ts。
+
 ## 能否嵌入（12-04 改定，12-20 事项 364 加官网名单）
 
 | 字段 | 说明 |
