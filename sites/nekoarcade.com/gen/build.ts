@@ -557,7 +557,7 @@ for (const l of LANGS) {
   }
 }
 
-// 首页搜索和筛选的轻量索引（事项 351）：data/catalog/<语言>.json，push.ts 推到引擎公共存储，访客第一次用搜索或筛选时才读 /_d/catalog/<语言>。
+// 首页搜索和筛选的轻量索引（事项 351）：data/catalog/<语言>.json，发布后由 gefeisites-sites 的 push-data.ts 推到引擎公共存储（没有草稿，推上去正式站立刻生效），访客第一次用搜索或筛选时才读（地址由引擎给，写在首页源码里）。
 // 顺序就是首页默认顺序；卡片字段和模板 partials/card.html 一一对应（theme/script.js 照这个画卡片）
 const dataDir = join(site, 'data', 'catalog');
 rmSync(dataDir, { recursive: true, force: true });
