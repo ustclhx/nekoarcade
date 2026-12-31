@@ -53,13 +53,17 @@ test('Ridgeline MTB 如实写明：7 条赛道实测了其中 3 条，联机没�
   }
 });
 
-// 赛道表：长度、落差、跳台、成绩、时速、帧率连同单位各自写在一个 nowrap 组里，组与组之间能换行
+// 赛道表只有三列（390 宽不横滑就能看全），帧率并在成绩那一列，用时、最高速度、平均帧率各占一行。
+// 长度、落差、跳台、成绩、时速、帧率连同单位各自写在一个 nowrap 组里，组与组之间能换行
 const GROUP = /\d+:\d+\.\d+|\d+分\d+秒\d+|\d+ 分 [\d.]+ 秒|[\d,.]+ ?(?:km\/h|km|FPS|jumps?|个跳台|か所|米|m)(?![\w/])/g;
 function splitGroups(html: string): string[] {
   const errors: string[] = [], rows = [...new JSDOM(html).window.document.querySelectorAll('tr')].filter((r) => RIDDEN.includes(r.cells[0]!.textContent!.trim()));
   if (rows.map((r) => r.cells[0]!.textContent!.trim()).join() !== RIDDEN.join()) errors.push(`赛道表要正好有 ${RIDDEN.join('、')} 三行`);
   for (const r of rows) {
-    const cells = [...r.cells].slice(1), want = [3, 2, 1];
+    const cells = [...r.cells].slice(1), want = [3, 3];
+    if (cells.length !== want.length) errors.push(`${r.cells[0]!.textContent}：赛道表要正好三列，现在 ${r.cells.length} 列；帧率写进成绩那一列，多一列手机上看不到`);
+    if (cells[1]?.querySelectorAll('br').length !== 2) errors.push(`${r.cells[0]!.textContent}：成绩那一列要用 <br> 分成用时、最高速度、平均帧率三行`);
+    for (const br of r.querySelectorAll('br')) br.replaceWith('\n'); // 不然上一行的单位和下一行的字连在一起，认不出数字组
     cells.forEach((cell, i) => {
       const where = `${r.cells[0]!.textContent} 的「${cell.textContent}」`;
       const groups = cell.textContent!.match(GROUP) ?? [], kept = [...cell.querySelectorAll('.nowrap')].map((g) => g.textContent!);
@@ -78,6 +82,9 @@ test('Ridgeline MTB 赛道表：三语的每组数字和单位不拆行，组与
     const spans = table.match(/<td[^>]*>[^]*?<\/td>/g)!.flatMap((c) => c.match(/<span class="nowrap">[^<]*<\/span>/g) ?? []);
     assert.equal(spans.length, 18, path);
     for (const s of new Set(spans)) assert.notDeepEqual(splitGroups(html.replace(s, s.replace(/<[^>]*>/g, ''))), [], `${path}：「${s}」去掉 nowrap 要拦住`);
+    const fourCols = html.replace(/<br>((?:(?!<br>|<\/td>)[^])*FPS<\/span>)<\/td>/g, '</td><td>$1</td>');
+    assert.notEqual(fourCols, html);
+    assert.ok(splitGroups(fourCols).some((e) => e.includes('要正好三列')), `${path}：帧率又单独成一列要拦住`);
     const whole = html.replace(/(<td>Red Ridge<\/td>\s*<td>)([^]*?)(<\/td>)/, (_, a: string, b: string, c: string) => `${a}<span class="nowrap">${b.replace(/<[^>]*>/g, '')}</span>${c}`);
     assert.notEqual(whole, html);
     assert.notDeepEqual(splitGroups(whole), [], `${path}：整格包成一组要拦住，窄屏会撑宽表格`);

@@ -269,11 +269,11 @@
 
 官网现在有 7 条赛道：Red Ridge、Val di Sole、Leogang、Pine Forest、Fort William、Ares Rift、Morro do Sol。我们实测了其中三条。表里的长度、落差和跳台数是官网标称的。
 
-| 赛道 | 官网标称 | 试玩成绩（Assisted） | 平均帧率 |
-| --- | --- | --- | --- |
-| Red Ridge | <span class="nowrap">长 960 米</span>，<span class="nowrap">落差 224 米</span>，<span class="nowrap">8 个跳台</span> | <span class="nowrap">1 分 21.54 秒</span>，<span class="nowrap">最高 57.9 km/h</span> | <span class="nowrap">113 FPS</span> |
-| Pine Forest | <span class="nowrap">长 1,320 米</span>，<span class="nowrap">落差 169 米</span>，<span class="nowrap">13 个跳台</span> | <span class="nowrap">1 分 51.60 秒</span>，<span class="nowrap">最高 55.3 km/h</span> | <span class="nowrap">67 FPS</span> |
-| Morro do Sol | <span class="nowrap">长 640 米</span>，<span class="nowrap">落差 145 米</span>，<span class="nowrap">8 个跳台</span> | <span class="nowrap">1 分 20.17 秒</span>，<span class="nowrap">最高 37.3 km/h</span> | <span class="nowrap">96 FPS</span> |
+| 赛道 | 官网标称 | 试玩成绩（Assisted） |
+| --- | --- | --- |
+| Red Ridge | <span class="nowrap">长 960 米</span>，<span class="nowrap">落差 224 米</span>，<span class="nowrap">8 个跳台</span> | <span class="nowrap">1 分 21.54 秒</span><br><span class="nowrap">最高 57.9 km/h</span><br><span class="nowrap">平均 113 FPS</span> |
+| Pine Forest | <span class="nowrap">长 1,320 米</span>，<span class="nowrap">落差 169 米</span>，<span class="nowrap">13 个跳台</span> | <span class="nowrap">1 分 51.60 秒</span><br><span class="nowrap">最高 55.3 km/h</span><br><span class="nowrap">平均 67 FPS</span> |
+| Morro do Sol | <span class="nowrap">长 640 米</span>，<span class="nowrap">落差 145 米</span>，<span class="nowrap">8 个跳台</span> | <span class="nowrap">1 分 20.17 秒</span><br><span class="nowrap">最高 37.3 km/h</span><br><span class="nowrap">平均 96 FPS</span> |
 
 - **Red Ridge** 是一道红土山脊，两边都是深谷，速度感最强。窄的地方稍微骑偏就会出事。
 - **Pine Forest** 路更宽，坡也缓一些，树根横在土路上，跳台一个接一个。第一次玩从这里开始最合适，也适合练空中甩尾。

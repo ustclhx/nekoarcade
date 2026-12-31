@@ -328,11 +328,11 @@
 
 公式サイトに載っているコースは、Red Ridge、Val di Sole、Leogang、Pine Forest、Fort William、Ares Rift、Morro do Solの7つ。試遊ではこのうち3つを走りました。表の全長、高低差、ジャンプの数は公式サイトの数字です。
 
-| コース | 公式表記 | 試遊の記録<wbr><span class="nowrap">（Assisted）</span> | 平均<wbr><span class="nowrap">フレームレート</span> |
-| --- | --- | --- | --- |
-| Red Ridge | <span class="nowrap">全長960m</span>、<span class="nowrap">高低差224m</span>、<span class="nowrap">ジャンプ8か所</span> | <span class="nowrap">1分21秒54</span>、<span class="nowrap">最高時速57.9km</span> | <span class="nowrap">113FPS</span> |
-| Pine Forest | <span class="nowrap">全長1,320m</span>、<span class="nowrap">高低差169m</span>、<span class="nowrap">ジャンプ13か所</span> | <span class="nowrap">1分51秒60</span>、<span class="nowrap">最高時速55.3km</span> | <span class="nowrap">67FPS</span> |
-| Morro do Sol | <span class="nowrap">全長640m</span>、<span class="nowrap">高低差145m</span>、<span class="nowrap">ジャンプ8か所</span> | <span class="nowrap">1分20秒17</span>、<span class="nowrap">最高時速37.3km</span> | <span class="nowrap">96FPS</span> |
+| コース | 公式表記 | 試遊の記録<wbr><span class="nowrap">（Assisted）</span> |
+| --- | --- | --- |
+| Red Ridge | <span class="nowrap">全長960m</span>、<span class="nowrap">高低差224m</span>、<span class="nowrap">ジャンプ8か所</span> | <span class="nowrap">1分21秒54</span><br><span class="nowrap">最高57.9km/h</span><br><span class="nowrap">平均113FPS</span> |
+| Pine Forest | <span class="nowrap">全長1,320m</span>、<span class="nowrap">高低差169m</span>、<span class="nowrap">ジャンプ13か所</span> | <span class="nowrap">1分51秒60</span><br><span class="nowrap">最高55.3km/h</span><br><span class="nowrap">平均67FPS</span> |
+| Morro do Sol | <span class="nowrap">全長640m</span>、<span class="nowrap">高低差145m</span>、<span class="nowrap">ジャンプ8か所</span> | <span class="nowrap">1分20秒17</span><br><span class="nowrap">最高37.3km/h</span><br><span class="nowrap">平均96FPS</span> |
 
 - **Red Ridge**は、両側が深い谷になった赤土の尾根を下ります。スピード感は3つの中でいちばん。道が細いところでは少しのずれも許されません。
 - **Pine Forest**は道幅が広めで、傾斜もゆるやか。木の根が横切る林道に、ジャンプがリズムよく続きます。最初の1本にも、ウィップの練習にも向いています。

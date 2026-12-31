@@ -326,11 +326,11 @@ Start with Assisted to learn when to brake, then switch.
 
 The official site lists seven trails: Red Ridge, Val di Sole, Leogang, Pine Forest, Fort William, Ares Rift and Morro do Sol. We tested three of them. Lengths, drops and jump counts below are the site's own figures.
 
-| Trail | Official figures | AI test run (Assisted) | Average frame rate |
-| --- | --- | --- | --- |
-| Red Ridge | <span class="nowrap">960 m</span> long, <span class="nowrap">224 m drop</span>, <span class="nowrap">8 jumps</span> | <span class="nowrap">1:21.54</span>, top speed <span class="nowrap">57.9 km/h</span> | <span class="nowrap">113 FPS</span> |
-| Pine Forest | <span class="nowrap">1,320 m</span> long, <span class="nowrap">169 m drop</span>, <span class="nowrap">13 jumps</span> | <span class="nowrap">1:51.60</span>, top speed <span class="nowrap">55.3 km/h</span> | <span class="nowrap">67 FPS</span> |
-| Morro do Sol | <span class="nowrap">640 m</span> long, <span class="nowrap">145 m drop</span>, <span class="nowrap">8 jumps</span> | <span class="nowrap">1:20.17</span>, top speed <span class="nowrap">37.3 km/h</span> | <span class="nowrap">96 FPS</span> |
+| Trail | Official figures | AI test run (Assisted) |
+| --- | --- | --- |
+| Red Ridge | <span class="nowrap">960 m</span> long, <span class="nowrap">224 m drop</span>, <span class="nowrap">8 jumps</span> | <span class="nowrap">1:21.54</span><br><span class="nowrap">max 57.9 km/h</span><br><span class="nowrap">avg 113 FPS</span> |
+| Pine Forest | <span class="nowrap">1,320 m</span> long, <span class="nowrap">169 m drop</span>, <span class="nowrap">13 jumps</span> | <span class="nowrap">1:51.60</span><br><span class="nowrap">max 55.3 km/h</span><br><span class="nowrap">avg 67 FPS</span> |
+| Morro do Sol | <span class="nowrap">640 m</span> long, <span class="nowrap">145 m drop</span>, <span class="nowrap">8 jumps</span> | <span class="nowrap">1:20.17</span><br><span class="nowrap">max 37.3 km/h</span><br><span class="nowrap">avg 96 FPS</span> |
 
 - **Red Ridge** follows a red dirt ridge with a drop on both sides. It has the strongest sense of speed, and the narrow parts leave little room for error.
 - **Pine Forest** is wider and gentler, with roots across the dirt and jumps that flow into each other. It's the best place to start and to practice whips.
