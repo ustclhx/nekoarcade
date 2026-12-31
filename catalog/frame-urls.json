@@ -15,7 +15,7 @@
     {
       "id": "dice-party-royale",
       "url": "https://diceparty.eu/embed/?lang=en",
-      "approved": "主人批准事项 TBD：Dice Party Royale 站内直玩（2026-12-31）",
+      "approved": "主人批准事项 490：Dice Party Royale 英日单页与站内直玩上线（2026-12-31）",
       "checked": "2026-12-31 curl -sIL https://diceparty.eu/embed/?lang=en ：HTTP/2 200，没有 X-Frame-Options，CSP frame-ancestors https: http://localhost:* http://127.0.0.1:*",
       "author_consent": {
         "via": "本站 /submit 投稿",

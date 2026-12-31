@@ -31,7 +31,7 @@ const OWNER_BATCHES = [
   { date: '2026-12-26', ids: ['shuto-edenfall'], approved: '主人批准事项 418：SHUTO / EDENFALL 单页上线（2026-12-26）' },
   { date: '2026-12-27', ids: ['astra-arcade', 'tordam'], approved: '主人批准事项 424：ASTRA Arcade 与 TORDAM 英日单页上线（2026-12-27）' },
   { date: '2026-12-28', ids: ['blind-crest'], approved: '主人批准事项 436：Blind Crest 英日单页与站内直玩上线（2026-12-28）' },
-  { date: '2026-12-31', ids: ['dice-party-royale'], approved: '主人批准事项 TBD：Dice Party Royale 英日单页与站内直玩上线（2026-12-31）' },
+  { date: '2026-12-31', ids: ['dice-party-royale'], approved: '主人批准事项 490：Dice Party Royale 英日单页与站内直玩上线（2026-12-31）' },
 ];
 const EXCEPTION_TEXT = OWNER_BATCHES.map((x) => `${x.date} 的 ${x.ids.join(' 和 ')}（${/事项 \d+/.exec(x.approved)![0]}）`).join('、');
 type Batch = { date: string; ids: string[]; approved?: string };
