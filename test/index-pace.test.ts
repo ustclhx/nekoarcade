@@ -33,6 +33,7 @@ const OWNER_BATCHES = [
   { date: '2026-12-28', ids: ['blind-crest'], approved: '主人批准事项 436：Blind Crest 英日单页与站内直玩上线（2026-12-28）' },
   { date: '2026-12-31', ids: ['dice-party-royale'], approved: '主人批准事项 490：Dice Party Royale 英日单页与站内直玩上线（2026-12-31）' },
   { date: '2026-12-31', ids: ['ridgeline-mtb'], approved: '主人批准事项 495：Ridgeline MTB 英日实测外链评测页上线（2026-12-31）' },
+  { date: '2027-01-01', ids: ['diceparty-pool'], approved: '主人批准事项 510：DiceParty Pool 英日纯外链单页上线，注明含可选外观内购，不做站内嵌入（2027-01-01）' },
 ];
 const EXCEPTION_TEXT = OWNER_BATCHES.map((x) => `${x.date} 的 ${x.ids.join(' 和 ')}（${/事项 \d+/.exec(x.approved)![0]}）`).join('、');
 type Batch = { date: string; ids: string[]; approved?: string };

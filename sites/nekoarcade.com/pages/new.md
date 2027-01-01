@@ -138,6 +138,32 @@
     ],
     "cards": [
       {
+        "no": "148",
+        "title": "DiceParty Pool",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "Played & rated",
+        "cover": "/_a/card-diceparty-pool.960ff3ee0b.jpg",
+        "alt": "Screenshot of DiceParty Pool",
+        "cover_w": 806,
+        "cover_h": 640,
+        "href": "/games/diceparty-pool",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Five kinds of pool in your browser: 8-ball, 9-ball, Snooker, Rotation and Straight pool. Play the computer, or send a friend a link. Has optional cosmetic purchases.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true,
+          "phone": "Phone OK"
+        },
+        "id": "diceparty-pool",
+        "save": "Save DiceParty Pool"
+      },
+      {
         "no": "147",
         "title": "Ridgeline MTB",
         "author": "u/Chipatama",
@@ -1055,29 +1081,6 @@
         },
         "id": "chemipath",
         "save": "Save ChemiPath"
-      },
-      {
-        "no": "110",
-        "title": "The Director Never Sleeps",
-        "author": "Beeblebuzz",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "Played & rated",
-        "cover": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
-        "alt": "Screenshot of The Director Never Sleeps",
-        "href": "/games/the-director-never-sleeps",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Theatre puzzle-platformer where three spotlights track every step and X swaps between waking and dream stages; we explored Play One and its full map, though finding the two keys takes wandering.",
-        "tags": {
-          "on": false,
-          "play": "Off-site",
-          "play_sr": "Plays on the maker’s site",
-          "arrow": true
-        },
-        "id": "the-director-never-sleeps",
-        "save": "Save The Director Never Sleeps"
       },
       {
         "no": "104",

@@ -1,5 +1,5 @@
 {
-  "note": "新收录 /new 第 1 页必须保留的已放开详情页：Ridgeline MTB 上线前（main 39f106e）/new 第 1 页上的已放开详情页。生成和测试都只读这份名单，不读生成目录里的旧 pages/new.md",
+  "note": "新收录 /new 第 1 页必须保留的已放开详情页：DiceParty Pool 上线前（main 4854dad）/new 第 1 页上的已放开详情页。生成和测试都只读这份名单，不读生成目录里的旧 pages/new.md",
   "ids": [
     "aftershock",
     "astra-arcade",
@@ -13,6 +13,7 @@
     "jack-o-lantern-drop",
     "neuro-market",
     "pop-it-to-the-moon",
+    "ridgeline-mtb",
     "ritsu-first-mix",
     "shuto-edenfall",
     "sketching-fish",

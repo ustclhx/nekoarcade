@@ -541,6 +541,8 @@ for (const l of LANGS) {
       ...(hasTable(d.body[l]) ? { has_table: true } : {}),
       // 正文里有整组按键（<span class="kg">，如转向的 A D、← →）的才内联按键分组样式：整组不拆行，窄屏去掉斜线
       ...(/class="kg"/.test(d.body[l]) ? { key_groups: true } : {}),
+      // 日文正文用严格禁则，小假名不落在行首（2027-01-01 起收录的新页面；旧页面输出不改）
+      ...(l === 'ja' && e.r.added >= '2027-01-01' ? { strict_ja: true } : {}),
       ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
       related_more: model ? { href: `${PREFIX[l]}${model.path}`, text: ui[l][`more_${model.group}`] } : { href: PREFIX[l] || '/', text: ui[l].more_all },
       cover_alt: coverAlt(e, l),

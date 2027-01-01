@@ -622,5 +622,15 @@
     "h": 581,
     "card_w": 863,
     "card_h": 685
+  },
+  "diceparty-pool": {
+    "src": "/_a/cover-diceparty-pool.75cf4b2095.jpg",
+    "from": "我们 2027-01-01 试玩的 9-ball 对局截图（裁掉了玩家信息栏和力度条，不是作者的封面图）",
+    "card": "/_a/card-diceparty-pool.960ff3ee0b.jpg",
+    "fit": "cover",
+    "w": 1153,
+    "h": 719,
+    "card_w": 806,
+    "card_h": 640
   }
 }
