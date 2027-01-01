@@ -171,6 +171,14 @@ const splitGroups = (root: ParentNode) => [...root.querySelectorAll('.prose td')
   const kept = [...td.querySelectorAll('.nowrap')].map((n) => n.textContent!);
   return (td.textContent!.match(GROUP) ?? []).filter((g) => !kept.some((k) => k.includes(g)));
 });
+test('日文专题页的表格用严格禁则（小假名不落在行首），英文和中文不受影响', { skip }, () => {
+  for (const [l, prefix] of langs) {
+    const path = `${prefix}${PATH}`, d = dom(path), cells = [...d.querySelectorAll('.prose th, .prose td')];
+    const rules = [...d.querySelectorAll('style')].flatMap((s) => [...s.textContent!.matchAll(/([^{}]+)\{[^{}]*line-break:strict[^{}]*\}/g)].map((m) => m[1]!.trim()));
+    assert.ok(cells.length > 0, `${path} 没有表格`);
+    for (const c of cells) assert.equal(rules.some((r) => c.matches(r)), l === 'ja', `${path} 的「${c.textContent}」：只有日文表格要 line-break:strict，改 theme/event.html 的样式`);
+  }
+});
 test('专题页表格里的金额、日期、时刻和时区不拆行；漏包的拦得住', { skip }, () => {
   for (const [, prefix] of langs) assert.deepEqual(splitGroups(dom(`${prefix}${PATH}`)), [], `${prefix}${PATH}：这些要写成 <span class="nowrap">…</span>`);
   const sample = new JSDOM('<div class="prose"><table><tr><td><span class="nowrap">January 2</span> 11:59 PM PST</td><td>$1,000</td></tr></table></div>').window.document;
