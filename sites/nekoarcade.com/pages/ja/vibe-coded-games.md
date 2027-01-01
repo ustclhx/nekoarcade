@@ -130,6 +130,12 @@
       "sv_max": "50"
     },
     "tab": "vibe",
+    "events": [
+      {
+        "href": "/ja/events/asmongold-ai-game-jam",
+        "text": "Asmongold's AI Game Jam 2027：賞金10万ドル、日程・参加方法ガイド"
+      }
+    ],
     "all_link": {
       "href": "/ja",
       "text": "AIゲームをすべて見る"

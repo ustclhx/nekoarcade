@@ -130,6 +130,12 @@
       "sv_max": "50"
     },
     "tab": "vibe",
+    "events": [
+      {
+        "href": "/events/asmongold-ai-game-jam",
+        "text": "Asmongold's AI Game Jam 2027: $100,000 in prizes, dates and how to enter"
+      }
+    ],
     "all_link": {
       "href": "/",
       "text": "See all AI browser games"

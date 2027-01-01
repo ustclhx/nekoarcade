@@ -1,0 +1,12 @@
+<style>.ev-note{max-width:70ch;margin:16px 0;padding:12px 16px;background:var(--panel);border:2px solid var(--line);border-radius:var(--r)}.ev-note p{margin:0}.ev-note p+p{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}:lang(ja) .prose :is(th,td){line-break:strict}</style>
+<article class="wrap doc">
+  <h1>{{ content.h1 }}</h1>
+  <p class="lead">{{ content.lead }}</p>
+  <div class="ev-note"><p>{{ content.notice }}</p><p>{{#each content.links as k}}<a class="btn-line" href="{{ k.href }}" target="_blank" rel="noopener noreferrer">{{ k.text }} ↗</a>{{/each}}</p></div>
+  <p class="stamp">{{ content.ui.updated }} {{ page.modified }}</p>
+  {{> partials/prose}}
+</article>
+<section class="wrap faq">
+  <h2>{{ content.ui.faq_h2 }}</h2>
+  {{#each content.faq as f}}<details><summary>{{ f.q }}</summary><p>{{ f.a }}{{#if f.href}} <a href="{{ f.href }}">{{ f.link }} →</a>{{/if}}</p></details>{{/each}}
+</section>

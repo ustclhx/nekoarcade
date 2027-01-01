@@ -84,11 +84,11 @@ test('操控表样式只内联在正文有表格的详情页；全站 style.css 
   assert.doesNotMatch(read(join(site, 'theme/style.css')), /\.prose (table|th|td)/, '表格样式不进全站共享的 style.css：放在 partials/prose.html 的 content.has_table 条件里');
   const prose = read(join(site, 'theme/partials/prose.html'));
   assert.match(prose, /\{\{#if content\.has_table\}\}<style>\.prose table\{/, 'partials/prose.html 只在 content.has_table 时内联表格样式');
-  for (const t of ['detail.html', 'game.html']) assert.ok(read(join(site, 'theme', t)).includes('{{> partials/prose}}'), `${t} 的正文要用 partials/prose（外链和站内玩详情页同一套表格样式）`);
+  for (const t of ['detail.html', 'game.html', 'event.html']) assert.ok(read(join(site, 'theme', t)).includes('{{> partials/prose}}'), `${t} 的正文要用 partials/prose（外链和站内玩详情页同一套表格样式）`);
   for (const f of readdirSync(pages, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parsePage(read(join(pages, f))) as { meta: Record<string, any>; body: string };
     const hasTable = /^\|(\s*:?-+:?\s*\|)+\s*$/m.test(body);
-    assert.equal(meta.content?.has_table === true, hasTable && /^(detail|game)\.html$/.test(meta.template), `${f}：has_table 只给正文里有表格的详情页（gen/build.ts 按正文自动判断，不手写）`);
+    assert.equal(meta.content?.has_table === true, hasTable && /^(detail|game|event)\.html$/.test(meta.template), `${f}：has_table 只给正文里有表格的详情页和活动专题页（gen/build.ts 按正文自动判断，不手写）`);
   }
   const style = read(join(site, 'theme/style.css'));
   const toggled = [...prose.matchAll(/(?:classList\.toggle|toggleAttribute)\("([\w-]+)"/g)].map((m) => m[1]);

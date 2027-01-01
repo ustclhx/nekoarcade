@@ -3,6 +3,7 @@
 AI 做的网页游戏导航站，英文 /、日文 /ja、中文 /zh。网站跑在建站引擎上，这个仓库放它的源稿和收录表。
 
 - `catalog/`：收录表（英日各一份）和试玩截图；字段说明见 `catalog/README.md`
+- `catalog/events.json`：活动专题页 /events/<id> 的清单和批准记录，说明见 [catalog/README.md](catalog/README.md#活动专题页)
 - `sites/nekoarcade.com/`：主题、页面源稿（`gen/src`）、每款游戏的卡片和详情页文字（`gen/reviews`）、生成脚本（`gen/build.ts`）
 - `test/`：检查试玩时间、嵌入依据、封面、站名、收录批次和列表分页等
 

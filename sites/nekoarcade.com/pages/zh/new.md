@@ -98,6 +98,12 @@
       "home": "/zh"
     },
     "tab": "new",
+    "events": [
+      {
+        "href": "/zh/events/asmongold-ai-game-jam",
+        "text": "Asmongold's AI Game Jam 2027：10 万美元奖金、日程与参赛指南"
+      }
+    ],
     "cards": [
       {
         "no": "147",
