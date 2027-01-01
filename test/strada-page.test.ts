@@ -165,8 +165,8 @@ test('原有 17 款站内玩详情页：去掉「更多游戏」侧栏后，三�
   const want = JSON.parse(read(join(import.meta.dirname, 'fixtures/onsite-detail-main.json'))) as Record<string, string>;
   assert.equal(Object.keys(want).length, 51);
   for (const [path, hash] of Object.entries(want)) {
-    const html = rendered!.html.get(path)!.replace(/<aside class="related"[\s\S]*?<\/aside>/, '').replace(/© \d{4} Neko Arcade/, '© 2026 Neko Arcade'); // 页脚年份跟着日历走，按对照表那年算
-    assert.equal(createHash('sha256').update(html).digest('hex').slice(0, 16), hash, `${path} 除「更多游戏」外的输出变了：站内玩详情页的模板（theme/game.html、partials）或数据改动影响了旧页面`);
+    const html = rendered!.html.get(path)!.replace(/<aside class="related"[\s\S]*?<\/aside>/, '').replace(/(<p class="[^"]*\bfoot-copy\b[^"]*">© )\d{4}(?= Neko Arcade<\/p>)/, '$12026'); // 页脚年份跟着日历走，按对照表那年（2026）算
+    assert.equal(createHash('sha256').update(html).digest('hex').slice(0, 16), hash, `${path} 除「更多游戏」外的输出变了：站内玩详情页的模板（theme/game.html、partials）或数据改动影响了旧页面（页脚年份已统一按 2026 比，不是跨年造成的）`);
   }
 });
 

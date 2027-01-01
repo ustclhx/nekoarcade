@@ -46,26 +46,54 @@ test('活动清单检查拦得住：名单外的活动、原文改字、日期�
   bad([{ ...ok, card_on: ['/best'] }], /card_on 写了 \/best/);
   bad([ok, ok], /写了两次/);
 });
-test('去掉批准原文再生成：三语活动页都变成 noindex，列表页不挂入口卡', () => {
+// 在临时目录改活动清单或源稿再生成，不碰真实文件
+async function rebuild(change: (repo: { file: (p: string, edit: (s: string) => string) => void; src: (l: string, edit: (m: Record<string, unknown>, body: string) => string | void) => void }) => void, check: (built: { status: number | null; stderr: string; site: string }) => void | Promise<void>) {
   const tmp = mkdtempSync(join(tmpdir(), 'neko-event-'));
   try {
-    const repo = join(tmp, 'repo'), s = 'sites/nekoarcade.com';
+    const repo = join(tmp, 'repo'), s = join(repo, 'sites/nekoarcade.com');
     symlinkSync(join(root, '..', 'gefeisites-sites'), join(tmp, 'gefeisites-sites'));
-    mkdirSync(join(repo, s), { recursive: true });
+    mkdirSync(s, { recursive: true });
     for (const f of readdirSync(join(root, 'catalog')).filter((f) => /\.jsonl?$/.test(f))) cpSync(join(root, 'catalog', f), join(repo, 'catalog', f));
-    for (const d of ['gen', 'games']) cpSync(join(root, s, d), join(repo, s, d), { recursive: true });
+    for (const d of ['gen', 'games', 'theme', 'site.json']) cpSync(join(site, d), join(s, d), { recursive: true });
     writeFileSync(join(repo, 'package.json'), '{"type":"module"}');
-    writeFileSync(join(repo, 'catalog/events.json'), JSON.stringify({ events: [{ id: events[0]!.id, date: events[0]!.date }] }));
-    // 入口卡没了，这几页的指纹会变：只在临时目录里去掉固定日期
-    writeFileSync(join(repo, s, 'gen/pinned-dates.json'), '{}');
-    const run = spawnSync(process.execPath, [join(repo, s, 'gen/build.ts')], { encoding: 'utf8' });
-    assert.equal(run.status, 0, run.stderr);
-    for (const [, prefix] of langs) {
-      assert.match(readFileSync(join(repo, s, `pages${prefix}${PATH}.md`), 'utf8'), /"noindex": true/, `${prefix}${PATH} 没有批准原文还放开了收录：查 gen/build.ts 的 noindexOf`);
-      assert.doesNotMatch(readFileSync(join(repo, s, `pages${prefix}/new.md`), 'utf8'), /asmongold/i);
-    }
+    writeFileSync(join(s, 'gen/pinned-dates.json'), '{}'); // 内容一变指纹就变，只在临时目录里去掉固定日期
+    const file = (p: string, edit: (x: string) => string) => writeFileSync(join(repo, p), edit(readFileSync(join(repo, p), 'utf8')));
+    change({ file, src: (l, edit) => file(`sites/nekoarcade.com/gen/src/${l}${PATH}.md`, (x) => {
+      const [, head, body] = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(x)!, meta = JSON.parse(head!) as Record<string, unknown>;
+      const next = edit(meta, body!) ?? body!;
+      return `---\n${JSON.stringify(meta, null, 2)}\n---\n${next}`;
+    }) });
+    const run = spawnSync(process.execPath, [join(s, 'gen/build.ts')], { encoding: 'utf8' });
+    await check({ status: run.status, stderr: run.stderr, site: s });
   } finally { rmSync(tmp, { recursive: true, force: true }); }
-});
+}
+// 渲染出来：open 里的页收录、进站点地图，其余 noindex、不进；cards 是还出入口卡的语言
+async function expectOpen(built: { status: number | null; stderr: string; site: string }, open: string[], cards: string[]) {
+  assert.equal(built.status, 0, built.stderr);
+  const r = await renderSite(built.site);
+  for (const [l, prefix] of langs) {
+    const path = `${prefix}${PATH}`, on = open.includes(l);
+    assert.equal(seoOf(r.html.get(path)!).robots.some((x) => /noindex/.test(x)), !on, `${path} 的 robots 不对：查 gen/events.ts 的 openEventPaths 和 gen/build.ts 的 noindexOf`);
+    assert.equal(r.sitemap.includes(`<loc>${BASE}${path}</loc>`), on, `${path} 的站点地图不对`);
+    for (const p of LISTS.filter((p) => l !== 'zh' || p !== '/vibe-coded-games'))
+      assert.equal(r.html.get(pathOf(prefix, p))!.includes(`<a href="${path}">`), cards.includes(l), `${pathOf(prefix, p)} 的入口卡不对`);
+  }
+}
+test('去掉批准原文再生成：三语活动页都是 noindex、不进站点地图，列表页不挂入口卡', { skip }, () => rebuild(
+  ({ file }) => file('catalog/events.json', () => JSON.stringify({ events: [{ id: events[0]!.id, date: events[0]!.date }] })),
+  (b) => expectOpen(b, [], [])));
+test('批准了但英文稿没写完（没有 finished）：英文 noindex、不进站点地图、不出入口卡，日文照常', { skip }, () => rebuild(
+  ({ src }) => src('en', (m) => { delete m.finished; return 'TODO: editorial placeholder\n'; }),
+  (b) => expectOpen(b, ['ja'], ['ja', 'zh'])));
+test('源稿写了 noindex: true：即使批准了、写完了也照办', { skip }, () => rebuild(
+  ({ src }) => src('ja', (m) => { m.noindex = true; }),
+  (b) => expectOpen(b, ['en'], ['en', 'zh'])));
+test('中文稿没写完：不出中文入口卡，英日不受影响', { skip }, () => rebuild(
+  ({ src }) => src('zh', (m) => { delete m.finished; }),
+  (b) => expectOpen(b, ['en', 'ja'], ['en', 'ja'])));
+test('标了 finished 却还留着占位字样：构建报错', () => rebuild(
+  ({ src }) => src('en', () => 'TODO: editorial placeholder\n'),
+  (b) => { assert.notEqual(b.status, 0); assert.match(b.stderr, /写了 finished: true，正文或标题里却还有占位「TODO」/); }));
 
 test('专题页渲染：没有 iframe 和图片，第一屏写明非官方并外链官网；canonical、hreflang、noindex、站点地图、llms.txt 都对', { skip }, () => {
   const NOTICE = { en: /unofficial community guide.*not affiliated/, ja: /非公式ガイド.*主催者ともAsmongoldとも関係ありません/, zh: /非官方的社区指南.*没有关系/ };
@@ -75,6 +103,8 @@ test('专题页渲染：没有 iframe 和图片，第一屏写明非官方并外
     const note = main.querySelector('.ev-note')!;
     assert.match(note.textContent!, NOTICE[l], `${path}：H1 下面要写明非官方、和主办方无关`);
     assert.ok([...note.querySelectorAll('a')].some((a) => a.getAttribute('href') === OFFICIAL && a.target === '_blank' && /noopener/.test(a.rel)), `${path}：声明里要外链官网 ${OFFICIAL}`);
+    const outside = [...main.querySelectorAll('a')].map((a) => new URL(a.getAttribute('href')!, BASE)).filter((u) => u.origin !== BASE);
+    assert.deepEqual(outside.filter((u) => u.origin !== new URL(OFFICIAL).origin).map(String), [], `${path}：专题页的站外链接只许去活动官网`);
     assert.ok(note.compareDocumentPosition(main.querySelector('.prose')!) & 4, `${path}：声明要在正文前面`);
     assert.deepEqual(seo.h1, ["Asmongold's AI Game Jam 2027"]);
     assert.deepEqual(seo.canonical, [`${BASE}${path}`], path);
@@ -101,9 +131,16 @@ test('专题页的事实三语一致：奖金、日期、前 30 名、评分比�
   for (const [l, prefix] of langs) {
     const path = `${prefix}${PATH}`, { meta, body } = page(path), all = JSON.stringify(meta.content) + body;
     for (const t of ['50,000', '25,000', '15,000', '10,000', '5,000', 'Kick', 'YouTube', 'Spawn', '40%', '20%', '15%', '10%']) assert.ok(body.includes(t), `${path} 少了 ${t}`);
-    assert.match(body, { en: /submissions and voting haven't opened, and the official terms are still a draft/, ja: /提出も投票もまだ始まっておらず、正式な規約も承認待ちの草案/, zh: /提交和投票都还没开放，正式条款仍是待批准的草案/ }[l], path);
+    assert.match(body, { en: /submissions and voting hadn't opened, and the official terms were still a draft/, ja: /提出も投票もまだ始まっておらず、正式な規約も承認待ちの草案でした/, zh: /提交和投票都还没开放，正式条款仍是待批准的草案/ }[l], path);
     assert.match(body, { en: /AI tools are optional, with no minimum percentage/, ja: /AIを使うかどうかは自由で、最低割合もありません/, zh: /用不用 AI 都可以，没有最低比例/ }[l], path);
     assert.doesNotMatch(all, /itch\.io\/jam|itch\.io (?:game )?jam|(?:organi[sz]ed|run) by Asmongold|Asmongold主催|由 ?Asmongold ?主办/i, path);
+    // 会影响参赛资格的限定，简写时不能漏
+    for (const re of {
+      en: [/500 subscribers on YouTube/, /must accept the final terms/, /first published on or after January 1, 2027/, /eligible entries go to the finals once they pass verification/, /each verified voter picks up to three different finalists, again based on trailers/, /apply to every entry, with or without AI/, /no links to play or download/],
+      ja: [/YouTubeのチャンネル登録者が500人以上/, /最終版の規約への同意/, /初回公開日は2027年1月1日以降/, /条件を満たす作品のうち上位30作品が、確認を経て/, /確認済みの投票者が、今回も予告編をもとに、異なる作品を/, /すべての参加作品が対象/, /遊ぶためのリンクやダウンロードのリンクはありません/],
+      zh: [/YouTube 订阅者达到 500 人/, /接受最终条款/, /首次发布日期须在 2027 年 1 月 1 日或之后/, /符合资格的前 30 名通过核验后/, /通过核验的投票者仍按预告片投票，每人最多选三款不同的作品/, /适用于所有参赛作品/, /没有试玩或下载链接/],
+    }[l]) assert.match(body, re, path);
+    assert.match(all, { en: /only update the same game.*organizers' approval first/, ja: /同じゲームに限って更新.*事前に運営の承認/, zh: /只能更新同一款游戏.*先获得主办方批准/ }[l], path);
     assert.doesNotMatch(body, /<(?:iframe|img)|!\[/, path);
   }
 });

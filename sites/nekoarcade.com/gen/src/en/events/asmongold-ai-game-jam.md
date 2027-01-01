@@ -5,6 +5,7 @@
   "kind": "page",
   "status": "ready",
   "template": "event.html",
+  "finished": true,
   "content": {
     "h1": "Asmongold's AI Game Jam 2027",
     "lead": "A month-long AI game jam with $100,000 in cash prizes and live finals hosted by Asmongold. Here are the dates, rules and prizes in one place.",
@@ -34,7 +35,7 @@
       },
       {
         "q": "Can I update my game after I submit it?",
-        "a": "Yes, until January 28 at 11:59 PM CT, and each change is reviewed again. After that, entries are locked, and you need to contact the organizers before making a critical fix."
+        "a": "Yes, until January 28 at 11:59 PM CT. You can only update the same game, and each change is reviewed again. After that, entries are locked, and even a critical fix needs the organizers' approval first."
       },
       {
         "q": "Do I keep the rights to my game?",
@@ -59,9 +60,9 @@ The official site calls these planned dates. All times are US Central Time (CT, 
 | <span class="nowrap">January 1</span>, <span class="nowrap">12:00 AM</span> | Building starts |
 | <span class="nowrap">January 28</span>, <span class="nowrap">11:59 PM</span> | Entries close |
 | <span class="nowrap">January 29</span>, <span class="nowrap">12:00 AM</span> to <span class="nowrap">January 31</span>, <span class="nowrap">11:59 PM</span> | Community vote on trailers |
-| <span class="nowrap">February 1</span> | Live finals with the top 30 |
+| <span class="nowrap">February 1</span> | Live finals with 30 verified finalists |
 
-As of January 1, 2027, submissions and voting haven't opened, and the official terms are still a draft awaiting approval. The broadcast time for the finals is still to be announced, and the site doesn't say where it will stream.
+We last checked the official site on December 31, 2026 at about 11:50 PM CT, shortly before the planned start. At that point, submissions and voting hadn't opened, and the official terms were still a draft awaiting approval. The broadcast time for the finals was still to be announced, and the site didn't say where it would stream.
 
 ## Prizes
 
@@ -75,19 +76,19 @@ The cash prizes add up to $100,000. One game can win more than one award.
 | Judges' choice | <span class="nowrap">$10,000</span> | Judges |
 | Best creator game | <span class="nowrap">5,000 gifted subs</span> | Judges |
 
-Best creator game is for streamers with at least 500 followers on a Twitch, Kick or YouTube channel that can receive gifted subs. They must register as a creator when they submit and take a real part in making the game.
+Best creator game is for streamers with at least 500 followers on Twitch or Kick, or 500 subscribers on YouTube, and a channel that can receive gifted subs. They must register as a creator when they submit and take a real part in making the game.
 
 ## How to enter
 
 Entry is free, and games are submitted on the official site.
 
-- **Who can enter:** anyone 18 or older who is of legal age where they live and can lawfully take part and receive prizes there. Work alone or in a team of any size. Each person can enter one game.
+- **Who can enter:** anyone 18 or older who is of legal age where they live and can lawfully take part and receive prizes there. You must accept the final terms. Work alone or in a team of any size. Each person can enter one game.
 - **Accounts:** you need a Discord account created before December 1, 2026 (CT), and every creator on the team must link a Twitch account.
 - **New games only:** work on the game itself can't start before January 1 at 12:00 AM CT. Broad ideas, learning tools and gathering licensed assets beforehand are fine.
 - **The game:** any theme or genre, at least 30 minutes of play, and a clear beginning and ending. It has to be suitable for livestreaming.
 - **The trailer:** at least 60 seconds on YouTube or Vimeo, including at least 30 seconds of unedited gameplay. You also need a cover image.
 
-Your game needs a new public page on one of these two sites, and it must stay free throughout the event:
+Your game needs a public page on one of these two sites. The page must be first published on or after January 1, 2027, and the game must stay free throughout the event:
 
 - **itch.io:** a Windows PC or browser game, uploaded as a single ZIP. You link the itch.io account that published it.
 - **Spawn:** a complete game that runs in the browser. No ZIP or itch.io account needed.
@@ -96,9 +97,9 @@ A Steam, Epic Games Store or GOG page can be added, but it doesn't replace eithe
 
 ## AI use and disclosure
 
-AI tools are optional, with no minimum percentage. If you use them:
+AI tools are optional, with no minimum percentage. These rules apply to every entry, with or without AI:
 
-- List every AI tool you used for code, art, writing or audio, and explain how you used it. If you used none, choose "None".
+- If you used AI, list every tool you used for code, art, writing or audio, and explain how you used it. If you didn't, choose "None".
 - Credit third-party assets and their licenses by name, and disclose any substantial reuse of earlier code or assets.
 - Keep dated evidence of your work. Organizers can ask for development logs, version history or AI usage records.
 - AI agents can help build the game, but an eligible person has to submit it and take responsibility for it.
@@ -106,14 +107,14 @@ AI tools are optional, with no minimum percentage. If you use them:
 
 ## How entries are judged
 
-1. **Community vote, January 29–31.** Eligible members of the jam's Discord vote entries up or down. They vote on trailers, not on the games themselves. The top 30 go to the finals.
-2. **Live finals, February 1.** Votes reset. After the showcase, each voter picks up to three finalists, and the three with the most votes win the top cash prizes. Judges break ties.
+1. **Community vote, January 29–31.** Eligible members of the jam's Discord vote entries up or down. They vote on trailers, not on the games themselves. The 30 highest-ranked eligible entries go to the finals once they pass verification.
+2. **Live finals, February 1.** Votes reset. After the showcase, each verified voter picks up to three different finalists, again based on trailers. The three with the most votes win the top cash prizes. Judges break ties.
 3. **Judges' choice.** Judges pick one of the 30 finalists, scoring fun and gameplay (40%), originality and creativity (20%), execution and polish (15%), visuals and audio (15%) and replayability (10%).
 
-Best creator game is also picked by the judges, from all eligible creator entries rather than just the top 30.
+Best creator game is also picked by the judges, from all eligible creator entries rather than just the 30 finalists.
 
 ## Entries you can play in your browser
 
-As of January 1, 2027, the first day of the jam, submissions haven't opened and there is nothing to list yet. The official site will show trailers but not links to play the games. We'll look for AI-made entries whose creators have shared a browser version, play them ourselves, and add the ones worth your time in mid-January and around the voting period.
+Submissions hadn't opened when we last checked, so there is nothing to list yet. The official site shows trailers and approved text for entries, with no links to play or download the games. We'll look for AI-made entries whose creators have shared a browser version, play them ourselves, and add the ones worth your time in mid-January and around the voting period.
 
 Until then, try the [vibe-coded games](/vibe-coded-games) we've scored highest.

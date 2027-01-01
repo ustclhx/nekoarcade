@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSy
 import { createHash } from 'node:crypto';
 import { dirname, join, relative } from 'node:path';
 import { NO_LICENSE, OPEN_LICENSES, OWNER_APPROVED, embedProblem, hostIs, type FrameEntry } from './license.ts';
-import { approvedEvents, eventErrors, eventIdOf, type EventEntry } from './events.ts';
+import { eventErrors, eventIdOf, openEventPaths, type EventEntry } from './events.ts';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
@@ -303,17 +303,21 @@ rmSync(pagesDir, { recursive: true, force: true });
 // 放开收录那天就是这页的内容更新日期（站点地图 lastmod），增长官按放开日统计收录周期（saas总管 12-07）。中文版不收录，不改。
 const releasedOn = new Map(batches.flatMap((b) => b.ids.map((id) => [id, b.date] as const)));
 const releaseDateOf = (path: string) => (path.startsWith('/zh/') ? undefined : releasedOn.get(/\/games\/([^/]+)$/.exec(path)?.[1] ?? ''));
-// 活动专题页（catalog/events.json）：有主人批准原文的英日页才收录（gen/events.ts）
+// 活动专题页（catalog/events.json）：有主人批准原文、这种语言的源稿又写了 finished: true 的才放开（gen/events.ts）；中文页照旧一律不收录
 const events = (JSON.parse(readFileSync(join(root, 'catalog', 'events.json'), 'utf8')) as { events: EventEntry[] }).events;
 const eventProblems = eventErrors(events, ['/', '/new', '/vibe-coded-games']);
 if (eventProblems.length) throw new Error(eventProblems.join('\n'));
-const openEvents = approvedEvents(events);
+const openEvents = openEventPaths(events, (id, l) => {
+  const f = join(here, 'src', l, 'events', `${id}.md`);
+  if (!existsSync(f)) throw new Error(`catalog/events.json 的 ${id} 缺 gen/src/${l}/events/${id}.md：英日中三版都要有`);
+  return parsePage(readFileSync(f, 'utf8'));
+});
 // 列表页上的活动入口卡（只在第 1 页）
-const eventCards = (local: string, l: Lang) => events.filter((e) => e.card_on?.includes(local || '/')).map((e) => ({ href: `${PREFIX[l]}/events/${e.id}`, text: e.card![l] }));
+const eventCards = (local: string, l: Lang) => events.filter((e) => e.card_on?.includes(local || '/') && openEvents.has(`${PREFIX[l]}/events/${e.id}`)).map((e) => ({ href: `${PREFIX[l]}/events/${e.id}`, text: e.card![l] }));
 // 页码页用引擎的 noindex：链接可跟随，不进站点地图和 IndexNow。默认规范链接就是当前页。
 const noindexOf = (path: string) => path === '/zh' || path.startsWith('/zh/') || /\/page\/\d+$/.test(path) ||
   (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!)) ||
-  (/\/events\//.test(path) && !openEvents.has(eventIdOf(path) ?? ''));
+  (/\/events\//.test(path) && !openEvents.has(path));
 // 固定日期（gen/pinned-dates.json）：引擎在没写 content.modified 时，把标题、描述、正文、content 最后变动那天当内容更新日期
 // （站点地图 lastmod、法务页上显示的日期）。只改导览、增长官要求日期不变的页，在这里写死原来的日期，
 // 并记下当时内容的指纹：内容真变了而日期没处理，生成直接失败。
@@ -483,6 +487,7 @@ for (const l of LANGS) {
     if (String(content.h1 ?? '').includes('Neko Arcade')) throw new Error(`${path} 的 H1 带了站名`);
     if (local.startsWith('/events/')) {
       if (!events.some((e) => e.id === eventIdOf(path))) throw new Error(`gen/src 里有 ${path}，catalog/events.json 却没登记：加一条（没有主人批准就不写 approved，页面不收录）`);
+      delete (meta as Record<string, unknown>).finished; // 只给生成脚本看，不写进页面
       if (hasTable(body)) content.has_table = true;
     }
     if (local === '/submit') {
@@ -652,4 +657,3 @@ if (noId) console.log(`有 ${noId} 款站内玩的游戏引擎还没给 id：先
 console.log(`卡片 ${entries.length} 张，详情页 ${entries.filter((e) => e.r.detail).length} 个 × 3 种语言`);
 for (const path of Object.keys(pinned)) if (!pinsUsed.has(path)) throw new Error(`gen/pinned-dates.json 里的 ${path} 没有生成：页面没了就删掉这一条`);
 for (const id of released) if (!entries.some((e) => e.id === id && e.r.detail)) throw new Error(`index-batches.json 里的 ${id} 没有详情页`);
-for (const e of events) for (const l of LANGS) if (!existsSync(join(srcDir, l, 'events', `${e.id}.md`))) throw new Error(`catalog/events.json 的 ${e.id} 缺 gen/src/${l}/events/${e.id}.md：英日中三版都要有`);

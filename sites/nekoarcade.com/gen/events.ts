@@ -1,5 +1,5 @@
 // 活动专题页（/events/<id>）的收录守卫：catalog/events.json 写了主人批准原文的才放开收录，原文要和这里的固定名单一字不差。
-// 没写 approved 的活动页照常生成，但不收录、不进站点地图、不挂入口卡
+// 没写 approved 的活动页照常生成，但不收录、不进站点地图、不挂入口卡；批准了但某种语言的稿子没写完（源稿没写 finished: true），那种语言也一样
 export interface EventEntry { id: string; date: string; approved?: string; card_on?: string[]; card?: Record<'en' | 'ja' | 'zh', string> }
 export const OWNER_EVENTS = [
   { id: 'asmongold-ai-game-jam', date: '2027-01-01', approved: '主人批准事项 501（2027-01-01）：nekoarcade.com 立即开工上线 Asmongold $100K AI Game Jam 英日专题与参赛游戏榜单页（「立即开工上线（抢占开赛首周窗口，后续分两次补录精选参赛可玩游戏）」）' },
@@ -24,4 +24,18 @@ export function eventErrors(events: EventEntry[], lists: string[]): string[] {
   }
   return errors;
 }
-export const approvedEvents = (events: EventEntry[]) => new Set(events.filter((e) => e.approved !== undefined).map((e) => e.id));
+// 没写完的稿子里常见的占位字样
+export const PLACEHOLDER = /\b(?:TODO|FIXME|TBD)\b|placeholder|lorem ipsum|占位|待补|仮テキスト/i;
+// 放开的活动页网址：活动有批准原文，这种语言的源稿写了 finished: true，也没写 noindex: true。其余的页 noindex、不进站点地图、不出这种语言的入口卡
+export function openEventPaths(events: EventEntry[], source: (id: string, l: 'en' | 'ja' | 'zh') => { meta: object; body: string }): Set<string> {
+  const open = new Set<string>();
+  for (const e of events)
+    for (const l of ['en', 'ja', 'zh'] as const) {
+      const { meta, body } = source(e.id, l), m = meta as { finished?: unknown; noindex?: unknown };
+      if (m.finished !== true) continue;
+      const hole = PLACEHOLDER.exec(JSON.stringify(meta) + body);
+      if (hole) throw new Error(`gen/src/${l}/events/${e.id}.md 写了 finished: true，正文或标题里却还有占位「${hole[0]}」：写完再标 finished；没写完就删掉 finished（页面不收录、不挂入口卡）`);
+      if (e.approved !== undefined && m.noindex !== true) open.add(`${l === 'en' ? '' : `/${l}`}/events/${e.id}`);
+    }
+  return open;
+}
