@@ -25,11 +25,11 @@
   },
   "/": {
     "modified": "2026-12-18",
-    "fingerprint": "9b95b58d37faa2df"
+    "fingerprint": "76c77b3539837432"
   },
   "/ja": {
     "modified": "2026-12-18",
-    "fingerprint": "2122ff9d68e8281d"
+    "fingerprint": "67f038c1033e7f84"
   },
   "/ja/best": {
     "modified": "2026-12-18",
@@ -57,7 +57,7 @@
   },
   "/ja/new": {
     "modified": "2026-12-18",
-    "fingerprint": "ad2a920cb1706fdb"
+    "fingerprint": "d0516a7667f73d25"
   },
   "/ja/privacy": {
     "modified": "2026-12-18",
@@ -69,7 +69,7 @@
   },
   "/new": {
     "modified": "2026-12-18",
-    "fingerprint": "866b710027f17b63"
+    "fingerprint": "0b0a1b4a75664023"
   },
   "/privacy": {
     "modified": "2026-12-18",
@@ -101,22 +101,22 @@
   },
   "/vibe-coded-games": {
     "modified": "2026-12-18",
-    "fingerprint": "a88d9c61f212c176"
+    "fingerprint": "111189a494f83bb3"
   },
   "/ja/vibe-coded-games": {
     "modified": "2026-12-18",
-    "fingerprint": "2844ee320d2daaee"
+    "fingerprint": "8dd3f84494082eeb"
   },
   "/events/asmongold-ai-game-jam": {
     "modified": "2027-01-01",
-    "fingerprint": "cb0819352a751372"
+    "fingerprint": "c5ec29085d454bb7"
   },
   "/ja/events/asmongold-ai-game-jam": {
     "modified": "2027-01-01",
-    "fingerprint": "ecf6de31ed20e2a1"
+    "fingerprint": "a4e8c0faa9c7c58a"
   },
   "/zh/events/asmongold-ai-game-jam": {
     "modified": "2027-01-01",
-    "fingerprint": "b647523ffb4b4157"
+    "fingerprint": "939be90d20bb8d61"
   }
 }

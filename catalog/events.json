@@ -1,5 +1,5 @@
 {
-  "_说明": "活动专题页 /events/<id>（英日中）。英日页要写上主人批准原文 approved 才放开收录、进站点地图；没写的照常生成，但不收录、不进站点地图、不挂入口卡。中文页一律不收录。字段见 catalog/README.md「活动专题页」；gen/events.ts 和 test/ai-game-jam-page.test.ts 管着",
+  "_说明": "活动专题页 /events/<id>（英日中）。英日页要写上主人批准原文 approved 、源稿又标了 finished: true 才放开收录、进站点地图；没写的照常生成，但不收录、不进站点地图、不挂入口卡。中文页一律不收录。字段见 catalog/README.md「活动专题页」；gen/events.ts 和 test/ai-game-jam-page.test.ts 管着",
   "events": [
     {
       "id": "asmongold-ai-game-jam",
@@ -11,9 +11,9 @@
         "/vibe-coded-games"
       ],
       "card": {
-        "en": "Asmongold's AI Game Jam 2027: dates, prizes and how to enter",
-        "ja": "Asmongold's AI Game Jam 2027：日程・賞金・参加方法をまとめました",
-        "zh": "Asmongold's AI Game Jam 2027：日程、奖金和参赛方法"
+        "en": "Asmongold's AI Game Jam 2027: $100,000 in prizes, dates and how to enter",
+        "ja": "Asmongold's AI Game Jam 2027：賞金10万ドル、日程・参加方法ガイド",
+        "zh": "Asmongold's AI Game Jam 2027：10 万美元奖金、日程与参赛指南"
       }
     }
   ]

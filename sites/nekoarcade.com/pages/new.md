@@ -133,7 +133,7 @@
     "events": [
       {
         "href": "/events/asmongold-ai-game-jam",
-        "text": "Asmongold's AI Game Jam 2027: dates, prizes and how to enter"
+        "text": "Asmongold's AI Game Jam 2027: $100,000 in prizes, dates and how to enter"
       }
     ],
     "cards": [

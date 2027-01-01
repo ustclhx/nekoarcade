@@ -140,13 +140,13 @@ test('专题页的事实三语一致：奖金、日期、前 30 名、评分比�
       ja: [/YouTubeのチャンネル登録者が500人以上/, /最終版の規約への同意/, /初回公開日は2027年1月1日以降/, /条件を満たす作品のうち上位30作品が、確認を経て/, /確認済みの投票者が、今回も予告編をもとに、異なる作品を/, /すべての参加作品が対象/, /遊ぶためのリンクやダウンロードのリンクはありません/],
       zh: [/YouTube 订阅者达到 500 人/, /接受最终条款/, /首次发布日期须在 2027 年 1 月 1 日或之后/, /符合资格的前 30 名通过核验后/, /通过核验的投票者仍按预告片投票，每人最多选三款不同的作品/, /适用于所有参赛作品/, /没有试玩或下载链接/],
     }[l]) assert.match(body, re, path);
-    assert.match(all, { en: /only update the same game.*organizers' approval first/, ja: /同じゲームに限って更新.*事前に運営の承認/, zh: /只能更新同一款游戏.*先获得主办方批准/ }[l], path);
+    assert.match(all, { en: /you can update the same game.*organizers' approval first/, ja: /同じ作品を更新.*事前に運営の許可/, zh: /更新同一款游戏.*先获得主办方批准/ }[l], path);
     assert.doesNotMatch(body, /<(?:iframe|img)|!\[/, path);
   }
 });
 
 // 窄屏表格：金额、日期、时刻连同时区各自写在 <span class="nowrap"> 里，不拆行
-const GROUP = /\$[\d,.]+|[\d,]+ ?(?:ドル|美元|gifted subs|件|个赠送订阅)|(?:January|February) \d+|\d+ ?月 ?\d+ ?日|\d{1,2}:\d{2}(?: ?[AP]M)?(?: (?:[A-Z]{2,4}|UTC[+-]\d+))?/g;
+const GROUP = /\$[\d,.]+|[\d,]+ ?(?:ドル|美元|gifted subs|件|[个份]赠送订阅)|(?:January|February) \d+|\d+ ?月 ?\d+ ?日|\d{1,2}:\d{2}(?: ?[AP]M)?(?: (?:[A-Z]{2,4}|UTC[+-]\d+))?/g;
 const splitGroups = (root: ParentNode) => [...root.querySelectorAll('.prose td')].flatMap((td) => {
   const kept = [...td.querySelectorAll('.nowrap')].map((n) => n.textContent!);
   return (td.textContent!.match(GROUP) ?? []).filter((g) => !kept.some((k) => k.includes(g)));
