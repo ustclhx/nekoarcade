@@ -598,7 +598,7 @@
 
 Vibe coding means making software by describing what you want to an AI model and letting it write most of the code. For a game, the creator might ask Claude, ChatGPT or Gemini for the core loop, the menus, the art or the sound, then play it, say what feels wrong and ask again. Many of these games were made by one person in a weekend; some started as a game jam entry.
 
-Every game on Neko Arcade is vibe-coded in this sense: the creator says on a public page which AI tools they used, and we link to that page.
+Every game on Neko Arcade is vibe-coded in this sense: the creator says which AI tools they used, either on a public page we link to or in a submission to us.
 
 ## How we check them
 

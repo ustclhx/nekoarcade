@@ -138,6 +138,31 @@
     ],
     "cards": [
       {
+        "no": "148",
+        "title": "DiceParty Pool",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "プレイして評価済み",
+        "cover": "/_a/card-diceparty-pool.960ff3ee0b.jpg",
+        "alt": "DiceParty Poolのゲーム画面",
+        "cover_w": 806,
+        "cover_h": 640,
+        "href": "/ja/games/diceparty-pool",
+        "external": false,
+        "platform": "公式サイト",
+        "ext": "公式サイト",
+        "blurb": "8-ball、9-ball、Snooker、Rotation、Straight poolの5種類がブラウザで遊べるビリヤード。コンピューターとも、リンクを送って友だちとも対戦できる。見た目だけの任意の課金あり。",
+        "tags": {
+          "on": false,
+          "play": "外部",
+          "play_sr": "作者のサイトで遊べます",
+          "arrow": true
+        },
+        "id": "diceparty-pool",
+        "save": "DiceParty Poolをお気に入りに登録"
+      },
+      {
         "no": "147",
         "title": "Ridgeline MTB",
         "author": "u/Chipatama",
@@ -1055,29 +1080,6 @@
         },
         "id": "chemipath",
         "save": "ChemiPathをお気に入りに登録"
-      },
-      {
-        "no": "110",
-        "title": "The Director Never Sleeps",
-        "author": "Beeblebuzz",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "プレイして評価済み",
-        "cover": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
-        "alt": "The Director Never Sleepsのゲーム画面",
-        "href": "/ja/games/the-director-never-sleeps",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "itch.io",
-        "blurb": "3本のスポットライトに追われながらXキーで現実と夢の舞台を切り替える劇場パズルアクションで、第1幕と全体マップを探索しましたが、鍵2本の手がかり探しは迷いやすい作りでした。",
-        "tags": {
-          "on": false,
-          "play": "外部",
-          "play_sr": "作者のサイトで遊べます",
-          "arrow": true
-        },
-        "id": "the-director-never-sleeps",
-        "save": "The Director Never Sleepsをお気に入りに登録"
       },
       {
         "no": "104",

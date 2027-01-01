@@ -136,12 +136,12 @@ test('专区外链卡 Rimlight：不算收录（不进收录表、首页、新�
 });
 
 // 主人要求严禁改动（事项 392、404、418、424、436）：对照表 test/fixtures/key-pages-seo.json 是改动前 main 上这些页的值，不随 seo-freeze 刷新。
-// 事项 404 加上 Astra、Vibe coded 两个专题页和当时已放开的全部 37 款旧详情页（英日），事项 418 再加 Highvale，事项 424 再加 SHUTO / EDENFALL，事项 436 再加 ASTRA Arcade 和 TORDAM，Dice Party Royale 上线前再加 Blind Crest，事项 495 再加 Dice Party Royale
+// 事项 404 加上 Astra、Vibe coded 两个专题页和当时已放开的全部 37 款旧详情页（英日），事项 418 再加 Highvale，事项 424 再加 SHUTO / EDENFALL，事项 436 再加 ASTRA Arcade 和 TORDAM，Dice Party Royale 上线前再加 Blind Crest，事项 495 再加 Dice Party Royale，事项 510 再加 Ridgeline MTB
 const KEY = JSON.parse(read(join(import.meta.dirname, 'fixtures/key-pages-seo.json'))) as Record<string, { title: string; description: string; h1: string; canonical: string }>;
 const FROZEN = '是主人明令不许改的（事项 392、404、418、424、436）：把改动撤回，不要改对照表';
-test('首页、各专题页、新收录、推荐页和事项 495 前已放开的旧详情页（英日）的网址、Title、描述、H1、canonical 和改动前一致', () => {
-  const old = (JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[]).flatMap((b) => b.ids).filter((id) => id !== 'ridgeline-mtb');
-  assert.equal(old.length, 43);
+test('首页、各专题页、新收录、推荐页和事项 510 前已放开的旧详情页（英日）的网址、Title、描述、H1、canonical 和改动前一致', () => {
+  const old = (JSON.parse(read(join(root, 'catalog/index-batches.json'))).batches as { ids: string[] }[]).flatMap((b) => b.ids).filter((id) => id !== 'diceparty-pool');
+  assert.equal(old.length, 44);
   const paths = ['', '/best', '/claude-games', '/gpt-6-3-astra-games', '/new', '/vibe-coded-games', ...old.map((id) => `/games/${id}`)];
   assert.deepEqual(Object.keys(KEY).sort(), ['', '/ja'].flatMap((l) => paths.map((p) => `${l}${p}` || '/')).sort());
   for (const [path, want] of Object.entries(KEY)) {

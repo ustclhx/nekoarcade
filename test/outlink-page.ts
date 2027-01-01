@@ -22,11 +22,16 @@ const PHONE_OK = /Phone OK|スマホOK/i;
 
 // 触屏列的一行：键盘那一格里的按键，和触屏格三语文字。没在触屏上实测到的写 'unconfirmed'，三语都必须是「未确认」
 export type TouchRow = [keys: string, cell: 'unconfirmed' | Record<Lang, string>];
+// 投稿日期和表单里写 AI 工具的那一行原文
+export interface Submitted { date: string; quote: string }
+// 三语正文里「作者投稿自述」的说法
+const SELF_REPORT: Record<Lang, RegExp> = { en: /self-reported by the creator: in a submission to Neko Arcade/, ja: /作者の自己申告[^]{0,40}Neko Arcadeへ届いた投稿/, zh: /作者投稿自述/ };
 export interface Game {
   id: string; name: string; official: string; author: string; authorUrl: string; model: string; hub?: string; released: string;
   lists: string[]; // 卡片要出现在哪些列表第 1 页（英日）
   touch: TouchRow[] | 'computer-only'; // computer-only：手机上完全不能玩，操作表没有触屏列，资料栏写「仅限电脑」
   onsite?: true; // 主人批准站内直玩的（事项 436 起）：卡片带「站内直玩」小标
+  submitted?: Submitted; // 模型出处只有本站 /submit 投稿表单的才登记（事项 510 起）
   never?: RegExp; // 卡片的标题、短评、模型里不许出现的写法
 }
 export const rowOf = (id: string) => read(join(root, 'catalog/catalog-en.jsonl')).split('\n').filter(Boolean).map((l) => JSON.parse(l)).find((g) => g.id === id);
@@ -36,13 +41,28 @@ export const linksTo = (html: string, host: string) => [...new JSDOM(html).windo
   .flatMap((e) => ['href', 'src', 'action', 'srcset', 'poster'].map((a) => (e.getAttribute(a) ?? '').trim())).filter(Boolean)
   .map((u) => (/^\/\//.test(u) ? `https:${u}` : u)).filter((u) => hostIs(u, host));
 
+// 模型出处：默认必须有公开网址。出处只有本站投稿表单的逐款登记 submitted，登记了就反过来要求——资料栏不放「来源」链接（没有读者能打开的出处），
+// 收录表写着投稿日期和表单原文，三语正文写明是作者投稿自述
+export function sourceErrors(g: Pick<Game, 'id' | 'model' | 'submitted'>, l: Lang, page: { src: string; body: string }, evidence: string): string[] {
+  const s = g.submitted;
+  if (!s) return /^https:\/\//.test(page.src) ? [] : [`${g.id}：模型出处要有网址，写进收录表 model_evidence；出处只有本站 /submit 投稿表单的，在 test/${g.id}-page.test.ts 登记 submitted（投稿日期和表单原文）`];
+  const errors: string[] = [];
+  if (!/^\d{4}-\d\d-\d\d$/.test(s.date) || !s.quote.startsWith('AI tools: ') || !s.quote.includes(g.model)) errors.push(`${g.id}：submitted 要写投稿日期和表单里「AI tools: …」那一行原文，原文里要有 ${g.model}`);
+  if (!evidence.includes(`作者 ${s.date} 通过本站 /submit 投稿`) || !evidence.includes(s.quote)) errors.push(`${g.id}：收录表 model_evidence 要写「作者 ${s.date} 通过本站 /submit 投稿」和表单原文「${s.quote}」`);
+  if (page.src) errors.push(`${g.id}：出处是投稿表单，资料栏不能有「来源」链接（现在是 ${page.src}），model_evidence 里别写 http 开头的网址`);
+  if (!SELF_REPORT[l].test(page.body)) errors.push(`${g.id}：${l} 正文要写明模型说法是作者投稿自述`);
+  return errors;
+}
+
 export function checkDetail(g: Game) {
   const row = rowOf(g.id);
   assert.equal(row.embed, 'no', '作者没有公开许可，embed 只能是 no');
   assert.ok(unlicensedRepo(row), 'license 要写「无许可」，改成 embed=yes 才会被拦住');
   assert.equal(row.url, g.official);
   const games = JSON.parse(read(join(site, 'games/games.json'))) as { title: string; iframe_url: string }[];
-  assert.ok(!games.some((x) => x.title === row.title || hostIs(x.iframe_url, new URL(g.official).hostname)), '不能进 games.json（站内玩）');
+  // 同一个官网上主人另批了站内玩的别的游戏（diceparty.eu 上的 Dice Party Royale）不算：只认 catalog/frame-urls.json 登记的那个地址
+  const others = new Set((JSON.parse(read(join(root, 'catalog/frame-urls.json'))).urls as { id: string; url: string }[]).filter((f) => f.id !== g.id).map((f) => f.url));
+  assert.ok(!games.some((x) => x.title === row.title || (hostIs(x.iframe_url, new URL(g.official).hostname) && !others.has(x.iframe_url))), '不能进 games.json（站内玩）');
   for (const [l, prefix] of Object.entries(LANGS) as [Lang, string][]) {
     const path = `${prefix}/games/${g.id}`;
     const { meta, body } = page(path);
@@ -53,7 +73,7 @@ export function checkDetail(g: Game) {
     assert.equal(c.g.url, g.official);
     assert.equal(c.play_label, ui[l]!.play_official);
     assert.deepEqual([c.g.author, c.g.author_url, c.g.model], [g.author, g.authorUrl, g.model]);
-    assert.match(c.g.model_src, /^https:\/\//, `${path}：模型出处要有网址`);
+    assert.deepEqual(sourceErrors(g, l, { src: c.g.model_src, body }, row.model_evidence), [], path);
     assert.equal(c.crumb?.href, g.hub && `${prefix}${g.hub}`, `${path}：面包屑中间一级只给归在模型页的游戏`);
     assert.equal(c.h1, g.name, `${path}：H1 只写游戏名`);
     assert.ok(meta.title.length <= 60, `${path} 标题 ${meta.title.length} 字，不超过 60`);

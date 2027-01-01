@@ -137,7 +137,7 @@ test('专题页渲染：没有 iframe 和图片，第一屏写明非官方并外
     assert.ok(faq >= 3 && faq <= 6, `${path}：常见问题现在有 ${faq} 条`);
   }
   const locs = rendered!.sitemap.match(/<loc>[^<]*/g)!;
-  assert.equal(locs.length, 114);
+  assert.equal(locs.length, 116);
   assert.ok(!locs.some((u) => u.includes('/zh')));
 });
 test('入口卡只在首页、新收录、Vibe coded 的第 1 页，各一张，链到同语言的专题页', { skip }, () => {

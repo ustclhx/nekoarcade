@@ -51,7 +51,7 @@ function sizeErrors(all: Covers, list: Reviews): string[] {
   return errors;
 }
 test('封面声明的宽高（covers.json 的 w、h）和素材真实尺寸一致；2026-12-24 起放开的详情页都要登记', () => {
-  for (const id of ['highvale', 'shuto-edenfall', 'astra-arcade', 'tordam', 'blind-crest', 'dice-party-royale', 'ridgeline-mtb']) assert.ok(mustHaveSize.includes(id), id);
+  for (const id of ['highvale', 'shuto-edenfall', 'astra-arcade', 'tordam', 'blind-crest', 'dice-party-royale', 'ridgeline-mtb', 'diceparty-pool']) assert.ok(mustHaveSize.includes(id), id);
   assert.deepEqual(sizeErrors(covers, reviews), []);
 });
 test('封面检查拦得住：整条登记被删、added 改早又没写宽高、宽高写错', () => {
@@ -88,7 +88,7 @@ function cardErrors(all: Record<string, Card>): string[] {
   return errors;
 }
 test('卡片图：地址里的哈希和宽高都和原件一致；2026-12-26 起放开的都要登记', () => {
-  for (const id of ['shuto-edenfall', 'astra-arcade', 'tordam', 'blind-crest', 'dice-party-royale', 'ridgeline-mtb']) assert.ok(needCard.includes(id), id);
+  for (const id of ['shuto-edenfall', 'astra-arcade', 'tordam', 'blind-crest', 'dice-party-royale', 'ridgeline-mtb', 'diceparty-pool']) assert.ok(needCard.includes(id), id);
   assert.deepEqual(cardErrors(cards), []);
 });
 test('卡片图检查拦得住：地址换成不存在的哈希、宽高写错、没登记宽高', () => {

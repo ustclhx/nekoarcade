@@ -405,6 +405,26 @@
       "Dice Party Royale"
     ]
   },
+  "/games/diceparty-pool": {
+    "title": [
+      "DiceParty Pool: Free Online Pool Game Made with Claude Code"
+    ],
+    "description": [
+      "DiceParty Pool: free online pool game with 8-ball, 9-ball, Snooker and more (Claude Code, per creator). AI review, phone play and optional cosmetic purchases."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/games/diceparty-pool"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/diceparty-pool",
+      "ja https://nekoarcade.com/ja/games/diceparty-pool",
+      "x-default https://nekoarcade.com/games/diceparty-pool"
+    ],
+    "h1": [
+      "DiceParty Pool"
+    ]
+  },
   "/games/dream-flora": {
     "title": [
       "DREAM FLORA: 10-Stage Evolution Roguelike Made with Claude"
@@ -2217,6 +2237,26 @@
     ],
     "h1": [
       "Dice Party Royale"
+    ]
+  },
+  "/ja/games/diceparty-pool": {
+    "title": [
+      "DiceParty Pool｜Claude Code製の無料ビリヤードゲーム - Neko Arcade"
+    ],
+    "description": [
+      "DiceParty Poolは、8-ball・9-ball・Snookerなど5種類を遊べる無料ビリヤードゲーム（作者申告でClaude Code製）。操作やスマホ対応、見た目だけの任意の課金までAI試遊レビューで紹介します。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/games/diceparty-pool"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/games/diceparty-pool",
+      "ja https://nekoarcade.com/ja/games/diceparty-pool",
+      "x-default https://nekoarcade.com/games/diceparty-pool"
+    ],
+    "h1": [
+      "DiceParty Pool"
     ]
   },
   "/ja/games/dream-flora": {
@@ -4419,6 +4459,24 @@
     "hreflang": [],
     "h1": [
       "Dice Party Royale"
+    ]
+  },
+  "/zh/games/diceparty-pool": {
+    "title": [
+      "DiceParty Pool：用 Claude Code 做的免费网页台球 - Neko Arcade"
+    ],
+    "description": [
+      "DiceParty Pool 是作者自述用 Claude Code 做的免费网页台球，有 8-ball、9-ball、Snooker 等 5 种玩法。这里有 AI 试玩评测、操作对照、手机体验和可选外观内购说明。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/games/diceparty-pool"
+    ],
+    "hreflang": [],
+    "h1": [
+      "DiceParty Pool"
     ]
   },
   "/zh/games/dream-flora": {

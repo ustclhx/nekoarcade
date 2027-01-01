@@ -4,7 +4,8 @@
     <div class="d-head">
       <div class="d-no px">No.{{ content.g.no }}</div>
       <h1>{{#if content.h1_parts}}{{#each content.h1_parts as p}}{{#if p.keep}}<span class="nowrap">{{ p.text }}</span>{{else}}{{ p.text }}{{/if}}{{/each}}{{else}}{{ content.h1 }}{{/if}}</h1>
-      <p class="lead">{{ content.lead }}</p>
+      <p class="lead">{{ content.lead }}</p>{{#if content.paid}}
+      {{> partials/paid}}{{/if}}
     </div>
     <div class="d-play">{{#if content.g.cover_fill}}<style>.outshot .play{top:10px;transform:translateX(-50%)}@media (max-width:767px){.outshot .play{top:auto;bottom:12px}}</style>{{/if}}
       <a class="outshot" href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>

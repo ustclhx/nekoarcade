@@ -176,18 +176,18 @@
       }
     ],
     "sign": {
-      "count": "147 games",
-      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall /games/astra-arcade /games/tordam /games/blind-crest /games/dice-party-royale /games/ridgeline-mtb",
+      "count": "148 games",
+      "random": "/games/cinderwatch /games/claude-code-quest /games/due-shift /games/grandmas-tech-support /games/gravy-quest /games/groveyard /games/growblocks-gp /games/heir-guitar /games/jinsei-builder /games/lantern-inn-demo /games/little-heros-dungeon-asobiai /games/melody-search /games/minimal-rogue /games/monkyupe /games/neon-pinball-hide /games/pipknot /games/prism-tower-yamamu /games/prompt-panic /games/shifter /games/snip /games/snow-mountain-escape-dipper /games/stockroom /games/tamagolabo /games/we-are-car-carriers /games/wobbly-cup-yamamu /games/zestville /games/bee-positive /games/fernfind /games/galatea-neptune-vi /games/glyphstrike /games/onigiri-clicker /games/santa-escape /games/cola-break-shake-shot /games/escape-the-everyday-rooms /games/ikuta-73 /games/nandemo-cannon-asobiai /games/sketching-fish /games/zero-charge /games/echo-noein-battlefront /games/happy-birthday-the-earth /games/pop-it-to-the-moon /games/sleepwalk-stage /games/wool-done /games/yurei-no-iru-heya /games/change-calibur-dream /games/dreamstravaganza /games/fill-to-the-line /games/ritsu-first-mix /games/sleepless-sheep /games/splice-the-night /games/by-the-way /games/chemipath /games/coat-on-the-door /games/neuro-market /games/skybird /games/the-director-never-sleeps /games/counting-sheep-of-splorr /games/dream-flora /games/im-a-white-wagtail /games/jack-o-lantern-drop /games/little-dreamer /games/oracle-isle /games/dream-guardian /games/dreamofdeadman /games/humanoid-zero /games/lucidity /games/pumpoko /games/trick-or-rutabaga /games/dwarf-breaks-out /games/gal-reversi-twilight /games/neko-hado-exodus /games/pumpkin-by-midnight /games/trick-or-logic /games/wardian /games/aftershock /games/swingverse /games/strada-passo-sera /games/standing-rain /games/highvale /games/shuto-edenfall /games/astra-arcade /games/tordam /games/blind-crest /games/dice-party-royale /games/ridgeline-mtb /games/diceparty-pool",
       "random_first": "/games/cinderwatch"
     },
     "ticker": [
       {
         "label": "New",
-        "title": "Ridgeline MTB"
+        "title": "DiceParty Pool"
       },
       {
         "label": "New",
-        "title": "Dice Party Royale"
+        "title": "Ridgeline MTB"
       },
       {
         "label": "Top rated",
@@ -1289,6 +1289,31 @@
         "save": "Save HAPPY BIRTHDAY THE EARTH!!!"
       },
       {
+        "no": "148",
+        "title": "DiceParty Pool",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "Played & rated",
+        "cover": "/_a/card-diceparty-pool.960ff3ee0b.jpg",
+        "alt": "Screenshot of DiceParty Pool",
+        "cover_w": 806,
+        "cover_h": 640,
+        "href": "/games/diceparty-pool",
+        "external": false,
+        "platform": "Official Site",
+        "ext": "on Official Site",
+        "blurb": "Play 8-ball, 9-ball, Snooker, Rotation and Straight pool in your browser. Play the computer or send a friend a link. Contains optional cosmetic purchases.",
+        "tags": {
+          "on": false,
+          "play": "Off-site",
+          "play_sr": "Plays on the maker’s site",
+          "arrow": true
+        },
+        "id": "diceparty-pool",
+        "save": "Save DiceParty Pool"
+      },
+      {
         "no": "87",
         "title": "COLA BREAK:SHAKE ＆ SHOT",
         "author": "こぐわらのAIゲーム開発部",
@@ -1423,27 +1448,6 @@
         },
         "id": "stockroom",
         "save": "Save Stockroom"
-      },
-      {
-        "no": "20",
-        "title": "Quest for Gravy I: So You Want to Be a Thief",
-        "author": "havocy28",
-        "model": "Claude + ChatGPT",
-        "score": "",
-        "basis": "Via author & players",
-        "cover": "/_a/cover-gravy-quest.cbe4b33f13.png",
-        "alt": "Screenshot of Quest for Gravy I: So You Want to Be a Thief",
-        "href": "/games/gravy-quest",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "on itch.io",
-        "blurb": "Author says a Persian cat dodges a cleaning bot for fridge gravy, and commenters rave about the pixel art and snarky narrator.",
-        "tags": {
-          "on": true,
-          "play": "On-site"
-        },
-        "id": "gravy-quest",
-        "save": "Save Quest for Gravy I: So You Want to Be a Thief"
       }
     ],
     "pagination": {

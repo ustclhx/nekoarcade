@@ -106,6 +106,23 @@
     ],
     "cards": [
       {
+        "no": "148",
+        "title": "DiceParty Pool",
+        "author": "Where2Go LTD",
+        "model": "Claude Code",
+        "score": "3.4",
+        "basis": "我们玩过并打了分",
+        "cover": "/_a/card-diceparty-pool.960ff3ee0b.jpg",
+        "alt": "DiceParty Pool 游戏画面",
+        "cover_w": 806,
+        "cover_h": 640,
+        "href": "/zh/games/diceparty-pool",
+        "external": false,
+        "platform": "官网",
+        "ext": "在 官网",
+        "blurb": "网页台球，包含 8-ball、9-ball、Snooker、Rotation 和 Straight pool 五种玩法。可以和电脑打，也能发链接约好友对战。含可选外观内购。"
+      },
+      {
         "no": "147",
         "title": "Ridgeline MTB",
         "author": "u/Chipatama",
@@ -718,21 +735,6 @@
         "platform": "itch.io",
         "ext": "在 itch.io",
         "blurb": "采矿脉、拖传送带并串联反应炉合成分子的化工厂自动化解谜；我们打通第 1、2 关并在第 3 关用两级反应炉合成送出了首份 H₂O。"
-      },
-      {
-        "no": "110",
-        "title": "The Director Never Sleeps",
-        "author": "Beeblebuzz",
-        "model": "Claude",
-        "score": "3.4",
-        "basis": "我们玩过并打了分",
-        "cover": "/_a/cover-the-director-never-sleeps.d903a7354f.jpg",
-        "alt": "The Director Never Sleeps 游戏画面",
-        "href": "/zh/games/the-director-never-sleeps",
-        "external": false,
-        "platform": "itch.io",
-        "ext": "在 itch.io",
-        "blurb": "在三道追光灯注视下按 X 切换现实舞台与梦境寻路找钥匙的剧场横版解谜平台；我们探索了第一幕和大地图，但前期找两把钥匙容易兜圈。"
       },
       {
         "no": "104",

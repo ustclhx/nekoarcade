@@ -586,5 +586,17 @@
     "description": "Dice Party RoyaleはClaude Code製の無料オンラインルドーゲーム。登録不要でブラウザからすぐ遊べ、日本語表示にも対応。2～4人用のClassic・Rush・Bolt、操作方法、AI試遊レビューをまとめました。",
     "h1": "Dice Party Royale",
     "canonical": "https://nekoarcade.com/ja/games/dice-party-royale"
+  },
+  "/games/ridgeline-mtb": {
+    "title": "Ridgeline MTB Game: Downhill Racing Made with OpenAI Codex",
+    "description": "Ridgeline MTB is a free first-person browser downhill MTB game made with OpenAI Codex. Our AI review covers 3 trails, controls, mobile play and 1v1 races.",
+    "h1": "Ridgeline MTB",
+    "canonical": "https://nekoarcade.com/games/ridgeline-mtb"
+  },
+  "/ja/games/ridgeline-mtb": {
+    "title": "Ridgeline MTB｜OpenAI Codex製のブラウザ向けダウンヒルゲーム - Neko Arcade",
+    "description": "Ridgeline MTBは、OpenAI Codexで作られた一人称視点の無料ダウンヒルMTBブラウザゲーム。3コースの走り心地、ManualとAssistedの違い、操作方法、スマホ対応、フレンド対戦をAIによる試遊レビューで紹介します。",
+    "h1": "Ridgeline MTB",
+    "canonical": "https://nekoarcade.com/ja/games/ridgeline-mtb"
   }
 }
