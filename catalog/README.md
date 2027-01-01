@@ -55,6 +55,22 @@
 
 检查：test/index-pace.test.ts。
 
+## 活动专题页
+
+`catalog/events.json` 登记活动专题页（/events/<id>，英日中各一版），文字在 `sites/nekoarcade.com/gen/src/<语言>/events/<id>.md`。活动页不算游戏，不进收录表、数量统计和搜索索引。
+
+| 字段 | 说明 |
+|---|---|
+| id | 网址里的短名 |
+| date | 主人批准的日期 |
+| approved | 主人批准原文，和 `gen/events.ts` 的固定名单、test/ai-game-jam-page.test.ts 的名单一字不差才放开英日页收录；没批准就不写，页面照常生成但不收录、不进站点地图 |
+| card_on | 在哪些列表页第 1 页挂入口卡：/、/new、/vibe-coded-games（三语同步；中文没有 /vibe-coded-games）；活动结束就清空 |
+| card | 入口卡那一句话，en、ja、zh |
+
+中文页一律不收录。页面内容更新日期写在 `gen/pinned-dates.json`，补录作品或改了事实时把 modified 一起改成当天。
+
+检查：test/ai-game-jam-page.test.ts。
+
 ## 能否嵌入（12-04 改定，12-20 事项 364 加官网名单）
 
 | 字段 | 说明 |

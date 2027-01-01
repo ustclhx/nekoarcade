@@ -98,6 +98,12 @@
       "home": "/zh"
     },
     "tab": "new",
+    "events": [
+      {
+        "href": "/zh/events/asmongold-ai-game-jam",
+        "text": "Asmongold's AI Game Jam 2027：日程、奖金和参赛方法"
+      }
+    ],
     "cards": [
       {
         "no": "147",

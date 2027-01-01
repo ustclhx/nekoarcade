@@ -1,0 +1,20 @@
+{
+  "_说明": "活动专题页 /events/<id>（英日中）。英日页要写上主人批准原文 approved 才放开收录、进站点地图；没写的照常生成，但不收录、不进站点地图、不挂入口卡。中文页一律不收录。字段见 catalog/README.md「活动专题页」；gen/events.ts 和 test/ai-game-jam-page.test.ts 管着",
+  "events": [
+    {
+      "id": "asmongold-ai-game-jam",
+      "date": "2027-01-01",
+      "approved": "主人批准事项 501（2027-01-01）：nekoarcade.com 立即开工上线 Asmongold $100K AI Game Jam 英日专题与参赛游戏榜单页（「立即开工上线（抢占开赛首周窗口，后续分两次补录精选参赛可玩游戏）」）",
+      "card_on": [
+        "/",
+        "/new",
+        "/vibe-coded-games"
+      ],
+      "card": {
+        "en": "Asmongold's AI Game Jam 2027: dates, prizes and how to enter",
+        "ja": "Asmongold's AI Game Jam 2027：日程・賞金・参加方法をまとめました",
+        "zh": "Asmongold's AI Game Jam 2027：日程、奖金和参赛方法"
+      }
+    }
+  ]
+}

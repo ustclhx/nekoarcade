@@ -135,6 +135,26 @@
       "Copyright and Removal Requests"
     ]
   },
+  "/events/asmongold-ai-game-jam": {
+    "title": [
+      "Asmongold's AI Game Jam 2027 Guide | Neko Arcade"
+    ],
+    "description": [
+      "Unofficial guide to Asmongold's AI Game Jam 2027: $100,000 in cash prizes, key dates in Central Time, how to enter, AI disclosure rules and how voting works."
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/events/asmongold-ai-game-jam"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/events/asmongold-ai-game-jam",
+      "ja https://nekoarcade.com/ja/events/asmongold-ai-game-jam",
+      "x-default https://nekoarcade.com/events/asmongold-ai-game-jam"
+    ],
+    "h1": [
+      "Asmongold's AI Game Jam 2027"
+    ]
+  },
   "/games/aftershock": {
     "title": [
       "Aftershock Game: 3D City Destruction Made with GPT-6.3 Astra"
@@ -1927,6 +1947,26 @@
     ],
     "h1": [
       "著作権と掲載停止の依頼"
+    ]
+  },
+  "/ja/events/asmongold-ai-game-jam": {
+    "title": [
+      "Asmongold's AI Game Jam 2027 ガイド - Neko Arcade"
+    ],
+    "description": [
+      "Asmongold's AI Game Jam 2027の非公式ガイド。賞金総額10万ドル、日本時間つきの日程、参加方法、AI利用の申告ルール、投票と審査の流れをまとめました。"
+    ],
+    "robots": [],
+    "canonical": [
+      "https://nekoarcade.com/ja/events/asmongold-ai-game-jam"
+    ],
+    "hreflang": [
+      "en https://nekoarcade.com/events/asmongold-ai-game-jam",
+      "ja https://nekoarcade.com/ja/events/asmongold-ai-game-jam",
+      "x-default https://nekoarcade.com/events/asmongold-ai-game-jam"
+    ],
+    "h1": [
+      "Asmongold's AI Game Jam 2027"
     ]
   },
   "/ja/games/aftershock": {
@@ -4127,6 +4167,24 @@
     "hreflang": [],
     "h1": [
       "版权说明和下架申请"
+    ]
+  },
+  "/zh/events/asmongold-ai-game-jam": {
+    "title": [
+      "Asmongold's AI Game Jam 2027 指南 - Neko Arcade"
+    ],
+    "description": [
+      "Asmongold's AI Game Jam 2027 非官方指南：10 万美元现金奖、附北京时间的日程、参赛方法、AI 使用披露规则，以及投票和评审方式。"
+    ],
+    "robots": [
+      "noindex"
+    ],
+    "canonical": [
+      "https://nekoarcade.com/zh/events/asmongold-ai-game-jam"
+    ],
+    "hreflang": [],
+    "h1": [
+      "Asmongold's AI Game Jam 2027"
     ]
   },
   "/zh/games/aftershock": {

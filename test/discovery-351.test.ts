@@ -132,7 +132,7 @@ test('渲染后的卡片小标：站内玩只给 games.json 的 20 款，手机�
 });
 
 // 3
-const STATIC = ['', '/best', '/claude-games', '/contact', '/copyright', '/gpt-6-3-astra-games', '/how-we-rate', '/new', '/privacy', '/terms', '/submit', '/vibe-coded-games'];
+const STATIC = ['', '/best', '/claude-games', '/contact', '/copyright', '/gpt-6-3-astra-games', '/how-we-rate', '/new', '/privacy', '/terms', '/submit', '/vibe-coded-games', '/events/asmongold-ai-game-jam'];
 const WHITELIST = [...['', '/ja'].flatMap((pre) => STATIC.map((p) => `${pre}${p}` || '/')), ...released.flatMap((id) => [`/games/${id}`, `/ja/games/${id}`])].sort();
 const ZH_STATIC = STATIC.filter((p) => p !== '/submit' && p !== '/vibe-coded-games').map((p) => `/zh${p}`);
 const LISTED_IDS = new Set(listed.map((g) => g.id));
@@ -141,8 +141,8 @@ const allowedPage = (p: string) => WHITELIST.includes(p) || ZH_STATIC.includes(p
   /^(?:\/(?:ja|zh))?(?:\/new|\/claude-games)?\/page\/\d+$/.test(p) ||
   (/^(?:\/(?:ja|zh))?\/games\/([^/]+)$/.test(p) && LISTED_IDS.has(/\/games\/([^/]+)$/.exec(p)![1]!));
 const noindexOf = (p: string) => seoOf(rendered!.html.get(p)!).robots.some((r) => /noindex/i.test(r));
-test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页 + 事项 364 Strada 英日 2 页 + 事项 392 Standing Rain 英日 2 页 + 事项 404 Highvale 英日 2 页 + 事项 418 SHUTO / EDENFALL 英日 2 页 + 事项 424 ASTRA Arcade、TORDAM 英日 4 页 + 事项 436 Blind Crest 英日 2 页 + Dice Party Royale 英日 2 页 + 事项 495 Ridgeline MTB 英日 2 页）', { skip }, () => {
-  assert.equal(WHITELIST.length, 112);
+test('生成的全部网址都在批次范围里；可收录的等于白名单（原来 90 条 + /vibe-coded-games、/submit 英日 4 页 + 事项 364 Strada 英日 2 页 + 事项 392 Standing Rain 英日 2 页 + 事项 404 Highvale 英日 2 页 + 事项 418 SHUTO / EDENFALL 英日 2 页 + 事项 424 ASTRA Arcade、TORDAM 英日 4 页 + 事项 436 Blind Crest 英日 2 页 + Dice Party Royale 英日 2 页 + 事项 495 Ridgeline MTB 英日 2 页 + 事项 501 AI Game Jam 活动专题英日 2 页）', { skip }, () => {
+  assert.equal(WHITELIST.length, 114);
   for (const p of rendered!.html.keys()) assert.ok(allowedPage(p), `生成了 ${p}：不到放开批次的页（分类页、作者页、收藏页、中文新页面等）先别生成，noindex 也不行`);
   assert.deepEqual([...rendered!.html.keys()].filter((p) => !noindexOf(p)).sort(), WHITELIST, '收录的页面（网页里没有 noindex 的）和批次白名单不一致');
   const sm = [...rendered!.sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => normPath(new URL(m[1]!))).sort();

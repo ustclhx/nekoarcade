@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSy
 import { createHash } from 'node:crypto';
 import { dirname, join, relative } from 'node:path';
 import { NO_LICENSE, OPEN_LICENSES, OWNER_APPROVED, embedProblem, hostIs, type FrameEntry } from './license.ts';
+import { approvedEvents, eventErrors, eventIdOf, type EventEntry } from './events.ts';
 import { parsePage, serializePage, pagePath, pageFile } from '../../../../gefeisites-sites/scripts/lib/layout.ts';
 
 const here = dirname(new URL(import.meta.url).pathname);
@@ -302,9 +303,17 @@ rmSync(pagesDir, { recursive: true, force: true });
 // 放开收录那天就是这页的内容更新日期（站点地图 lastmod），增长官按放开日统计收录周期（saas总管 12-07）。中文版不收录，不改。
 const releasedOn = new Map(batches.flatMap((b) => b.ids.map((id) => [id, b.date] as const)));
 const releaseDateOf = (path: string) => (path.startsWith('/zh/') ? undefined : releasedOn.get(/\/games\/([^/]+)$/.exec(path)?.[1] ?? ''));
+// 活动专题页（catalog/events.json）：有主人批准原文的英日页才收录（gen/events.ts）
+const events = (JSON.parse(readFileSync(join(root, 'catalog', 'events.json'), 'utf8')) as { events: EventEntry[] }).events;
+const eventProblems = eventErrors(events, ['/', '/new', '/vibe-coded-games']);
+if (eventProblems.length) throw new Error(eventProblems.join('\n'));
+const openEvents = approvedEvents(events);
+// 列表页上的活动入口卡（只在第 1 页）
+const eventCards = (local: string, l: Lang) => events.filter((e) => e.card_on?.includes(local || '/')).map((e) => ({ href: `${PREFIX[l]}/events/${e.id}`, text: e.card![l] }));
 // 页码页用引擎的 noindex：链接可跟随，不进站点地图和 IndexNow。默认规范链接就是当前页。
 const noindexOf = (path: string) => path === '/zh' || path.startsWith('/zh/') || /\/page\/\d+$/.test(path) ||
-  (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!));
+  (/\/games\/([^/]+)$/.test(path) && !released.has(/\/games\/([^/]+)$/.exec(path)![1]!)) ||
+  (/\/events\//.test(path) && !openEvents.has(eventIdOf(path) ?? ''));
 // 固定日期（gen/pinned-dates.json）：引擎在没写 content.modified 时，把标题、描述、正文、content 最后变动那天当内容更新日期
 // （站点地图 lastmod、法务页上显示的日期）。只改导览、增长官要求日期不变的页，在这里写死原来的日期，
 // 并记下当时内容的指纹：内容真变了而日期没处理，生成直接失败。
@@ -344,6 +353,8 @@ const uiFor = (l: Lang) => {
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/', ...(TAGGED(l) ? { sv_src: `/_d/catalog/${l}`, sv_max: String(SAVED_MAX) } : {}) };
 };
 
+// 正文里有 Markdown 表格
+const hasTable = (body: string) => /^\|(\s*:?-+:?\s*\|)+\s*$/m.test(body);
 const PAGE_SIZE = 48;
 // 收藏和最近打开各自的上限（theme/script.js 读页头抽屉模板上的 data-max）
 const SAVED_MAX = 50;
@@ -444,6 +455,8 @@ for (const l of LANGS) {
       content.tab = TAB[local];
       const section = sectionOf(local, l);
       if (section) content.section = section;
+      const cards = eventCards(local, l);
+      if (cards.length) content.events = cards;
       if (local === '') {
         // 首页招牌、消息条、记分牌：数量、随机玩、最新收录、只排玩过并打分的前五名（手机上只显示前三）
         const inside = entries.filter((e) => e.r.detail).map((e) => href(e, l));
@@ -468,6 +481,10 @@ for (const l of LANGS) {
     // 普通页和法务页的 H1 读 content.h1（不能用带站名后缀的 title）
     if (!list && !content.h1) throw new Error(`${path} 缺 content.h1：页面大标题不能用带「- Neko Arcade」后缀的 title`);
     if (String(content.h1 ?? '').includes('Neko Arcade')) throw new Error(`${path} 的 H1 带了站名`);
+    if (local.startsWith('/events/')) {
+      if (!events.some((e) => e.id === eventIdOf(path))) throw new Error(`gen/src 里有 ${path}，catalog/events.json 却没登记：加一条（没有主人批准就不写 approved，页面不收录）`);
+      if (hasTable(body)) content.has_table = true;
+    }
     if (local === '/submit') {
       content.badge = badgeOf(l, PREFIX[l] || '/');
       content.genres = GENRES.map((g) => ({ v: g, label: ui[l][`g_${g}`] }));
@@ -485,8 +502,8 @@ for (const l of LANGS) {
       const title = String(meta.title).replace(/ [|-] Neko Arcade$/, `${suffix}$&`);
       const cards = list.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE).map((e) => card(e, l));
       // 首页的翻页只换卡片：第一页的正文、常见问题和招牌补充语不带过去，招牌数量行用原来的写法（事项 156 审查）。
-      // 专区（content.section）只在第一页。其他列表的翻页照旧带正文和常见问题；第一页正文改过、翻页要保持原文的，原文放在 gen/paged/<语言>/<路径>.md
-      const { section, ...later } = content;
+      // 专区（content.section）和活动入口卡（content.events）只在第一页。其他列表的翻页照旧带正文和常见问题；第一页正文改过、翻页要保持原文的，原文放在 gen/paged/<语言>/<路径>.md
+      const { section, events: eventCard, ...later } = content;
       const { faq, sign, ...rest } = later as { faq?: unknown; sign?: Record<string, unknown> } & Record<string, unknown>;
       const paged = n === 1 ? content : local !== '' ? later : { ...rest, ...(sign ? { sign: { ...sign, count: countText } } : {}) };
       const pagedBody = n === 1 ? body : local === '' ? '' : existsSync(join(here, 'paged', l, `${local}.md`)) ? readFileSync(join(here, 'paged', l, `${local}.md`), 'utf8') : body;
@@ -516,7 +533,7 @@ for (const l of LANGS) {
       ...(d.noreferrer ? { noreferrer: true } : {}),
       ...(d.noreferrer_all ? { noreferrer_all: true } : {}),
       // 正文里有表格的详情页才内联表格样式（不进全站共享的 style.css）
-      ...(/^\|(\s*:?-+:?\s*\|)+\s*$/m.test(d.body[l]) ? { has_table: true } : {}),
+      ...(hasTable(d.body[l]) ? { has_table: true } : {}),
       // 正文里有整组按键（<span class="kg">，如转向的 A D、← →）的才内联按键分组样式：整组不拆行，窄屏去掉斜线
       ...(/class="kg"/.test(d.body[l]) ? { key_groups: true } : {}),
       ...(model ? { crumb: { href: `${PREFIX[l]}${model.path}`, text: ui[l][`crumb_${model.group}`] } } : {}),
@@ -635,3 +652,4 @@ if (noId) console.log(`有 ${noId} 款站内玩的游戏引擎还没给 id：先
 console.log(`卡片 ${entries.length} 张，详情页 ${entries.filter((e) => e.r.detail).length} 个 × 3 种语言`);
 for (const path of Object.keys(pinned)) if (!pinsUsed.has(path)) throw new Error(`gen/pinned-dates.json 里的 ${path} 没有生成：页面没了就删掉这一条`);
 for (const id of released) if (!entries.some((e) => e.id === id && e.r.detail)) throw new Error(`index-batches.json 里的 ${id} 没有详情页`);
+for (const e of events) for (const l of LANGS) if (!existsSync(join(srcDir, l, 'events', `${e.id}.md`))) throw new Error(`catalog/events.json 的 ${e.id} 缺 gen/src/${l}/events/${e.id}.md：英日中三版都要有`);

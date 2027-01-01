@@ -8,6 +8,7 @@
 - [Best AI Browser Games | Neko Arcade](https://nekoarcade.com/best): Top-rated AI browser games we've played, ranked by fun, polish, phone play, and AI use. Fun counts double.
 - [Browser Games Made with Claude | Neko Arcade](https://nekoarcade.com/claude-games): Browser games built with Claude, Claude Code, and Claude Fable 5.2. Playable in your browser, scored once we play.
 - [Submit or Remove a Game | Neko Arcade](https://nekoarcade.com/contact): Submit an AI browser game, report a broken link, or ask us to remove your game (handled the same day).
+- [Asmongold's AI Game Jam 2027 Guide | Neko Arcade](https://nekoarcade.com/events/asmongold-ai-game-jam): Unofficial guide to Asmongold's AI Game Jam 2027: $100,000 in cash prizes, key dates in Central Time, how to enter, AI disclosure rules and how voting works.
 - [Aftershock Game: 3D City Destruction Made with GPT-6.3 Astra](https://nekoarcade.com/games/aftershock): Aftershock browser game review: Matt Shumer's 3D city destruction sandbox made with GPT-6.3 Astra on Spawn. Controls, weapons, modes and our play notes.
 - [ASTRA Arcade: Six Browser Games Built with GPT-6 Astra](https://nekoarcade.com/games/astra-arcade): ASTRA Arcade is Antonio Leiva's free set of six 3D browser games, built with GPT-6 Astra. How each game plays, controls, phone play and our AI review.
 - [Bee Positive: Cozy Bee Delivery Game Made with Claude](https://nekoarcade.com/games/bee-positive): Bee Positive is a free browser game made with Claude where you deliver colored pollen and zap storm clouds with puns. Includes our play notes and ratings.
@@ -58,6 +59,7 @@
 - [おすすめAIゲームランキング - Neko Arcade](https://nekoarcade.com/ja/best): 実際に遊んだAIゲームの高評価ランキング。おもしろさ、完成度、スマホ、AIの使い方の4項目で採点しています。
 - [Claudeで作ったAIゲーム - Neko Arcade](https://nekoarcade.com/ja/claude-games): Claude、Claude Code、Claude Fable 5.2で作られたブラウザゲーム一覧。遊んだ作品には評価をつけています。
 - [掲載・削除の依頼とお問い合わせ - Neko Arcade](https://nekoarcade.com/ja/contact): AIゲームの紹介、不具合の報告、掲載停止の依頼はこちら。作者からの削除依頼はその日のうちに対応します。
+- [Asmongold's AI Game Jam 2027 ガイド - Neko Arcade](https://nekoarcade.com/ja/events/asmongold-ai-game-jam): Asmongold's AI Game Jam 2027の非公式ガイド。賞金総額10万ドル、日本時間つきの日程、参加方法、AI利用の申告ルール、投票と審査の流れをまとめました。
 - [Aftershock｜GPT-6.3 Astraで作った3D都市破壊ブラウザゲーム - Neko Arcade](https://nekoarcade.com/ja/games/aftershock): AftershockはMatt ShumerさんがGPT-6.3 Astraで作り、Spawnで公開している3D都市破壊ゲーム。ブラウザで遊べます。操作方法、武器、モード、AIによる試遊レビューをまとめました。
 - [ASTRA Arcade｜GPT-6 Astra製ブラウザゲーム6本 - Neko Arcade](https://nekoarcade.com/ja/games/astra-arcade): ASTRA Arcadeは、Antonio LeivaさんがGPT-6 Astraで作った、3Dブラウザゲーム6本を収録した無料アーケードゲーム集。各ゲームの遊び方、操作方法、スマホ対応、AIによる試遊レビューをまとめました。
 - [Bee Positive｜ミツバチの花粉配達ゲーム - Neko Arcade](https://nekoarcade.com/ja/games/bee-positive): Bee PositiveはClaudeで作られた無料のブラウザゲーム。ミツバチになって花粉を届け、ダジャレで雨雲を虹に変えます。試遊メモと評価つき。

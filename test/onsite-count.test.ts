@@ -13,7 +13,7 @@ import { engineAvailable, engineDir, renderSite } from '../sites/nekoarcade.com/
 const site = join(import.meta.dirname, '../sites/nekoarcade.com');
 const LANGS = { en: '', ja: '/ja', zh: '/zh' } as const;
 const KEEP = /^(\/ja|\/zh)?\/(how-we-rate|copyright)$/; // 数字在这两页维护
-const DETAIL = /\/games\/[^/]+$/;
+const DETAIL = /\/(?:games|events)\/[^/]+$/; // 活动专题页讲的是比赛自己的名额（前 30 名），和详情页一样只管站内玩的数量
 
 // 数字：阿拉伯数字（含全角）、英文数词、汉字数词。模型版本号（5.2、GPT-6.3）、日期和时长在下面先去掉
 const EN = 'two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(?:thir|four|fif|six|seven|eigh|nine)teen|(?:twen|thir|for|fif|six|seven|eigh|nine)ty(?:-\\w+)?|(?:a |one )?(?:dozens?|hundred)';

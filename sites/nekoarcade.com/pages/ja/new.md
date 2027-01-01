@@ -130,6 +130,12 @@
       "sv_max": "50"
     },
     "tab": "new",
+    "events": [
+      {
+        "href": "/ja/events/asmongold-ai-game-jam",
+        "text": "Asmongold's AI Game Jam 2027：日程・賞金・参加方法をまとめました"
+      }
+    ],
     "cards": [
       {
         "no": "147",

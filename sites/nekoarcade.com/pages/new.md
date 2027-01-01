@@ -130,6 +130,12 @@
       "sv_max": "50"
     },
     "tab": "new",
+    "events": [
+      {
+        "href": "/events/asmongold-ai-game-jam",
+        "text": "Asmongold's AI Game Jam 2027: dates, prizes and how to enter"
+      }
+    ],
     "cards": [
       {
         "no": "147",
