@@ -1,7 +1,7 @@
 ---
 {
   "title": "DiceParty Pool｜Claude Code製の無料ビリヤードゲーム - Neko Arcade",
-  "description": "DiceParty Poolは、作者がClaude Codeで作ったという無料ビリヤードゲーム。エイトボール、ナインボール、スヌーカーなど5種類のルール、操作方法、スマホでの遊び方、課金の内容をAIの試遊レビューで紹介します。",
+  "description": "DiceParty Poolは、8-ball・9-ball・Snookerなど5種類を遊べる無料ビリヤードゲーム（作者申告でClaude Code製）。操作やスマホ対応、見た目だけの任意の課金までAI試遊レビューで紹介します。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "DiceParty Pool",
-    "lead": "DiceParty Poolは、8-ball（エイトボール）、9-ball（ナインボール）、Snooker（スヌーカー）、Rotation、Straight poolの5種類を遊べる無料のビリヤードゲーム。強さ3段階のコンピューターとも、リンクを送った友だちとも対戦できます。ログインも広告もなく、見た目だけの任意の課金があります。",
+    "lead": "DiceParty Poolは、8-ball（エイトボール）、9-ball（ナインボール）、Snooker（スヌーカー）、Rotation、Straight poolの5種類を遊べる無料のブラウザビリヤードです。強さ3段階のコンピューターとも、リンクを送って友だちとも対戦できます。ログイン不要・広告なしですが、見た目だけの任意の課金があります。",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -146,7 +146,7 @@
     "cover_w": 1153,
     "cover_h": 719,
     "play_label": "公式サイトで遊ぶ",
-    "embed_note": "見た目だけの任意の課金があります（ユーロ払い）。ダイヤ、見た目のパック、キュー、30日間のVIP、シーズンパスで、価格は明示され、ガチャはなく、勝敗にも影響しません。ゲームは公式サイトで遊びます。このページにゲーム本体はありません。",
+    "embed_note": "見た目だけの任意の課金があります（ユーロ払い）。販売アイテムはダイヤ、テーマパック、キュー、30日間のVIP、シーズンパス。価格は明示されており、ガチャはなく、勝敗にも影響しません。ゲームは公式サイトで遊びます。このページにゲーム本体はありません。",
     "takedown": "/ja/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/ja/games/diceparty-pool&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-ja.e4a536104c.svg&quot; alt=&quot;Neko Arcade 掲載&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",
@@ -173,7 +173,7 @@
       "platform": "公式サイト",
       "model": "Claude Code",
       "model_src": "",
-      "mobile_text": "タッチで快適に遊べる",
+      "mobile_text": "遊べるが一部操作しにくい",
       "played": "2027-01-01",
       "is_played": true,
       "score": "3.4",
@@ -314,9 +314,9 @@
 ---
 ## 遊んでみた感じ
 
-手球がどこに当たり、的球がどちらへ転がるかを示すガイド線を見ながら狙います。ショットの反応はよく、球どうしやクッションでのはね返りも自然。上下左右のひねりを加えると、手球の止まる位置がはっきり変わります。1ショットの制限時間は30秒です。
+手球がどこに当たり、的球がどちらへ転がるかを示すガイド線を見ながら狙います。ショットの反応はよく、球どうしの当たりやクッションからの跳ね返りも自然です。押し・引きや左右のひねりを加えると、手球の止まる位置がはっきり変わります。1ショットの制限時間は30秒です。
 
-コンピューターの強さはEasy、Medium、Hardの3段階。AIによる試遊では、Mediumを相手にナインボールを1ゲーム通しで遊び、<span class="nowrap">3分21秒</span>で負けました。敗因は3回連続のファウル。ファウルの回数は画面に「✕」で表示されるので、あと何回で負けになるかがわかります。
+コンピューターの強さはEasy、Medium、Hardの3段階。AIによる試遊では、Mediumを相手に9-ballを1ゲーム通しで遊び、<span class="nowrap">3分21秒</span>で負けました。敗因は3回連続ファウル。ファウルの回数は画面に「✕」で表示されるので、あと何回で負けになるかがわかります。
 
 登録は不要で、試遊中に広告もエラーも出ませんでした。初めて開いたときは、ロビーが表示されるまで約3秒でした。
 
@@ -324,19 +324,19 @@
 
 | ゲーム | ルール | AIの試遊 |
 | --- | --- | --- |
-| 8-ball | ブレイク後に最初に入れた球で、自分のグループが決まる。8番を早く落とすか、手球と一緒に落とすと負け。ポケットの指定は不要 | <span class="nowrap">対Easy</span>、<wbr><span class="nowrap">4ショット</span> |
-| 9-ball | いちばん小さい番号の球に先に当てる。ファウルすると相手が手球を自由に置ける。3回連続のファウルで負け | <span class="nowrap">対Medium</span>、<wbr><span class="nowrap">1ゲーム完走</span> |
-| Snooker | 緑の台に赤球15個とカラーボール6個。赤球は<span class="nowrap">1点</span>で、赤とカラーを交互に狙う。ファウルは<span class="nowrap">4～7点</span> | <span class="nowrap">対Easy</span>、<wbr><span class="nowrap">3ショット</span> |
+| 8-ball | ブレイク後に最初に入れた球で、自分の的球（ソリッドかストライプ）が決まる。<span class="nowrap">8番</span>を先に落とすか、手球と一緒に落とすと負け。ポケット指定は不要 | <span class="nowrap">対Easy</span>、<wbr><span class="nowrap">4ショット</span> |
+| 9-ball | いちばん小さい番号の球に先に当てる。ファウルすると相手はフリーボール（手球を自由に置ける）。<span class="nowrap">3回連続</span>ファウルで負け | <span class="nowrap">対Medium</span>、<wbr><span class="nowrap">1ゲーム完走</span> |
+| Snooker | 緑の台に赤球<span class="nowrap">15個</span>とカラーボール<span class="nowrap">6個</span>。赤球は<span class="nowrap">1点</span>で、赤とカラーを交互に狙う。ファウルは<span class="nowrap">4～7点</span> | <span class="nowrap">対Easy</span>、<wbr><span class="nowrap">3ショット</span> |
 | Rotation | メニューの表示は「61」 | 未プレイ |
 | Straight pool | メニューの表示は「30」 | 未プレイ |
 
-スヌーカーでは、狙ってはいけない球にガイド線を向けると、打つ前に赤い✕印が出ます。試した3種類では、ルールの誤りは見つかりませんでした。
+Snookerでは、狙ってはいけない球にガイド線を向けると、打つ前に赤い✕印が出ます。試した3種類では、ルールの誤りは見つかりませんでした。
 
 ## ほかの人と遊ぶ
 
 - **Play with Friends**：招待リンクを作って友だちに送ります。友だちもアカウントは不要です。
 - **Real player**：オンラインで相手を探します。相手がいないときはコンピューターが入り、そのことが画面に表示されます。
-- **Tournaments**：8人で3回戦を戦う勝ち抜き戦。1日5回まで無料で参加でき、空いた席にはコンピューターが入ります。
+- **Tournaments**：8人参加・3回戦のトーナメント。1日5回まで無料で参加でき、空いた席にはコンピューターが入ります。
 
 試遊の相手はコンピューターだけです。人の多さやオンライン対戦の様子は確かめていません。
 
@@ -346,7 +346,7 @@
 | --- | --- | --- |
 | 狙う | 台の上をドラッグ | 台の上をドラッグ |
 | 打つ | 右側のパワーバーを下に引いて離す | パワーバーを下に引いて離す |
-| ひねりを加える | 右下の手球ボタン（Spin）を押し、赤い点を動かしてOK | 未確認 |
+| 押し・引き・ひねり | 右下の手球ボタン（Spin）をクリックし、赤い点を動かしてOK | 未確認 |
 
 自分の番になると、当ててよい球におおまかに狙いが合うので、そこから微調整します。Spinの画面でCentreを押すと、赤い点が中央に戻ります。
 
@@ -354,27 +354,27 @@
 
 遊べますが、スマホを横に持つ必要があります。縦向き用の画面はなく、縦に持つとゲーム全体が横倒しで表示されます。ゲーム側で画面を回しているので、端末の画面回転をロックしたままでも遊べます。
 
-確認には実機ではなく、幅390ピクセルのタッチ画面のシミュレーションを使いました。Easy相手のナインボールで10ショット打ち、狙いもパワーバーも毎回きちんと反応しました。一方で「Ball in hand: place the white ball」などのメッセージが台の中央に重なり、球や台の一部が隠れます。ロビーのDaily missionsの欄も途中で切れていました。
+確認には実機ではなく、390×844ピクセルの縦向きタッチ画面シミュレーションを使いました。Easy相手の9-ballで10ショット打ち、狙いもパワーバーも毎回きちんと反応しました。一方で「Ball in hand: place the white ball」などのメッセージが台の中央に重なり、球や台の一部が隠れます。ロビーのDaily missionsの欄も途中で切れていました。
 
 ## 気になったところ
 
 - スマホは横向きで持つ必要があり、小さい画面ではメッセージが台に重なります。
-- パソコンでは、ゲームを選ぶボタンの文字が「8-bal」「Snoo」「Strai」のように途中で切れていました。
-- Spinの画面を開いている間も制限時間は減り続けます。ひねりは手早く決めましょう。
-- ルールの画面はEscでは閉じません。Closeボタンを押します。
+- パソコン（1260×831）では、Play Soloのルール選択ボタンの文字が「8-bal」「Snoo」「Strai」のように途中で切れていました。
+- Spinの画面を開いている間も30秒の制限時間は減り続けます。撞点は手早く決めましょう。
+- ルールの画面はEscキーでは閉じません。Closeボタンから閉じます。
 
 ## ゲーム内の課金について
 
-DiceParty Poolには、見た目を変えるだけの任意の課金があります。支払いはユーロで、ダイヤ、見た目のパック、キュー、30日間のVIP、シーズンパスが売られています。価格は明示されていて、ガチャなどのランダム要素はありません。<a href="https://diceparty.eu/pool/terms?lang=en" target="_blank" rel="noopener noreferrer">ゲームの利用規約</a>には、何を買っても狙いの正確さ、パワー、ひねりは有利にならないこと、VIPとシーズンパスは1回払いで自動更新されないことが書かれています。対戦そのものは無料です。
+DiceParty Poolには、見た目だけの任意の課金があります。支払いはユーロで、ダイヤ、テーマパック、キュー、30日間のVIP、シーズンパスが売られています。価格は明示されていて、ガチャなどのランダム要素はありません。<a href="https://diceparty.eu/pool/terms?lang=en" target="_blank" rel="noopener noreferrer">ゲームの利用規約</a>には、何を買っても狙いの正確さ、パワー、ひねりは有利にならないこと、VIPとシーズンパスは1回払いで自動更新されないことが書かれています。対戦そのものは無料です。
 
 ## DiceParty Poolはどう作られたか
 
 ここは作者の自己申告にもとづく情報です。2027年1月1日にNeko Arcadeへ届いた投稿で、作者は、コードはClaude Codeで、画像はChatGPTで作ったと説明しています。投稿フォームの原文は「AI tools: Claude Code, ChatGPT (pictures)」です。
 
-公式サイトには、この点についての公開された説明がありません。<a href="https://diceparty.eu/pool/" target="_blank" rel="noopener noreferrer">ゲームの紹介ページ</a>にAIの記載はなく、同じ会社の<a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AIの使い方を説明したページ</a>が取り上げているのは、別のゲーム[Dice Party Royale](/ja/games/dice-party-royale)だけです。
+公式サイトには、本作でのAI利用について公開された説明がありません。<a href="https://diceparty.eu/pool/" target="_blank" rel="noopener noreferrer">ゲームの紹介ページ</a>にAIの記載はなく、同じ会社の<a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AIの使い方を説明したページ</a>が取り上げているのは、別のゲーム[Dice Party Royale](/ja/games/dice-party-royale)だけです。
 
-運営はブルガリア・ソフィアの<a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a>。公開されたソースコードやライセンスは見つからなかったため、このサイトではゲームを置かず、<a href="https://diceparty.eu/pool/play/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト</a>へのリンクだけを載せています。Neko ArcadeはWhere2Go LTD、Anthropic、OpenAIとは関係ありません。
+運営はブルガリア・ソフィアの<a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a>。このサイトではゲーム本体を置かず、<a href="https://diceparty.eu/pool/play/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト</a>へのリンクだけを載せています。Neko ArcadeはWhere2Go LTD、Anthropic、OpenAIとは関係ありません。
 
 ## このレビューについて
 
-このレビューは人間の編集者ではなく、AIエージェントの試遊にもとづいています。2027年1月1日、パソコンのブラウザ（1260×831）で、スマホ画面のシミュレーションも含めて約10分遊びました。Hard、Rotation、Straight pool、トーナメント、人との対戦は試していません。採点の基準は[評価の方法](/ja/how-we-rate)のとおりです。
+このレビューは人間の編集者ではなく、AIエージェントの試遊にもとづいています。2027年1月1日、パソコンのブラウザ（1260×831）でログインせずに遊び、Medium相手の9-ballを1ゲーム完走（<span class="nowrap">3分21秒</span>）したほか、Easy相手で8-ballとSnookerを試し、390×844のタッチ画面シミュレーションでも9-ballを10ショット打ちました。Hard、Rotation、Straight pool、Tournaments、Play with FriendsやReal playerによる対人戦は試していません。採点の基準は[評価の方法](/ja/how-we-rate)のとおりです。

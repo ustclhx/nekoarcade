@@ -152,13 +152,12 @@
         "external": false,
         "platform": "Official Site",
         "ext": "on Official Site",
-        "blurb": "Five kinds of pool in your browser: 8-ball, 9-ball, Snooker, Rotation and Straight pool. Play the computer, or send a friend a link. Has optional cosmetic purchases.",
+        "blurb": "Play 8-ball, 9-ball, Snooker, Rotation and Straight pool in your browser. Play the computer or send a friend a link. Contains optional cosmetic purchases.",
         "tags": {
           "on": false,
           "play": "Off-site",
           "play_sr": "Plays on the maker’s site",
-          "arrow": true,
-          "phone": "Phone OK"
+          "arrow": true
         },
         "id": "diceparty-pool",
         "save": "Save DiceParty Pool"

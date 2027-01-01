@@ -1,7 +1,7 @@
 ---
 {
-  "title": "DiceParty Pool: Online Pool Game Made with Claude Code",
-  "description": "DiceParty Pool is a free online pool game its creator made with Claude Code: 8-ball, 9-ball, Snooker and more. AI review, controls, phone play and purchases.",
+  "title": "DiceParty Pool: Free Online Pool Game Made with Claude Code",
+  "description": "DiceParty Pool: free online pool game with 8-ball, 9-ball, Snooker and more (Claude Code, per creator). AI review, phone play and optional cosmetic purchases.",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "DiceParty Pool",
-    "lead": "DiceParty Pool is a free online pool game with 8-ball, 9-ball, Snooker, Rotation and Straight pool. Play the computer at three levels, or send a friend a link. No sign-in and no ads; it has optional cosmetic purchases.",
+    "lead": "DiceParty Pool is a free online pool game with 8-ball, 9-ball, Snooker, Rotation and Straight pool. Play the computer at three levels, or send a friend a link. No sign-in and no ads. Contains optional cosmetic purchases.",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -145,7 +145,7 @@
     "cover_w": 1153,
     "cover_h": 719,
     "play_label": "Play on Official Site",
-    "embed_note": "Contains optional cosmetic purchases in euros: diamonds, packs of looks, cues, a 30-day VIP and a season pass. Prices are shown, there are no loot boxes or random draws, and nothing you buy helps you win. You play on the official site; this page doesn't host the game.",
+    "embed_note": "Contains optional cosmetic purchases in euros: diamonds, theme packs, cues, 30-day VIP and a season pass. Prices are shown upfront, there are no loot boxes or random draws, and nothing you buy helps you win. You play on the official site; this page doesn't host the game.",
     "takedown": "/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/games/diceparty-pool&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-en.ea52bd36f8.svg&quot; alt=&quot;Featured on Neko Arcade&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",
@@ -172,7 +172,7 @@
       "platform": "Official Site",
       "model": "Claude Code",
       "model_src": "",
-      "mobile_text": "Plays well with touch",
+      "mobile_text": "Playable, with rough spots",
       "played": "2027-01-01",
       "is_played": true,
       "score": "3.4",
@@ -311,11 +311,11 @@
 ---
 ## What playing it is like
 
-You line up each shot with an aiming line that shows where the cue ball will meet the target and which way the target will go. Shots respond right away, balls come off each other and the cushions believably, and high, low or side spin clearly changes where the cue ball ends up. There is a 30-second clock on every shot.
+You line up each shot with an aiming line that shows where the cue ball will hit the target ball and which way it will travel. Shots respond right away, balls come off each other and the cushions believably, and top, back or side spin clearly changes where the cue ball ends up. There is a 30-second clock on every shot.
 
-The computer comes in Easy, Medium and Hard. In the AI play session we finished one full 9-ball game against Medium in <span class="nowrap">3 min 21 s</span> and lost it on the rules: three fouls in a row ends the game. The screen counts them with crosses, so the loss didn't come out of nowhere.
+The computer comes in Easy, Medium and Hard. In our AI play session, the agent finished one full 9-ball game against Medium in <span class="nowrap">3 min 21 s</span> and lost on the three-foul rule: three fouls in a row ends the game. Crosses on screen count each foul, so the loss didn't come out of nowhere.
 
-We saw no sign-up, no ads and no errors. On a first visit the lobby took about 3 seconds to appear.
+No sign-up, no ads and no errors showed up during testing. On a first visit, the lobby took about 3 seconds to appear.
 
 ## The five games
 
@@ -323,11 +323,11 @@ We saw no sign-up, no ads and no errors. On a first visit the lobby took about 3
 | --- | --- | --- |
 | 8-ball | The first ball potted after the break decides who has solids or stripes. Potting the 8 early, or together with the cue ball, loses. You don't have to call a pocket | <span class="nowrap">4 shots</span> vs Easy |
 | 9-ball | Hit the lowest-numbered ball first. A foul gives the other side ball in hand, and three in a row loses | <span class="nowrap">1 full game</span> vs Medium |
-| Snooker | Green table, 15 reds and six colours. Reds score <span class="nowrap">1 point</span>, then a colour; fouls cost <span class="nowrap">4–7 points</span> | <span class="nowrap">3 shots</span> vs Easy |
+| Snooker | Green table, <span class="nowrap">15 reds</span> and <span class="nowrap">6 colours</span>. Alternate reds (<span class="nowrap">1 point</span>) and colours; fouls cost <span class="nowrap">4–7 points</span> | <span class="nowrap">3 shots</span> vs Easy |
 | Rotation | Shown as "61" in the menu | Not played |
 | Straight pool | Shown as "30" in the menu | Not played |
 
-If you aim at the wrong ball in Snooker, a red cross appears on the aiming line before you shoot. We spotted no rule mistakes in the three games we tried.
+If you aim at the wrong ball in Snooker, a red cross appears on the aiming line before you shoot. No rule mistakes showed up in the three games tested.
 
 ## Playing with other people
 
@@ -335,43 +335,43 @@ If you aim at the wrong ball in Snooker, a red cross appears on the aiming line 
 - **Real player** looks for someone online. If nobody is free, the computer takes the seat, and the game tells you so.
 - **Tournaments** are eight-player knockouts over three rounds, with five free entries a day. The computer fills empty seats.
 
-We only played the computer, so we can't say how busy it is or how online matches run.
+The AI session only played the computer, so we can't say how busy matchmaking is or how online matches run.
 
 ## Controls
 
 | Action | Mouse | Touch |
 | --- | --- | --- |
 | Aim | Drag on the table | Drag on the table |
-| Shoot | Pull the power bar on the right down, then let go | Pull the power bar down, then let go |
-| Add spin | Click the cue ball button at the lower right (Spin), move the red dot, then OK | Unconfirmed |
+| Shoot | Pull down the power bar on the right, then release | Pull down the power bar, then release |
+| Add spin | Click Spin (cue ball button, lower right), move the red dot, then click OK | Not tested |
 
-On your turn the game roughly lines up a legal ball for you, and you fine-tune from there. In the Spin window, Centre puts the dot back in the middle.
+On your turn, the game roughly lines up a legal ball for you to fine-tune. In the Spin window, Centre resets the red dot to the middle.
 
 ## On phones
 
 It works on a phone, but you have to turn the phone sideways. There is no upright layout: held upright, the whole game is drawn lying on its side. Because the game does the turning itself, it also works with rotation lock on.
 
-We checked this on a simulated touch screen 390 pixels wide, not a real phone, and took 10 shots in 9-ball against Easy. Aiming and the power bar worked every time. Messages such as "Ball in hand: place the white ball" float over the middle of the table and hide part of it, and the Daily missions box in the lobby was cut off.
+This was checked on a simulated 390×844 portrait touch screen, not a real phone, where the AI agent took 10 shots in 9-ball against Easy. Aiming and the power bar worked every time. Messages such as "Ball in hand: place the white ball" float over the middle of the table and block part of the table, and the Daily missions box in the lobby was cut off.
 
 ## What could be better
 
 - You have to hold a phone sideways, and messages cover part of the table on a small screen.
-- On our desktop screen the labels on the game buttons were cut short: "8-bal", "Snoo", "Strai".
-- The shot clock keeps running while the Spin window is open, so decide on your spin quickly.
+- At 1260×831 on desktop, the mode buttons under Play Solo were clipped to labels like "8-bal", "Snoo" and "Strai".
+- The 30-second shot clock keeps running while the Spin window is open, so you have to pick your spin quickly.
 - The rules window doesn't close with Esc. Use its Close button.
 
 ## What you can buy
 
-DiceParty Pool contains optional cosmetic purchases, paid in euros: diamonds, packs of looks, cues, a 30-day VIP and a season pass. Prices are shown, and there are no loot boxes or random draws. The <a href="https://diceparty.eu/pool/terms?lang=en" target="_blank" rel="noopener noreferrer">game's terms</a> say "No purchase and no item gives a better aim, more power or more spin", and that VIP and the season pass are single payments that don't renew. Playing a match costs nothing.
+DiceParty Pool contains optional cosmetic purchases, paid in euros: diamonds, theme packs, cues, 30-day VIP and a season pass. Prices are shown upfront, and there are no loot boxes or random draws. The <a href="https://diceparty.eu/pool/terms?lang=en" target="_blank" rel="noopener noreferrer">game's terms</a> say "No purchase and no item gives a better aim, more power or more spin", and that VIP and the season pass are single payments that don't renew. Playing a match costs nothing.
 
 ## How DiceParty Pool was made
 
 This part is self-reported by the creator: in a submission to Neko Arcade on January 1, 2027, they said Claude Code wrote the code and ChatGPT made the pictures. The form reads "AI tools: Claude Code, ChatGPT (pictures)".
 
-The official site has no public statement about it. <a href="https://diceparty.eu/pool/" target="_blank" rel="noopener noreferrer">The game's page</a> doesn't mention AI, and the studio's <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">page on how it used AI</a> only covers its other game, [Dice Party Royale](/games/dice-party-royale).
+The official site has no public statement about AI use for this game. <a href="https://diceparty.eu/pool/" target="_blank" rel="noopener noreferrer">The game's page</a> doesn't mention AI, and the studio's <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">page on how it used AI</a> only covers its other game, [Dice Party Royale](/games/dice-party-royale).
 
-The game is run by <a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> of Sofia, Bulgaria. We found no public source code or license, so we link to <a href="https://diceparty.eu/pool/play/?lang=en" target="_blank" rel="noopener noreferrer">the official site</a> and don't host the game. Neko Arcade isn't affiliated with Where2Go LTD, Anthropic or OpenAI.
+The game is run by <a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> of Sofia, Bulgaria. This page links to <a href="https://diceparty.eu/pool/play/?lang=en" target="_blank" rel="noopener noreferrer">the official site</a> and doesn't host the game. Neko Arcade isn't affiliated with Where2Go LTD, Anthropic or OpenAI.
 
 ## How we played it
 
-This review comes from an AI agent's play session, not a human editor. On January 1, 2027, the agent spent about 10 minutes with the game in a desktop browser at 1260×831, including the check on a simulated phone screen. It didn't try Hard, Rotation, Straight pool, tournaments or matches against people. Scores follow [how we rate games](/how-we-rate).
+This review comes from an AI agent's play session, not a human editor. On January 1, 2027, the agent played without signing in on a 1260×831 desktop browser—finishing one 9-ball game against Medium (<span class="nowrap">3 min 21 s</span>) and trying 8-ball and Snooker against Easy—plus 10 shots of 9-ball on a simulated 390×844 touch screen. It didn't try Hard, Rotation, Straight pool, Tournaments, Play with Friends or Real player matches. Scores follow [how we rate games](/how-we-rate).

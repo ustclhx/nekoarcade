@@ -1,7 +1,7 @@
 ---
 {
   "title": "DiceParty Pool：用 Claude Code 做的免费网页台球 - Neko Arcade",
-  "description": "DiceParty Pool 是作者用 Claude Code 做的免费网页台球，有 8-ball、9-ball、Snooker 等 5 种玩法。这里有 AI 试玩评测、操作对照、手机怎么玩和内购说明。",
+  "description": "DiceParty Pool 是作者自述用 Claude Code 做的免费网页台球，有 8-ball、9-ball、Snooker 等 5 种玩法。这里有 AI 试玩评测、操作对照、手机体验和可选外观内购说明。",
   "kind": "page",
   "status": "ready",
   "template": "detail.html",
@@ -96,7 +96,7 @@
     },
     "tab": "",
     "h1": "DiceParty Pool",
-    "lead": "DiceParty Pool 是一款免费网页台球，有 8-ball、9-ball、Snooker、Rotation、Straight pool 五种玩法。可以和三档难度的电脑打，也能发链接和好友对战。免登录、无广告，含可选外观内购。",
+    "lead": "DiceParty Pool 是一款免费网页台球游戏，包含 8-ball、9-ball、Snooker、Rotation 和 Straight pool 五种玩法。可以和三档难度的电脑打，也能发链接约好友对战。免登录、无广告，含可选外观内购。",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -113,7 +113,7 @@
     "cover_w": 1153,
     "cover_h": 719,
     "play_label": "去官网玩",
-    "embed_note": "含可选外观内购（欧元付款）：钻石、外观包、球杆、30 天 VIP 和赛季通行证。明码标价，没有抽奖或开箱，不影响输赢。游戏在官网上玩，本页不放游戏本体。",
+    "embed_note": "含可选外观内购（欧元付款）：钻石、外观主题包、球杆、30 天 VIP 和赛季通行证。明码标价，没有抽奖或开箱，不影响输赢。游戏在官网上玩，本页不放游戏本体。",
     "takedown": "/zh/contact",
     "g": {
       "id": "diceparty-pool",
@@ -125,7 +125,7 @@
       "platform": "官网",
       "model": "Claude Code",
       "model_src": "",
-      "mobile_text": "触屏能顺畅玩",
+      "mobile_text": "能玩，有些操作别扭",
       "played": "2027-01-01",
       "is_played": true,
       "score": "3.4",
@@ -258,35 +258,35 @@
 
 电脑对手有 Easy、Medium、Hard 三档。AI 试玩时和 Medium 完整打完一局 9-ball，用时 <span class="nowrap">3 分 21 秒</span>，最后因为连续三次犯规判负。犯规次数会用「✕」标在屏幕上，输得明白。
 
-不用注册，试玩时没有看到广告，也没有报错。第一次打开，大约 3 秒进到大厅。
+不用注册，试玩时没有看到广告，也没有报错。第一次打开，大约 3 秒就能看到大厅。
 
 ## 五种玩法
 
 | 玩法 | 规则 | AI 试玩 |
 | --- | --- | --- |
-| 8-ball | 开球后先打进哪一组，就打哪一组。提前打进 8 号球，或 8 号球和白球一起进袋，都判负。不用指定袋口 | 对 Easy 打了 <span class="nowrap">4 杆</span> |
-| 9-ball | 先碰号码最小的球。犯规后对方可以随意摆放白球，连续三次犯规判负 | 对 Medium 打完 <span class="nowrap">1 局</span> |
-| Snooker | 绿色球台，15 颗红球加 6 颗彩球。红球 <span class="nowrap">1 分</span>，红球和彩球交替打，犯规罚 <span class="nowrap">4～7 分</span> | 对 Easy 打了 <span class="nowrap">3 杆</span> |
-| Rotation | 菜单上标着「61」 | 没有试 |
-| Straight pool | 菜单上标着「30」 | 没有试 |
+| 8-ball | 开球后先打进全色还是花色，就归哪一组。提前打进 <span class="nowrap">8 号球</span>，或 <span class="nowrap">8 号球</span>和白球一起进袋，都判负。不用指定袋口 | 对 Easy 打了 <span class="nowrap">4 杆</span> |
+| 9-ball | 先碰号码最小的球。犯规后对方得自由球（可随意摆放白球），连续三次犯规判负 | 对 Medium 打完 <span class="nowrap">1 局</span> |
+| Snooker | 绿色球台，<span class="nowrap">15 颗</span>红球加 <span class="nowrap">6 颗</span>彩球。红球 <span class="nowrap">1 分</span>，红球和彩球交替打，犯规罚 <span class="nowrap">4～7 分</span> | 对 Easy 打了 <span class="nowrap">3 杆</span> |
+| Rotation | 菜单上标着「61」 | 未试玩 |
+| Straight pool | 菜单上标着「30」 | 未试玩 |
 
 打 Snooker 时，瞄准了当前不能打的球，出杆前就会出现红色叉号。试过的三种玩法里，没有发现规则判错。
 
 ## 和别人一起玩
 
 - **Play with Friends**：生成邀请链接发给好友，好友不用注册。
-- **Real player**：在线匹配真人。没人空闲时由电脑补位，游戏会写明。
+- **Real player**：在线匹配真人。没人空闲时由电脑补位，界面会标明。
 - **Tournaments**：8 人三轮淘汰赛，每天可免费参加 5 次，空位由电脑补齐。
 
-我们只和电脑打过，没有匹配真人，人多不多、联机顺不顺都不清楚。
+本次 AI 试玩只和电脑打过，没有匹配真人，在线玩家多不多、联机顺不顺都不清楚。
 
 ## 操作对照
 
 | 操作 | 鼠标 | 触屏 |
 | --- | --- | --- |
 | 瞄准 | 在球台上拖动 | 在球台上拖动 |
-| 出杆 | 右侧力度条往下拉，再松手 | 力度条往下拉，再松手 |
-| 加塞 | 点右下角的母球按钮（Spin），移动红点后点 OK | 未确认 |
+| 出杆 | 按住右侧力度条往下拉，松手出杆 | 按住力度条往下拉，松手出杆 |
+| 加塞（高低杆／左右塞） | 点右下角的母球按钮（Spin），拖动红点选击球点后点 OK | 未实测 |
 
 轮到你时，游戏会先大致对准一颗能打的球，再由你微调。在 Spin 窗口里点 Centre，红点回到正中。
 
@@ -294,18 +294,18 @@
 
 能玩，但要把手机横过来拿。游戏没有竖屏排版，竖着拿时整个画面是侧躺的。画面由游戏自己旋转，所以手机锁定了竖屏也能横着玩。
 
-我们是在模拟的触屏（宽 390 像素，不是真机）上检查的，用 9-ball 对 Easy 打了 10 杆，瞄准和拉力度条每次都正常。不过「Ball in hand: place the white ball」这类提示会浮在球台中间，挡住一部分台面；大厅里的 Daily missions 一栏也显示不全。
+这一部分在 390×844 竖屏模拟触屏（不是真机）上测试，AI 用 9-ball 对 Easy 打了 10 杆，瞄准和拉力度条每次都正常。不过「Ball in hand: place the white ball」这类提示会浮在球台中间，挡住一部分台面；大厅里的 Daily missions 一栏也显示不全。
 
 ## 不足
 
 - 手机必须横着拿，小屏上提示条会压住球台。
-- 电脑上选玩法的按钮文字被截断，显示成「8-bal」「Snoo」「Strai」。
-- 打开 Spin 窗口时，出杆倒计时不会停，加塞要尽快决定。
-- 规则窗口按 Esc 关不掉，要点 Close。
+- 电脑端（1260×831）的 Play Solo 菜单里，玩法按钮文字被截断，显示成「8-bal」「Snoo」「Strai」等。
+- 打开 Spin 窗口时，30 秒出杆倒计时不会暂停，调击球点要快一点。
+- 规则窗口按 Esc 关不掉，要点 Close 按钮。
 
 ## 内购说明
 
-DiceParty Pool 含可选外观内购，用欧元付款，卖的是钻石、外观包、球杆、30 天 VIP 和赛季通行证。都是明码标价，没有抽奖或开箱。<a href="https://diceparty.eu/pool/terms?lang=en" target="_blank" rel="noopener noreferrer">游戏条款</a>写明，买什么都不会让瞄准更准、力度更大或加塞更强；VIP 和赛季通行证是一次性付款，不会自动续费。对局本身不花钱。
+DiceParty Pool 含可选外观内购，用欧元付款，卖的是钻石、外观主题包、球杆、30 天 VIP 和赛季通行证。都是明码标价，没有抽奖或开箱。<a href="https://diceparty.eu/pool/terms?lang=en" target="_blank" rel="noopener noreferrer">游戏条款</a>写明，买什么都不会让瞄准更准、力度更大或加塞更强；VIP 和赛季通行证是一次性付款，不会自动续费。对局本身不花钱。
 
 ## DiceParty Pool 是怎么做出来的
 
@@ -313,8 +313,8 @@ DiceParty Pool 含可选外观内购，用欧元付款，卖的是钻石、外�
 
 官网没有公开说明这一点：<a href="https://diceparty.eu/pool/" target="_blank" rel="noopener noreferrer">游戏介绍页</a>没有提到 AI，同一家公司的 <a href="https://diceparty.eu/ai/" target="_blank" rel="noopener noreferrer">AI 使用说明页</a>只讲了另一款游戏 [Dice Party Royale](/zh/games/dice-party-royale)。
 
-游戏由保加利亚索非亚的 <a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> 运营。我们没有找到公开的源码或许可，所以本站不存放游戏，只链接到<a href="https://diceparty.eu/pool/play/?lang=en" target="_blank" rel="noopener noreferrer">官网</a>。Neko Arcade 和 Where2Go LTD、Anthropic、OpenAI 都没有关系。
+游戏由保加利亚索非亚的 <a href="https://where2go.bg/en" target="_blank" rel="noopener noreferrer">Where2Go LTD</a> 运营。本站不存放游戏本体，只链接到<a href="https://diceparty.eu/pool/play/?lang=en" target="_blank" rel="noopener noreferrer">官网</a>。Neko Arcade 和 Where2Go LTD、Anthropic、OpenAI 都没有关系。
 
 ## 这篇评测怎么来的
 
-这篇评测基于 AI 试玩，不是编辑手动玩的。2027 年 1 月 1 日，在电脑浏览器（1260×831）里玩了约 10 分钟，包括检查模拟的手机屏幕。Hard 难度、Rotation、Straight pool、锦标赛和真人对战都没有试。打分标准见[我们怎么收录和评分](/zh/how-we-rate)。
+这篇评测基于 AI 试玩，不是编辑手动玩的。2027 年 1 月 1 日，AI 在 1260×831 电脑浏览器里免登录游玩，对 Medium 完整打完一局 9-ball（<span class="nowrap">3 分 21 秒</span>），对 Easy 试了 8-ball 和 Snooker，并在 390×844 模拟触屏上用 9-ball 打了 10 杆。Hard 难度、Rotation、Straight pool、Tournaments，以及 Play with Friends 和 Real player 真人对战都没有试。打分标准见[我们怎么收录和评分](/zh/how-we-rate)。

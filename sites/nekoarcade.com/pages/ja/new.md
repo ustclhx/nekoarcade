@@ -152,13 +152,12 @@
         "external": false,
         "platform": "公式サイト",
         "ext": "公式サイト",
-        "blurb": "エイトボール、ナインボール、スヌーカーなど5種類を遊べるブラウザ用ビリヤード。コンピューターとも、リンクを送った友だちとも対戦できる。見た目だけの任意の課金あり。",
+        "blurb": "8-ball、9-ball、Snooker、Rotation、Straight poolの5種類がブラウザで遊べるビリヤード。コンピューターとも、リンクを送って友だちとも対戦できる。見た目だけの任意の課金あり。",
         "tags": {
           "on": false,
           "play": "外部",
           "play_sr": "作者のサイトで遊べます",
-          "arrow": true,
-          "phone": "スマホOK"
+          "arrow": true
         },
         "id": "diceparty-pool",
         "save": "DiceParty Poolをお気に入りに登録"

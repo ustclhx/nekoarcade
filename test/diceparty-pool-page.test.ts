@@ -19,8 +19,8 @@ const GAME: Game = {
   // 2027-01-01 模拟触屏（390×844）打了 10 杆；加塞只在电脑上试过
   touch: [
     ['', { en: 'Drag on the table', ja: '台の上をドラッグ', zh: '在球台上拖动' }],
-    ['', { en: 'Pull the power bar down, then let go', ja: 'パワーバーを下に引いて離す', zh: '力度条往下拉，再松手' }],
-    ['', 'unconfirmed'],
+    ['', { en: 'Pull down the power bar, then release', ja: 'パワーバーを下に引いて離す', zh: '按住力度条往下拉，松手出杆' }],
+    ['', { en: 'Not tested', ja: '未確認', zh: '未实测' }],
   ],
 };
 const langs = Object.entries(LANGS) as [keyof typeof LANGS, string][];
@@ -31,7 +31,7 @@ const htmlOf = (prefix: string) => marked.parse(page(`${prefix}/games/${GAME.id}
 test('DiceParty Pool 详情页：三语外链官网、不嵌入、署名 Where2Go LTD、写明 AI 试玩；英日收录，中文 noindex', () => {
   checkDetail(GAME);
   const row = rowOf(GAME.id);
-  assert.deepEqual([row.source_url, row.mobile, row.model_basis, row.scores], [undefined, 'yes', 'stated', { fun: 4, polish: 4, mobile: 3, ai_use: 2 }]);
+  assert.deepEqual([row.source_url, row.mobile, row.model_basis, row.scores], [undefined, 'partial', 'stated', { fun: 4, polish: 4, mobile: 3, ai_use: 2 }]);
   const frames = JSON.parse(readFileSync(join(site, '../../catalog/frame-urls.json'), 'utf8')).urls as { id: string }[];
   assert.ok(!frames.some((f) => f.id === GAME.id), '主人定的是不做站内嵌入，不登记站内框地址');
 });
@@ -39,9 +39,9 @@ test('DiceParty Pool 详情页：三语外链官网、不嵌入、署名 Where2G
 // 内购说明：每一处都要写「可选、只是外观」；按钮下的说明还要列全卖什么、明码标价、没有抽奖、不影响输赢
 const OPTIONAL = { en: /optional cosmetic purchases/, ja: /見た目(?:だけの|を変えるだけの)任意の課金/, zh: /含可选外观内购/ };
 const DETAILS = {
-  en: [/euros/, /diamonds/, /packs of looks/, /cues/, /30-day VIP/, /season pass/, /[Pp]rices are shown/, /no loot boxes or random draws/, /nothing you buy helps you win/],
-  ja: [/ユーロ/, /ダイヤ/, /見た目のパック/, /キュー/, /30日間のVIP/, /シーズンパス/, /価格は明示/, /ガチャはなく/, /勝敗にも影響しません/],
-  zh: [/欧元/, /钻石/, /外观包/, /球杆/, /30 天 VIP/, /赛季通行证/, /明码标价/, /没有抽奖或开箱/, /不影响输赢/],
+  en: [/euros/, /diamonds/, /theme packs/, /cues/, /30-day VIP/, /season pass/, /[Pp]rices are shown/, /no loot boxes or random draws/, /nothing you buy helps you win/],
+  ja: [/ユーロ/, /ダイヤ/, /テーマパック/, /キュー/, /30日間のVIP/, /シーズンパス/, /価格は明示/, /ガチャはなく/, /勝敗にも影響しません/],
+  zh: [/欧元/, /钻石/, /外观主题包/, /球杆/, /30 天 VIP/, /赛季通行证/, /明码标价/, /没有抽奖或开箱/, /不影响输赢/],
 };
 type Places = { 简介: string; 按钮下的说明: string; 正文: string; 卡片: string };
 const purchaseErrors = (l: keyof typeof LANGS, p: Places) => [
@@ -60,6 +60,7 @@ test('DiceParty Pool 内购：三语的简介、按钮下的说明、正文、�
     for (const k of Object.keys(ok) as (keyof Places)[]) assert.ok(purchaseErrors(l, { ...ok, [k]: ok[k].replace(new RegExp(OPTIONAL[l], 'g'), '') }).length, `${path}：${k}去掉内购说明要拦住`);
     for (const r of DETAILS[l]) assert.equal(purchaseErrors(l, { ...ok, 按钮下的说明: ok.按钮下的说明.replace(r, '') }).length, 1, `${path}：按钮下的说明少了 ${r} 要拦住`);
     assert.ok(linksTo(htmlOf(prefix), 'diceparty.eu').includes(TERMS), `${path}：内购一节要链到游戏条款`);
+    assert.match(ok.正文, { en: /VIP and the season pass are single payments that don't renew/, ja: /VIPとシーズンパスは1回払いで自動更新されない/, zh: /VIP 和赛季通行证是一次性付款，不会自动续费/ }[l], `${path}：条款原文写明 VIP 和赛季通行证都不续费，两样都要写`);
     assert.doesNotMatch(Object.values(ok).join('\n'), /\bcoins?\b|コイン|金币|[€$]\s?\d|\d\s?(?:ユーロ|欧元|euros?)/i, `${path}：不写金币入场，也不写具体价格`);
   }
 });
@@ -71,7 +72,7 @@ test('DiceParty Pool 怎么做出来的：三语写明是作者投稿自述（Cl
     assert.deepEqual(sourceErrors(GAME, l, { src: '', body: text }, rowOf(GAME.id).model_evidence), [], `${path}：自述的说法要写在这一节`);
     assert.match(text, { en: /Claude Code wrote the code and ChatGPT made the pictures/, ja: /コードはClaude Codeで、画像はChatGPTで作った/, zh: /Claude Code 写代码、ChatGPT 画图/ }[l], path);
     assert.ok(text.includes(GAME.submitted!.quote), `${path}：要照抄表单原文`);
-    assert.match(text, { en: /official site has no public statement/, ja: /公式サイトには、この点についての公開された説明がありません/, zh: /官网没有公开说明/ }[l], path);
+    assert.match(text, { en: /official site has no public statement/, ja: /公式サイトには、本作でのAI利用について公開された説明がありません/, zh: /官网没有公开说明/ }[l], path);
     for (const u of [GAME.authorUrl, POOL, AI_PAGE]) assert.ok(links.some((a) => a[1] === u), `${path} 这一节要链到 ${u}`);
   }
 });
@@ -90,32 +91,37 @@ test('模型出处检查拦得住：登记了投稿却带「来源」链接、�
 
 test('DiceParty Pool 如实写明：手机要横着拿、没试过的玩法和对战；小屏提示条、按钮文字截断、倒计时不停三处毛病都写', () => {
   const want = {
-    en: [/turn the phone sideways/, /no upright layout/, /not a real phone/, /hide part of it/, /cut short/, /clock keeps running while the Spin window is open/, /didn't try Hard, Rotation, Straight pool, tournaments or matches against people/],
-    ja: [/スマホを横に持つ必要/, /縦向き用の画面はなく/, /実機ではなく/, /メッセージが台の中央に重なり/, /途中で切れて/, /Spinの画面を開いている間も制限時間は減り続けます/, /Hard、Rotation、Straight pool、トーナメント、人との対戦は試していません/],
-    zh: [/把手机横过来拿/, /没有竖屏排版/, /不是真机/, /提示条会压住球台/, /按钮文字被截断/, /打开 Spin 窗口时，出杆倒计时不会停/, /Hard 难度、Rotation、Straight pool、锦标赛和真人对战都没有试/],
+    en: [/turn the phone sideways/, /no upright layout/, /not a real phone/, /block part of the table/, /were clipped/, /clock keeps running while the Spin window is open/, /didn't try Hard, Rotation, Straight pool, Tournaments, Play with Friends or Real player matches/],
+    ja: [/スマホを横に持つ必要/, /縦向き用の画面はなく/, /実機ではなく/, /メッセージが台の中央に重なり/, /途中で切れて/, /Spinの画面を開いている間も30秒の制限時間は減り続けます/, /Hard、Rotation、Straight pool、Tournaments、Play with FriendsやReal playerによる対人戦は試していません/],
+    zh: [/把手机横过来拿/, /没有竖屏排版/, /不是真机/, /提示条会压住球台/, /按钮文字被截断/, /打开 Spin 窗口时，30 秒出杆倒计时不会暂停/, /Hard 难度、Rotation、Straight pool、Tournaments，以及 Play with Friends 和 Real player 真人对战都没有试/],
   };
   for (const [l, prefix] of langs) for (const r of want[l]) assert.match(page(`${prefix}/games/${GAME.id}`).body, r, `${prefix}/games/${GAME.id}`);
 });
 
-// 玩法表：用时、杆数、局数、分数连同单位写在一个 nowrap 组里，窄屏不拆行
-const GROUP = /3 min 21 s|3分21秒|3 分 21 秒|\d+(?:[–～]\d+)? ?(?:points?|shots|full game|点|ショット|ゲーム完走|分|杆|局)(?!\d)/g;
-const splitGroups = (html: string): string[] => {
+// 玩法表：球数、球号、杆数、局数、分数连同单位写在一个 nowrap 组里，窄屏不拆行
+const GROUP = /3 min 21 s|3分21秒|3 分 21 秒|\d+(?:[–～]\d+)? ?(?:points?|shots|full game|reds|colours|点|ショット|ゲーム完走|個|回連続|番|分|杆|局|颗|号球)(?!\d)/g;
+const GROUPS = { en: 7, ja: 9, zh: 9 };
+const splitGroups = (html: string, count: number): string[] => {
   const root = new JSDOM(html).window.document;
   const cells = [...root.querySelectorAll('td')], kept = (c: Element) => [...c.querySelectorAll('.nowrap')].map((n) => n.textContent!);
-  const found = cells.flatMap((c) => (c.textContent!.match(GROUP) ?? []).map((g) => ({ g, ok: kept(c).some((k) => k.includes(g)) })));
-  return found.length === 5 ? found.filter((x) => !x.ok).map((x) => x.g) : [`认出 ${found.length} 组，应是 5 组`];
+  // 一个 nowrap 只抵一组：同一格里有两个「8 号球」时，漏包一个也认得出
+  const found = cells.flatMap((c) => {
+    const left = kept(c);
+    return (c.textContent!.match(GROUP) ?? []).map((g) => { const i = left.findIndex((k) => k.includes(g)); return { g, ok: i >= 0 && left.splice(i, 1).length === 1 }; });
+  });
+  return found.length === count ? found.filter((x) => !x.ok).map((x) => x.g) : [`认出 ${found.length} 组，应是 ${count} 组`];
 };
-test('DiceParty Pool 玩法表：三语的杆数、局数、分数和单位不拆行；漏包的拦得住', () => {
-  for (const [, prefix] of langs) {
+test('DiceParty Pool 玩法表：三语的球数、杆数、局数、分数和单位不拆行；漏包的拦得住', () => {
+  for (const [l, prefix] of langs) {
     const html = htmlOf(prefix);
-    assert.deepEqual(splitGroups(html), [], `${prefix}/games/${GAME.id}：写成 <span class="nowrap">…</span>`);
+    assert.deepEqual(splitGroups(html, GROUPS[l]), [], `${prefix}/games/${GAME.id}：写成 <span class="nowrap">…</span>`);
     const spans = (html.match(/<td[^>]*>[^]*?<\/td>/g) ?? []).flatMap((c) => c.match(/<span class="nowrap">[^<]*<\/span>/g) ?? []).filter((s) => s.match(GROUP));
-    assert.equal(spans.length, 5);
-    for (const s of spans) assert.equal(splitGroups(html.replace(s, s.replace(/<[^>]*>/g, ''))).length, 1, `「${s}」去掉 nowrap 要拦住`);
+    assert.equal(spans.length, GROUPS[l]);
+    for (const s of spans) assert.equal(splitGroups(html.replace(s, s.replace(/<[^>]*>/g, '')), GROUPS[l]).length, 1, `「${s}」去掉 nowrap 要拦住`);
   }
 });
 
-test('DiceParty Pool 卡片：英日首页、新收录第 1 页都有，英日 Claude 页也正好一张；链站内详情页，没有「站内直玩」小标，有手机小标', () => {
+test('DiceParty Pool 卡片：英日首页、新收录第 1 页都有，英日 Claude 页也正好一张；链站内详情页，没有「站内直玩」小标；手机要横握，不带 Phone OK / スマホOK 小标', () => {
   checkCards(GAME);
   for (const prefix of ['', '/ja']) {
     const dir = join(site, 'pages', prefix, 'claude-games/page');
@@ -142,6 +148,7 @@ test('DiceParty Pool 渲染后：页面里没有 iframe；内购说明就在按�
     assert.deepEqual(frameErrors(html), [], path);
     assert.equal(frameErrors(html.replace('</h1>', `</h1><iframe src="${OFFICIAL}"></iframe>`)).length, 1, `${path}：塞进 iframe 要拦住`);
     assert.match(d.querySelector('.d-play .embed-note')!.textContent!, OPTIONAL[l], `${path}：按钮下面要看得到内购说明`);
+    assert.ok(d.querySelector('.d-facts')!.textContent!.includes({ en: 'Playable, with rough spots', ja: '遊べるが一部操作しにくい', zh: '能玩，有些操作别扭' }[l]), `${path}：手机要横握、提示条压台面，资料栏不能写成触屏顺畅`);
     assert.doesNotMatch(d.querySelector('.d-facts')!.innerHTML, /\/pool\/"/, `${path}：资料栏的模型后面不放「来源」链接`);
     const out = [...new Set(linksTo(html, 'diceparty.eu'))];
     assert.deepEqual(out.sort(), [AI_PAGE, POOL, OFFICIAL, TERMS].sort(), `${path}：官网链接只用登记的这几个，不带 utm`);
