@@ -155,3 +155,13 @@ test('DiceParty Pool 渲染后：页面里没有 iframe；内购说明就在按�
     assert.equal(rendered!.llms.includes(`${base}${path}`), l !== 'zh', path);
   }
 });
+
+// 有了出处只在投稿里的游戏，讲「模型怎么知道的」的几页就不能再说成都有公开网页可点
+const SAYS_SUBMISSION = { en: /in a submission to us|told us in a submission/, ja: /当サイトへの掲載申請/, zh: /投稿给本站|投稿时告诉本站/ };
+test('Claude 页（含翻页）、Vibe coded 页、评分说明页：三语讲模型出处时都写到作者投稿给本站这种情况', () => {
+  for (const [l, prefix] of langs) for (const p of ['/claude-games', '/claude-games/page/2', '/claude-games/page/3', '/how-we-rate', ...(l === 'zh' ? [] : ['/vibe-coded-games'])]) {
+    const { meta, body } = page(`${prefix}${p}`), faq = meta.content.faq as { a: string }[] | undefined;
+    assert.match(body, SAYS_SUBMISSION[l], `${prefix}${p} 的正文`);
+    if (faq) assert.match(faq[0]!.a, SAYS_SUBMISSION[l], `${prefix}${p} 的常见问题第 1 条`);
+  }
+});

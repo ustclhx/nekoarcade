@@ -164,7 +164,7 @@ All summaries and reviews are written by AI and checked before publishing: notes
 
 ## Which AI made it
 
-We show the model only as the author names it, and link to where they said so. If the author does not say, the card shows "Not stated".
+We show the model only as the author names it, and link to where they said so. If they only told us in a submission, the game page says so. If the author does not say, the card shows "Not stated".
 
 ## Where you play
 
