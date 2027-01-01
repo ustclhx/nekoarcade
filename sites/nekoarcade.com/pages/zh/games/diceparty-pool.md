@@ -96,7 +96,7 @@
     },
     "tab": "",
     "h1": "DiceParty Pool",
-    "lead": "DiceParty Pool 是一款免费网页台球游戏，包含 8-ball、9-ball、Snooker、Rotation 和 Straight pool 五种玩法。可以和三档难度的电脑打，也能发链接约好友对战。免登录、无广告，含可选外观内购。",
+    "lead": "DiceParty Pool 是一款免费网页台球游戏，包含 8-ball、9-ball、Snooker、Rotation 和 Straight pool 五种玩法。可以和三档难度的电脑打，也能发链接约好友对战。免登录、无广告。",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -114,6 +114,7 @@
     "cover_h": 719,
     "play_label": "去官网玩",
     "embed_note": "含可选外观内购（欧元付款）：钻石、外观主题包、球杆、30 天 VIP 和赛季通行证。明码标价，没有抽奖或开箱，不影响输赢。游戏在官网上玩，本页不放游戏本体。",
+    "paid": "含可选外观内购",
     "takedown": "/zh/contact",
     "g": {
       "id": "diceparty-pool",

@@ -20,6 +20,7 @@
 | cover_url | 作者自己公开的封面图地址（itch.io 封面、作者页的图），没有就空 |
 | mobile | yes / no / partial（390 宽触屏实测） |
 | needs_webgpu | true = 游戏要 WebGPU，详情页显示「需要支持 WebGPU 的浏览器」提示；必须同时写 needs_webgpu_source（官方说明网址）和 needs_webgpu_quote（写明 WebGPU 的原文），不需要就不写 |
+| purchases | 游戏里有内购才写，现在只有 cosmetic（可选、只是外观）：详情页导语下面单独一行写明，文字在 gen/ui.json 的 paid_cosmetic；没有内购的不写 |
 | source_url / license | 作者公开了源码仓库的才写：仓库 https 地址和许可证（SPDX 名，如 MIT；仓库没有许可证写「无许可」），两项一起写；详情页作者框多一条「源代码（MIT）」或「源代码（没有开源许可）」链接，没写的游戏页面不变。没有开源许可的仓库 embed 一律 no，也不镜像源码。没公开仓库、官网也没有许可声明的，只写 license「无许可」、不写 source_url，同样不许站内嵌入（如 highvale、shuto-edenfall、astra-arcade、tordam、ridgeline-mtb、diceparty-pool）；唯一的例外是 `catalog/frame-urls.json` 这一款既有主人逐款批准原文、又有作者在本站 /submit 同意嵌入这个地址的投稿记录（author_consent）。公开了仓库却没有许可的没有例外 |
 | model_basis | 作者对模型的说法有多明确：stated（作者明说用它做的）/ tag（只打了标签）/ mention（只提了一句）。2026-12-24 起放开收录的必须写；不是 stated 的，三语页面和卡片不许写成「用它做的」（test/model-claims.test.ts） |
 | related_urls | 正文里要链接的其他网址（https 地址数组）：同作者其他作品的官网和发布帖（如 Highvale 页里的姊妹作 Vale Free Drive），素材的署名和许可页（如 Blind Crest 仓库里的 licenses.txt）；正文只能链收录表记下的网址 |

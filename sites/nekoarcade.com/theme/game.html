@@ -5,7 +5,8 @@
       <div class="d-no px">No.{{ content.g.no }}</div>
       <h1>{{#if content.h1_parts}}{{#each content.h1_parts as p}}{{#if p.keep}}<span class="nowrap">{{ p.text }}</span>{{else}}{{ p.text }}{{/if}}{{/each}}{{else}}{{ content.h1 }}{{/if}}</h1>{{#if content.single_play_link}}
       <p class="d-out"><a class="btn" href="{{ content.g.url }}" target="_blank" rel="noopener{{#if content.noreferrer}} noreferrer{{/if}}"{{#if content.share}} data-go="{{ content.g.id }}"{{/if}}>{{ content.play_label }} ↗</a></p>{{/if}}
-      <p class="lead">{{ content.lead }}</p>
+      <p class="lead">{{ content.lead }}</p>{{#if content.paid}}
+      {{> partials/paid}}{{/if}}
     </div>
     <div class="d-play">
       <div class="stage" data-gf-frame data-gf-src="{{ game.iframe_url }}" data-gf-title="{{ game.title }}"{{#if content.share}} data-go-frame="{{ content.g.id }}"{{/if}}>

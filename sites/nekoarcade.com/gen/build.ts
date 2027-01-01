@@ -23,6 +23,7 @@ interface Play {
   played_at: string | null; play_minutes: number; scores: { fun: number; polish: number; mobile: number; ai_use: number } | null; status: string;
   played?: boolean; needs_webgpu?: boolean; needs_webgpu_source?: string; needs_webgpu_quote?: string; intro_url?: string; source_url?: string; license?: string; related_urls?: string[]; frame_loads?: string; frame_loads_evidence?: string; embed_basis?: string; embed_quote?: string; embed_source?: string;
   community?: { rating: number | null; rating_count: number; comments_count?: number; sources?: string[] } | null;
+  purchases?: 'cosmetic'; // 内购：登记了的，详情页导语下面单独一行写明（ui.json 的 paid_cosmetic）；没有内购的不写
   genres?: string[]; // 玩法：GENRES 里的 1～2 个，逐款人工判断（首页筛选用）
 }
 interface Review {
@@ -347,11 +348,11 @@ const write = (path: string, meta: Record<string, unknown>, body: string) => {
   writeFileSync(f, serializePage(meta, body));
 };
 const uiFor = (l: Lang) => {
-  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示、「仅限电脑」只写进需要它的详情页。
+  // 翻页文案只写进有分页的列表，来源链接文字只写进对应的卡片，WebGPU 提示、内购提示、「仅限电脑」只写进需要它的详情页。
   // 招牌补充语（日文「ダウンロード不要」）只写进首页第一页的招牌，面包屑和侧栏分类链接按游戏单独写进 content。
   // 首页工具条、徽章、详情页分享、模型页专区的文字（t_、g_、m_、b_、sh_、hl_ 开头）只写进用到的地方；
   // 卡片小标（tag_）和收藏抽屉（sv_）的文字页头抽屉要用，英日每页都带（中文没有这些字段，页面不变）
-  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, mobile_computer_only, source_code, source_nolicense, platform_official, play_official, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
+  const { pagination, page_number, previous, next, previous_label, next_label, source_post, webgpu_tip, paid_cosmetic, mobile_computer_only, source_code, source_nolicense, platform_official, play_official, sign_note, crumb_claude, crumb_astra, more_claude, more_astra, more_all, ...rest } = ui[l];
   const common = Object.fromEntries(Object.entries(rest).filter(([k]) => !/^(t|g|m|b|sh|hl)_/.test(k)));
   // 收藏抽屉读首页同一份轻量索引（只在打开抽屉时读）
   return { ...common, prefix: PREFIX[l], home: PREFIX[l] || '/', ...(TAGGED(l) ? { sv_src: `/_d/catalog/${l}`, sv_max: String(SAVED_MAX) } : {}) };
@@ -526,6 +527,7 @@ for (const l of LANGS) {
     const known = new Set([e.p.url, e.p.author_url, e.p.intro_url ?? '', e.p.source_url ?? '', ...(e.p.related_urls ?? []), ...(e.p.community?.sources ?? []), ...(e.p.model_evidence.match(/https?:\/\/[^\s)）]+/g) ?? [])]);
     for (const u of d.body[l].match(/https?:\/\/[^\s)\"<]+/g) ?? []) if (!known.has(u)) throw new Error(`${e.id} 的 ${l} 正文里有收录表里没有的网址 ${u}：评论区链接写 COMMENTS_URL 交给 write_reviews.py 填`);
     if (e.p.needs_webgpu && (!/^https:\/\//.test(e.p.needs_webgpu_source ?? '') || !(e.p.needs_webgpu_quote ?? '').includes('WebGPU'))) throw new Error(`${e.id} 写了 needs_webgpu，但没记出处：在收录表补 needs_webgpu_source（https 网址）和 needs_webgpu_quote（写明 WebGPU 的原文）`);
+    if (e.p.purchases && !ui[l][`paid_${e.p.purchases}`]) throw new Error(`${e.id} 的 purchases 写了 ${e.p.purchases}：现在只有 cosmetic（可选外观内购），要加别的先在 ui.json 三语补 paid_${e.p.purchases}`);
     const others = entries.filter((x) => x.id !== e.id).sort(byScore).slice(0, 6);
     // 面包屑中间一级和「更多游戏」底部链接：归在模型分类的指向分类页，不归类的只在侧栏底部链回首页
     const model = MODELS.find((m) => groupOf(e.r, m.group));
@@ -552,6 +554,8 @@ for (const l of LANGS) {
       embed_note: d.note?.[l] ?? sub(sub(frame ? ui[l].owner_embed_note : ui[l].link_note, '{a}', e.p.author), '{p}', platformName(e.p, l)),
       // 收录表 needs_webgpu=true 的才有：要支持 WebGPU 的浏览器（出处记在 needs_webgpu_source / needs_webgpu_quote）
       ...(e.p.needs_webgpu ? { tip: ui[l].webgpu_tip } : {}),
+      // 收录表登记了 purchases 的才有：导语下面、封面上面单独一行
+      ...(e.p.purchases ? { paid: ui[l][`paid_${e.p.purchases}`] } : {}),
       takedown: `${PREFIX[l]}/contact`,
       // 作者自取徽章：只给已放开收录的英日详情页，回链这一页的规范网址
       ...(TAGGED(l) && released.has(e.id) ? { badge: badgeOf(l, `${PREFIX[l]}/games/${e.id}`) } : {}),

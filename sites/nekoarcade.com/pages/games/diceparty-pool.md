@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "DiceParty Pool",
-    "lead": "DiceParty Pool is a free online pool game with 8-ball, 9-ball, Snooker, Rotation and Straight pool. Play the computer at three levels, or send a friend a link. No sign-in and no ads. Contains optional cosmetic purchases.",
+    "lead": "DiceParty Pool is a free online pool game with 8-ball, 9-ball, Snooker, Rotation and Straight pool. Play the computer at three levels, or send a friend a link. No sign-in and no ads.",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -146,6 +146,7 @@
     "cover_h": 719,
     "play_label": "Play on Official Site",
     "embed_note": "Contains optional cosmetic purchases in euros: diamonds, theme packs, cues, 30-day VIP and a season pass. Prices are shown upfront, there are no loot boxes or random draws, and nothing you buy helps you win. You play on the official site; this page doesn't host the game.",
+    "paid": "Optional cosmetic purchases",
     "takedown": "/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/games/diceparty-pool&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-en.ea52bd36f8.svg&quot; alt=&quot;Featured on Neko Arcade&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",

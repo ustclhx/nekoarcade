@@ -128,7 +128,7 @@
     },
     "tab": "",
     "h1": "DiceParty Pool",
-    "lead": "DiceParty Poolは、8-ball（エイトボール）、9-ball（ナインボール）、Snooker（スヌーカー）、Rotation、Straight poolの5種類を遊べる無料のブラウザビリヤードです。強さ3段階のコンピューターとも、リンクを送って友だちとも対戦できます。ログイン不要・広告なしですが、見た目だけの任意の課金があります。",
+    "lead": "DiceParty Poolは、8-ball（エイトボール）、9-ball（ナインボール）、Snooker（スヌーカー）、Rotation、Straight poolの5種類を遊べる無料のブラウザビリヤードです。強さ3段階のコンピューターとも、リンクを送って友だちとも対戦できます。ログイン不要・広告なしです。",
     "single_play_link": true,
     "noreferrer": true,
     "noreferrer_all": true,
@@ -147,6 +147,7 @@
     "cover_h": 719,
     "play_label": "公式サイトで遊ぶ",
     "embed_note": "見た目だけの任意の課金があります（ユーロ払い）。販売アイテムはダイヤ、テーマパック、キュー、30日間のVIP、シーズンパス。価格は明示されており、ガチャはなく、勝敗にも影響しません。ゲームは公式サイトで遊びます。このページにゲーム本体はありません。",
+    "paid": "見た目だけの任意の課金があります。",
     "takedown": "/ja/contact",
     "badge": {
       "html_raw": "&lt;a href=&quot;https://nekoarcade.com/ja/games/diceparty-pool&quot;&gt;&lt;img src=&quot;https://nekoarcade.com/&#95;a/badge-ja.e4a536104c.svg&quot; alt=&quot;Neko Arcade 掲載&quot; width=&quot;240&quot; height=&quot;44&quot;&gt;&lt;/a&gt;",
@@ -367,7 +368,7 @@ Snookerでは、狙ってはいけない球にガイド線を向けると、打�
 
 DiceParty Poolには、見た目だけの任意の課金があります。支払いはユーロで、ダイヤ、テーマパック、キュー、30日間のVIP、シーズンパスが売られています。価格は明示されていて、ガチャなどのランダム要素はありません。<a href="https://diceparty.eu/pool/terms?lang=en" target="_blank" rel="noopener noreferrer">ゲームの利用規約</a>には、何を買っても狙いの正確さ、パワー、ひねりは有利にならないこと、VIPとシーズンパスは1回払いで自動更新されないことが書かれています。対戦そのものは無料です。
 
-## DiceParty Poolはどう作られたか
+## DiceParty Poolの制作背景
 
 ここは作者の自己申告にもとづく情報です。2027年1月1日にNeko Arcadeへ届いた投稿で、作者は、コードはClaude Codeで、画像はChatGPTで作ったと説明しています。投稿フォームの原文は「AI tools: Claude Code, ChatGPT (pictures)」です。
 

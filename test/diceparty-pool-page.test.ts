@@ -1,5 +1,5 @@
 // DiceParty Pool 单页（2027-01-01 主人批准事项 510）：纯外链不嵌入，共用检查在 test/outlink-page.ts。
-// 模型出处是作者在本站 /submit 的投稿自述，官网没有公开说明，三语都要写明；含可选外观内购，简介、按钮下的说明、正文和卡片都要写。
+// 模型出处是作者在本站 /submit 的投稿自述，官网没有公开说明，三语都要写明；含可选外观内购，导语下单独一行、按钮下的说明、正文和卡片都要写。
 // 同一作者的 Dice Party Royale 页不许提商城和内购，那条检查只管它自己的页面（test/dice-party-royale-page.test.ts），和本页相反。
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -37,13 +37,13 @@ test('DiceParty Pool 详情页：三语外链官网、不嵌入、署名 Where2G
 });
 
 // 内购说明：每一处都要写「可选、只是外观」；按钮下的说明还要列全卖什么、明码标价、没有抽奖、不影响输赢
-const OPTIONAL = { en: /optional cosmetic purchases/, ja: /見た目(?:だけの|を変えるだけの)任意の課金/, zh: /含可选外观内购/ };
+const OPTIONAL = { en: /[Oo]ptional cosmetic purchases/, ja: /見た目(?:だけの|を変えるだけの)任意の課金/, zh: /含可选外观内购/ };
 const DETAILS = {
   en: [/euros/, /diamonds/, /theme packs/, /cues/, /30-day VIP/, /season pass/, /[Pp]rices are shown/, /no loot boxes or random draws/, /nothing you buy helps you win/],
   ja: [/ユーロ/, /ダイヤ/, /テーマパック/, /キュー/, /30日間のVIP/, /シーズンパス/, /価格は明示/, /ガチャはなく/, /勝敗にも影響しません/],
   zh: [/欧元/, /钻石/, /外观主题包/, /球杆/, /30 天 VIP/, /赛季通行证/, /明码标价/, /没有抽奖或开箱/, /不影响输赢/],
 };
-type Places = { 简介: string; 按钮下的说明: string; 正文: string; 卡片: string };
+type Places = { 导语下的提示: string; 按钮下的说明: string; 正文: string; 卡片: string };
 const purchaseErrors = (l: keyof typeof LANGS, p: Places) => [
   ...Object.entries(p).filter(([, t]) => !OPTIONAL[l].test(t)).map(([k]) => `${l} 的${k}没写明含可选外观内购`),
   ...DETAILS[l].filter((r) => !r.test(p.按钮下的说明)).map((r) => `${l} 的按钮下的说明少了 ${r}`),
@@ -51,9 +51,9 @@ const purchaseErrors = (l: keyof typeof LANGS, p: Places) => [
 const places = (l: keyof typeof LANGS, prefix: string): Places => {
   const { meta, body } = page(`${prefix}/games/${GAME.id}`);
   const { blurb } = JSON.parse(readFileSync(join(site, `gen/reviews/${GAME.id}.json`), 'utf8')) as { blurb: Record<string, string> };
-  return { 简介: meta.content.lead, 按钮下的说明: meta.content.embed_note, 正文: body, 卡片: blurb[l]! };
+  return { 导语下的提示: meta.content.paid ?? '', 按钮下的说明: meta.content.embed_note, 正文: body, 卡片: blurb[l]! };
 };
-test('DiceParty Pool 内购：三语的简介、按钮下的说明、正文、卡片都写明含可选外观内购；少了任何一处都拦得住；不写金币入场和价格表', () => {
+test('DiceParty Pool 内购：三语的导语下的提示、按钮下的说明、正文、卡片都写明含可选外观内购；少了任何一处都拦得住；不写金币入场和价格表', () => {
   for (const [l, prefix] of langs) {
     const ok = places(l, prefix), path = `${prefix}/games/${GAME.id}`;
     assert.deepEqual(purchaseErrors(l, ok), [], `${path}：改 gen/reviews/${GAME.id}.json 再 npm run build`);
@@ -65,7 +65,33 @@ test('DiceParty Pool 内购：三语的简介、按钮下的说明、正文、�
   }
 });
 
-const MADE_H2 = { en: 'How DiceParty Pool was made', ja: 'DiceParty Poolはどう作られたか', zh: 'DiceParty Pool 是怎么做出来的' };
+// 首屏内购提示：收录表登记了 purchases 的，导语下面、封面上面单独一行；导语里不再重复
+const PAID = { en: 'Optional cosmetic purchases', ja: '見た目だけの任意の課金があります。', zh: '含可选外观内购' };
+const paidErrors = (l: keyof typeof LANGS, html: string): string[] => {
+  const d = new JSDOM(html).window.document, lines = [...d.querySelectorAll('.paid')];
+  if (lines.length !== 1) return [`内购提示有 ${lines.length} 行，应是 1 行`];
+  const p = lines[0]!;
+  return [
+    ...(p.textContent === PAID[l] ? [] : [`内购提示写成了「${p.textContent}」`]),
+    ...(p.previousElementSibling?.previousElementSibling?.matches('.lead') && p.parentElement!.matches('.d-head') && p.parentElement!.nextElementSibling?.matches('.d-play') ? [] : ['内购提示要在导语和封面之间']),
+    ...(OPTIONAL[l].test(d.querySelector('.lead')!.textContent!) ? ['导语里不再写内购'] : []),
+  ];
+};
+test('首屏内购提示：登记了 purchases 的详情页三语都有单独一行，在导语下面、封面上面；没登记的页面都没有', { skip }, () => {
+  const registered = new Set(['catalog-en.jsonl', 'catalog-ja.jsonl'].flatMap((f) => readFileSync(join(site, '../../catalog', f), 'utf8').split('\n').filter((x) => x.trim()).map((x) => JSON.parse(x) as { id: string; purchases?: string }).filter((g) => g.purchases).map((g) => g.id)));
+  assert.ok(registered.has(GAME.id), '收录表要写 purchases: cosmetic');
+  for (const [path, html] of rendered!.html) {
+    const l = path.startsWith('/ja') ? 'ja' : path.startsWith('/zh') ? 'zh' : 'en', id = /\/games\/([^/]+)$/.exec(path)?.[1];
+    if (!id || !registered.has(id)) { assert.ok(!html.includes('class="paid"') && !html.includes('.paid{'), `${path}：没登记 purchases，不该有内购提示`); continue; }
+    assert.deepEqual(paidErrors(l, html), [], path);
+    assert.match(html, /\.paid\{font-size:16px;font-weight:700;max-width:70ch;margin:8px 0 0\}/, `${path}：16px 加粗，和导语隔 8px，颜色跟正文`);
+    assert.equal(paidErrors(l, html.replace(/<p class="paid">[^<]*<\/p>/, '')).length, 1, `${path}：去掉这一行要拦住`);
+    assert.equal(paidErrors(l, html.replace(/(<p class="lead">[^<]*)/, `$1 ${PAID[l]}`)).length, 1, `${path}：导语里又写一遍要拦住`);
+  }
+  for (const [l, prefix] of langs) assert.ok(rendered!.html.get(`${prefix}/games/${GAME.id}`)!.includes(`<p class="paid">${PAID[l]}</p>`), `${prefix}/games/${GAME.id} 首屏要有「${PAID[l]}」`);
+});
+
+const MADE_H2 = { en: 'How DiceParty Pool was made', ja: 'DiceParty Poolの制作背景', zh: 'DiceParty Pool 是怎么做出来的' };
 test('DiceParty Pool 怎么做出来的：三语写明是作者投稿自述（Claude Code 写代码、ChatGPT 画图），官网没有公开说明', () => {
   for (const [l, prefix] of langs) {
     const path = `${prefix}/games/${GAME.id}`, { text, links } = sectionOf(htmlOf(prefix), MADE_H2[l]);
