@@ -26,16 +26,18 @@ export function eventErrors(events: EventEntry[], lists: string[]): string[] {
 }
 // 没写完的稿子里常见的占位字样
 export const PLACEHOLDER = /\b(?:TODO|FIXME|TBD)\b|placeholder|lorem ipsum|占位|待补|仮テキスト/i;
-// 放开的活动页网址：活动有批准原文，这种语言的源稿写了 finished: true，也没写 noindex: true。其余的页 noindex、不进站点地图、不出这种语言的入口卡
+// 放开的活动页网址：活动有批准原文，这种语言的源稿写了 finished: true、status 是 ready（引擎只发布 ready 的页），也没写 noindex: true。其余的页 noindex、不进站点地图、不出这种语言的入口卡
 export function openEventPaths(events: EventEntry[], source: (id: string, l: 'en' | 'ja' | 'zh') => { meta: object; body: string }): Set<string> {
   const open = new Set<string>();
   for (const e of events)
     for (const l of ['en', 'ja', 'zh'] as const) {
-      const { meta, body } = source(e.id, l), m = meta as { finished?: unknown; noindex?: unknown };
+      const { meta, body } = source(e.id, l), m = meta as { finished?: unknown; noindex?: unknown; status?: unknown };
       if (m.finished !== true) continue;
+      // 去掉 HTML 注释和标签后什么字都不剩，也算空白
+      if (!body.replace(/<!--[\s\S]*?-->|<[^>]*>|&nbsp;/g, '').trim()) throw new Error(`gen/src/${l}/events/${e.id}.md 写了 finished: true，正文却是空白：写完再标 finished；没写完就删掉 finished（页面不收录、不挂入口卡）`);
       const hole = PLACEHOLDER.exec(JSON.stringify(meta) + body);
       if (hole) throw new Error(`gen/src/${l}/events/${e.id}.md 写了 finished: true，正文或标题里却还有占位「${hole[0]}」：写完再标 finished；没写完就删掉 finished（页面不收录、不挂入口卡）`);
-      if (e.approved !== undefined && m.noindex !== true) open.add(`${l === 'en' ? '' : `/${l}`}/events/${e.id}`);
+      if (e.approved !== undefined && m.status === 'ready' && m.noindex !== true) open.add(`${l === 'en' ? '' : `/${l}`}/events/${e.id}`);
     }
   return open;
 }

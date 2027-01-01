@@ -67,7 +67,7 @@
 | card_on | 在哪些列表页第 1 页挂入口卡：/、/new、/vibe-coded-games（三语同步；中文没有 /vibe-coded-games）；没批准的活动必须留空，写了构建会报错；活动结束就清空 |
 | card | 入口卡那一句话，en、ja、zh |
 
-每种语言的源稿各有一个完成标记：页头写 `"finished": true` 才算写完。没写就是占位稿，即使活动已经批准，这种语言的页也是 noindex、不进站点地图、不出入口卡；源稿写了 `"noindex": true` 的同样处理。标了 finished 却还留着 TODO、待补这类占位字样，构建会报错：写完再标，或先删掉 finished。
+每种语言的源稿各有一个完成标记：页头写 `"finished": true` 才算写完。没写就是占位稿，即使活动已经批准，这种语言的页也是 noindex、不进站点地图、不出入口卡；源稿写了 `"noindex": true` 的、`status` 不是 `ready`（引擎不发布）的同样处理。标了 finished 但正文是空白，或还留着 TODO、待补这类占位字样，构建会报错：写完再标，或先删掉 finished。
 
 中文页一律不收录。页面内容更新日期写在 `gen/pinned-dates.json`，补录作品或改了事实时把 modified 一起改成当天。
 

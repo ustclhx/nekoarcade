@@ -66,7 +66,7 @@ We last checked the official site on December 31, 2026 at about 11:50 PM CT, sho
 
 ## Prizes
 
-Cash prizes total $100,000 USD, plus 5,000 gifted subscriptions as a separate prize. One game can win multiple awards. Finalists and other potential winners must verify their identity and age.
+Cash prizes total $100,000 USD, plus 5,000 gifted subscriptions as a separate prize. One game can win multiple awards. The person who submitted each finalist game and any other potential winners must verify their identity and age.
 
 | Award | Prize | Chosen by |
 |---|---|---|
